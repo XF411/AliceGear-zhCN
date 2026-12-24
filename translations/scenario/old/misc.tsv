@@ -1,2 +1,220 @@
 h	sig	zh	ctx
+df1f5ce43181bd14	\\@ 15x6	    将由１人依次发言\\n甲乙丙丁戊己庚辛壬癸\\n子丑寅卯辰巳午未申酉\\n天地玄黄宇宙洪荒\\n难道说\\n最多能显示１５字６行？\\@\\n    	s:dialogue_Test01:0
+9ce6e9052a26eeeb	\\@ 14x1	    最多同时显示３人的内容\\@\\n    	s:dialogue_Test01:1
+dc23280151062897	\\@ 13x1	    显示下一段文字啾\\@\\n    	s:dialogue_Test01:2
+3237daf54080d31d	\\@ 4x1	只有爱花\\@	s:dialogue_TestSample:0
+adfa404a473448ce	\\@ 4x1	只有绫香\\@	s:dialogue_TestSample:1
+9f2133a419358b29	\\@ 3x1	爱花和\\@	s:dialogue_TestSample:2
+819034ca8cae061d	\\@ 5x1	绫香连续\\@	s:dialogue_TestSample:3
+45bbea31d3880db8	\\@ 5x1	绫香同时\\@	s:dialogue_TestSample:5
+7a1d6bad775cd2e8	\\@ 8x1	            UI好碍事啊～\\@\\n            	s:festa_test_orgin:0
+7aa7cab8459b240d	<var>POINT</var> \\@ 15.5x1	            现在的点数是<var>POINT</var>P\\@\\n            	s:festa_test_orgin:1
+4e6861e6c7e8abb5	\\@ 18x1	            第一个活动会是什么呢？\\@\\n            	s:festa_test_orgin:2
+fecabc1217d301de	\\@ 14x1	            真想让这个动作流行起来\\@\\n            	s:festa_test_orgin:3
+acd9f20efd79e84d	\\@ 11x1	            奖励显示可是很重要的！\\@\\n            	s:festa_test_orgin:4
+417f8c4c617254ec	\\@ 8x1	            原来UI也会说话啊\\@\\n            	s:festa_test_orgin:5
+be8a0447afcb41a8	\\@ 8x1	    画面好窄啊\\@\\n    	s:festa_test_orgin:6
+4dae6006a77f3b77	\\@ 6x1	    获得奖励啦\\@\\n    	s:festa_test_orgin:7
+14db0a3aa28aa4d0	\\@ 6x1	        已经是深夜啦～\\@\\n        	s:festa_test_orgin:8
+f1e886aec71fc307	\\@ 5x1	        已经是早上啦～\\@\\n        	s:festa_test_orgin:9
+05dc474854971b5c	\\@ 5x1	        已经是中午啦～\\@\\n        	s:festa_test_orgin:10
+f20bbc6af01e4b22	\\@ 5x1	        已经是晚上啦～\\@\\n        	s:festa_test_orgin:11
+e127f0177d493012	\\@ \\@ 9x3	        咦？\\@\\n轰雷她们的指挥\\@\\n也由队长来做的话……\\n        	s:festa_top00003:73
+a867a5d499cd3dc6	\\@ 9x2	        这次我不就\\@\\n没事可做了吗？\\n        	s:festa_top00003:74
 fbd2c89a4a91cc50	\\@ 5x1	        算啦，没关系\\@\\n        	s:festa_top00003:75
+b38c3f59ff0484a3	\\@ 13x2	        芭泽，拜托你了，\\@\\n在公司里要安分一点哦\\n        	s:festa_top00003:108
+27160d27e93a37eb	\\@ 9x3	    这里是边境教程４的测试场所\\@\\n    	s:frontier_scr0004:0
+7267f8ebfe3eca71	\\@ 12x2	    我来显示一下说明所需的示意图\\n    \\@\\n    	s:frontier_scr0004:1
+ab3ca59a216485fc	\\@ 15x3	    这张图是网格化图像的显示示例，别在意\\@\\n    	s:frontier_scr0004:2
+c76f17cbab129d01	\\@ 13x2	    说明到此结束，祝你好运\\@\\n    	s:frontier_scr0004:3
+e0064b418c97ef4c	\\@ 9x3	    这里是边境教程５的测试场所\\@\\n    	s:frontier_scr0005:0
+1cbdbef0e6cddef1	\\@ 9x3	    这里是边境教程６的测试场所\\@\\n    	s:frontier_scr0006:0
+6666282123b772a3	\\@ 9x3	    这里是边境教程７的测试场所\\@\\n    	s:frontier_scr0007:0
+06500f8e0525527e	\\@ 13x2	                大大的姜饼人\\n正幸福地笑着\\@\\n                	s:homemain_mainold:0
+e8645e126aec431c	\\@ 14x2	                充满使命感的驯鹿，双眸\\n笔直地望着前方\\@\\n                	s:homemain_mainold:1
+005490c305d2217b	\\@ 12x2	                承受洁白祝福之物\\n自顶端守望着众人\\@\\n                	s:homemain_mainold:2
+cf34eba592348813	\\@ 13x2	                唯有拥有真正勇气之人\\n从那洞口探出脸来吧\\@\\n                	s:homemain_mainold:3
+450caa8ad8163689	\\@ 12x2	                那双巨大的臂膀\\n拥抱成子坂，温柔地守护\\@\\n                	s:homemain_mainold:4
+1e8dde0649bf8448	\\@ 15x2	                永不断绝的熊熊火光\\n也温暖着人们的心\\@\\n                	s:homemain_mainold:5
+12ac4829aa080dbf	\\@ 16x2	                完成的圣诞树绽放耀眼光芒\\n成子坂一带洋溢着幸福\\@\\n                	s:homemain_mainold:6
+17d903fd40bdf7e4	\\@ 7x1	        体感时间游戏\\@\\n    	s:minigame_BiologicalClock:0
+52a57d6344201bdb	\\@ 3x1	        结束\\@\\n    	s:minigame_BiologicalClock:8
+a12ad41ee54e7673	6x1	副标题	s:minigame_BreakingTiles:0
+08ebce34c180a227	6x1	选择关卡	s:minigame_BreakingTiles:9
+bdb2dc0e35b68e42	5.5x1	初级模式1	s:minigame_BreakingTiles:10
+ce10567a6f9857cd	5.5x1	初级模式2	s:minigame_BreakingTiles:11
+e3e924e1f840a640	5x1	中级模式	s:minigame_BreakingTiles:12
+0d2d8ddd03a626cd	5x1	耐久模式	s:minigame_BreakingTiles:13
+7414cb0d7a5975b6	5x1	刹那模式	s:minigame_BreakingTiles:14
+fe54dbd00d8ee157	5x1	选择角色	s:minigame_BreakingTiles:15
+65e67719dcf124e8	5x1	调试UI	s:minigame_BreakingTiles:18
+6ac105ca7da9da41	5x1	设为固定	s:minigame_DOA:8
+df61457989cc41db	5x1	设为自动	s:minigame_DOA:9
+8dd8625ec1865bba	5x1	镜头位置	s:minigame_DOA:17
+e2ab4e49062df01a	\\@ 3x1	    测试\\@\\n    	s:minigame_HitokoeDemo:0
+d78edc1e57d40256	9x1	本垒打大赛	s:minigame_Homerun:0
+bc06d4c429792826	7x1	本垒打次数	s:minigame_Homerun:3
+1413f3052452609a	6x1	外角球	s:minigame_Homerun:17
+546588a193a399e6	2.5x1	魔球1	s:minigame_Homerun:21
+282a6d93be8dda80	2.5x1	魔球2	s:minigame_Homerun:22
+982721ea5aa87f17	\\@ 6x1	        目押游戏\\@\\n    	s:minigame_KineticVision:0
+c0d9ef808c93217b	<var>rate</var> \\@ 5x1	                <var>rate</var>分!!\\@\\n            	s:minigame_KineticVision:2
+c3894c3065722ac5	<var>rate</var> \\@ 4.5x1	                <var>rate</var>分!\\@\\n            	s:minigame_KineticVision:3
+64af10ec53cd3ae3	<var>rate</var> \\@ 6x1	                <var>rate</var>分……\\@\\n            	s:minigame_KineticVision:4
+35cc0b67377f7b3a	6x1	选择牛的性格	s:minigame_Milking:0
+d1279c9facb53c5c	4x1	普通的牛	s:minigame_Milking:1
+28424cd44fc00a8e	5x1	怕疼的牛	s:minigame_Milking:2
+eef05c064108e7fc	5x1	不易出奶的牛	s:minigame_Milking:3
+b37c575ce6ba363f	4x1	柔软的牛	s:minigame_Milking:4
+c532694fc0dbcc2c	4x1	偏硬的牛	s:minigame_Milking:5
+a249bc13a2ec8c27	\\@ 13x1	            真是浓郁的牛奶呢♪\\@\\n        	s:minigame_Milking:15
+7396ddcbc0ba7a78	\\@ 10x1	            挤出了好多呢♪\\@\\n        	s:minigame_Milking:17
+b6649bb2d83612a9	\\@ 12x2	            收集到了好多看起来很美味的牛奶呢♪\\@\\n        	s:minigame_Milking:19
+f355c6b68689cc57	\\@ 13x1	            大家都很努力呢～♪\\@\\n        	s:minigame_Milking:20
+6c8d385442eec9fc	\\@ 12x2	            看起来很美味的牛奶也收集到了好多呢♪\\@\\n        	s:minigame_Milking:23
+76a5e9e874e13154	\\@ 12x1	            挤得真好～♪\\@\\n        	s:minigame_Milking:24
+283c07e9022f30b3	\\@ 6x1	        快枪游戏\\@\\n    	s:minigame_Momentay:0
+32c7465946e79633	\\@ 12x3	        出现射击就点击！\\n其他的都是假动作！\\n误触也算输哦！\\@\\n    	s:minigame_Momentay:1
+875e803fbd9c0660	\\@ 3x1	                错误\\@\\n            	s:minigame_Momentay:6
+53b51265dd6fe85f	\\@ 16x1	    这是摸摸头小游戏的示例\\@\\n    	s:minigame_Nadenade:0
+aa13ab643f95db88	\\@ 19x1	    摸摸头部附近，她就会高兴\\@\\n    	s:minigame_Nadenade:1
+224f7ae6327cd61b	\\@ 14x1	    谢谢你摸摸我\\@\\n    	s:minigame_Nadenade:2
+721ab9f326bbf139	\\@ 3x1	    结束\\@\\n    	s:minigame_Nadenade:3
+a6ebb52d5eab9788	\\@ 6x1	        拼图游戏\\@\\n    	s:minigame_PuzzleArrange:0
+97bf5a588bdb6b64	\\@ 3.5x1	        通关!\\@\\n    	s:minigame_PuzzleArrange:8
+7cdb2008cf1ff551	\\@ 12x1	        虚假爱情故事\\@\\n    	s:minigame_TRStory:0
+f90a58cba4e731b5	9x1	远打小游戏	s:minigame_Timing:0
+63ba201509182b99	4.5x1	250yd以上	s:minigame_Timing:2
+19bb24137d96c9b5	4x1	远打	s:minigame_Timing:3
+37aea9276b27bd78	4x1	无法测量	s:minigame_Timing:5
+a2dafa2ddd9786df	\\@ 8x1	            大幅超额完成目标!!\\@\\n        	s:minigame_Timing:10
+8d0c8cb9ee0c81be	\\@ 6x1	            完成目标!!\\@\\n        	s:minigame_Timing:11
+871362d5015cdaaf	\\@ 6x1	            目标失败!!\\@\\n        	s:minigame_Timing:12
+c53914cdcc37d81f	\\@ 6x1	        开场演出\\@\\n    	s:minigame_Volleyball2:0
+7aa35516af169d2d	9x1	观看随机场景	s:minigame_Volleyball2:4
+8800c2c151d16a8a	9x1	观看指定场景	s:minigame_Volleyball2:5
+3001d69ac3c39087	7.5x1	观看指定QTE	s:minigame_Volleyball2:6
+6d07550667142f8e	\\@ 10x3	        哦～！凤选手强烈的一记进攻～！\\@\\n    	s:minigame_Volleyball2:7
+fc0b588a6fb93408	\\@ 10x2	        使出浑身解数的接球，漂亮地成功了～！\\@\\n    	s:minigame_Volleyball2:9
+4b4b4791da7aceff	\\@ 6x2	        好毅力！四谷选手！\\@\\n    	s:minigame_Volleyball2:10
+963d55a66dbec86f	8x1	观看友军场景	s:minigame_Volleyball2:13
+e7ea1e4411cc7b85	8x1	观看对手场景	s:minigame_Volleyball2:14
+0c27a6321af85c0c	10x1	观看特殊场景	s:minigame_Volleyball2:15
+06d6b345e6b78834	5x1	发球开始	s:minigame_Volleyball2:16
+197dc7be7fb1f79f	7x1	普通发球发动	s:minigame_Volleyball2:17
+066a61cc5e6ec29f	7x1	必杀发球发动	s:minigame_Volleyball2:18
+22a6919c8558d611	6x1	接球开始	s:minigame_Volleyball2:19
+814f87ab8da8d871	2x1	上一步	s:minigame_Volleyball2:21
+5afd65e0e06b6778	8x1	普通接球发动	s:minigame_Volleyball2:23
+aa65f079beb9a558	8x1	必杀接球发动	s:minigame_Volleyball2:24
+a54ffa826e685cae	6x1	进攻开始	s:minigame_Volleyball2:25
+2a65dadad27b1d1a	8x1	普通进攻发动	s:minigame_Volleyball2:26
+00f7b873f95c13f5	8x1	必杀进攻开始	s:minigame_Volleyball2:30
+7d39ac2afddf08ee	8x1	必杀进攻发动	s:minigame_Volleyball2:31
+89b6d10cf52bf808	6x1	拦网开始	s:minigame_Volleyball2:32
+5cc5cc89bd777ca4	8x1	普通拦网发动	s:minigame_Volleyball2:33
+cb15ab2ccc144762	9x1	双人拦网发动	s:minigame_Volleyball2:37
+8fb8df8b02618785	6x1	普通抛球开始	s:minigame_Volleyball2:38
+97ab3a2aab3a4d6a	6x1	普通抛球发动	s:minigame_Volleyball2:39
+80d5e171b37e9f8f	6x1	必杀抛球开始	s:minigame_Volleyball2:40
+df5857613d0e8c6e	6x1	必杀抛球发动	s:minigame_Volleyball2:44
+7367bc682d20a099	\\@ 2x1	                成功\\@\\n            	s:minigame_Volleyball2:90
+8fcfd18f205a533d	\\@ 4x1	                时间到\\@\\n            	s:minigame_Volleyball2:91
+68b0b5588b91ee08	\\@ 2x1	                失败\\@\\n            	s:minigame_Volleyball2:92
+ebe275ba8caf5728	\\@ 5x1	                放过了\\@\\n            	s:minigame_Volleyball2:95
+cd77e3be036ecc8a	\\@ 8x1	                没有放过\\@\\n            	s:minigame_Volleyball2:96
+f52009cdb11c8f2c	7x1	下手发球	s:minigame_Volleyball:0
+b974c660e126475b	9x1	必定成功的发球	s:minigame_Volleyball:1
+b46010c64466271d	7x1	跳发球	s:minigame_Volleyball:2
+b79bfe7d40de2d72	15x1	威力高但成功率低的发球	s:minigame_Volleyball:3
+98a9c47b98f8d170	14x1	削减对手体力的进攻	s:minigame_Volleyball:5
+d6458b5fddfdd3e1	4x1	快攻	s:minigame_Volleyball:6
+167770c89feb9e8f	9x2	大幅削减对手体力的进攻	s:minigame_Volleyball:7
+a4e1a0d5b623f63e	4x1	扣球	s:minigame_Volleyball:8
+cee7b2d2bec94051	12x2	极大幅削减对手体力的进攻	s:minigame_Volleyball:9
+736439a795f989ac	7x1	后排进攻	s:minigame_Volleyball:10
+850896136716312c	13x1	二传手亲自发起进攻	s:minigame_Volleyball:11
+a9923b010e7ff8c2	4x1	接球	s:minigame_Volleyball:12
+726d5d61b9e4340a	8x1	稳定的接球	s:minigame_Volleyball:13
+45152467c0ae0baa	9x1	缓冲接球	s:minigame_Volleyball:14
+b0e57c0d0a5f4310	12x1	接球值较高的接球	s:minigame_Volleyball:15
+89fcd374a5d3e5bc	9x1	上手传球	s:minigame_Volleyball:16
+c1cec15b8730571a	11x2	接球值高于下手传球的接球	s:minigame_Volleyball:17
+574c43cb4c31f73f	10x1	上手接球	s:minigame_Volleyball:18
+929a0625dd6ce809	13x1	接球值最高的接球	s:minigame_Volleyball:19
+42211c2dbcde4836	6x1	脸部接球	s:minigame_Volleyball:20
+7bea171f33ca4e80	14x1	接球必定成功的必杀技	s:minigame_Volleyball:21
+982ab1903c0c4137	4x1	拦网	s:minigame_Volleyball:22
+98e47508320801f7	15x1	减轻或弹回进攻	s:minigame_Volleyball:23
+87d43fe060345d07	3x1	放过	s:minigame_Volleyball:24
+cb9e7fc4f281fcee	5x1	什么都不做	s:minigame_Volleyball:25
+90e5a295f4288e48	13x1	提高下一次进攻的威力	s:minigame_Volleyball:27
+333962f05fbf643e	5x1	强力抛球	s:minigame_Volleyball:28
+f48ccb095505d817	16x1	大幅提高下一次进攻的威力	s:minigame_Volleyball:29
+aa901aeec081e6e4	5x1	稳定抛球	s:minigame_Volleyball:30
+625c4bee4a8ba97e	14x1	提高下一次进攻的成功率	s:minigame_Volleyball:31
+2b019cdba02de9bf	5x1	重型抛球	s:minigame_Volleyball:32
+d38074312537dcda	10x2	使下一次进攻更难被弹回	s:minigame_Volleyball:33
+d029d5fdebac123f	3x1	盟华	s:minigame_Volleyball:35
+c023fb9784adee26	3x1	小结	s:minigame_Volleyball:36
+75d7127208c70672	3x1	裕美	s:minigame_Volleyball:38
+dfbc52b84ef32b98	3x1	喵	s:minigame_Volleyball:39
+942156e64e63aa4e	\\@ 17x1	        排球比赛即将开始。\\@\\n    	s:minigame_Volleyball:40
+428bc993c49a19fc	\\@ 11x2	        红组\\n杏奈、盟华、小结\\@\\n    	s:minigame_Volleyball:41
+beee0ba64ae5ef80	\\@ 11x2	        白组\\n玛丽、裕美、喵喵\\@\\n    	s:minigame_Volleyball:42
+03c84d9ca6a9708e	\\@ 7x1	        比赛开始。\\@\\n    	s:minigame_Volleyball:43
+0284025db3466765	<var>name</var> \\@ 12x1	                轮到红组<var>name</var>发球！\\@\\n            	s:minigame_Volleyball:44
+c54f9afe0f6c8beb	<var>name</var> \\@ 12x1	                轮到白组<var>name</var>发球！\\@\\n            	s:minigame_Volleyball:45
+2376605ab6964a5d	<var>name</var> <var>skillName</var> \\@ 11x1	                    <var>name</var>的<var>skillName</var>成功！\\@\\n                	s:minigame_Volleyball:46
+d3f2024ff9128d32	<var>name</var> <var>skillName</var> \\@ 11x1	                    <var>name</var>的<var>skillName</var>失败！\\@\\n                	s:minigame_Volleyball:47
+4de386843c363755	\\@ 11x1	                竟然发球失误！\\@\\n            	s:minigame_Volleyball:50
+2b23c4a60f46f9c6	\\@ 17x1	                把分数让给了对手～！\\@\\n            	s:minigame_Volleyball:51
+ae34c56c844969f6	<var>name</var> \\@ 9x1	            <var>name</var>接球！\\@\\n        	s:minigame_Volleyball:52
+ce1eea812b26ff64	\\@ 11x1	                接不住！！！\\@\\n            	s:minigame_Volleyball:57
+632f1422dd0c7a4a	<var>name</var> \\@ 12x1	                    <var>name</var>发球得分！\\@\\n                	s:minigame_Volleyball:58
+322ce6902827876e	<var>name</var> <var>skillName</var> \\@ 14x1	                <var>name</var>用<var>skillName</var>发起进攻！\\@\\n            	s:minigame_Volleyball:59
+25fc9871fd38ff84	<var>name</var> <var>skillName</var> \\@ 10x1	                <var>name</var>瞄准时机准备<var>skillName</var>\\@\\n            	s:minigame_Volleyball:60
+05363da5434f233e	<var>name</var> \\@ 8x1	            <var>name</var>展开进攻！\\@\\n        	s:minigame_Volleyball:65
+2c2b1159baac8048	<var>name</var> <var>skillName</var> \\@ 11x1	                <var>name</var>的<var>skillName</var>成功！\\@\\n            	s:minigame_Volleyball:70
+7b2e0a44803bc962	<var>preName</var> <var>preSkillName</var> \\@ 15x1	                    把<var>preName</var>的<var>preSkillName</var>弹回去了～！\\@\\n                	s:minigame_Volleyball:71
+6c2ef43fe424e79e	<var>preName</var> <var>preSkillName</var> \\@ 15x1	                        减轻了<var>preName</var>的<var>preSkillName</var>！\\@\\n                    	s:minigame_Volleyball:72
+de328fa0cb38436a	<var>name</var> <var>preSkillName</var> \\@ 13x1	                        <var>name</var>目送<var>preSkillName</var>飞过\\@\\n                    	s:minigame_Volleyball:73
+50447991f1e912e6	<var>name</var> <var>skillName</var> \\@ 11x1	                <var>name</var>的<var>skillName</var>失败！\\@\\n            	s:minigame_Volleyball:74
+4d870111e032d6d5	\\@ 9x1	            目前的比分——\\@\\n        	s:minigame_Volleyball:75
+1e5a149eaf1f52aa	<var>opntP</var> <var>selfP</var> \\@ 10x2	            红组：<var>selfP</var>分\\n白组：<var>opntP</var>分\\@\\n        	s:minigame_Volleyball:76
+cebcd94a261b5e27	\\@ 7x1	                    局末平分！\\@\\n                	s:minigame_Volleyball:77
+efa6a17e2a908da2	<var>opntS</var> <var>selfS</var> \\@ 9x2	            红组：<var>selfS</var>局\\n白组：<var>opntS</var>局\\@\\n        	s:minigame_Volleyball:79
+7ac5901622fff189	\\@ 8x1	            比赛结束！！——\\@\\n        	s:minigame_Volleyball:80
+be6187b340d76443	\\@ 7x1	            刚才的比赛——\\@\\n        	s:minigame_Volleyball:81
+b2b4c8179db9eb22	\\@ 7x1	            因此本场比赛\\@\\n        	s:minigame_Volleyball:83
+a3c4cc8035f3e142	\\@ 6x1	                红组获胜！\\@\\n            	s:minigame_Volleyball:84
+c0d835bd887d41fd	\\@ 6x1	                白组获胜！\\@\\n            	s:minigame_Volleyball:85
+6723a0267ecb3e28	\\@ 9x1	                以平局告终\\@\\n            	s:minigame_Volleyball:86
+5e2196e5d7bd2fd3	\\@ 4x1	            完\\@\\n        	s:minigame_Volleyball:87
+292b35fe22b36cd9	\\@ 9x1	        开～始～咯～！\\@\\n    	s:minigame_WorkRoom:2
+b8baf815189d117b	\\@ 5.5x1	                已经过5秒～！\\@\\n            	s:minigame_WorkRoom:4
+fecd11041939e6f4	\\@ 6x1	                已经过10秒～！\\@\\n            	s:minigame_WorkRoom:5
+963aeedf10e42701	\\@ 6x1	                已经过20秒～！\\@\\n            	s:minigame_WorkRoom:6
+b46d46b415228b45	\\@ 12x2	    献给初次上阵的你，教程系统！\\@\\n    	s:story_tuto_001:0
+a44e9a323630fce9	\\@ 10x2	    首先从基本的移动开始吧\\@\\n    	s:story_tuto_001:1
+8a37820353e94918	\\@ 16x2	        使用方向键或拖动操作，\\n可以朝输入的方向移动\\@\\n        	s:story_tuto_001:2
+c63e539da64ce3ba	\\@ 11x2	        使用滑动操作，可以朝输入的方向移动\\@\\n        	s:story_tuto_001:3
+5125568f4558480d	\\@ 16x1	    那么，来实际移动一下吧\\@\\n    	s:story_tuto_001:4
+3bf4215b44bac057	\\@ 9x2	    做得很好！你很有天分嘛？\\@\\n    	s:story_tuto_001:5
+de60c7e61591ecc6	\\@ 16x2	    捕捉到敌人后，正面会显示锁定光标\\@\\n    	s:story_tuto_001:6
+775e3113f1624ccb	\\@ 16.5x2	        此时按X键或点击画面，\\n即可进行射击攻击\\@\\n        	s:story_tuto_001:7
+4a31b18c76537785	\\@ 13x2	        此时点击画面，即可进行射击攻击\\@\\n        	s:story_tuto_001:8
+d6a1605d9bc85541	\\@ 14x2	    太厉害了！第一次击破的感觉如何？\\@\\n    	s:story_tuto_001:9
+f2819e1d548af6d8	\\@ 12x2	    敌人靠近时，就用近战武器应战吧\\@\\n    	s:story_tuto_001:10
+99059a79cd25a8a8	\\@ 18.5x2	        按C键或点击近战攻击按钮，\\n可以攻击附近的敌人\\@\\n        	s:story_tuto_001:11
+415dd7734179ea15	\\@ 13x2	        点击近战攻击按钮，可以攻击附近的敌人\\@\\n        	s:story_tuto_001:12
+52a86f3b3fcc33ad	\\@ 10x2	    就是这样！找到感觉了吗？\\@\\n    	s:story_tuto_001:13
+bc4e11e21bf5d2ec	\\@ 16x2	    移动时大幅滑动，可以高速移动\\@\\n    	s:story_tuto_001:14
+43158ed11766e460	\\@ 13x2	    使用高速移动，更容易回避攻击\\@\\n    	s:story_tuto_001:15
+2d9c8244898b3c02	\\@ 17x2	    高速移动会消耗体力，请注意体力槽\\@\\n    	s:story_tuto_001:16
+fbcb4563a0024ceb	\\@ 18x2	        长按X键或鼠标后，再按一次，\\n即可进行蓄力射击\\@\\n        	s:story_tuto_001:17
+223a3848ef83a635	\\@ 18x2	        长按画面后，再点击一次，\\n即可进行蓄力射击\\@\\n        	s:story_tuto_001:18
+fb4833aa99f5ceb0	\\@ 16x2	    蓄力射击是强力的攻击，\\n虽然攻击方式因武器而异\\@\\n    	s:story_tuto_001:19
+65cee60c10ecd40d	\\@ 17x2	    但步枪可以锁定多个敌人，同时发动攻击\\@\\n    	s:story_tuto_001:20
+a73b5204e797eba5	\\@ 15x2	    基本教程到此结束，\\n祝你的Actress生活愉快！\\@\\n    	s:story_tuto_001:21
+8eff817a8bcc9ec1	\\@ 17x2	    本教程由技术与信赖的【屋岛重工】提供\\@\\n    	s:story_tuto_001:22

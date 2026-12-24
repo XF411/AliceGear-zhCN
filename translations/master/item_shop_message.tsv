@@ -1,0 +1,28 @@
+h	sig	zh	ctx
+fb20e42f2912c1c4	17.5x1	追加组B　商店街等级24解锁	m:item_shop_message:0ee479e4
+02766a184b69db2d	16.5x1	追加组B　牧场等级20解锁	m:item_shop_message:1c51d60a
+ab9385d5cf8c1f9e	14.5x1	追加组E　等级27解锁	m:item_shop_message:3ba8f013
+8fbd6e54692f52c4	14x1	追加组A　等级3解锁	m:item_shop_message:3cc5340a
+8a85068cbf508e4b	14.5x1	追加组D　等级20解锁	m:item_shop_message:4cafc085
+75b4cc6269e0f516	{0} {1} {2} {3} 9x2	消耗{1}个{0}，\n兑换{3}个{2}	m:item_shop_message:5e8049b2
+e637125ce48dcaa7	12x1	已完成批量兑换。	m:item_shop_message:6ae1bb30
+0b12ab33f7cb98c1	16.5x1	追加组C　牧场等级30解锁	m:item_shop_message:6b56e69c
+53f00d40846fe97d	6x1	活动结束	m:item_shop_message:7b7f456c
+4e53e6c75e74c5d4	3x1	无期限	m:item_shop_message:7c8e64f6
+6f9ce50461b433b2	16.5x1	追加组A　校园祭等级17解锁	m:item_shop_message:7f336c12
+290ea044caaed839	{0} 5.5x1	【{0} 专用】	m:item_shop_message:8aba54b8
+b5d7301d1f2dceca	4x1	兑换结果	m:item_shop_message:8c6a462f
+97a9801a978669fc	15x1	没有可兑换的道具	m:item_shop_message:9ea50c19
+6896a5ceb48623cf	{0} 9x1	※可兑换{0}次	m:item_shop_message:33c8918c
+d55179d717a017fd	17.5x1	追加组C　商店街等级30解锁	m:item_shop_message:79e34972
+1fdef8b841f75f40	</color> <color=#ff0000ff> {0} 5.5x1	<color=#ff0000ff>【{0} 专用】</color>	m:item_shop_message:83ce977d
+13b2cfe6b9a7f906	17.5x1	追加组A　商店街等级15解锁	m:item_shop_message:97ed285e
+cc2410eb6529a4bc	4x1	兑换确认	m:item_shop_message:59642a0b
+39a48a61fab50949	16.5x1	追加组A　牧场等级12解锁	m:item_shop_message:855887b0
+3b0a2a4838d10d4c	{0} {1} {2} {3} {4} 8x3	消耗{1}个{0}，\n兑换{4}个\n{2}{3}	m:item_shop_message:8159565b
+86ad9e5d358b1036	14.5x1	追加组F　等级40解锁	m:item_shop_message:a2a1a1a9
+abfaab29df904e11	14x1	追加组B　等级8解锁	m:item_shop_message:a5cc65b0
+ceea3932dd821c05	{0} 14x2	{0}的持有数将超出上限，\n无法兑换	m:item_shop_message:c9ab33d6
+5088cfea4dbdc77f	{0} 13x2	将兑换{0}件道具\n确定吗？	m:item_shop_message:d00c5a18
+2c5c43bfaef7d30f	14.5x1	追加组C　等级15解锁	m:item_shop_message:d2cb5526
+9124e8c134e4e315	16.5x1	追加组B　校园祭等级27解锁	m:item_shop_message:e63a3da8

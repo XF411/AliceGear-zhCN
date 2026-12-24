@@ -1,89 +1,842 @@
 h	sig	zh	ctx
+13702f3a6e03b9cc	9x4	用于强化Actress\n攻击相关技能的\n优质能量	m:item_material_message:0a0c34d0
+31c6be46b8b8c55b	16x4	AMSR的弹夹。\n收集若干个后，\n可进化特定的远程武器。\n【活动武装进化素材】	m:item_material_message:0a14ca4b
+5b6a46d7b92bb2c2	20x2	冰霜斧之型精密中枢机构的一部分\n含有大量【冷冻】属性的特性	m:item_material_message:0ad9eae6
+4a6937c690859e84	5x1	KS·素材ER	m:item_material_message:0ad75ab4
+48261b6611c5b2b4	8x2	立科沙阿拉戈克\n动力机构的一部分	m:item_material_message:0b1cb0d9
+1837d1dc7e7f1cc1	7x2	VW剑之型动力\n机构的一部分	m:item_material_message:0b3ed22e
+8c98bacecedbbe85	7.5x1	定制配件R	m:item_material_message:0b623dcd
+3796375d9eab0713	12x3	2018年/2020年\n「未亡人搜查官阿拉克涅\n来自松茸的爱」中获得	m:item_material_message:0bd8ca88
 0f993305e8f593d7	25.5x1	解析★4的「素材贝壳EV/E」有一定概率获得	m:item_material_message:0c538b6d
+10598c96da17f0a1	10x3	马蹄蟹之型特异型\n特别强力的动力\n机构的一部分	m:item_material_message:0c9069dd
 51e36efbb696f2ef	8.5x1	V·高性能电路板	m:item_material_message:00cc5bc5
+dd2368e4e3b1c169	6x1	BU精华	m:item_material_message:0cf10b7b
+390849a583ee15a2	9x3	【二子玉舞 专用】\n用于转换武装\n属性的转换器	m:item_material_message:0cf5572b
+e6abf710c189bda8	6x1	VW·支柱Ha	m:item_material_message:0d1f465e
+6e2e4a6a1ac3688f	19x2	火炎巨龟精密中枢机构的一部分\n含有大量【燃烧】属性的特性	m:item_material_message:0d3394fb
+845bcaa8017752b5	16x2	【在贺奈奈 专用】\n用于转换武装属性的转换器。	m:item_material_message:0e84ea49
+7fa9a1885731e186	17x2	凯布利强力动力机构的一部分\n含有大量【冷冻】属性的特性	m:item_material_message:0e6124fc
+758a9a3465950548	16x5	列有武器评价\n检测项目的清单。\n收集若干个后，\n可进化特定的武装。\n【活动武装进化素材】	m:item_material_message:0e596721
+b0885649977b1a05	9x1	属性转换器/诺艾尔	m:item_material_message:0ec3be6e
+f58541590f8f4808	8x1	属性转换器/惠理	m:item_material_message:0ee1dc99
+44002997fe0a2115	7x2	VW重型\n中枢机构的一部分	m:item_material_message:0fc2d9da
+484d5be52d047729	8x3	蝎之型特异型\n特别精密的中枢\n机构的一部分	m:item_material_message:0fe0bb2d
+fd4680de984225cd	25.5x1	解析★3的「素材贝壳Sk/G」有一定概率获得	m:item_material_message:1a2c33ed
+9ddc5eb888ed8347	19x4	似乎存有武装数据的芯片。\n收集若干个后，\n可进化特定的防具。\n【活动武装进化素材】	m:item_material_message:1a16c902
+b9af33c1952402fb	6x1	保养油	m:item_material_message:1a704154
+a0ebe2913d3e3d44	15x3	用于强化握把部分的胶带。\n可进化特定的近战武器。\n【活动武装进化素材】	m:item_material_message:1b06b6d2
+bd1d15d44d637b25	6x1	Ch·焊件	m:item_material_message:1b56e244
+afe6db6fdf59ca91	6x1	Po·铰链	m:item_material_message:1b7480b3
+d552995581e038ad	4x1	进化素材	m:item_material_message:1ba1a5b2
+5d8cfa9bbe321d9e	9x1	属性转换器/葵	m:item_material_message:1bbe0d6a
+472bfdf3f9dcb220	16x2	【下落合桃歌 专用】\n用于转换武装属性的转换器。	m:item_material_message:1bdb3bba
+1b296c318dc3b5b1	16x2	【妮可尔 专用】\n用于转换武装属性的转换器。	m:item_material_message:1bf9594d
+4ca0832473213c65	16x3	用非常坚固的特殊金属制成的板。\n可进化特定的近战武器。\n【活动武装进化素材】	m:item_material_message:1c6b72cb
+0f0acf6c9623b4ad	5x1	SPY芯片E	m:item_material_message:1c8ebb49
+4093cbe59c7d8e1c	4.5x1	WS·素材E	m:item_material_message:1c9efeae
 05bde5c5b5efd48e	17x1	VICE特别强力的动力机构的一部分	m:item_material_message:1c17f4f8
+ccfd8b42f8afe453	8x1	属性转换器/薰子	m:item_material_message:1c547377
+0d2e70086f7cba49	8x1	属性转换器/莉莉	m:item_material_message:1c761180
+c05996ea16e9ca5f	17x2	凯布利强力动力机构的一部分\n含有大量【燃烧】属性的特性	m:item_material_message:1cd48b12
+6f23fae7681508b3	7x1	强化保护胶带	m:item_material_message:1d1d854d
+463864e24ccbe6d9	8x2	斧之型中枢\n机构的一部分	m:item_material_message:1d5514c3
+2260084f3cef48d1	7x2	猪笼草\n中枢机构的一部分	m:item_material_message:1d777634
+ad4f10dd215b8ce1	9x3	方尖碑特异型\n特别强力的动力\n机构的一部分	m:item_material_message:1e25c633
+afd1d613b92bbf2d	9x3	【四谷裕美 专用】\n用于转换武装\n属性的转换器	m:item_material_message:1e40f8c5
+ed82e2c10052941d	18x5	处理零件缩胶和凹痕的\n必需品。\n收集若干个后，\n可进化特定的武装。\n【活动武装进化素材】	m:item_material_message:1ec8a001
+880dc2c3fbaf10bc	9x1	轻松的涂装指南	m:item_material_message:1f3d1653
+13b001e7aab4f532	6x1	VW·支柱Sn	m:item_material_message:1faae9b0
+3840739a3f9af29e	24.5x1	解析★3的「素材贝壳Fa」有一定概率获得	m:item_material_message:2a3adf35
+96159feff6c6d369	8x2	VW锤之型中枢\n机构的一部分	m:item_material_message:2a8be4f1
+2d9024e1a2694989	7x1	Li·楔榫NV	m:item_material_message:2b04cb72
+651b539010385d25	20x2	火炎斧之型强力动力机构的一部分\n含有大量【燃烧】属性的特性	m:item_material_message:2b6cdc39
+fc49cba9e6a8cc22	8x1	属性转换器/裕美	m:item_material_message:2b8a8345
+189ca9c2695927e2	10x2	用于强化\n后援角色的精华	m:item_material_message:2b65a9d4
+0aa0bb41a035d7fa	4.5x1	KS·素材G	m:item_material_message:2b626c6b
+edef7d532b65061d	16x2	【小芦睦海 专用】\n用于转换武装属性的转换器。	m:item_material_message:2c05cb88
+b1ebd5ebb2173830	16x2	【薇丝珀 专用】\n用于转换武装属性的转换器。	m:item_material_message:2c27a97f
+7b7fe5dc13ded505	19x2	冰霜巨龟强力动力机构的一部分\n含有大量【冷冻】属性的特性	m:item_material_message:2c86a224
+45c881e9e6b2ef33	10x1	属性转换器/桑蒂	m:item_material_message:2c429faf
+aec24fccfb6c92d7	6x1	Ly·铆钉	m:item_material_message:2c881276
 891bbbf6aa438b71	11x1	VICE骨架的一部分	m:item_material_message:2ca4c0d3
+ab5260dfcf8a5bba	6x1	VW·接轴Sw	m:item_material_message:2caa7081
+c4d8b22a170b3332	9x1	属性转换器/爱彩	m:item_material_message:02cf7ded
+adf70813a458e346	25.5x1	解析★3的「素材贝壳Li/E」有一定概率获得	m:item_material_message:2dd0a128
+7d70c848fc9ea84e	25.5x1	解析★3的「素材贝壳Po/E」有一定概率获得	m:item_material_message:2df2c3df
+027118bfc1dd3b0a	7x2	蝎之型动力\n机构的一部分	m:item_material_message:2e558df2
+eec30a2b7166a620	9.5x3	【的场葵 专用】\n用于转换武装\n属性的转换器	m:item_material_message:2e7476ea
+6aabf20933af075e	12.5x3	2019年/2023年\n「CQO\n～美里江的挑战书～」中获得	m:item_material_message:2eb39554
+e67d461dd592bbc7	5.5x1	谜之结晶体A	m:item_material_message:2f8e2278
 c053441c208022c1	5.5x1	GV·镜头H	m:item_material_message:3a7010f2
+f62e2b6c3df44e28	7x1	Ra·逆变器	m:item_material_message:3ac1b66c
+9b9e26c1cd5e6039	6x1	Ne·微波激射器	m:item_material_message:3ae3d49b
+0508140ce3269701	9x3	【依城惠理 专用】\n用于转换武装\n属性的转换器	m:item_material_message:3b2ba719
+9e1761740e4d578f	10x2	用于强化Actress\n技能的能量	m:item_material_message:3b4b2a7b
+9d509c8fec40f9e7	9x3	【诺艾尔 专用】\n用于转换武装\n属性的转换器	m:item_material_message:3b09c5ee
+9abc71687e02cf81	8.5x3	【四谷裕美 专用】\n用于强化\n下身武装的强化包	m:item_material_message:03b99092
+92434ddcbb658673	17x5	用于把武装打磨得闪闪发亮的研磨剂。\n似乎比普通研磨剂更贵。\n收集若干个后，\n可进化特定的近战武器。\n【活动武装进化素材】	m:item_material_message:3ba3ffdd
+e8394562e5cd67a0	6x2	凯布利动力\n机构的一部分	m:item_material_message:3cc240eb
+1a8f5a3590c02020	10x2	剧毒蛾之型动力\n机构的一部分	m:item_material_message:3ce0221c
+d5873fcb2cdc3427	5x1	WS·素材GR	m:item_material_message:3d2bc871
+5d022ab75f35921e	7x1	闪亮研磨剂	m:item_material_message:3d3b8d96
+d8af7dd7341de73b	17x2	凯布利精密中枢机构的一部分\n含有大量【重力】属性的特性	m:item_material_message:3d61bdcd
+68046464e8ff2f60	21x4	在某星区的溪谷中发现的谜之结晶体。\n收集若干个后，\n可进化特定的近战武器。\n【活动武装进化素材】	m:item_material_message:3e0b4e17
+2f0b966d5d3d39c7	7x1	Se·棘轮	m:item_material_message:3e1fdf6f
 0f848b5167b56d60	14x1	VICE骨架中心的一部分	m:item_material_message:3e116f3d
+9387c2bfd957f124	8x1	黑龙爪	m:item_material_message:3e88208c
+aa849a9dd45f13f5	16x2	【一条绫香 专用】\n用于转换武装属性的转换器。	m:item_material_message:3eb06466
+c49108c8622713d5	16x2	【叶屋宁里 专用】\n用于转换武装属性的转换器。	m:item_material_message:03f22f21
+3d6c07784b78b606	25.5x1	解析★3的「素材贝壳Po/F」有一定概率获得	m:item_material_message:3f476c31
+ba7ff09ec84b483d	25.5x1	解析★3的「素材贝壳Li/F」有一定概率获得	m:item_material_message:3f650ec6
+d01320059e83c78a	9.5x3	【阿万音铃羽 专用】\n用于转换武装\n属性的转换器	m:item_material_message:4a0d49e7
+723ddf585939ca90	5.5x1	Fa·透视装置F	m:item_material_message:4a9d5e79
+a08e5afba91f5e62	18x2	雷光蟹之型精密中枢机构的一部分\n含有大量【电击】属性的特性	m:item_material_message:4a93ee2b
+839ba7b965228e2c	18x2	雷光蛾之型精密中枢机构的一部分\n含有大量【电击】属性的特性	m:item_material_message:4ab18cdc
+e687da6cabd6d678	7x1	Ob·群落生境	m:item_material_message:4abf3c8e
 8f3d4c5ebc0aae70	9x2	VICE WORKER\n外壳的一部分	m:item_material_message:4b56b414
+4c3eee55848ebce8	9.5x3	【州天顷椎奈 专用】\n用于转换武装\n属性的转换器	m:item_material_message:4b552dfb
+6af04ca2a38819be	9x3	【丽塔 专用】\n用于转换武装\n属性的转换器	m:item_material_message:4b774f0c
+ff2141dbe422bf77	5x1	YS·素材FR	m:item_material_message:004be1c1
+f17e5c680bb55851	9x2	独眼巨人动力\n机构的一部分	m:item_material_message:4c9ea8fe
+3bdd406a5a29dd83	10x2	火炎猎鹰的\n强力动力机构的一部分	m:item_material_message:4cbcca09
 d5973555bb72cf7d	5.5x1	GV·镜头G	m:item_material_message:4d772064
+4ee39e9669ea76c0	13x1	猎鹰中枢机构的一部分	m:item_material_message:4d799036
+05513f2eb0023aac	16x2	2019年「圣阿玛尔忒娅女子学院 体育祭\n－新兵训练营－」中获得	m:item_material_message:4dfc26ba
+d2f89bf8a6b70f7b	19x2	冰霜蝎之型强力动力机构的一部分\n含有大量【冷冻】属性的特性	m:item_material_message:4e6fe5df
 ea8ac4892736cde4	16x1	VICE特别强力的衰减器的一部分	m:item_material_message:4e7b9bb2
+1ec212a8e698423f	6.5x1	Fa·负极E	m:item_material_message:4e43377a
+b3b8da8d798b1139	6.5x1	Ra·襟翼E	m:item_material_message:4e61558d
+690a7028fe9a6167	16x2	【君影唯 专用】\n用于转换武装属性的转换器。	m:item_material_message:4eceee84
+5bd8ebf3f1b1a101	6x1	星之碎片	m:item_material_message:4ee2d403
+3a87a627e0187a83	16x2	【宫南光 专用】\n用于转换武装属性的转换器。	m:item_material_message:4eec8c73
+6198a08c0dc5a648	25.5x1	解析★3的「素材贝壳Ct/E」有一定概率获得	m:item_material_message:4f1b8424
 f39c355ac70c2fa9	24x1	解析★1的「素材贝壳V」有一定概率获得	m:item_material_message:4f39e6d3
+a20c925ff4de963a	19x5	能够　锻造　武器的　树枝\n蕴藏着　不可思议的　力量\n收集　若干个后　就能　让特定的\n远程武器　进化\n【活动武装　进化　素材】	m:item_material_message:4f176251
+717d3146d817566a	12x1	属性转换器/SOL 猛禽	m:item_material_message:4fd1debf
+d4175aadd57c4e1d	9x2	运输巨龟\n中枢机构的一部分	m:item_material_message:5af56e13
+066ec783d913793d	4.5x1	HS·素材H	m:item_material_message:5b3e847e
+e8fe2309646a7560	17x2	凯布利强力动力机构的一部分\n含有大量【电击】属性的特性	m:item_material_message:5b30342c
+2d7124810ed358b8	8x1	属性转换器/红花	m:item_material_message:5bd66b50
+d2bafd30a718bc2b	8x1	属性转换器/未罗	m:item_material_message:5bf409a7
+67ccc582b1751f76	12x1	属性转换器/阿德莱德	m:item_material_message:5c1e77ba
+74091fd91dcdae47	16x2	【凤加纯 专用】\n用于转换武装属性的转换器。	m:item_material_message:5c7b416a
+402ec07366b5337b	5.5x1	豪麻+/ATK	m:item_material_message:5c43a4f6
+ec959d78a8eab63b	16x2	【我龙绘美 专用】\n用于转换武装属性的转换器。	m:item_material_message:5c59239d
 cce75d60dad89985	11x1	VICE衰减器的一部分	m:item_material_message:5cce345c
+cc73880142c4486c	3.5x1	H·素材	m:item_material_message:5cd4fa63
+1aa75376f24d0ea5	18x2	雷光蝎之型强力动力机构的一部分\n含有大量【电击】属性的特性	m:item_material_message:5cda4a31
+f5a3c8ab541fe91b	4.5x1	KS·素材F	m:item_material_message:5cf69894
+05dfec6463b9997b	9.5x3	【藤野弥生 专用】\n用于转换武装\n属性的转换器	m:item_material_message:5e289eff
+8e447a6486c7cec4	8.5x1	稀有金属矿石/银	m:item_material_message:5fe4d6f7
+20bc74101bcf41ce	6x1	强化钢丝	m:item_material_message:6a1ab5db
+19f0e3df004b8981	25.5x1	解析★3的「素材贝壳Ct/H」有一定概率获得	m:item_material_message:6a70dbf8
+01e09fe549093e42	6x1	豪麻+/HEAL	m:item_material_message:6ae43022
+e25fa5d2b1c2dc6a	16x2	【牧濑红莉栖 专用】\n用于转换武装属性的转换器。	m:item_material_message:6afdd544
+5cfc15cc54e08e23	6x1	Cy·枢轴	m:item_material_message:6b0a0a51
+ef7971446f20bc30	19x2	重力蛾之型强力动力机构的一部分\n含有大量【重力】属性的特性	m:item_material_message:6b04ba03
+e8d73415a6bd245f	15x3	为表面覆上涂层的涂料。\n可进化特定的近战武器。\n【活动武装进化素材】	m:item_material_message:6b6c425d
+6f87165a2ae3da11	7x1	I包CL/裕美	m:item_material_message:6b7eaee6
+20785652ec8a9d3a	19x2	重力蟹之型强力动力机构的一部分\n含有大量【重力】属性的特性	m:item_material_message:6b26d8f4
+66a524b41bfc76be	16x2	【笼目深沙希 专用】\n用于转换武装属性的转换器。	m:item_material_message:6b87d3af
+a20c3c721b8744da	5x1	SPY芯片G	m:item_material_message:6b898bdf
+03efb351a8141d5d	6.5x1	Fa·负极H	m:item_material_message:6b2868a6
+78c908cc6b0c8705	16x2	【绀堂地卫理 专用】\n用于转换武装属性的转换器。	m:item_material_message:6ba5b158
+dd6f9aac36b652a4	9x1	属性转换器/弥生	m:item_material_message:6be2e57f
+f7b3177958245ad6	7x1	属性转换器/奏	m:item_material_message:6c2af995
+7465b86cf3eecce6	8x1	属性转换器/千惠	m:item_material_message:6c089b62
 c6e03caef476a3c8	6x1	VW·钢材	m:item_material_message:6cc216bb
+7512ebab2b322495	13x1	刻耳柏洛斯动力机构的一部分	m:item_material_message:6ccca6e9
+d9e171f0ec289062	8x2	方尖碑中枢\n机构的一部分	m:item_material_message:6d2b9e21
+c3cae2761e468a3f	3x1	豪麻	m:item_material_message:6d04ba5d
+736fbf48f3d09438	25.5x1	解析★3的「素材贝壳Ra/F」有一定概率获得	m:item_material_message:6d9aa5e5
+79ad493793443ccc	10x2	冰霜猎鹰的\n精密中枢机构的一部分	m:item_material_message:6d09fcd6
+224d9982919c0d45	9x3	【王红花 专用】\n用于转换武装\n属性的转换器	m:item_material_message:6e1c10d0
+8d3a9524d7e4cc02	9x3	【村尾未罗 专用】\n用于转换武装\n属性的转换器	m:item_material_message:6e3e7227
+b22b9d6326a21e98	18x4	写有模型喷笔使用方法的书。\n收集若干个后，\n可进化特定的远程武器。\n【活动武装进化素材】	m:item_material_message:6ea2548e
+193cec880e779569	7.5x1	Ra·逆变器G	m:item_material_message:6fd46352
+c5ff7da7ff91ebaa	19x2	火炎蝎之型精密中枢机构的一部分\n含有大量【燃烧】属性的特性	m:item_material_message:6fdad300
+eced26381c3c5916	5.5x1	Fa·透视装置G	m:item_material_message:6ff601a5
+70ae9470f09731cd	10.5x3	【SOL 猛禽 专用】\n用于转换武装\n属性的转换器	m:item_material_message:7a1ba53f
+dfea71a26596fac2	16x3	AMSR的定制配件。\n可进化特定的远程武器。\n【活动武装进化素材】	m:item_material_message:7a7e3ec4
+b291e4bf0e0735ce	5x1	HS·素材FR	m:item_material_message:7a8bb2a1
+8fbfd33d57b42bf1	15x1	剧毒蛾之型中枢机构的一部分	m:item_material_message:07af2f8e
+decde3766a4da42e	8x1	步枪弹夹	m:item_material_message:7b08c942
+b39ddbf1236043a1	9.5x3	【神宫寺真理 专用】\n用于转换武装\n属性的转换器	m:item_material_message:7c8bddc9
+36b662e80472aacf	7.5x1	定制配件D	m:item_material_message:7c650d5b
+d6d285e6eed99c34	9x3	【天狐天 专用】\n用于转换武装\n属性的转换器	m:item_material_message:7ca9bf3e
+df8744cbf6376d7c	19x2	重力蝎之型精密中枢机构的一部分\n含有大量【重力】属性的特性	m:item_material_message:7d6f7cee
+f3261931b5f87285	16x4	BER SP5的弹夹。\n收集若干个后，\n可进化特定的远程武器。\n【活动武装进化素材】	m:item_material_message:7d13fadd
+00c5ed8905d6227e	5x1	KS·素材HR	m:item_material_message:7d43ae4b
+6954a04798679e82	5x1	Ct·传感器	m:item_material_message:7d61ccbc
+db6ec769f802252a	5x1	豪麻+/SP	m:item_material_message:7da2ccf2
+e4bd7363aac1bcaa	8x1	属性转换器/椎奈	m:item_material_message:7e9f567b
+ce28c821efa81605	17x5	汇总了防具审查意见的\n文件夹。\n收集若干个后，\n可进化特定的武装。\n【活动武装进化素材】	m:item_material_message:7e3393ae
+07c40bde816739c2	8x1	属性转换器/丽塔	m:item_material_message:7ebd348c
+f9b983090c216035	16x2	【相河爱花 专用】\n用于转换武装属性的转换器。	m:item_material_message:7ed8025c
 5425a7e45dbaa0d9	23.5x1	解析★3的「素材贝壳」有一定概率获得	m:item_material_message:7f8ad2f8
+d471db26c0567ddf	10x2	马蹄蟹之型中枢\n机构的一部分	m:item_material_message:7f9e31cf
+c3fffbb1e259daab	8.5x1	审查文件夹W	m:item_material_message:7f456428
+8146ccc8ede0dd52	8x1	属性转换器/铃羽	m:item_material_message:7fc73267
+7a1da30fb27bb629	10x2	雷光巨龟的\n精密中枢机构的一部分	m:item_material_message:8a1e970f
+8cd39a89accef910	8x1	属性转换器/晶乃	m:item_material_message:8b1ff0bb
 4e7ca27a5c61e67e	25.5x1	解析★4的「素材贝壳EV/F」有一定概率获得	m:item_material_message:8b2c2f8f
+8c8a74fa6699d7c7	8x1	属性转换器/文嘉	m:item_material_message:8b3d924c
+bebd8d3f82247ed9	16x2	【二阶堂司 专用】\n用于转换武装属性的转换器。	m:item_material_message:8b58a49c
 4a4b3cfa2f0e0797	5x1	GV·接轴	m:item_material_message:8c1d6188
+311a454215a0e01f	5.5x1	Ct·步进器G	m:item_material_message:8c3f037f
+09467d3b82099041	12x1	蝎之型动力机构的一部分	m:item_material_message:8c13d1da
+c86441f752f41053	16x2	【游马勇 专用】\n用于转换武装属性的转换器。	m:item_material_message:8c90b876
+89de47533c101914	16x2	【兼志谷星 专用】\n用于转换武装属性的转换器。	m:item_material_message:8cb2da81
+813e9a6759bd6c7a	25.5x1	解析★3的「素材贝壳Ra/G」有一定概率获得	m:item_material_message:8d45d2d6
+540f960dd5601a78	25.5x1	解析★3的「素材贝壳Fa/G」有一定概率获得	m:item_material_message:8d67b021
+86f661a671825b1a	10x2	冰霜巨龟的\n强力动力机构的一部分	m:item_material_message:8ec0fe0c
 27dea5f43e68c318	9x2	VICE骨架的\n部分	m:item_material_message:8ee29cfb
+60bd629c097212e6	7.5x1	Ra·逆变器F	m:item_material_message:8f0b1461
+145e29622b22d49d	9x3	【雪 专用】\n用于转换武装\n属性的转换器	m:item_material_message:8fb96108
+5112fcefa8a0b64b	5x1	HS·素材GR	m:item_material_message:9a54c592
+6816e0a7263a5ee8	13x1	VW狙击型中枢机构的一部分	m:item_material_message:9a781737
+e074a53254030568	9x3	【叶屋宁里 专用】\n用于转换武装\n属性的转换器	m:item_material_message:9bbed4e7
+681217151c4c2899	6x1	Sk·熔线	m:item_material_message:09c12f5d
+f7cc2e7cddf4add9	9x3	【蛙坂来弥 专用】\n用于转换武装\n属性的转换器	m:item_material_message:9c54aafa
 448afd3277160228	9x2	VICE骨架中心的\n一部分	m:item_material_message:9c573315
 f9e8a8e763c531ad	25.5x1	解析★4的「素材贝壳EV/G」有一定概率获得	m:item_material_message:9cec96fc
+05352cdc0ef10ce2	9x3	【山田 专用】\n用于转换武装\n属性的转换器	m:item_material_message:9d0ccee6
 d2c4c4a7595a0e0f	5.5x1	V·电路板	m:item_material_message:9d1b637c
+d14210f9e148764c	4.5x1	WS·素材H	m:item_material_message:9e8aac91
+38ec72b855399e47	2x1	素材	m:item_material_message:09e34daa
+84346f85c91428cc	11x1	凯布利动力机构的一部分	m:item_material_message:9e841cc3
+4f87e26ce3e54854	9x1	属性转换器/直美	m:item_material_message:9e6243bf
+1fa08c3dfbc2303d	16x2	【维吉尼亚 专用】\n用于转换武装属性的转换器。	m:item_material_message:9e07756f
+d783a2e13ebf27b1	15x1	剧毒蛾之型动力机构的一部分	m:item_material_message:9ea67e34
+da5fe4e0357b416b	19x2	重力巨龟强力动力机构的一部分\n含有大量【重力】属性的特性	m:item_material_message:09edfdf8
+21e930ac1d7b877a	24.5x1	解析★3的「素材贝壳Ct」有一定概率获得	m:item_material_message:9ff07d38
+95df45ad151c724c	25.5x1	解析★3的「素材贝壳Fa/H」有一定概率获得	m:item_material_message:10b08898
+d1ecc7a0c1c5639b	13x1	VW锤之型动力机构的一部分	m:item_material_message:11c4e963
+c47ce43973573e6b	5.5x1	Ct·步进器H	m:item_material_message:11e83bc6
+52cdf29569b4570b	9x3	【游马勇 专用】\n用于转换武装\n属性的转换器	m:item_material_message:14dc43b0
+58f5c95dbb474e20	10.5x3	【兼志谷星 专用】\n用于转换武装\n属性的转换器	m:item_material_message:14fe2147
+270f2fb12c65b1d8	7x1	属性转换器/枫	m:item_material_message:16eaaaf5
+8e52f6dd1249ce48	10x2	冰霜巨龟的\n精密中枢机构的一部分	m:item_material_message:17c9afb6
+6d74a3ed99a6459f	16x2	【雪 专用】\n用于转换武装属性的转换器。	m:item_material_message:17f59ace
 31b0d581d18dcd81	17x1	VICE头脑处理器的一部分	m:item_material_message:18c99dfb
+36dcc3bda9208849	17x4	写有模型涂装方法的书。\n收集若干个后，\n可进化特定的近战武器。\n【活动武装进化素材】	m:item_material_message:19a56418
 246fc16e2a224a1e	17x2	VICE传感器的一部分\n含有大量【冷冻】属性的特性	m:item_material_message:21c67bd6
+9f74f8ce030fc112	4.5x1	YS·素材H	m:item_material_message:21fed71e
+e83725cd20714dbb	13x1	蛇神中枢机构的一部分	m:item_material_message:22c47052
 a64bc217f7f32163	6x1	HV·甲壳	m:item_material_message:22cac000
+bfb542e684ac7339	5x1	HS·素材ER	m:item_material_message:22e8a2f7
+161479fc1b331176	11x3	【御茶水美里江专用】\n用于转换武装\n属性的转换器	m:item_material_message:24e8cd9f
+292ba0fcb3e2cde5	4x1	作业笔记	m:item_material_message:24e9c48d
+b61121df2033ac81	16x2	【百科文嘉 专用】\n用于转换武装属性的转换器。	m:item_material_message:26bb120a
+4c671d3b9f37b852	7x1	属性转换器/司	m:item_material_message:26de24da
+c74d3a87475369ef	8.5x1	稀有金属矿石/金	m:item_material_message:28e3e661
+e8b9693c87b9dbb8	9x3	【莉莉 专用】\n用于转换武装\n属性的转换器	m:item_material_message:29bc6a00
 07fbd6af5986198c	18x3	进化武装所需的素材。\n含有大量【冷冻】属性的特性。\n【武装进化素材】	m:item_material_message:30cae70f
+edc7a0e460ecdc05	9.5x3	【米良渊花浪 专用】\n用于转换武装\n属性的转换器	m:item_material_message:31b71c6c
+892b18aa53204403	10x2	重力巨龟的\n精密中枢机构的一部分	m:item_material_message:32a2f06a
+bac5c334047d3252	6x1	属性转换器/	m:item_material_message:33a397de
+150cb78b2aa8cadc	16x2	【金潟直美 专用】\n用于转换武装属性的转换器。	m:item_material_message:33e4c3f9
 a846ebac4c9072fe	5.5x1	V·钢材	m:item_material_message:34a106ed
+3f22f79cd5023179	20x1	蝎之型特异型特别强力的动力机构的一部分	m:item_material_message:34afb6bf
+95ceb744ce8fda92	4.5x1	HS·素材G	m:item_material_message:035d9428
+295e7b19df51ac7d	25.5x1	解析★3的「素材贝壳Fa/E」有一定概率获得	m:item_material_message:35dbd744
+d2dd13c91a09cba7	25.5x1	解析★3的「素材贝壳Ra/E」有一定概率获得	m:item_material_message:35f9b5b3
 65687275888ab369	25.5x1	解析★3的「素材贝壳GV/G」有一定概率获得	m:item_material_message:36efc05a
+f4368675362c717e	7.5x1	Ra·逆变器H	m:item_material_message:37b77304
+3d7bfabe1793c1e3	23.5x2	2020年/2025年\n「校园祭的三人团 ～请务必前来～」中获得	m:item_material_message:037cbbca
+5293c816b373144f	16x2	马蹄蟹之型特异型特别精密的\n中枢机构的一部分	m:item_material_message:37df644f
+25f2f70d420d3d51	6x1	Ob·擒纵轮NV	m:item_material_message:39b1649c
+fb40c729fc84bc02	8x1	精灵碎片	m:item_material_message:39e5e495
+7527d632cd273d37	9.5x3	【法蒂玛 专用】\n用于转换武装\n属性的转换器	m:item_material_message:41c9968e
 c91ff7c8dd4efb85	25.5x1	解析★3的「素材贝壳GV/H」有一定概率获得	m:item_material_message:41e8f0cc
+18a59e4e25c9a4fe	10.5x3	【安洁莉卡 专用】\n用于转换武装\n属性的转换器	m:item_material_message:41ebf479
+43155ad352ec1d53	10x2	火炎蟹之型的\n精密中枢机构的一部分	m:item_material_message:42dc7a88
+9e6adcc2b853b0d4	10x2	火炎蛾之型的\n精密中枢机构的一部分	m:item_material_message:42fe187f
+b2293c51ec2ddbd0	16x2	【新谷芹菜 专用】\n用于转换武装属性的转换器。	m:item_material_message:43b82bec
+e2d23aecf21e28d9	8x1	属性转换器/萌	m:item_material_message:43dd1d3c
+99465234f101d870	8x1	属性转换器/梓希	m:item_material_message:43ff7fcb
+e97434297556d0d0	15x1	马蹄蟹之型动力机构的一部分	m:item_material_message:44d13c5d
+928923169920d327	6.5x1	Po·铰链F	m:item_material_message:44df8c0f
+4391d1019e85718b	6.5x1	Li·冷却器F	m:item_material_message:44fdeef8
+6873ac2926c16dda	2x1	弦钮	m:item_material_message:45e2a0bd
+f0cf0165985bd7b0	8x1	属性转换器/琳	m:item_material_message:045f051b
 caaa955998e78e7e	18x3	进化武装所需的素材。\n含有大量【重力】属性的特性。\n【武装进化素材】	m:item_material_message:47cdd799
+b1fc9c6eaf9d97ab	8x1	属性转换器/花浪	m:item_material_message:047d67ec
+3a57c6d44acdc9e1	6x1	Fa·负极	m:item_material_message:51a23f0b
 afdbc44265b0bc6f	17x2	VICE传感器的一部分\n含有大量【电击】属性的特性	m:item_material_message:51ac8f59
 8b954a88c06a4b37	4x1	V真空管H	m:item_material_message:52a0348f
+35e206f45aae3f68	6.5x1	Sk·核心F	m:item_material_message:52b44ae2
+4ddd71b3e7a93ea3	19x2	雷光斧之型精密中枢机构的一部分\n含有大量【电击】属性的特性	m:item_material_message:52bafab0
+d9cef321d99bcce0	9.5x3	【须贺由芽美 专用】\n用于转换武装\n属性的转换器	m:item_material_message:54b4258a
 5081a487cec9a071	6x1	HV·缆线	m:item_material_message:55cdf096
 03c2be053babaf58	10x2	VICE特别坚固的\n外壳的一部分	m:item_material_message:055e62af
+2fe2634fbdb275c6	16x2	【琴村朱音 专用】\n用于转换武装属性的转换器。	m:item_material_message:56c598e8
+14b45478de4ecb05	16x2	【 专用】\n用于转换武装属性的转换器。	m:item_material_message:56e7fa1f
+6582ec5c0ea7ac0e	8.5x3	【四谷裕美 专用】\n用于强化\n近战武器的强化包	m:item_material_message:58afe8c9
+8378787589f953a7	9x3	【东云千惠 专用】\n用于转换武装\n属性的转换器	m:item_material_message:59c2e0e2
+6400dfb8bd995a69	9x3	【仁纪藤奏 专用】\n用于转换武装\n属性的转换器	m:item_material_message:59e08215
+c86a0499215a57ae	24.5x1	解析★3的「素材贝壳Ch」有一定概率获得	m:item_material_message:60ce027a
+a4e1e5d024e228b7	24.5x1	解析★3的「素材贝壳Po」有一定概率获得	m:item_material_message:60ec608d
 99eb26f0c59093b6	10x2	VICE线缆的\n部分	m:item_material_message:60ecfdd7
+871595472cb53717	6.5x1	Sk·熔线G	m:item_material_message:61b4d3d3
+a97b13e275421596	16x1	运输巨龟动力机构的一部分	m:item_material_message:61ba6381
+80f4d838eacca6b6	9.5x3	【伊户仓音绪 专用】\n用于转换武装\n属性的转换器	m:item_material_message:64a2c952
+7ce9ab87c1cb466c	9.5x3	【维吉尼亚 专用】\n用于转换武装\n属性的转换器	m:item_material_message:064b8ea9
+dcc8fcc27d359a1f	8x1	属性转换器/乙莉	m:item_material_message:66b642e0
+8f8810fb37efa43b	10.5x3	【阿德莱德 专用】\n用于转换武装\n属性的转换器	m:item_material_message:69d40c3a
+a2ae421cdf58b7da	10x2	雷光猎鹰的\n强力动力机构的一部分	m:item_material_message:69d795d5
+cb30c9603c0a6bd3	10x2	雷光斧之型的\n强力动力机构的一部分	m:item_material_message:69f5f722
+69fc4b177ae726bd	10x2	雷光蟹之型的\n强力动力机构的一部分	m:item_material_message:71dce3b9
+18cfa6f97e8e93b0	10x2	雷光蛾之型的\n强力动力机构的一部分	m:item_material_message:71fe814e
+5abca8507b787e19	16x2	【米娅 专用】\n用于转换武装属性的转换器。	m:item_material_message:73aec734
 33ca02efd6f4da2b	8.5x1	HV·扩展电路板E	m:item_material_message:77cb6b53
+b2bb46d5fc03f7fe	14x1	独眼巨人中枢机构的一部分	m:item_material_message:77d1a56c
+d7139130188a108c	5.5x1	Po·方向舵G	m:item_material_message:77df153e
+592071112dec8732	20x2	火炎猎鹰精密中枢机构的一部分\n含有大量【燃烧】属性的特性	m:item_material_message:77f3c79b
+0eccfd9341c66b73	5.5x1	Li·倾印装置G	m:item_material_message:77fd77c9
+76db04cfbd2d40f9	11x1	凯布利中枢机构的一部分	m:item_material_message:078d4d79
+f6d69d66a7076354	19x2	火炎蛾之型强力动力机构的一部分\n含有大量【燃烧】属性的特性	m:item_material_message:79b115ed
+2659ae8561ad823c	3.5x1	W·素材	m:item_material_message:79bfa5bf
+04dec568d04a6043	17x4	写有模型组装方法的书。\n收集若干个后，\n可进化特定的防具。\n【活动武装进化素材】	m:item_material_message:80ac35a2
+0c5ea828c1dea3ff	11x1	属性转换器/薇丝珀	m:item_material_message:81a12939
 e2fc62908818c137	12x1	VICE动力机构的一部分	m:item_material_message:81c0cc41
+f1349a447ee4a027	16x2	【桑蒂 专用】\n用于转换武装属性的转换器。	m:item_material_message:81c41fe9
+8551490d8afe652a	9.5x1	在调查任务ver.2中获得	m:item_material_message:81d418f5
+5007a9d66945e443	8x4	用于强化Actress\nSP相关技能的\n优质能量	m:item_material_message:81f6c9c7
+8bc8dec26e873915	9x3	【妮可尔 专用】\n用于转换武装\n属性的转换器	m:item_material_message:83b5a28b
+91aeaa46f6d73f8f	17x2	凯布利精密中枢机构的一部分\n含有大量【燃烧】属性的特性	m:item_material_message:85dddaa8
+12c5f2a9cd099624	6x1	VW·接轴Sn	m:item_material_message:86a3b80a
+d5f13c1dfcb4ed6d	25.5x1	解析★3的「素材贝壳Li/H」有一定概率获得	m:item_material_message:87d969a3
+882526c950c9bc17	25.5x1	解析★3的「素材贝壳Po/H」有一定概率获得	m:item_material_message:87fb0b54
+0ea64495f785805a	13x1	VW锤之型中枢机构的一部分	m:item_material_message:88cdb8d9
+7e3ca1e2594af88d	5.5x1	Ct·传感器H	m:item_material_message:88e16a7c
 cac937ff65f4ba89	13x1	VICE传感器的一部分	m:item_material_message:90c6ceb5
+34c3a33c24782620	6x1	Sk·核心	m:item_material_message:90c87ee7
+43a3b0ed3b789adc	19x2	重力巨龟精密中枢机构的一部分\n含有大量【重力】属性的特性	m:item_material_message:90e4ac42
+ce190df1aaae147a	20x2	冰霜斧之型强力动力机构的一部分\n含有大量【冷冻】属性的特性	m:item_material_message:93d0bb5c
+3266956a543f4e7f	4.5x1	KS·素材E	m:item_material_message:93de0b0e
+38a92a9dfb9e0215	16x2	【二子玉舞 专用】\n用于转换武装属性的转换器。	m:item_material_message:94b9aced
+cf37109375fc1c50	16x2	【艾玛 专用】\n用于转换武装属性的转换器。	m:item_material_message:094cf6a3
+6329806487255e32	8x1	属性转换器/小结	m:item_material_message:94fef8ca
+e30e8864a2fe88e3	9x3	【在贺奈奈 专用】\n用于转换武装\n属性的转换器	m:item_material_message:96c8118f
+8fca845ed1caef79	7x2	VW重型动力\n机构的一部分	m:item_material_message:96cb8860
+a6ab97dd67ea1128	8x3	蝎之型特异型\n特别强力的动力\n机构的一部分	m:item_material_message:96e9ea97
+3ec8645d87391571	16x2	【万场盟华 专用】\n用于转换武装属性的转换器。	m:item_material_message:096e9454
+e19e565dc7ee0228	10x1	活动武装进化素材	m:item_material_message:96f9b134
+04097032a20868e7	20.5x1	2020年「硬核露营△　─野外的证明─」中获得	m:item_material_message:97edc3ca
+1336045746796e5f	8x1	属性转换器/龙子	m:item_material_message:99aa5f55
 bdad7debf88d62d1	8x1	HV·动力机	m:item_material_message:99c50a7f
+328d44c2fcace783	12x1	蝎之型中枢机构的一部分	m:item_material_message:151a8060
+e4d0680fb78d7235	16x2	用于强化Actress攻击相关技能的\n优质能量。	m:item_material_message:170ceb77
 e7543d96c4f5f6a2	24.5x1	解析★2的「素材贝壳VW」有一定概率获得	m:item_material_message:175af685
+c67bd589ee9afdcf	8x2	蛇神动力\n机构的一部分	m:item_material_message:198b7dc0
+039ed44a6b5e1dcd	7x2	活动武装\n进化　素材	m:item_material_message:199b2663
+cab3c2e20f551c86	14x2	方尖碑特异型特别精密的\n中枢机构的一部分	m:item_material_message:256acba1
+00c41e85cbd1332a	13x1	斧之型动力机构的一部分	m:item_material_message:261a1951
+420e92d5b0287e8c	10x2	用于强化Actress\n技能的能量。	m:item_material_message:264bf5dc
+8e025443dbabd810	9x3	【山野薰子 专用】\n用于转换武装\n属性的转换器	m:item_material_message:299e08f7
+af62d839602e246c	5.5x1	Ct·传感器F	m:item_material_message:305d0d19
 43ee5b66eddc6cd0	5.5x1	V·甲壳	m:item_material_message:307f6fee
+b579a68373b28f96	16x2	【比良坂夜露 专用】\n用于转换武装属性的转换器。	m:item_material_message:340ebde4
+f58dd71440240e1d	16x2	【巽龙子 专用】\n用于转换武装属性的转换器。	m:item_material_message:342cdf13
+43e86ec1d1c6dcef	12x1	VW重型动力机构的一部分	m:item_material_message:348dd448
+e3a784363cedfcf8	10x2	火炎巨龟的\n强力动力机构的一部分	m:item_material_message:367c9969
+d2457c15b738cb30	8x2	VW狙击型中枢\n机构的一部分	m:item_material_message:383e4b1f
+cc64733a766356fe	8x1	属性转换器/加纯	m:item_material_message:391d4e5c
+78f5f56af22afd81	7x1	属性转换器/舞	m:item_material_message:393f2cab
+8b2c2aa6ed9f9455	9x1	属性转换器/美纱希	m:item_material_message:454d65ca
+ca75c48ce1c4ac5c	9x1	妖精树的枝条	m:item_material_message:498f101a
 3e064cbf9d2cb6c7	18x3	进化武装所需的素材。\n含有大量【电击】属性的特性。\n【武装进化素材】	m:item_material_message:500d6eea
+fc54cf34225881f2	10x2	重力蛾之型的\n精密中枢机构的一部分	m:item_material_message:504bb791
+33ec9d4e7b9b672b	26x1	解析★3的「素材贝壳Li/NV」有一定概率获得	m:item_material_message:509c2b4c
+e6723da4a067c2a3	9x1	属性转换器/妮娜	m:item_material_message:514ad025
+e76b9568043084b6	9x3	【琴村天音 专用】\n用于转换武装\n属性的转换器	m:item_material_message:535e5b97
+980f009e1b2019b1	9x3	【须贺乙莉 专用】\n用于转换武装\n属性的转换器	m:item_material_message:537c3960
+9a4be37f7f5f0285	6.5x1	Po·铰链E	m:item_material_message:566a23e1
 6298170ce26f2a96	4x1	V增幅器F	m:item_material_message:567e5d8c
+bd58f3350d3c43e4	5x1	Li·倾印装置	m:item_material_message:580a9360
+340de95f6b678444	16x5	探险时发现的\n高稀有度金属矿石。\n收集若干个后，\n可进化特定的远程武器。\n【活动武装进化素材】	m:item_material_message:597ca4bc
+798c72570dc97276	10x2	凯布利的\n精密中枢机构的一部分	m:item_material_message:607f39be
+875ce6ff3763783a	16x2	【千岛美幸 专用】\n用于转换武装属性的转换器。	m:item_material_message:611b68da
+20f0c74bf16268cb	9x1	属性转换器/由芽美	m:item_material_message:617e5e0a
+0b13078db8f63173	10x2	冰霜蛾之型的\n强力动力机构的一部分	m:item_material_message:634b2ea0
+47e912034c1593ab	5.5x1	Po·方向舵H	m:item_material_message:656abad0
+98a9ea4286629c48	9x1	模型喷笔的使用方法	m:item_material_message:683a26c5
+7f4de25527f6641f	20x2	重力斧之型强力动力机构的一部分\n含有大量【重力】属性的特性	m:item_material_message:730fcc6f
+15e3e9ed273c28db	20x2	重力猎鹰强力动力机构的一部分\n含有大量【重力】属性的特性	m:item_material_message:732dae98
+941b8757a7580390	16x2	【吾妻京 专用】\n用于转换武装属性的转换器。	m:item_material_message:738ca5c3
+2f44cd0e11c71214	20x4	用于保养武装的\n专用保养油。收集若干个后，\n可进化特定的武装。\n【活动武装进化素材】	m:item_material_message:746d54ef
+7f25c44b5a96d4bf	5x1	WS·素材HR	m:item_material_message:0783fd2b
+71c7b3657d9d0dc9	4.5x1	YS·素材G	m:item_material_message:799dc748
+c14ec08a56166d70	15x3	用于保护握持部分的胶带。\n可进化特定的近战武器。\n【活动武装进化素材】	m:item_material_message:820fe768
+317b3993a1a21ba6	5x1	Ch·玻恩器	m:item_material_message:825fb3fe
+43f974fbad57b3d5	5x1	Po·方向舵	m:item_material_message:827dd109
+6fcbc9ea5422bb42	20x5	写有某种密码的纸片。字迹模糊，\n无法完全辨认。\n收集若干个后，\n可进化特定的防具。\n【活动武装进化素材】	m:item_material_message:831f98b8
+888b8c56f94c6c0a	8x2	斧之型动力\n机构的一部分	m:item_material_message:845c4579
+0f95856ecb7daaf1	7x2	猪笼草\n动力机构的一部分	m:item_material_message:847e278e
 586cdb45063fc4ad	12x2	VICE头脑中\n处理能力极高的部分	m:item_material_message:851ea542
+a4b9e5e08c58f0d8	16x2	【四谷裕美 专用】\n用于转换武装属性的转换器。	m:item_material_message:860c0303
+aaf5a41398dc1ef6	9x3	方尖碑特异型\n特别精密的中枢\n机构的一部分	m:item_material_message:872c9789
+20dfac5b5389dc2d	9x3	【驹添绘传 专用】\n用于转换武装\n属性的转换器	m:item_material_message:890b7b09
+4071007802596d2d	10x2	火炎斧之型的\n强力动力机构的一部分	m:item_material_message:892a8011
+0a375177b6e00f9e	17x3	记录了武装调校时\n作业内容的笔记。\n作业精度上升。	m:item_material_message:896f44cb
+e2202997b3da08a0	9.5x1	评价检测表W	m:item_material_message:914b0504
+61f126764612a7ca	19x2	火炎巨龟强力动力机构的一部分\n含有大量【燃烧】属性的特性	m:item_material_message:943ac541
+c48019f8daf3b2e4	25.5x1	解析★3的「素材贝壳Po/G」有一定概率获得	m:item_material_message:954ea4ba
+8a0df9400539173a	25.5x1	解析★3的「素材贝壳Li/G」有一定概率获得	m:item_material_message:956cc64d
+a9d2fe5e6ec87551	16.5x1	2019年「危险原型师 完结篇」中获得	m:item_material_message:960ff231
+f23cdbffb72b32e4	10x2	火炎斧之型的\n精密中枢机构的一部分	m:item_material_message:1023d1ab
+75bb87f3c12017d8	24.5x1	解析★3的「素材贝壳Cy」有一定概率获得	m:item_material_message:1092ea6f
+70cbf898f341bf70	9x1	属性转换器/美里江	m:item_material_message:1122b61f
+0d51230fda183b30	9x3	记录了武装调校时\n作业内容的笔记	m:item_material_message:1123bf0d
+e5215ac4fb8b1694	16x2	【小鸟游怜 专用】\n用于转换武装属性的转换器。	m:item_material_message:1165e238
+f908157e7bd3b43a	10x2	雷光巨龟的\n强力动力机构的一部分	m:item_material_message:1317c6b5
+e8947f89dcff397d	6x1	粘稠的补土	m:item_material_message:1850d24a
+32718aaa90aba221	9x3	【桑蒂 专用】\n用于转换武装\n属性的转换器	m:item_material_message:1988e42f
+893bd51f8dc29807	9x3	【吾妻枫 专用】\n用于转换武装\n属性的转换器	m:item_material_message:2320d175
 1a1079d2566c16e6	4x1	V增幅器E	m:item_material_message:2614a903
+2743e767e71e2cc6	4.5x1	WS·素材F	m:item_material_message:2636cbf4
 4d5d88c9586570ad	10x3	VICE头脑中\n处理能力极高的\n部分	m:item_material_message:2758f96a
+a4d308a85cd019d3	18x2	雷光巨龟精密中枢机构的一部分\n含有大量【电击】属性的特性	m:item_material_message:2858cb27
 c25a917adb4fd049	25x1	解析★1的「素材贝壳E/H」有一定概率获得	m:item_material_message:2938d4b1
+4d3171aad1aa846f	15x1	立科沙阿拉戈克中枢机构的一部分	m:item_material_message:3053bd4b
+8e0685f27b4f9c8e	6.5x1	I包B/裕美	m:item_material_message:3068d6bd
+1dd073bb6bb01ebc	12x1	VW剑之型中枢机构的一部分	m:item_material_message:3071dfbc
+b412cdc5bb695896	10x2	冰霜斧之型的\n强力动力机构的一部分	m:item_material_message:3196e774
+ad55d1a04f9c0b4f	11x1	属性转换器/维吉尼亚	m:item_material_message:3381f529
+9b9358b991804496	6.5x1	Sk·核心E	m:item_material_message:4001e50c
+be3cb3002f2fbfbf	10x2	重力斧之型的\n精密中枢机构的一部分	m:item_material_message:4840c1fd
+686b0f60a9e8f24f	10x2	重力猎鹰的\n精密中枢机构的一部分	m:item_material_message:4862a30a
+906d5acc6e57a49d	8x1	属性转换器/真理	m:item_material_message:4941a649
+eb63c168ccde1a4e	7x1	属性转换器/天	m:item_material_message:4963c4be
+22c64df041709002	16x2	【星月美纪 专用】\n用于转换武装属性的转换器。	m:item_material_message:5055e01e
+48d6f718f764fb4a	10x2	重力蟹之型的\n精密中枢机构的一部分	m:item_material_message:5069d566
+b07276c4a5ec5f50	8x1	属性转换器/音绪	m:item_material_message:5168b2d2
+a8d9c38ede9ac392	10x2	火炎蝎之型的\n强力动力机构的一部分	m:item_material_message:5495de92
+bb82357e3ffa129f	20x2	冰霜猎鹰强力动力机构的一部分\n含有大量【冷冻】属性的特性	m:item_material_message:5646f144
+011b229616215acf	8x1	属性转换器/利佳	m:item_material_message:5682cccf
+1c11b1c77d308b63	24.5x1	解析★3的「素材贝壳Ly」有一定概率获得	m:item_material_message:5710f248
+ab13864cc09b105d	8x2	刻耳柏洛斯中枢\n机构的一部分	m:item_material_message:5783ab7b
+d6135389fe610ce5	5x1	YS·素材ER	m:item_material_message:5828f197
+5f45cc4a33e5574c	4.5x1	OS·素材G	m:item_material_message:6196b124
+38ddf9d3a56d8ece	9.5x3	【波佐见利佳 专用】\n用于转换武装\n属性的转换器	m:item_material_message:6348b74f
+4e09dd59fba8ae83	9x3	【妮娜 专用】\n用于转换武装\n属性的转换器	m:item_material_message:6480aba5
+8e2b3b6351129718	5.5x1	Li·倾印装置H	m:item_material_message:6548d827
+7bcf73c488c7ae84	15x1	VICE WORKER骨架的一部分	m:item_material_message:7019b986
+443169e77a79b918	24.5x1	解析★3的「素材贝壳Sk」有一定概率获得	m:item_material_message:7259cf63
+4fed0b6c6194e1a0	11x1	属性转换器/法蒂玛	m:item_material_message:7403ed0e
+b73fedee29982a01	10x2	冰霜蝎之型的\n精密中枢机构的一部分	m:item_material_message:7520e84d
+a01fd786d34c9c25	13x1	通过后援选拔获得	m:item_material_message:7769eb45
+d59932130f55f4f8	9.5x3	【下落合桃歌 专用】\n用于转换武装\n属性的转换器	m:item_material_message:8397c07c
+df5e44e5c94b89c5	7x1	吸汗带	m:item_material_message:8414d4f7
+e76c848af80c07fc	9x1	写有密码的纸片	m:item_material_message:8587eaf3
+e08de07ff984aff4	5x1	WS·素材ER	m:item_material_message:8597af14
+c301d795510e170b	14x2	用于强化后援角色的\n精华。	m:item_material_message:8923f5fc
+943326006b3c83b9	25.5x1	解析★3的「素材贝壳Sk/H」有一定概率获得	m:item_material_message:08999c03
+f32c1045e3c1bc52	8x2	立科沙阿拉戈克\n中枢机构的一部分	m:item_material_message:9215e163
+29476d3513f10f12	24.5x1	解析★3的「素材贝壳Ce」有一定概率获得	m:item_material_message:9286b850
+a48d73089017554b	8x1	属性转换器/绫香	m:item_material_message:9336e420
+33fc74847c10fc32	9x1	狙击枪弹夹	m:item_material_message:9506a86e
+c1f943bfc70d1d9a	4.5x1	YS·素材F	m:item_material_message:9942b07b
+1ab44b4713314aa2	9x3	【二阶堂司 专用】\n用于转换武装\n属性的转换器	m:item_material_message:13145f5a
+c66284a8f583be47	9x1	属性转换器/星	m:item_material_message:21345ac7
+09600a9ec9f19d39	13x1	猪笼草动力机构的一部分	m:item_material_message:26387ba6
+b1ea33767debf456	7x1	VW·张量器He	m:item_material_message:28567b75
+ca95dda8a59d3815	9x3	【日向琳 专用】\n用于转换武装\n属性的转换器	m:item_material_message:31957e9b
+95af82b7e1085cf4	15x2	用于强化Actress的SP相关技能的\n优质能量。	m:item_material_message:36390ad7
+16df8fba48ad254e	6x1	腐蚀掉的肋材	m:item_material_message:38107d88
 ed44d106ecf00366	7.5x1	V·动力机	m:item_material_message:041232c6
+290250d03edd5017	24.5x1	解析★2的「素材贝壳Se」有一定概率获得	m:item_material_message:45873f51
 a7bc6b000457d16d	5.5x1	V·缆线	m:item_material_message:47785f78
+012d270a0eb67b49	9.5x1	某开发者的手记/蓝	m:item_material_message:56529adc
+e15357cdfb6b101e	16x2	【新居目安里 专用】\n用于转换武装属性的转换器。	m:item_material_message:61390a2d
+1206962058dd1b3d	10x2	冰霜蟹之型的\n强力动力机构的一部分	m:item_material_message:63694c57
+46bc2ec196d53ae1	9x3	【美纱希 专用】\n用于转换武装\n属性的转换器	m:item_material_message:70871e4a
+d4592775ec5da32f	6.5x1	Sk·熔线H	m:item_material_message:73017c3d
+e9a49f343efb0595	4.5x1	OS·素材H	m:item_material_message:73231eca
+1ea4dd14e07482c3	12x1	属性转换器/安洁莉卡	m:item_material_message:74218ff9
+e46a085c33153b0e	8x2	猎鹰动力\n机构的一部分	m:item_material_message:76369da4
+cc82892711f44626	16x2	【文岛明日翔 专用】\n用于转换武装属性的转换器。	m:item_material_message:79101eb6
+a9b2f6fac3f331a1	16x2	【雪莉 专用】\n用于转换武装属性的转换器。	m:item_material_message:79327c41
+03ca037c9e5f5a21	8x2	蛇神中枢\n机构的一部分	m:item_material_message:80822c7a
+04238df69d19752a	8x1	属性转换器/睦海	m:item_material_message:81834bce
+3cc1d9eb4e460a98	9.5x1	评价检测表D	m:item_material_message:084254be
+48b26fe775a23573	9x3	【艾玛 专用】\n用于转换武装\n属性的转换器	m:item_material_message:91000d65
+3b5c5457405590c5	9x3	【万场盟华 专用】\n用于转换武装\n属性的转换器	m:item_material_message:91226f92
+34e2c4e4be8398f0	16x3	BER433的定制配件。\n可进化特定的远程武器。\n【活动武装进化素材】	m:item_material_message:94705fe8
+8f732fc10f42e730	8x1	属性转换器/夜露	m:item_material_message:99883da2
+b94d3ba71cf4b072	16x2	【驹添绘传 专用】\n用于转换武装属性的转换器。	m:item_material_message:114780cf
+71ca217a9f3a1ade	5.5x1	Ct·传感器G	m:item_material_message:153652c5
+105db1a9eaac4fe7	6.5x1	Ra·襟翼F	m:item_material_message:160245db
+266677c34a9372e5	16x2	【尾长晶乃 专用】\n用于转换武装属性的转换器。	m:item_material_message:269970fd
+d4882d4a0bb3f64b	17x3	形似拾音器的增幅器。\n可进化特定的远程武器。\n【活动武装进化素材】	m:item_material_message:339367ad
+442260d0f36aa6e8	13x1	VW狙击型动力机构的一部分	m:item_material_message:0371468d
+2453f4e8f164563b	20x5	能够　锻造　武器的　爪子\n锋利　又结实　加工起来　也很费劲\n收集　若干个后　就能　让特定的\n近战武器　进化\n【活动武装　进化　素材】	m:item_material_message:381052c7
+54f540b814360558	5x1	OS·素材ER	m:item_material_message:402387fb
+c6734b8ac30df4d2	16x2	【蛙坂来弥 专用】\n用于转换武装属性的转换器。	m:item_material_message:0418513c
+54a2ff22ef730da3	26x1	解析★3的「素材贝壳Ob/NV」有一定概率获得	m:item_material_message:422984a2
+42b7ae064036f1a3	16x2	【九炉铁悠都 专用】\n用于转换武装属性的转换器。	m:item_material_message:445255f1
+e5277fee64b86863	13x1	方尖碑动力机构的一部分	m:item_material_message:566493b3
+fd663124b4a24a84	26x1	解析★2的「素材贝壳VW/Sw」有一定概率获得	m:item_material_message:573290bf
+9c6e5f6cd77dbae7	19x2	冰霜蟹之型精密中枢机构的一部分\n含有大量【冷冻】属性的特性	m:item_material_message:582641c5
+986b4928735bdda5	10x2	雷光蝎之型的\n精密中枢机构的一部分	m:item_material_message:679547a3
+aee5667819c3044c	8x1	Ce·感知器	m:item_material_message:701709d4
+d48a8a0631150fcd	9.5x3	【春日丘萌 专用】\n用于转换武装\n属性的转换器	m:item_material_message:761766bc
+2829e36327ebcc06	6x1	柔软的补土	m:item_material_message:815983f0
+936381bf6f8a0468	3x1	金属板	m:item_material_message:837910ee
+a52243580e87d2d2	4.5x1	HowTo模型	m:item_material_message:863447e9
+fc683e288cab0c07	9x3	【小鸟游怜 专用】\n用于转换武装\n属性的转换器	m:item_material_message:892919fe
+9ffba61451729ace	7x1	VW·接轴Ha	m:item_material_message:941617e4
 56cfe1e98ff75a66	8x2	VICE传感器的\n一部分	m:item_material_message:3280929d
+a25087204888166f	5.5x1	Ct·步进器E	m:item_material_message:3483641a
+7aa81cfda257e6e5	9x3	【爱彩 专用】\n用于转换武装\n属性的转换器	m:item_material_message:3705066d
+d241592e93c384a3	16x2	【大关小结 专用】\n用于转换武装属性的转换器。	m:item_material_message:3978788c
+5392a40cfe5be454	18x3	包装像防霉剂的润滑脂。\n可进化特定的远程武器。\n【活动武装进化素材】	m:item_material_message:4494573b
+a992d526c9616c47	10x2	重力蝎之型的\n强力动力机构的一部分	m:item_material_message:4620717c
+174dd352fc2ad375	16x2	【山田 专用】\n用于转换武装属性的转换器。	m:item_material_message:05403520
+acbd96e52ab4a391	9.5x3	【御藏座梓希 专用】\n用于转换武装\n属性的转换器	m:item_material_message:7635044b
+43682bc6ad05395a	19x2	火炎蟹之型强力动力机构的一部分\n含有大量【燃烧】属性的特性	m:item_material_message:7993771a
+ec90f60ea39f8399	15x5	列有防具评价\n检测项目的清单。\n收集若干个后，\n可进化特定的武装。\n【活动武装进化素材】	m:item_material_message:9750369b
 b30ee212446fe4d1	5x1	GV·镜头	m:item_material_message:15143032
+4465f96b3779b50c	7x1	属性转换器/勇	m:item_material_message:21163830
 0b44e7184cc953e0	10x2	VICE动力机构的\n部分	m:item_material_message:23869069
+2f5a01aa8c7379fe	8x1	Sk·晶闸管NV	m:item_material_message:28741982
+06a438d3ea4efb20	19x4	探险时发现的谜之结晶体。\n收集若干个后，\n可进化特定的近战武器。\n【活动武装进化素材】	m:item_material_message:29165033
+6d20ef7e2150886d	2x1	乐谱	m:item_material_message:35885432
+bb85189c4eac8dbb	16x2	【宇佐元杏奈 专用】\n用于转换武装属性的转换器。	m:item_material_message:44703706
+723b5b02317098e3	5x1	OS·素材FR	m:item_material_message:52962815
+e892fcde1e13d036	19x2	雷光猎鹰精密中枢机构的一部分\n含有大量【电击】属性的特性	m:item_material_message:52989847
+644ffe06632151d3	6.5x1	Li·冷却器E	m:item_material_message:56484116
+1e6293c3dac4c509	19x2	冰霜蛾之型精密中枢机构的一部分\n含有大量【冷冻】属性的特性	m:item_material_message:58042332
+092b626707d96cd7	8x1	属性转换器/天音	m:item_material_message:66942017
 2a27fd4245c60627	10x2	VICE特别强力的\n线缆的一部分	m:item_material_message:72595239
+322f4afdb862b805	5x1	改修计划书	m:item_material_message:72766770
 8d4614933b2e28f0	6x1	武装进化素材	m:item_material_message:75349620
+b57e6db2ad4e2043	15x3	用于保养武装的油。\n可进化特定的近战武器。\n【活动武装进化素材】	m:item_material_message:85622371
 9708767c7d83070a	8.5x1	HV·扩展电路板H	m:item_material_message:90734654
+3f4d218cb14963ec	7x2	VW剑之型中枢\n机构的一部分	m:item_material_message:92378394
+8ac486b7f0f53e78	10x3	马蹄蟹之型特异型\n特别精密的中枢\n机构的一部分	m:item_material_message:95993867
+6cc723c238406fbe	17x2	凯布利精密中枢机构的一部分\n含有大量【冷冻】属性的特性	m:item_material_message:97687546
+3f709523d72fd616	8x1	Ob·统合器NV	m:item_material_message:a0b83526
+beecb7c3aa49c86c	7x1	闪光碎片	m:item_material_message:a0ecb52f
+18e115e25876a24c	11x2	2018年/2020年/2022年\n「小琳探险队」中获得	m:item_material_message:a1d10203
+66d4a83182e81880	20x5	用于让武装闪闪发亮的喷雾。\n连细微之处也能喷到的好东西。\n收集若干个后，\n可进化特定的近战武器。\n【活动武装进化素材】	m:item_material_message:a2aaae67
+efddc3ceef2fdbdb	6x1	Ra·襟翼	m:item_material_message:a3c8e7d6
+c9da82e2a77da68a	7x1	Ne·滚花件	m:item_material_message:a3ea8521
+1e6cfc392749b5bd	8x1	属性转换器/艾玛	m:item_material_message:a4ca76e5
+14bc5fa075621e63	8x1	属性转换器/盟华	m:item_material_message:a4e81412
+48fb4f0883246975	6x2	凯布利中枢\n机构的一部分	m:item_material_message:a5cb1151
+57a8e4e7839dff4c	10x2	剧毒蛾之型中枢\n机构的一部分	m:item_material_message:a5e973a6
+c4b660663489a9da	9x3	【一条绫香 专用】\n用于转换武装\n属性的转换器	m:item_material_message:a6fc9fa0
+0e765f12507c22b3	15x2	2020年/2025年\n「屋岛重工·武装工厂参观」中获得	m:item_material_message:a7bfeafc
+f642ee5cf3b9fc32	10x1	属性转换器/山田	m:item_material_message:a8c6b566
+071288d325886a0b	16x2	【日向琳 专用】\n用于转换武装属性的转换器。	m:item_material_message:a9d9855d
+c8138cdc2ca8a470	16x2	【米良渊花浪 专用】\n用于转换武装属性的转换器。	m:item_material_message:a9fbe7aa
+58b8af15bbe18666	25.5x1	解析★3的「素材贝壳Fa/F」有一定概率获得	m:item_material_message:a80ceffd
+abfd775efb767932	24.5x1	解析★3的「素材贝壳Ob」有一定概率获得	m:item_material_message:a82e8d0a
+0ede1cff636f9c1c	10x2	冰霜斧之型的\n精密中枢机构的一部分	m:item_material_message:a89fb6ce
+118e9770217c2f10	15x1	立科沙阿拉戈克动力机构的一部分	m:item_material_message:a95aecf1
+ca6a150cf9beefe3	8x1	属性转换器/来弥	m:item_material_message:a99ed17a
+51d2e66049497c89	8x1	闪亮喷雾	m:item_material_message:a432dc2c
+c2e199753f348f15	17x2	凯布利强力动力机构的一部分\n含有大量【重力】属性的特性	m:item_material_message:a468ec77
+83f2b30b60dcd872	21x4	能够　锻造　武器的　碎片　\n收集　若干个后　就能　让特定的\n近战武器　进化\n【活动武装　进化　素材】	m:item_material_message:a674c764
+33c0e5c2e61422ab	5.5x1	谜之结晶体C	m:item_material_message:a1192c32
+9794b62412714af3	8x2	VW狙击型动力\n机构的一部分	m:item_material_message:a1371aa5
+21f68c1d200db016	10x3	用于强化Actress\n技能的优质能量	m:item_material_message:a2427bc1
+7073030740159e3c	8x1	属性转换器/奈奈	m:item_material_message:a3026a0f
+a9fbca1a89827501	16x2	【诺艾尔 专用】\n用于转换武装属性的转换器。	m:item_material_message:a3453e28
+01083eb6b2fed06a	16x2	【依城惠理 专用】\n用于转换武装属性的转换器。	m:item_material_message:a3675cdf
+e1afd6c27535aea5	20x3	在某星区的溪谷中发现的神秘金属。\n可进化特定的近战武器。\n【活动武装进化素材】	m:item_material_message:a7021fad
+ed845ac2d8e60d07	6x1	Se·传感器	m:item_material_message:a7168ed5
 9daeffe138904876	15x1	VICE特别坚固的外壳的一部分	m:item_material_message:a7183e87
+ea4508d37e5ccb4a	5.5x1	Ct·步进器F	m:item_material_message:a9545ca3
 b8e7d502c031cb52	5.5x1	V·骨架	m:item_material_message:a9763e54
+f7f95be39e7fd245	12x1	VW剑之型动力机构的一部分	m:item_material_message:a9788e06
+c248ec5307b39a79	5.5x1	豪麻+/DEF	m:item_material_message:a36453aa
+865321fb5a434ae2	4.5x1	WS·素材G	m:item_material_message:a42299cb
+23cfbf1e147beab2	19x5	能够　锻造　武器的　石头\n蕴藏着　不可思议的　魔力\n收集　若干个后　就能　让特定的\n近战武器　进化\n【活动武装　进化　素材】	m:item_material_message:a119037d
+29f22723492ac7ba	9x3	【大关小结 专用】\n用于转换武装\n属性的转换器	m:item_material_message:a134834a
+f97d1097641f25ab	25.5x1	解析★3的「素材贝壳Sk/E」有一定概率获得	m:item_material_message:a2905488
 86acf310382c16d7	5.5x1	GV·镜头F	m:item_material_message:a4148551
+009974d9eb4b48b6	10x1	远古水晶	m:item_material_message:a7817136
+a2d6a2f145bb846a	20x4	写有曲子的乐谱……怎么看都是，\n其实是独特格式的布线图。收集若干个后，\n可进化特定的远程武器。\n【活动武装进化素材】	m:item_material_message:aa9a3617
+9f176eca3eb86598	9.5x3	【金潟直美 专用】\n用于转换武装\n属性的转换器	m:item_material_message:aba8383f
+09f6bd2f4a022425	10x2	重力巨龟的\n强力动力机构的一部分	m:item_material_message:ababa1d0
+8f42a78a7e683da9	9x3	【巽龙子 专用】\n用于转换武装\n属性的转换器	m:item_material_message:ac6024d5
+d3c1f10afe3af4d1	9.5x3	【比良坂夜露 专用】\n用于转换武装\n属性的转换器	m:item_material_message:ac424622
+9eb96391033a52d4	5.5x1	Ct·传感器E	m:item_material_message:ad8a35a0
+e01422e4fa51a4eb	12x1	VW重型中枢机构的一部分	m:item_material_message:ad8485f2
+fa144f37534758e9	20x1	蝎之型特异型特别精密的中枢机构的一部分	m:item_material_message:ada6e705
 359b7a85f2218e59	4.5x1	V·钢骨	m:item_material_message:ada85757
+2ea1d362b415a357	8x1	属性转换器/宁里	m:item_material_message:ae74af67
 49e055942dbaabe7	25x1	解析★1的「素材贝壳E/E」有一定概率获得	m:item_material_message:ae477053
+8b500fad4b75ad9b	6.5x1	Ra·襟翼H	m:item_material_message:aebe22be
+fecd4a6590acd7d8	16x2	马蹄蟹之型特异型特别强力的\n动力机构的一部分	m:item_material_message:aed635f5
+bc362d085b2afa6c	16x2	【爱彩 专用】\n用于转换武装属性的转换器。	m:item_material_message:af49fdab
+e2782bc4a4de8563	10x2	火炎巨龟的\n精密中枢机构的一部分	m:item_material_message:af75c8d3
+fa8a632426108ed3	14x2	【四谷裕美 专用】\n用于强化近战武器的强化包。	m:item_material_message:af8510a2
 695b9cea6cf318cb	25.5x1	解析★3的「素材贝壳GV/E」有一定概率获得	m:item_material_message:afe691e0
+c201ece3465cc2dd	16x2	【山野薰子 专用】\n用于转换武装属性的转换器。	m:item_material_message:b1d2f331
+d737cc21b12a1e17	9.5x1	某开发者的手记/朱	m:item_material_message:b1eab7db
+787e0e2fd56f45e7	16x2	【莉莉 专用】\n用于转换武装属性的转换器。	m:item_material_message:b1f091c6
+a586d67fadda7418	13x2	2019年/2023年\n「池袋血腥之路」中获得	m:item_material_message:b2e03b0f
+17b8245b6c8162a9	6x1	VW·支柱Sw	m:item_material_message:b5a3213b
 9350dbac1fb70e63	10x1	VICE外壳的一部分	m:item_material_message:b5ad9169
+209a1f4e9275a0d5	9x4	用于强化Actress\n恢复相关技能的\n优质能量	m:item_material_message:b8bffa4f
+c45b1000b6466d70	5x1	YS·素材HR	m:item_material_message:b8f786a4
+885ea94be5393cb8	7x1	VW·表冠He	m:item_material_message:b15f2acf
+32d1e8f969f50a3a	7x1	Sk·绞盘NV	m:item_material_message:b17d4838
+096d00cd31c806ee	8x1	Li·嵌件NV	m:item_material_message:b20d9ac8
+4cb8f04d209840f3	25.5x1	解析★3的「素材贝壳Sk/F」有一定概率获得	m:item_material_message:b025fb66
+2393996130fa8b57	5x1	KS·素材GR	m:item_material_message:b26b3dd1
+833d20890828e958	9.5x3	【薇丝珀 专用】\n用于转换武装\n属性的转换器	m:item_material_message:b46b52b9
+ddc913646004b6f9	19x2	冰霜巨龟精密中枢机构的一部分\n含有大量【冷冻】属性的特性	m:item_material_message:b58ff39e
+a244f1da0348d045	8x1	属性转换器/桃歌	m:item_material_message:b65dbbfc
+d0e49fb4072f78c8	9x1	属性转换器/妮可尔	m:item_material_message:b67fd90b
+618d49cdeb7ca44a	7x2	蝎之型中枢\n机构的一部分	m:item_material_message:b75cdc48
+e8c7ea78831abab0	15.5x2	2018年/2019年/2020年/2023年\n「苍当上队长了!」中获得	m:item_material_message:b364aded
+2aecc5c35ac6a22e	8x2	VW锤之型动力\n机构的一部分	m:item_material_message:b382b54b
+e960eef80f7af61b	20x5	探险时发现的神秘手记。\n似乎是遇难的屋岛技术人员留下的。\n收集若干个后，\n可进化特定的远程武器。\n【活动武装进化素材】	m:item_material_message:b772c590
 5ec8653a3dc2143f	25x1	解析★1的「素材贝壳E/G」有一定概率获得	m:item_material_message:b987c920
+110c796ff5c92768	18x2	雷光巨龟强力动力机构的一部分\n含有大量【电击】属性的特性	m:item_material_message:b1519a9d
+6a4a6769ff20bdc1	20x2	火炎斧之型精密中枢机构的一部分\n含有大量【燃烧】属性的特性	m:item_material_message:b2658d83
+623595f841c4c104	16x2	【的场葵 专用】\n用于转换武装属性的转换器。	m:item_material_message:b6388d2c
+bf4b8f690f6fc8f2	6x1	Ly·旋量器	m:item_material_message:b58143cc
+235a9302cfd6caab	5.5x1	谜之结晶体B	m:item_material_message:b68773c2
+8b0d0a22527346db	9x3	【小芦睦海 专用】\n用于转换武装\n属性的转换器	m:item_material_message:b449304e
 a0e0f25276bd0fde	4x1	V真空管F	m:item_material_message:b5181988
 620aaa7cc15b59b6	9x2	VICE头脑\n处理器的一部分	m:item_material_message:ba8fc1d3
+5cef8dde806e342f	24.5x1	解析★3的「素材贝壳Li」有一定概率获得	m:item_material_message:ba9b22e4
+08680ef810f5c053	9x1	属性转换器/雪	m:item_material_message:ba731a88
+1b8e378d68ca8994	16x2	【吾妻枫 专用】\n用于转换武装属性的转换器。	m:item_material_message:bb6c2ab3
 e4bddc7cee7a7cf4	6x1	HV·骨架	m:item_material_message:bbc391ba
+418f8ffae986fd06	13x1	蛇神动力机构的一部分	m:item_material_message:bbcd21e8
+4efd5bfc066a23f8	4.5x1	HS·素材E	m:item_material_message:bbe1f34d
+3cd14fdda418604e	14x2	方尖碑特异型特别强力的\n动力机构的一部分	m:item_material_message:bc639a1b
+84ed0614c04c33d5	16x2	【御茶水美里江 专用】\n用于转换武装属性的转换器。	m:item_material_message:bca43659
+09b294feb48c580b	8x1	属性转换器/绘传	m:item_material_message:bcc10089
+9cb2ae39659a76be	7x1	属性转换器/怜	m:item_material_message:bce3627e
 9411efab1bae3298	10x2	VICE特别强力的\n动力机构的一部分	m:item_material_message:be51a8d0
+056f40403ae8ad8e	9x3	【尾长晶乃 专用】\n用于转换武装\n属性的转换器	m:item_material_message:bed58b3b
+49887c2be142d573	9x3	【百科文嘉 专用】\n用于转换武装\n属性的转换器	m:item_material_message:bef7e9cc
 a88276b6534b04d4	4x1	V增幅器G	m:item_material_message:bf1df8b9
+0a765b2de30dd942	5x1	WS·素材FR	m:item_material_message:bf3f9a4e
+e024aef2fc2a470a	13x2	用于强化Actress\n技能的优质能量。	m:item_material_message:bf42a466
+0bea001681c8cdfd	13x1	猪笼草中枢机构的一部分	m:item_material_message:bf312a1c
+f898128c49cfe8d9	13x1	斧之型中枢机构的一部分	m:item_material_message:bf1348eb
 1e05d32a39d5eff4	17x2	VICE传感器的一部分\n含有大量【燃烧】属性的特性	m:item_material_message:bfa2ee75
+f8aa7b6ec0753199	5.5x1	豪麻+/SPD	m:item_material_message:bfbeb1f0
+25bf258d2840911e	16x2	【仁纪藤奏 专用】\n用于转换武装属性的转换器。	m:item_material_message:c1ac79d3
 521cf262adae2b8f	12x1	VICE线缆的一部分	m:item_material_message:c2aaa1ff
+b23e9a712bf363d4	9x2	运输巨龟\n动力机构的一部分	m:item_material_message:c3fc3fa9
 64c4085d84f63445	23.5x1	解析★2的「素材贝壳」有一定概率获得	m:item_material_message:c05b7184
+058bcba0fb3424c4	18x2	雷光蝎之型精密中枢机构的一部分\n含有大量【电击】属性的特性	m:item_material_message:c5d31b8b
+690e4c5bdf855195	4x1	H·素材R	m:item_material_message:c5ddabd9
+cee1513da19f6189	5x1	KS·素材FR	m:item_material_message:c5ffc92e
+161da715d8cadaa7	9.5x1	某开发者的手记/黄	m:item_material_message:c6ed874d
+219f6bb5bb5ed357	11.5x3	2019年/2023年\n「CQO\n～复活的美里江～」中获得	m:item_material_message:c7d03061
 d6cac2186ab23323	17x2	VICE传感器的一部分\n含有大量【重力】属性的特性	m:item_material_message:c8a5dee3
+a65ccee3a24899e0	5x1	Fa·透视装置	m:item_material_message:c8ab6eb1
+3645cfce8a46cdbd	19x2	冰霜蛾之型强力动力机构的一部分\n含有大量【冷冻】属性的特性	m:item_material_message:c10d7288
+e44300d9fba5def0	19x2	冰霜蟹之型强力动力机构的一部分\n含有大量【冷冻】属性的特性	m:item_material_message:c12f107f
+be0eb045a13168e7	16x2	【东云千惠 专用】\n用于转换武装属性的转换器。	m:item_material_message:c18e1b24
 860462e0356cc468	4x1	V真空管G	m:item_material_message:c21f291e
+1a12f3766b9333ad	9x1	属性转换器/红莉栖	m:item_material_message:c77b5502
 c2d8497a0552432e	4x1	V增幅器H	m:item_material_message:c81ac82f
+11bc564db3a93b9e	6x1	Li·冷却器	m:item_material_message:c103c2da
+f5d0d99a9757f3ae	4.5x1	YS·素材E	m:item_material_message:c121a02d
+0dc28615d8902f02	5x1	HS·素材HR	m:item_material_message:c237d5c4
+bae1414777d79323	9x3	【我龙绘美 专用】\n用于转换武装\n属性的转换器	m:item_material_message:c415d85b
+ef80922225e7247d	9x3	【凤加纯 专用】\n用于转换武装\n属性的转换器	m:item_material_message:c437baac
+6732ca53e711d1e7	10x2	重力蛾之型的\n强力动力机构的一部分	m:item_material_message:c942e62b
+63a5bca8230e1195	9x3	【星月美纪 专用】\n用于转换武装\n属性的转换器	m:item_material_message:c8191bd8
+1b7d3d4c9918ddb4	9x1	属性转换器/深沙希	m:item_material_message:c60153e9
+d462eaea31ce4584	10x2	重力蟹之型的\n强力动力机构的一部分	m:item_material_message:c96084dc
+f10ca63363458dac	9x1	属性转换器/地卫理	m:item_material_message:c623311e
+6d990b92fb84938c	19x4	探险时发现的神秘机械。\n收集若干个后，\n可进化特定的近战武器。\n【活动武装进化素材】	m:item_material_message:c718311f
+ad15695dafbfc1eb	6x1	腐蚀掉的机械	m:item_material_message:c1804354
+0c62b6717722e32d	17x2	凯布利精密中枢机构的一部分\n含有大量【电击】属性的特性	m:item_material_message:c2396596
+2a91b8dee2b0e792	16x2	【藤野弥生 专用】\n用于转换武装属性的转换器。	m:item_material_message:c6646539
+a98983a121c89c1e	26x1	解析★3的「素材贝壳VW/He」有一定概率获得	m:item_material_message:cac7caf1
+3d4942410500aa6d	26x1	解析★3的「素材贝壳Sk/NV」有一定概率获得	m:item_material_message:cae5a806
+3443cbdb70c3856f	4.5x1	OS·素材F	m:item_material_message:cb9f79af
+2cb5efa792c50377	16x2	【琴村天音 专用】\n用于转换武装属性的转换器。	m:item_material_message:cb12a051
+8123477ae899822c	16x2	【须贺乙莉 专用】\n用于转换武装属性的转换器。	m:item_material_message:cb30c2a6
+dde8ff0e9472eb17	19x2	雷光猎鹰强力动力机构的一部分\n含有大量【电击】属性的特性	m:item_material_message:cb91c9fd
 7d1593d7a94be244	8x1	HV·散光镜	m:item_material_message:cba96535
+2a5a8efc43246222	19x2	雷光斧之型强力动力机构的一部分\n含有大量【电击】属性的特性	m:item_material_message:cbb3ab0a
+b47f642507d34d28	6.5x1	Sk·熔线F	m:item_material_message:cbbd1b58
+ed3cc65476077631	8x1	属性转换器/美幸	m:item_material_message:cc9de89c
+f27e1156f92d979c	8x1	属性转换器/安里	m:item_material_message:ccbf8a6b
+494a1d9f7c739170	16x2	【须贺由芽美 专用】\n用于转换武装属性的转换器。	m:item_material_message:ccf8de4c
+bfc37e0de26598bf	10x2	火炎蝎之型的\n精密中枢机构的一部分	m:item_material_message:cd9c8f28
+fd0f40bd4807c52f	8x2	刻耳柏洛斯动力\n机构的一部分	m:item_material_message:ce8afac1
 966111b2985efa16	25x1	解析★1的「素材贝壳E/F」有一定概率获得	m:item_material_message:ce80f9b6
+086bd7ebcd279353	9x3	【琴村朱音 专用】\n用于转换武装\n属性的转换器	m:item_material_message:ce89632e
+2434a9a58ba346b6	9x3	【 专用】\n用于转换武装\n属性的转换器	m:item_material_message:ceab01d9
+3dcbef743251eef7	20x2	冰霜猎鹰精密中枢机构的一部分\n含有大量【冷冻】属性的特性	m:item_material_message:cf4fa0fe
+7032d0285fd96e0a	13x1	方尖碑中枢机构的一部分	m:item_material_message:cf6dc209
+a0114c697701953c	5.5x1	Li·倾印装置E	m:item_material_message:cf4110ac
+c1895a9924731eb6	5.5x1	Po·方向舵E	m:item_material_message:cf63725b
 cf435db6d2c2a794	17x1	VICE特别强力的线缆的一部分	m:item_material_message:d01f0e11
+95bc7bbe66cd22ae	25.5x1	解析★3的「素材贝壳Ct/F」有一定概率获得	m:item_material_message:d2ccbc9d
 a25d14e9297a0aff	23.5x1	解析★1的「素材贝壳」有一定概率获得	m:item_material_message:d2eede6a
+d2e1502f3c144cbe	18x2	雷光蛾之型强力动力机构的一部分\n含有大量【电击】属性的特性	m:item_material_message:d3b8dd66
+1ab044fcb10aebfa	5x1	Ob·摆轮	m:item_material_message:d3b66d34
+29d0d85a6580a23c	11x1	属性转换器/雪莉	m:item_material_message:d4b4fc07
+edac90693b6c8a34	10x2	火炎猎鹰的\n精密中枢机构的一部分	m:item_material_message:d5b59bb3
 3847832b195798ee	4x1	V真空管E	m:item_material_message:d5df906d
+1ec048b4985f36e4	9.5x3	【宫南光 专用】\n用于转换武装\n属性的转换器	m:item_material_message:d6a077b5
+6d062cb62134cf6d	16x2	【安洁莉卡 专用】\n用于转换武装属性的转换器。	m:item_material_message:d9a70fbf
+8605f9489150780c	10x2	重力猎鹰的\n强力动力机构的一部分	m:item_material_message:d16bf2b0
+821823711af3bbe5	9x2	VICE WORKER\n骨架的一部分	m:item_material_message:d25fe5ae
+14ffee7112d0a12d	16x2	【丽塔 专用】\n用于转换武装属性的转换器。	m:item_material_message:d33bb4ca
+cd43f18ede9ebfdb	17x1	调校时如有剩余素材即可获得	m:item_material_message:d34cca27
+4d56217b8e093dd4	8x1	属性转换器/爱花	m:item_material_message:d35e821a
+6f970ccecaf77e90	18x2	雷光蟹之型强力动力机构的一部分\n含有大量【电击】属性的特性	m:item_material_message:d39abf91
 8fb58f1c331ab7cf	5.5x1	GV·镜头E	m:item_material_message:d47e71de
+7051941c5388baaa	19x5	能够　锻造　武器的　石头\n在帕狄镇　可以采到的　矿石\n收集　若干个后　就能　让特定的\n近战武器　进化\n【活动武装　进化　素材】	m:item_material_message:d61e33eb
+1a19c5d0236cbd80	5.5x1	Fa·透视装置E	m:item_material_message:d74a66c0
 c3edadc2a7168f3d	7.5x1	V·散光镜	m:item_material_message:d91ccadb
+6716d1526307fc4d	4.5x1	OS·素材E	m:item_material_message:d92ad641
+90d58b63729d5d7d	16x2	【阿万音铃羽 专用】\n用于转换武装属性的转换器。	m:item_material_message:d241b221
+c7fd842f17c89d95	16x2	【州天顷椎奈 专用】\n用于转换武装属性的转换器。	m:item_material_message:d319d63d
+78f8bce26e36e851	13x1	猎鹰动力机构的一部分	m:item_material_message:d470c18c
+35bb7d8929d318fb	25.5x1	解析★3的「素材贝壳Ra/H」有一定概率获得	m:item_material_message:d526c280
+dd4bf10e93e1d61a	9x2	独眼巨人中枢\n机构的一部分	m:item_material_message:d597f944
+9b00ba8178a4be2e	19x2	冰霜蝎之型精密中枢机构的一部分\n含有大量【冷冻】属性的特性	m:item_material_message:d766b465
 3be34a52a2735b0f	18x3	进化武装所需的素材。\n含有大量【燃烧】属性的特性。\n【武装进化素材】	m:item_material_message:d772ca08
+06d5063d87896ee7	6.5x1	Sk·熔线E	m:item_material_message:d908b4b6
+62e6914235cfbef2	6.5x1	Fa·负极F	m:item_material_message:d3940fc3
+f4ac3bfdd165bb92	9x1	属性转换器/明日翔	m:item_material_message:d4969ef0
+290e85759559d833	6x1	帕狄矿石	m:item_material_message:d08641a0
+7fbec11682d1e712	10x1	暗黑蜘蛛的丝线	m:item_material_message:d9300d8b
+f53ef04b5a3857d0	16x2	【法蒂玛 专用】\n用于转换武装属性的转换器。	m:item_material_message:d9856d48
+9710b3235126bfa6	24.5x1	解析★3的「素材贝壳Ra」有一定概率获得	m:item_material_message:d85007e8
+c41d5e29a30ccf82	24.5x1	解析★3的「素材贝壳Ne」有一定概率获得	m:item_material_message:d872651f
+831c6594dd2dda71	10x2	重力斧之型的\n强力动力机构的一部分	m:item_material_message:d1499047
+0ffb87b0a29dcd54	9x3	【君影唯 专用】\n用于转换武装\n属性的转换器	m:item_material_message:d6821542
+6a835ec516b8d2a2	7.5x1	Ra·逆变器E	m:item_material_message:d7680437
+5ec9b7ef42235b99	17x3	形似弦钮的前置传感器。\n可进化特定的远程武器。\n【活动武装进化素材】	m:item_material_message:daf0c298
+6116c33cc4d939e4	4x1	防霉剂	m:item_material_message:db86351e
+ec52055d15fbc200	10x2	火炎蟹之型的\n强力动力机构的一部分	m:item_material_message:dbd52b32
+09129b7df0c5bd74	9x3	【新谷芹菜 专用】\n用于转换武装\n属性的转换器	m:item_material_message:dbf4d02a
+9cf82f74831ade27	10x2	火炎蛾之型的\n强力动力机构的一部分	m:item_material_message:dbf749c5
+2fefddad0e17c77d	9.5x3	【九炉铁悠都 专用】\n用于转换武装\n属性的转换器	m:item_material_message:dc1eae37
+bc6f1d58f025d2b9	9.5x3	【宇佐元杏奈 专用】\n用于转换武装\n属性的转换器	m:item_material_message:dc3cccc0
+2ad49115a09654cd	22x2	2021年「一看就懂 这样的事、那样的事\n～不为人知的星区工程师世界～」中获得	m:item_material_message:dd8bd932
+b5a46a0e1b430bd6	5.5x1	Po·方向舵F	m:item_material_message:ddd6ddb5
+9134c7d01f91e1b3	15x1	马蹄蟹之型中枢机构的一部分	m:item_material_message:ddd86de7
+abfc948211b9e691	5.5x1	Li·倾印装置F	m:item_material_message:ddf4bf42
+a100d73e16fb9c1b	7x1	属性转换器/京	m:item_material_message:de0a2585
+1166fdcaf59d9d16	8x1	属性转换器/米娅	m:item_material_message:de284772
 7d114a01e18e8f1e	25.5x1	解析★3的「素材贝壳GV/F」有一定概率获得	m:item_material_message:df8c656f
+08db38c71bfff2c8	10x2	重力蝎之型的\n精密中枢机构的一部分	m:item_material_message:df2920c6
+70933ab634b639c5	20x5	能够　锻造　武器的　丝线\n怎么拉　都不会断　非常　结实\n收集　若干个后　就能　让特定的\n远程武器　进化\n【活动武装　进化　素材】	m:item_material_message:dfa87fc0
+c2e90a8346841b88	4x1	W·素材R	m:item_material_message:e0b6f405
+2a3bad25981756ee	19x2	火炎蛾之型精密中枢机构的一部分\n含有大量【燃烧】属性的特性	m:item_material_message:e0b84457
+f5fcb4be7cffb6c1	16x2	【神宫寺真理 专用】\n用于转换武装属性的转换器。	m:item_material_message:e4c7260f
+882dbbfa4ba53c50	16x2	【天狐天 专用】\n用于转换武装属性的转换器。	m:item_material_message:e4e544f8
+3d7fcaed32a3053d	4.5x2	【 专用】\n进化素材	m:item_material_message:e7f5a087
+03d22da8b5167ef8	16x2	【美纱希 专用】\n用于转换武装属性的转换器。	m:item_material_message:e8cbe58c
+27536ec9a7d44215	10x2	雷光蟹之型的\n精密中枢机构的一部分	m:item_material_message:e8d5b203
+8e5c7675fb28e0b2	10x2	雷光蛾之型的\n精密中枢机构的一部分	m:item_material_message:e8f7d0f4
+f226d13109a5daf8	19x2	火炎蟹之型精密中枢机构的一部分\n含有大量【燃烧】属性的特性	m:item_material_message:e09a26a0
+fee0893115b6d260	8x1	属性转换器/悠都	m:item_material_message:e9d4d5b7
+d27c4da9aae89b60	8x1	属性转换器/杏奈	m:item_material_message:e9f6b740
+69ea4dd42c740734	9x4	用于强化Actress\n机动相关技能的\n优质能量	m:item_material_message:e9f121d6
+8c287638d3d0b6b2	17x1	通过Enigma的灵感获得	m:item_material_message:e14fa45f
+a5cdaa90520d96ab	9.5x3	【文岛明日翔 专用】\n用于转换武装\n属性的转换器	m:item_material_message:e15ce570
+6ad9529d49872d8f	9.5x3	【雪莉 专用】\n用于转换武装\n属性的转换器	m:item_material_message:e17e8787
 ac031a97f67a2d3d	23.5x1	解析★4的「素材贝壳」有一定概率获得	m:item_material_message:e25dea41
+d15ad3e980d031bd	9x1	属性转换器/光	m:item_material_message:e36a0c35
+9bba3e10835e9d6d	16x4	BER433的弹夹。\n收集若干个后，\n可进化特定的远程武器。\n【活动武装进化素材】	m:item_material_message:e41aab67
+dc0d6fb87353c3a6	4.5x1	KS·素材H	m:item_material_message:e44afff1
+5e1ee729e98cc9d8	7.5x1	定制配件S	m:item_material_message:e56c5ce1
+ae3347cfaa4ffae2	16x2	用于强化Actress防御相关技能的\n优质能量。	m:item_material_message:e82b1c2b
+025b99da50ea96a2	6x1	Ce·复用器	m:item_material_message:e91e586e
+193241c165f28a31	8.5x1	审查文件夹D	m:item_material_message:e121f18b
+42225b8f94b4ace7	4.5x1	HS·素材F	m:item_material_message:e382e31b
+b521a49bc34350d3	9x3	【相河爱花 专用】\n用于转换武装\n属性的转换器	m:item_material_message:e694f99a
 9b236a6889c6c981	14x1	VICE WORKER外壳的一部分	m:item_material_message:e910e83c
+d3a477925583555a	16x2	【SOL 猛禽 专用】\n用于转换武装属性的转换器。	m:item_material_message:e2575ef9
+cbe2e9d5a1c332bd	7x1	属性转换器/唯	m:item_material_message:e3486ec2
+7767af36568f17cf	16x3	BER SP5的定制配件。\n可进化特定的远程武器。\n【活动武装进化素材】	m:item_material_message:e3776f7e
+8cd3d168d8b7caa5	19x2	重力蝎之型强力动力机构的一部分\n含有大量【重力】属性的特性	m:item_material_message:e4662d54
+0156bf2d1bdc3422	5x1	Ct·步进器	m:item_material_message:e4689d06
+dafc5a1c0c58cd50	5x1	YS·素材GR	m:item_material_message:e09496f2
+8120475ed561fb7d	8x1	双枪弹夹	m:item_material_message:e20198f8
+be61212f309d962d	18x5	汇总了武器审查意见的\n文件夹。\n收集若干个后，\n可进化特定的武装。\n【活动武装进化素材】	m:item_material_message:e057060d
 f5919a43e40de9ec	8.5x1	HV·扩展电路板G	m:item_material_message:e77476c2
+99a204c307e17079	10x2	马蹄蟹之型动力\n机构的一部分	m:item_material_message:e6976075
+f880bc48dfa1c231	5x1	OS·素材HR	m:item_material_message:ea2a4f70
+b966431d9c13369a	20x2	重力猎鹰精密中枢机构的一部分\n含有大量【重力】属性的特性	m:item_material_message:ea24ff22
+a39338beacd0e2c2	20x2	重力斧之型精密中枢机构的一部分\n含有大量【重力】属性的特性	m:item_material_message:ea069dd5
+ae3d2c027da10899	6.5x1	Sk·核心H	m:item_material_message:ea082d87
+6d999bcdad2fc339	9x3	【吾妻京 专用】\n用于转换武装\n属性的转换器	m:item_material_message:ebc05e05
+05f0fe368b1bab86	9x3	【米娅 专用】\n用于转换武装\n属性的转换器	m:item_material_message:ebe23cf2
 a1300f01cc22b1e4	25.5x1	解析★4的「素材贝壳EV/H」有一定概率获得	m:item_material_message:ebeba66a
 972067b79e74c685	10x2	VICE特别强力的\n衰减器的一部分	m:item_material_message:ec3dc79a
+be55ece499fd8448	10x2	冰霜蝎之型的\n强力动力机构的一部分	m:item_material_message:ec29b9f7
+d11520f58cd612ab	14x3	用于推进功能改修的文件。\n可进化特定的武装。\n【活动武装进化素材】	m:item_material_message:ed640555
+42bd17fa94ae5111	8x1	属性转换器/芹菜	m:item_material_message:ee3eabaa
+09ff160419c5d982	16x2	【春日丘萌 专用】\n用于转换武装属性的转换器。	m:item_material_message:ee5b9d7a
+23cc69e85b121196	16x2	【御藏座梓希 专用】\n用于转换武装属性的转换器。	m:item_material_message:ee79ff8d
+e915979fe33cf63f	14x1	独眼巨人动力机构的一部分	m:item_material_message:eed8f4d6
+417c45ea3550a209	6.5x1	Po·铰链G	m:item_material_message:eed64484
+74d315710febd9ca	6.5x1	Li·冷却器G	m:item_material_message:eef42673
+ab3a70d34ed7bc84	20x2	火炎猎鹰强力动力机构的一部分\n含有大量【燃烧】属性的特性	m:item_material_message:eefa9621
+0b24d135d892d665	8x2	猎鹰中枢\n机构的一部分	m:item_material_message:ef3fcc1e
+888b06cb2e98ca4a	26x1	解析★2的「素材贝壳VW/Ha」有一定概率获得	m:item_material_message:ef8ef7da
 491d973c376f2206	8.5x1	HV·扩展电路板F	m:item_material_message:f0b4cfb1
+3544dfdb6baaeddc	10x2	雷光猎鹰的\n精密中枢机构的一部分	m:item_material_message:f0dec46f
+2a71c729590a1661	10x2	雷光斧之型的\n精密中枢机构的一部分	m:item_material_message:f0fca698
+04f73e880bb10e6e	8x1	属性转换器/绘美	m:item_material_message:f1dfa3db
+2fd96c0cc5c5b044	12x1	属性转换器/加纯（空号）	m:item_material_message:f1fdc12c
+92bfb79020bbfa68	9.5x3	【牧濑红莉栖 专用】\n用于转换武装\n属性的转换器	m:item_material_message:f2b12e82
+8a7456822f3ab3fd	9.5x3	【笼目深沙希 专用】\n用于转换武装\n属性的转换器	m:item_material_message:f3cb2869
+1534df29dc7cca3b	9.5x3	【绀堂地卫理 专用】\n用于转换武装\n属性的转换器	m:item_material_message:f3e94a9e
+b42cfa9da4f54ae1	16x2	用于强化Actress机动相关技能的\n优质能量。	m:item_material_message:f4f1fe71
+ab7647ebe10e5f5b	13x1	刻耳柏洛斯中枢机构的一部分	m:item_material_message:f5c5f753
+b1af761e163711ac	5x1	VW·钢骨	m:item_material_message:f5cb4701
+4b887f99259ee30b	5x1	SPY芯片H	m:item_material_message:f5ed1e7c
+1fa811686c083fcb	19x2	火炎蝎之型强力动力机构的一部分\n含有大量【燃烧】属性的特性	m:item_material_message:f6d382ba
+45e7d9e0e4762d48	6.5x1	Ra·襟翼G	m:item_material_message:f6dd32e8
+30411fdb533cca91	6.5x1	Fa·负极G	m:item_material_message:f6ff501f
+186836d00c09eb36	25.5x1	解析★3的「素材贝壳Ct/G」有一定概率获得	m:item_material_message:f7a7e341
+865a759508f3f1ce	16x1	运输巨龟中枢机构的一部分	m:item_material_message:f8b3323b
+b21c5ab71701f282	6.5x1	Sk·核心G	m:item_material_message:f8bd8269
+684507ee6a601f9e	16x2	用于强化Actress恢复相关技能的\n优质能量。	m:item_material_message:f010ccdb
+3dc8b8de478acfbd	19x2	重力蛾之型精密中枢机构的一部分\n含有大量【重力】属性的特性	m:item_material_message:f20debb9
+0162fa4b15e2098d	19x2	重力蟹之型精密中枢机构的一部分\n含有大量【重力】属性的特性	m:item_material_message:f22f894e
+7ef3d0e2f995795f	3.5x1	豪麻+	m:item_material_message:f40debe7
+f714290cf308d9cf	3x1	涂料	m:item_material_message:f47e2078
+4ec02c301f9039a7	9x4	用于强化Actress\n防御相关技能的\n优质能量	m:item_material_message:f52bc38c
+b4ad727bbc4856e8	6x1	膨胀的补土	m:item_material_message:f65eb366
+3948b754f7b208ce	5x1	OS·素材GR	m:item_material_message:f89fe09e
+95a3f1e3f41c22f6	16x2	【阿德莱德 专用】\n用于转换武装属性的转换器。	m:item_material_message:f198f7fc
+3dd36da43d68181e	10x2	冰霜猎鹰的\n强力动力机构的一部分	m:item_material_message:f400ad6c
+618acb7b11e95ad8	8x2	方尖碑动力\n机构的一部分	m:item_material_message:f422cf9b
+f72d8faace1c8115	15x3	用特殊素材制成的钢丝。\n可进化特定的近战武器。\n【活动武装进化素材】	m:item_material_message:f508d7fe
+78a3d198d8a4b47f	16x2	【王红花 专用】\n用于转换武装属性的转换器。	m:item_material_message:f650eb16
+8b91318e9b663f80	9.5x3	【新居目安里 专用】\n用于转换武装\n属性的转换器	m:item_material_message:f975f1eb
+14727079ac031045	5x1	Cy·眼部装置	m:item_material_message:f2035beb
+ca4ca3fe59c69257	15x2	【四谷裕美 专用】\n用于强化下身武装的强化包。	m:item_material_message:f49368f9
+4a3eb519aaabd846	16x2	【村尾未罗 专用】\n用于转换武装属性的转换器。	m:item_material_message:f67289e1
 b85e33afa9b4eaae	24.5x1	解析★2的「素材贝壳GV」有一定概率获得	m:item_material_message:f78581b6
+de754a7350500012	5.5x1	Fa·透视装置H	m:item_material_message:f221391c
+6c58148e839ee036	9x3	【千岛美幸 专用】\n用于转换武装\n属性的转换器	m:item_material_message:f957931c
+800950ee7a1ff115	10x2	凯布利的\n强力动力机构的一部分	m:item_material_message:f9766804
+3632aa73af19a3f3	10x2	冰霜蛾之型的\n精密中枢机构的一部分	m:item_material_message:fa427f1a
+51a4074635de6ee1	10x2	冰霜蟹之型的\n精密中枢机构的一部分	m:item_material_message:fa601ded
+d0387ed4668498b2	16x2	【波佐见利佳 专用】\n用于转换武装属性的转换器。	m:item_material_message:fb044c89
+9c75c3c7c9bd39e0	9x1	属性转换器/由纪惠	m:item_material_message:fb617a59
+be94c9d888716fdd	8x1	属性转换器/朱音	m:item_material_message:fb4318ae
+7443ba9cb61a9317	6.5x1	Po·铰链H	m:item_material_message:fc63eb6a
+42b82da61980dd74	6.5x1	Li·冷却器H	m:item_material_message:fc41899d
+0a6861ddf21457b0	16x2	【妮娜 专用】\n用于转换武装属性的转换器。	m:item_material_message:fccc5063
+f8e6e316f03efcbf	16x2	【伊户仓音绪 专用】\n用于转换武装属性的转换器。	m:item_material_message:fcee3294
+b2fd4c60f7a8f1fd	26x1	解析★2的「素材贝壳VW/Sn」有一定概率获得	m:item_material_message:fd3b5834
+8664adea37b930f6	8x1	属性转换器/美纪	m:item_material_message:fdd36058
+6bfa538858da3765	10x2	雷光蝎之型的\n强力动力机构的一部分	m:item_material_message:fe9c1619
 d4fc96c2d11628f7	9x2	VICE衰减器的\n部分	m:item_material_message:fe886874

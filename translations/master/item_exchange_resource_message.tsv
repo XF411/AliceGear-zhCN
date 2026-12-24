@@ -1,254 +1,945 @@
 h	sig	zh	ctx
+e585f97a838e828e	18x5	2024年3月「交叉路口\n改变的与不变的」中获得的\n勋章。\n在「交叉路口」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:0a56a916
+e26f1f617d16657a	19x5	2026年4月「BU强化程序\n蛇神-I型」中获得的勋章。\n特设兑换所兑换各种奖励。\n※5/18（一）14:59后将按金币×1\n　进行转换	m:item_exchange_resource_message:0a80ab4f
 fdeb50b0fe909ed9	19x5	2020年4月复刻「未亡人搜查官阿拉克涅\n来自松茸的爱」中获得的黄色信封。\n在「未亡人搜查官阿拉克涅\n来自松茸的爱」特设兑换所\n可兑换各种道具。	m:item_exchange_resource_message:0aefd80a
+1a71ce3e3c038c05	10x4	2024年12月复刻\n圣诞悬疑\n北海道特快\n兑换所用道具	m:item_exchange_resource_message:0b9fb1d2
+237e9796816979a5	8.5x5	2022年10月\n酉市\n哟哟哟咿 哟哟哟咿\n御徒町\n兑换所用道具	m:item_exchange_resource_message:0b40e351
+bf454c5bc4c41137	7x1	危险勋章	m:item_exchange_resource_message:0b99bf18
+a88ff28ffe84a730	8x4	2023年2月\n活死人巧克力\n兑换所用道具	m:item_exchange_resource_message:0b0426bf
+9bcd2f258009c546	4x1	黄豆粉棒糖	m:item_exchange_resource_message:00b16188
+088187496b022ac5	10x4	2020年9月\n学园祭的三人方阵\n～请务必要来～\n兑换所用道具	m:item_exchange_resource_message:0bb483ff
+dc038041503e6e61	8x5	2019年\n酪农物语\n～寻奶千里\n暴走半岛～\n兑换用道具	m:item_exchange_resource_message:0bbe834b
 8a7bda1e86a29f10	6x1	Geass勋章	m:item_exchange_resource_message:0c49c2a5
+afcad46e728836c1	8x4	2022年3月\n啪嗒啪嗒\n打水蝶泳\n兑换所用道具	m:item_exchange_resource_message:0caa9d4c
+6f1bcebdcf34e072	19x4	2024年7月复刻「武运 -MARTIAL\nDESTINY-」中获得的勋章。\n武运 -MARTIAL DESTINY-\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:0cbbc57a
+7623f28aa94f2232	21x4	2022年11月\n「米娅与魔法点心」中获得的勋章。\n在「米娅与魔法点心」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:0cc6d1e0
 0933b83d1d09c682	20x5	2023年8月「RPG Maker 系列联动\nCQO ～复活的美里江～」\n中获得的水晶。在「CQO\n～复活的美里江～」特设兑换所，\n可兑换各种道具。	m:item_exchange_resource_message:0d74a689
 2f9a46328f46240e	8x1	委托点/SPR	m:item_exchange_resource_message:0d302abb
 9fdb9967281655bf	5x1	里程点	m:item_exchange_resource_message:00dd56ac
+76e546735c9e7359	19x4	2022年6月「死或生 Xtreme\nVenus Vacation × 机甲爱丽丝\n联动」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:0ebc9180
 7893519c9740ded2	6x1	筹码勋章	m:item_exchange_resource_message:0f01fede
 2914b3d5778b7582	2x1	点棒	m:item_exchange_resource_message:0fa3aaf4
+cb89f60cfb89a721	‰ 8x4	2020年1月\n事务员天使‰\n欢迎你阳子\n兑换所用道具	m:item_exchange_resource_message:0fc0c3c0
 88f060ebbad737be	6x1	网球	m:item_exchange_resource_message:0fd7fc87
+de576b77e5c953b3	19x4	2022年12月复刻「欢迎来到 圣阿玛尔忒娅\n女子学院」中获得的照片。\n小卖部的「欢迎来到 圣阿玛尔忒娅女子学院」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:0fdc21bd
 55fb05a4d9921d57	3x1	埋藏金	m:item_exchange_resource_message:1acce89a
+6b50e3d12dc7991d	19x4	2023年6月\n「机甲爱丽丝 Expansion\n联动活动」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:1b7d38da
+6459ea60567b4923	9x4	2023年4月\n活动剧情\n精选\n兑换所用道具	m:item_exchange_resource_message:1b117476
+fb78247b03827bcd	9x4	2023年1月\n百家聪鸣\n～执着的前方～\n兑换所用道具	m:item_exchange_resource_message:01baff3d
+549fa6ce623a0c4a	8x3	2025年6月\n江户川CLIMAX\n兑换所用道具	m:item_exchange_resource_message:1bc7762f
+7a53b3f8ababbbaf	8x3	2025年8月\n致有你的夏天\n兑换所用道具	m:item_exchange_resource_message:1be514d8
+3a59f86603e27953	19x4	2026年7月「魔法少女奈叶\nEXCEEDS Gun Blaze Vengeance \n联动活动」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:001c103a
 a8ccdeca52f56060	16x1	指挥官模式中使用的券。	m:item_exchange_resource_message:1c781dd3
+01e5f728f9fc30e2	8x4	2027年1月\n成子坂的新年\n-未年篇-\n兑换所用道具	m:item_exchange_resource_message:1cad3eef
 0f54e06f2c046915	7x1	能量饭团	m:item_exchange_resource_message:1cb27cbe
+a0142057e2b63b74	19x4	2026年10月「参宫桥高尔夫俱乐部\n-华丽的竞演-」中获得的\n高尔夫球。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:1cc17243
+9786a9bb27569281	8x3	2023年6月\n6月的Mariage\n兑换所用道具	m:item_exchange_resource_message:1cd9689c
+08447cc3e018a23c	19x4	2020年7月复刻「欢迎来到 圣阿玛尔忒娅\n女子学院」中获得的照片。\n小卖部的「欢迎来到 圣阿玛尔忒娅女子学院」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:1d698e53
+f60506ea1b7babd7	8x3	2020年1月\n成长期任务\n兑换所用道具	m:item_exchange_resource_message:1d756c2e
+1fa2940c881f3427	9x3	2021年6月\n桃学水花飞溅！\n兑换所用道具	m:item_exchange_resource_message:1d810c80
 54c3131d6555c811	8x1	圣夜配送勋章	m:item_exchange_resource_message:1d40319e
+d732294a04062cf1	10x5	2025年4月复刻\n机甲爱丽丝 ×\n战斗女子学园\n联动\n兑换用道具	m:item_exchange_resource_message:1db473a7
+19ec7cef819a5116	19x5	2020年7月「桌面军队×\n机甲爱丽丝联动」中获得的勋章。\n可在「桌面军队×机甲爱丽丝联动」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:1ea57c57
+784c7931d9e94a19	9x4	2020年10月\n东京之祭\n～有神轿的风景～\n兑换所用道具	m:item_exchange_resource_message:1ec930fb
+5df2d6b66725888a	8x3	2018年\n饭团狂想曲\n兑换所用道具	m:item_exchange_resource_message:1ec3304f
 a8ec11b9c20503a3	5x1	贴纸	m:item_exchange_resource_message:1efc6d4b
+283933fc03411d7f	8x4	2026年7月复刻\n谐律者\n活动\n兑换所用道具	m:item_exchange_resource_message:1f2c9298
+3585eb18d540ecbd	9x4	2024年1月复刻\n苍天双鹰球\n－修女X的陷阱－\n兑换用道具	m:item_exchange_resource_message:01f56b05
+46548d5f5a2aed0c	17x5	2024年9月「天才美女科学家艾玛\n～被盯上的Outland杯～」中\n获得的勋章。\n在天才美女科学家艾玛特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:1f0978e5
 ad19f33f2b36989d	7x1	GoGo勋章	m:item_exchange_resource_message:1fc2ae4e
+d3fd40a7e1912cf1	19x5	2026年2月「桑蒂的强行军\n～0晚3天经济舱地狱出差～」\n中获得的登机牌。\n桑蒂的强行军\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:1ffd184b
+1dac17e5b671f550	10x5	2020年8月复刻\n机甲爱丽丝 ×\n战斗女子学园\n联动\n兑换用道具	m:item_exchange_resource_message:2a6a8395
+f6f37b5da7157f1a	20x5	2021年5月\n「一看就懂！这样的事、那样的事\n～不为人知的星区工程师世界～」\n中获得的确认书。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:2a33b01e
 f03adf1f132b63da	6x1	新娘勋章	m:item_exchange_resource_message:02a139ef
 595fec971d9454c1	7.5x1	剧情券XII	m:item_exchange_resource_message:2abca35b
+5ad2d23d8a8d4530	19x5	2019年「Crystal Quest Online\n～美里江复活～」中获得的水晶。\n可在「Crystal Quest Online\n～美里江复活～」特设兑换所\n兑换各种道具。	m:item_exchange_resource_message:2b1c6386
+50124b932be3b2f7	19.5x4	2020年5月复刻「机甲少女 Frame Arms Girl\n联动活动」中获得的勋章。\n可在Factory Advance与AEGiS联合的\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:2c8194ce
+7ba60dbec29b5d65	10x5	2026年12月\n银河特急\n银河☆地铁\n联动活动\n兑换所用道具	m:item_exchange_resource_message:2cbbd237
+fd309ce9ff2fbc29	8x5	2026年5月复刻\n难攻不落！\n风云肌肉·\n城堡乐园\n兑换所用道具	m:item_exchange_resource_message:2cc3dcff
+2f697fdedad6f9b1	8x3	2023年10月\n雌山羊与雏鸟\n兑换所用道具	m:item_exchange_resource_message:2cede6b3
 1439222a8c0721ad	3x1	羊	m:item_exchange_resource_message:02d56f9c
+c53deb46de06ddee	9x4	2020年4月\n加油！跳鲣队\nJACCS\n兑换所用道具	m:item_exchange_resource_message:2d274518
+225fe58fa730ea02	9x5	2023年3月\n机甲少女 Frame Arms\nGirl with\n创彩少女庭园联动\n兑换所用道具	m:item_exchange_resource_message:2e6f7963
+e40d30c8180f5562	20x4	2026年12月复刻「圣诞悬疑\n北海道特快」中获得的勋章。\n在「圣诞悬疑」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:2eb07706
+0122151891d63fdb	5x1	SW01勋章	m:item_exchange_resource_message:2ef2e0c4
+cb037a57d6adea12	17.5x4	2025年6月复刻「Quiz 伴随星辰\n流转」中获得的勋章。\n在「Quiz 伴随星辰流转」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:2f49a3c7
+a2456fa46518273e	8x4	2024年9月\nSTEINS;GATE\n联动\n兑换所用道具	m:item_exchange_resource_message:2f73d891
+c44b4323dafe2430	8x5	2022年10月复刻\n沙虎鲨\n～海洋世界·\n大洗～\n兑换所用道具	m:item_exchange_resource_message:2ffdb97d
+887eaf4ed95b1150	19x4	2025年3月「机甲爱丽丝 ×\n战斗女子学园 联动\n神树祭篇」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:03a04cef
+ac844aae780147a8	9x4	2022年6月复刻\n加油！跳鲣队\nJACCS\n兑换所用道具	m:item_exchange_resource_message:003a08f6
+a4c12d013ffec99c	19x4	2025年1月「调查任务ver.2β2\n指挥官击破任务」中获得的勋章。\n「调查任务ver.2β2 指挥官击破任务」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:3a26e2d7
 99c36b26dcb103ef	20x5	2024年8月复刻\n「啪嗒啪嗒打水蝶泳」\n中获得的泳池包。\n在「啪嗒啪嗒打水蝶泳」特设兑换所，\n可兑换服装。	m:item_exchange_resource_message:3ac3b1f5
+7e5abcefb397c5f2	20.5x5	2022年8月「祝100届 夏日祭典！\n谐律者 交响曲」\n中获得的战利品。\n在「谐律者 交响曲」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:3b3a4325
+d6e78a73b16674dd	5.5x1	FG001勋章	m:item_exchange_resource_message:3b8f53c0
+8b3cafbcfee99d2d	8x5	2022年12月\n难攻不落！\n风云肌肉·\n城堡乐园\n兑换所用道具	m:item_exchange_resource_message:3b560f89
+e929a2fd2154003b	19x5	2022年4月\n「机甲爱丽丝 ×\n战斗女子学园 联动\n海岛游戏篇」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:3b1821d2
+390ad2932afc1436	10x3	2018年\n杏奈的试★一试\n兑换所用道具	m:item_exchange_resource_message:3ba86f93
+07797a876f75fb11	8x3	2021年9月复刻\n中野夜之梦\n兑换所用道具	m:item_exchange_resource_message:3bb8c8bc
 c9eaafbf9f38fb85	9x1	指挥官勋章α	m:item_exchange_resource_message:3bb55060
+a436d0c6de9e6a55	8x3	2021年3月\n春天来临\n兑换所用道具	m:item_exchange_resource_message:3bc4c83e
 335e1d7c4780adb0	4x1	寿勋章	m:item_exchange_resource_message:3bf1958e
+878fb175c45f1370	20x4	2024年12月复刻「圣诞悬疑\n北海道特快」中获得的勋章。\n在「圣诞悬疑」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:3c05d8e8
+6b051429bdc73173	5x1	地区振兴券	m:item_exchange_resource_message:3c474f2a
+02551d528fc4669d	20.5x5	2021年2月「DARIUS COZMIC\nREVELATION×机甲爱丽丝联动」\n中获得的勋章。\n「DARIUS COZMIC REVELATION联动」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:3c609878
+cd2d5f9666ae65fc	8x4	2022年7月\n谐律者\n花腔\n兑换所用道具	m:item_exchange_resource_message:3cbc7194
 d31a64908a488867	7x1	Lovely勋章	m:item_exchange_resource_message:3d252896
+cb882a84ac0d3959	8x5	2023年9月复刻\n沙虎鲨\n～海洋世界·\n大洗～\n兑换所用道具	m:item_exchange_resource_message:3d481693
+d49d0c736652fc07	19x4	2024年11月「摇曳露营△ 第三季 ×\n机甲爱丽丝 联动」中\n获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:3daa3bd3
+e868b678d7ed35f7	8x1	摄影师名片	m:item_exchange_resource_message:3e4f761a
+a26a4ea37c81bc7e	19.5x4	2023年3月复刻「机甲少女 Frame Arms Girl\n联动活动」中获得的勋章。\n可在Factory Advance与AEGiS联合的\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:3e343b20
+52fd09ae42c6306d	19x5	2023年8月\n「初音未来 × 机甲爱丽丝\n联动活动 Over the Future」\n中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:3e3405f1
 8d8cae9a1c9ea931	7x1	鱼儿勋章	m:item_exchange_resource_message:3ebb16b4
+37b908675fef8a39	8x4	2021年12月\n年末中野巨奖梦\n兑换所用道具	m:item_exchange_resource_message:3f002d41
 c92620bd09a55c8a	5x1	桃学勋章	m:item_exchange_resource_message:03f95df3
 a4df5e0299ae263a	5x1	FG勋章改	m:item_exchange_resource_message:3f3570f1
 0973bef7258f4e3d	6x1	新春点	m:item_exchange_resource_message:3fa7b746
+44b9dda77998be2e	6.5x1	周年勋章3	m:item_exchange_resource_message:3fe09c5d
+2daad4f35bc2333a	9x5	2020年4月复刻\n未亡人搜查官\n阿拉克涅　\n来自松茸的爱\n兑换用道具	m:item_exchange_resource_message:4a7281a6
+93702d80e3e692e5	8x3	2025年1月\n现在的搭档\n兑换所用道具	m:item_exchange_resource_message:4a342499
+cab7dd2ca9e8dffd	10x1	新潟高级大米券	m:item_exchange_resource_message:4aef95fb
+c3a70bddef4b79d0	18x5	2024年12月复刻「圣诞悬疑\n北海道特快」中获得的\n套娃。\n在「圣诞悬疑」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:4b02e87e
+5ac8aa904e49e5a9	8x3	2024年1月\n盗贼所缘千金樱\n兑换所用道具	m:item_exchange_resource_message:04b4b9e9
+0bd349501281672c	19.5x5	2020年4月「加油！跳鲣队\n～出发吧成子坂军团～」中获得的\n冰淇淋苏打。可在「加油！跳鲣队\n～出发吧成子坂军团～」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:4b5e45bb
+5ef60b93f9b503a7	8x5	2019年\n续·酪农物语\n～在父亲牧场\n决斗!?～\n兑换用道具	m:item_exchange_resource_message:4bd6e571
+53f2867e88527b65	19.5x4	2026年5月复刻「Change My Mind」\n中获得的勋章。\n在「Change My Mind」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:4bffaa64
+1f519377366658cd	9x5	2018年\n未亡人搜查官\n阿拉克涅\n来自松茸的爱\n兑换用道具	m:item_exchange_resource_message:4c1ef99b
+d5c2ec3891e92540	6x1	芭泽勋章	m:item_exchange_resource_message:4c39c5c8
+2c5fae77ddabff57	19x4	2026年7月「Good Old American\nTrouble 美式餐厅大混乱！」\n中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:4d02b368
+3f6162c0e8a683f8	10x5	2026年6月\n机甲爱丽丝 ×\n战斗女子学园\n联动\n兑换用道具	m:item_exchange_resource_message:4d6effc4
+3188dcfd97fff4a0	9.5x5	2023年10月复刻\n大流士爆裂\nCS核心＋太东\n／世嘉 组合包联动\n兑换所用道具	m:item_exchange_resource_message:4d14bd3f
+c4af93ef3f2bdb1a	18.5x4	2026年3月「少女们的宝箱」中获得的\n食玩。\n在「少女们的宝箱」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:4d20d19f
 fe9a99dfbd1e81bf	5x1	狼人勋章	m:item_exchange_resource_message:4d79c083
+41dd6b275162fdcc	7x1	大理石纹勋章	m:item_exchange_resource_message:4dafc2da
+613fec1ed52e29c6	18.5x4	2019年「杏奈的问答蹦！蹦！」中\n获得的玩偶。\n可在「杏奈的问答蹦！蹦！」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:4e3d3897
+357724cf9cf35041	20x4	2023年4月复刻「水花飞溅Gear全国\n大会篇 -芦原VS桃学-」中获得的水。\n在「水花飞溅Gear全国大会篇」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:4e9ec207
+fa472e944f81334b	8.5x1	达成印章'19夏	m:item_exchange_resource_message:4e31fcf8
 cc9c0c137a274183	20x5	2023年4月活动剧情精选\n「第63届乡湾育英高中体育祭」中获得的\n券。在特设兑换所，可兑换奖励。\n※5/1（一）14:59后将按解析电池×2\n　进行转换	m:item_exchange_resource_message:4e68ede4
+9f75a8739090e974	19x4	2019年「机甲爱丽丝 ×\n强袭魔女联动　想要归去的天空」中\n获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:04eb872f
 2b709f882f5798a7	8x1	角筈点	m:item_exchange_resource_message:4ee7fea1
+fe74d09cb52e96fc	18x5	2020年12月\n「圣诞悬疑　北海道特快」\n中获得的套娃。\n在「圣诞悬疑」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:4f4ca29d
+478742df5f0ed98d	6.5x1	周年勋章6	m:item_exchange_resource_message:4f8a68d2
+32b0dd07ca44682e	19x5	2020年「元旦总该休息吧？\n～Actress全年无休～」中获得的\n红包袋。可在「元旦总该休息吧？\n～Actress全年无休～」特设兑换所\n兑换各种道具。	m:item_exchange_resource_message:4fc4e956
+a6bc8c660d0a2cdd	8x3	2021年8月复刻\n偶像诞生！\n兑换所用道具	m:item_exchange_resource_message:5a6fa97c
 5830e74e29454512	3x1	昏厥值	m:item_exchange_resource_message:5a364917
 2b0c579e683ae119	4x1	积玩勋章	m:item_exchange_resource_message:5b2a5aee
+155e1d8a76721a0e	7x1	阿玛尔忒娅勋章	m:item_exchange_resource_message:5b4c4ffc
+4f539b0f966a15bc	16.5x4	2018年「成子坂的情人节」中\n获得的勋章。\n可在AEGiS的「情人节」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:5b408b93
+88dcf6506a87ddbb	8x4	2023年4月\n成子坂喜剧\n道顿堀美人鱼\n兑换所用道具	m:item_exchange_resource_message:5b79124c
 41a13dd70217426c	5x1	舟券勋章	m:item_exchange_resource_message:05bf275c
 85a98f2a31ad51cb	5x1	共斗勋章	m:item_exchange_resource_message:5bfceabc
+1c41f8ee31c886ac	20x5	2024年10月复刻「Mia in small worlds\n～米娅的奇妙世界旅行～」中获得的\n勋章。在「Mia in small worlds\n～米娅的奇妙世界旅行～」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:5c84be27
+b90c9292021d57c5	19x4	2021年10月\n「牛与山羊与父亲」中获得的奶酪。\n在「牛与山羊与父亲」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:05c454b7
+a9f8f62acc65e0ee	8x4	2023年9月\n重逢的\n海景露台\n兑换所用道具	m:item_exchange_resource_message:5c936c51
 4de077cb9c0f4bfb	3.5x1	D勋章	m:item_exchange_resource_message:5c7033b8
+ad6c01a58ee8265a	9.5x4	2023年7月\n†漆黑的塔罗\n天使† 阿卡奈奈\n兑换所用道具	m:item_exchange_resource_message:5cb10ea6
 c8ae154ed40e5853	20x4	2025年4月复刻「机甲爱丽丝 ×\n战斗女子学园 联动」\n中获得的勋章。\n在特设兑换所，可兑换饰品。	m:item_exchange_resource_message:5d292a0b
+41558a182fce63a6	19x4	2020年3月「死或生 Xtreme\nVenus Vacation × 机甲爱丽丝\n联动」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:5d358356
+b58c13ba75d80966	16.5x4	2023年2月「女王陛下的差分机」\n中获得的勋章。\n在「女王陛下的差分机」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:5e7dbf2d
+71324cbe76e7d6d8	4x1	发球券	m:item_exchange_resource_message:5e8c6a26
+b3af7c8b28bb5b30	20x5	2021年6月\n「水花飞溅Gear全国大会篇\n-芦原VS桃学-」中获得的兑换券。\n在「水花飞溅Gear全国大会篇」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:5e9353ff
 5b25ea319d401dcb	21x5	紧急要击任务中获得的点数。\n在限时素材商店，可兑换各种奖励。\n点数设有期限。\n※4/22（四）14:59后将按金币×1\n　进行转换	m:item_exchange_resource_message:05e63640
+e014ccb09b2d3de2	10x4	2024年7月复刻\n机甲少女 Frame Arms\nGirl联动活动\n兑换所用道具	m:item_exchange_resource_message:5f1c5453
+d347c90b08e8b742	20x5	2018年「未亡人搜查官阿拉克涅\n来自松茸的爱」中获得的黑色信封。\n可在「未亡人搜查官阿拉克涅\n来自松茸的爱」特设兑换所\n兑换各种道具。	m:item_exchange_resource_message:5f2f440e
+dbef9fe50dea056e	8x3	2025年11月复刻\n江户川CLIMAX\n兑换所用道具	m:item_exchange_resource_message:05f4b35b
+332c87762d7f26eb	9.5x5	2024年10月复刻\n大流士爆裂\nCS核心＋太东\n／世嘉 组合包联动\n兑换所用道具	m:item_exchange_resource_message:5fa112d1
+adeb2df238921e1b	20x5	2022年3月\n「啪嗒啪嗒打水蝶泳」\n中获得的勋章。\n在「啪嗒啪嗒打水蝶泳」特设兑换所，\n可兑换饰品。	m:item_exchange_resource_message:6ad39def
 20b37970888e82a3	20.5x5	2023年5月活动剧情精选\n「纪录片 模型师的风范」中获得的\n券。在特设兑换所，可兑换奖励。\n※5/15（一）14:59后将按解析电池×2\n　进行转换	m:item_exchange_resource_message:6b03b238
+3020df48b137cb50	7x1	神树峰勋章	m:item_exchange_resource_message:6b5aa324
 9bd79e71dfe5c95c	14.5x1	【β版】2026年02月_BU蓝奈必得	m:item_exchange_resource_message:6b5ffc91
+2dc3736ab37c5a40	7x1	莉莉安报名券	m:item_exchange_resource_message:6b78c1d3
+3c36a0e577e413fa	8x3	2020年5月复刻\n小琳探险队\n兑换所用道具	m:item_exchange_resource_message:6b87b3e1
+fc87cca4e8ae7f32	18x4	2025年4月「她换上XX之后？」中\n获得的工资条。\n在「她换上XX之后？」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:6c1dac8b
+51d28c6a911508a1	16.5x4	2018年「中野夜之梦」中\n获得的勋章。\n可在AEGiS的「中野夜之梦」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:6c9e7ba1
 d9414dec138a170b	7x1	SW勋章Plus	m:item_exchange_resource_message:6c44bd97
+bb0f2b7073f2929a	9x5	2026年1月\nLet's ∞\n～花浪与绘传的\n塑形讲座～\n兑换所用道具	m:item_exchange_resource_message:6c17473e
+de34ece5ba18bc71	8x4	2023年12月\n彗星的\n初次触碰\n兑换所用道具	m:item_exchange_resource_message:6c858089
 91bc3b8bc2a23b7e	20x5	2022年2月复刻「第一次出cos就在漫展，\n也能原谅我吗？」中获得的名片。\n在「第一次出cos就在漫展，\n也能原谅我吗？」特设兑换所\n可兑换各种道具。	m:item_exchange_resource_message:6ca3c749
+ccba1e7bf45ed5b5	5x1	录制带	m:item_exchange_resource_message:6cb0dd39
+1d83540f18a6dec2	8x5	2026年10月\n马鞭草　\n绽放日记\n兑换所用道具	m:item_exchange_resource_message:6cd3b40d
+7e398f06eba6d346	8x4	2026年8月复刻\n初音未来\n联动活动\n兑换所用道具	m:item_exchange_resource_message:6ce18f78
+c5b9122e3a214e2c	9.5x4	2019年\n眼镜桥华子的挑选\n特别篇 公开纪念\n兑换用道具	m:item_exchange_resource_message:6d0be6cc
+a9e84a50f0b7b79a	19x4	2019年「剧场上映纪念！机甲少女\nFrame Arms Girl联动」中获得的勋章。\n可在Factory Advance与AEGiS联合的\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:6d45c897
+9a4bebd3ab327144	8x3	2019年万圣节\n登录奖励\n兑换用道具	m:item_exchange_resource_message:6d29843b
+63e80165352bbe22	9x5	2019年\nCrystal Quest\n在线\n～美里江的挑战书～\n兑换用道具	m:item_exchange_resource_message:6e9fd85a
+a0a0ec78d20b72ac	16.5x5	2021年4月\n「Quiz 苍月之夜」中获得的\n勋章。\n在「Quiz 苍月之夜」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:6e85bf27
+561ef62078575722	10x4	2021年1月\n恭贺新春!!!\n～成子坂的邀请函～\n兑换所用道具	m:item_exchange_resource_message:6e95d8ee
+50736bf104f12c52	10x4	2020年11月\n东京偶像计划×\n机甲爱丽丝联动\n兑换所用道具	m:item_exchange_resource_message:06e02460
+59711869ed735657	8x4	2026年8月复刻\n彗星的初次触碰\n兑换所用道具	m:item_exchange_resource_message:6ee6db82
+dfbc702b9c598888	4x1	松茸	m:item_exchange_resource_message:06ef7a70
 b46902f9aab630d9	18x2	在礼节令兑换所\n可兑换特别道具。	m:item_exchange_resource_message:6efa75b5
 301f36facf0e2be8	5x1	纯白勋章	m:item_exchange_resource_message:6f0c81ec
 67b1c56a5e73d1fd	8x1	委托点/WTR	m:item_exchange_resource_message:7a371a2d
 9eadc955cd2ed8ef	4x1	真心	m:item_exchange_resource_message:7a53501f
+d83bf32726b1ca27	8x3	2026年9月复刻\n大流士联动\n兑换所用道具	m:item_exchange_resource_message:7aca4d0d
+e10eb3170318eb74	19x4	2026年4月复刻「AEGiS P-1GP\n热乎乎传说」中获得的勋章。\n可在「AEGiS P-1GP 热乎乎传说」\n特设兑换所兑换各种道具。	m:item_exchange_resource_message:07b1af90
+d1770e287a086a57	10x5	2021年3月复刻\n欢迎光临\n不动路商店街\n女服务生是Actress\n兑换所用道具	m:item_exchange_resource_message:7b9a9b3b
+be796520fa862252	20.5x5	2022年8月「感谢大卖 谐律者 致谢\n～花腔幕后花絮～」\n中获得的勋章。\n在「谐律者 致谢」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:7b7047e8
+4ad790f003f7a56b	6x1	模拟战报告书	m:item_exchange_resource_message:7be735fa
+b16f29461881018f	19x4	2021年6月\n「桃学水花飞溅！」中获得的水。\n在「桃学水花飞溅！」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:7bf80c23
+db89bc813819f6a9	9x4	2019年4月复刻\n成子坂塑料模型部\n兑换所用道具	m:item_exchange_resource_message:7c2a77b4
+1eeac2ac03fff042	19x4	2026年6月复刻「机甲爱丽丝 ×\n战斗女子学园 联动」\n中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:7c9c1cd4
 3d5d3e6c18a6dd1c	21x5	紧急要击任务中获得的点数。\n在限时素材商店，可兑换各种奖励。\n点数设有期限。\n※4/6（三）14:59后将按金币×1\n　进行转换	m:item_exchange_resource_message:7cb85b02
 dcb75444cfa01d90	7x1	魔法阵抽卡券	m:item_exchange_resource_message:7ce14a1e
+c2154d83584a0ad0	7.5x5	2022年8月\n幼女战记 ×\n机甲爱丽丝\n联动\n兑换用道具	m:item_exchange_resource_message:7cf67559
 48598dda578c605b	20x5	2020年4月复刻「未亡人搜查官阿拉克涅\n来自松茸的爱」中获得的黑色信封。\n在「未亡人搜查官阿拉克涅\n来自松茸的爱」特设兑换所\n可兑换各种道具。	m:item_exchange_resource_message:7de8e89c
+94948e7fb09a44eb	17.5x4	2018年「偶像诞生！」中\n获得的勋章。\n可在AEGiS的「偶像诞生！」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:7e2bd44f
 61267ba1980c7433	20x5	2024年8月复刻「第一次出cos就在漫展，\n也能原谅我吗？」中获得的名片。\n在「第一次出cos就在漫展，\n也能原谅我吗？」特设兑换所\n可兑换各种道具。	m:item_exchange_resource_message:7e1668a7
+0e76884d6fb2a674	10x5	2026年2月\n情人节\n消息\n～一直以来谢谢你～\n兑换所用道具	m:item_exchange_resource_message:7ea2e8d0
 a9e41d361bca11d1	16x5	2022年6月「死或生 Xtreme\nVenus Vacation × 机甲爱丽丝\n联动」中获得的泳池包。\n在特设泳装兑换所，\n可兑换女天狗的泳装。	m:item_exchange_resource_message:7ed6650f
+ef1c590efe5f7091	9x3	2021年5月\nGRUST日记☆迷你\n兑换所用道具	m:item_exchange_resource_message:7f4a298c
 c9ef6f2de52f0652	3x1	雪华札	m:item_exchange_resource_message:7f5d16cb
 aafe49a2a2bdd520	9x1	一叶水晶	m:item_exchange_resource_message:7f8b1492
+08afbcb5600b96af	20x5	2020年2月「西新宿爱情故事\n～突如其来的离别～」中获得的勋章。\n可在「西新宿爱情故事\n～突如其来的离别～」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:7fd2058e
+d3b6fe0cc6ae9ec8	20x4	2019年「第一次的ABO ～工作的\n双胞胎～」中获得的勋章。\n可在「第一次的ABO ～工作的双胞胎～」\n特设兑换所兑换各种道具。	m:item_exchange_resource_message:7ff06779
 7a05fdde029b4e5d	6.5x1	剧情券V	m:item_exchange_resource_message:8a0bb252
+59b379969c6a3f5d	9x4	2019年\n苍天的双鹰球\n－修女X的陷阱－\n兑换用道具	m:item_exchange_resource_message:8a3eefe2
+151718e50ed894af	19x4	2019年「机甲爱丽丝 ×\n战斗女子学园 联动\n神树峰篇」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:8a52a34e
+ddce723d4c227d8e	16.5x4	2019年「魔法织姬 莉莉安娜」中\n获得的报名券。\n可在「魔法织姬 莉莉安娜」\n特设兑换所兑换各种道具。	m:item_exchange_resource_message:8a70c1b9
+50b9383c99fbbbfc	21x5	2024年12月复刻「女神装置\nSOL 猛禽联动 成子坂塑料模型部」\n中获得的勋章。\n在「成子坂塑料模型部」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:8b1b0fce
+1332715935c71a1a	10x3	2026年6月复刻\n江户川名胜漫步\n兑换所用道具	m:item_exchange_resource_message:8b7bb4b8
+58e4b65ffae23ec5	19x5	2018年「欢迎光临不动路商店街\n女服务生是Actress」中获得的券。\n可在「欢迎光临不动路商店街\n女服务生是Actress」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:8b891078
+b2d646d11f43b34c	8x4	2024年2月\n快乐\n巧克力豆\n兑换所用道具	m:item_exchange_resource_message:8bd62ebe
 fd96912baed89830	7x1	休闲勋章	m:item_exchange_resource_message:8bdb9d85
+d49603c585708618	4x1	FG勋章	m:item_exchange_resource_message:8c4dc8fd
 7401580d83639f84	6x1	桃园祭勋章	m:item_exchange_resource_message:08c9e234
+d538084354dd593a	19x4	2018年「机甲少女 Frame Arms Girl\n联动活动」中获得的勋章。\n可在Factory Advance与AEGiS联合的\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:8c410c92
+46c0b644a5c516be	19x5	2021年8月\n「强袭魔女 × 机甲爱丽丝\n联动活动 崭新的天空」\n中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:8d4cbdfd
 97bc0a99eb203560	4x1	工资条	m:item_exchange_resource_message:8d15ace1
+d283b4a0be5c5b8f	10x2	兑换道具时\n使用的勋章	m:item_exchange_resource_message:8d74b877
+8692aabb234bf22e	19x4	2025年10月复刻「疾驰！迷你四驱车\n成子坂GP」中获得的贴纸。\n疾驰！迷你四驱车成子坂GP\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:8d90a3e3
+55336a08d8a716e3	20x4	2020年2月「美妙世界之旅\n～啊，新宿慕情篇～」中获得的录制带。\n可在「美妙世界之旅　～啊，新宿慕情篇～」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:8db8dd53
+667018ac1ab58c23	10x3	2020年1月复刻\n紧拥马鞭草\n兑换所用道具	m:item_exchange_resource_message:8dd491ff
+2cc0b78224e5a7ed	19x4	2020年11月「代理队长 攻击手薰子\nSEASON2」中获得的勋章。\n「代理队长 攻击手薰子 SEASON2」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:8e048186
+5be450e938dbba15	7x1	Coser勋章	m:item_exchange_resource_message:8e67933a
 221cdac38b1a887e	7x1	鸡尾酒勋章	m:item_exchange_resource_message:8f8dbf4d
+bde8730e650b2995	19.5x4	2026年1月复刻「机甲爱丽丝×\n机甲少女 Frame Arms Girl with\n创彩少女庭园」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:8f3824d7
+deaee3a883c9d109	8x3	2021年4月\nQuiz 苍月之夜\n兑换所用道具	m:item_exchange_resource_message:08fcbf84
+4ab4c930973b5f54	18x4	2025年3月复刻「代理队长攻击手\n薰子」中获得的券。\n在「代理队长攻击手薰子」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:9a44646e
 b172f44f0f652cf7	8x1	花絮勋章	m:item_exchange_resource_message:9a784782
 08a81d6314ca1062	5x1	水	m:item_exchange_resource_message:9af00c49
+7e2581db86ed5b9d	6x2	庆祝纪念日的\n特别勋章	m:item_exchange_resource_message:9b1f7e9a
+b7d4bb538ffbbdff	17x5	2021年2月\n「巧克力混成曲」中获得的\n真心。\n在「巧克力混成曲」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:9b5b5075
 9c1b6a04b36fd9fe	3x1	捧花	m:item_exchange_resource_message:9ba86855
+be84b28121454653	8x4	2022年3月\n第63届乡湾育英\n高中体育祭\n兑换所用道具	m:item_exchange_resource_message:9bc37c77
+fdbf9ae63ee1b914	10x5	2025年10月复刻\n东京偶像计划×\n机甲爱丽丝联动\n兑换所用道具	m:item_exchange_resource_message:9c00a0fb
+3f819a3b8ef16dc0	9x1	荣一水晶	m:item_exchange_resource_message:9cd23cd4
+bc390110077d7e86	19x4	2024年3月\n「机甲爱丽丝 Expansion\n联动活动」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:9d3f482d
+7551dcd29c9de8a7	19.5x4	2024年6月复刻「机甲爱丽丝×\n机甲少女 Frame Arms Girl with\n创彩少女庭园」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:9d8d8b39
 76a118e0446271b8	16x5	2022年6月「死或生 Xtreme\nVenus Vacation × 机甲爱丽丝\n联动」中获得的泳池包。\n在特设泳装兑换所，\n可兑换Actress的泳装。	m:item_exchange_resource_message:09d15599
+f05660c8ecb7ace6	8x4	2024年5月\n黄金乡\n茁壮成长任务\n兑换所用道具	m:item_exchange_resource_message:9d530481
+cd5fabc7d377a313	19x5	2026年5月「安全运动×哥特式魔法少女\n联动 ～快点给我提案！～」中\n获得的抽卡券。\n在安全运动×哥特式魔法少女特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:9de94a74
+2326a56df7917464	17.5x4	2025年10月「雪华绚烂 冰上秀」\n中获得的札。\n在「雪华绚烂 冰上秀」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:9e5516a1
 7cac65ced61c16c9	19x4	2023年8月「RPG MAKER 系列联动\n勇者萌的传说」中获得的水晶。\n在「勇者萌的传说」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:9e8314f8
+f6fde563e1c51f6c	9x4	2023年6月\n活动剧情\n精选\n兑换所用道具	m:item_exchange_resource_message:9ecd3aa3
+a4a81fdd2ffe0c9a	4x1	眼泪勋章	m:item_exchange_resource_message:9eda05e4
+9f63c877c64fc3bc	7x1	夜莺勋章	m:item_exchange_resource_message:9ef86713
+0d8e6372f9068eea	8x4	2020年5月\n硬核露营△\n─野外的证明─\n兑换所用道具	m:item_exchange_resource_message:9f25fbff
 10789162ff723e19	16x2	在大型VICE素材兑换所\n可兑换各种道具。	m:item_exchange_resource_message:9facc760
+a2183ec9c5ecdd8d	5x1	黄色信封	m:item_exchange_resource_message:9fe62bca
+66da67a85191076a	10x4	2023年4月\n成子坂喜剧\n浪速大满贯\n兑换所用道具	m:item_exchange_resource_message:11afadf4
+897f864d550409a8	4x1	试镜照	m:item_exchange_resource_message:11b892b3
+20d83df11172a2eb	8x4	2026年11月\nActress雀士\n安洁莉卡\n兑换所用道具	m:item_exchange_resource_message:11dbfb87
+8e5678a1c3d04cd3	17.5x4	2023年7月「成子坂回忆录」中\n获得的勋章。\n在「成子坂回忆录」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:11e183af
+cdf191b9e91dd020	16.5x4	2026年6月「江户川假期」中\n获得的勋章。\n在「江户川假期」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:12a9bfd4
 e21ae3514a7b6836	6x1	泳池包	m:item_exchange_resource_message:12d2cc3f
 e7d673406c99b0cc	7x1	GRUST勋章	m:item_exchange_resource_message:13ca548a
+cc89cd0144d57388	7x1	上下游戏币	m:item_exchange_resource_message:15ccd28c
+12279eb19ad2fec4	9x3	2025年5月\n桃园结义\n兑换所用道具	m:item_exchange_resource_message:16b1b347
+dbf6eb531376441e	19x5	2025年12月「年末中野巨奖梦\nFINAL　啾哩～圣诞咯♪」\n中获得的勋章。\n「年末中野巨奖梦 FINAL」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:16bb58f2
+f5548ed8ca246ff4	21x5	2021年12月复刻「女神装置\nSOL 猛禽联动 成子坂塑料模型部」\n中获得的勋章。\n在「成子坂塑料模型部」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:16cc3777
 3a5b4165e1dec125	12x2	后援抽卡测试\n※注意事项	m:item_exchange_resource_message:17a05034
+1cd7ed7576c2c578	19x5	2021年11月复刻「桌面军队×\n机甲爱丽丝联动」中获得的勋章。\n「桌面军队×机甲爱丽丝联动」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:17ac874a
 9f2ca9a771395b32	7x1	剧情券II	m:item_exchange_resource_message:17dc8aeb
 06f29d2f8f1de1b2	20x3	2024年10月「幻影娘娘」中获得的灵符。\n在「幻影娘娘」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:18c1640f
+99586f8281f25067	8x5	2021年10月\n沙虎鲨\n～海洋世界·\n大洗～\n兑换所用道具	m:item_exchange_resource_message:20c347c7
+1f36acae59eafd71	19.5x5	2021年9月「有多少烦恼就有多少眼镜」中\n获得的勋章。「AEGiS官配眼镜」\n特设兑换所兑换各种奖励。\n※9/21（二）14:59后将按金币×750\n　进行转换	m:item_exchange_resource_message:020c485d
 dac69a0d685af8ae	20x5	2026年7月最终进化武装赠礼\n活动中获得的券。\n在最终进化武装兑换所，可兑换武装。\n※8/10（一）14:59后将按金币×1000\n　进行转换	m:item_exchange_resource_message:21a7d4f4
+88e75238d7942a0e	19.5x5	2023年5月活动剧情精选\n「小琳探险队」中获得的券。\n特设兑换所兑换各种奖励。\n※6/19（一）14:59后将按解析电池×2\n　进行转换	m:item_exchange_resource_message:21d50d80
+090bb8a2fdabf47c	18.5x4	2023年3月复刻「桃学水花飞溅！」中\n获得的水。\n在「桃学水花飞溅！」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:21dfe354
+94347a84710d90f8	8x3	2024年1月\n新春联合作战任务\n兑换所用道具	m:item_exchange_resource_message:21dfe635
 6ff7b30eb63cb4b4	8x1	附特典预售票	m:item_exchange_resource_message:22c420e7
+371565187a4c5191	19.5x4	2026年2月复刻「成子坂回忆录」中\n获得的勋章。\n在「成子坂回忆录」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:22ea9647
+2189261e800a905f	8x3	2018年\n小玉探险队\n兑换用道具	m:item_exchange_resource_message:23a319ff
 f6e0e7cd3997f6d2	11.5x1	BU选拔 兑换点	m:item_exchange_resource_message:23f5fc4f
+d68eacfcc5ebeca4	9x3	2026年4月复刻\n追忆的梦幻曲\n兑换所用道具	m:item_exchange_resource_message:24f7d397
 80a91ccd69fd86e0	5x1	毛线勋章	m:item_exchange_resource_message:25bc994d
+6e9cc1465085f366	9x4	2024年8月\n调查任务ver.2α\n指挥官击破任务\n兑换所用道具	m:item_exchange_resource_message:25cd0113
 b16469292878faa1	9x1	警戒区域进入申请书	m:item_exchange_resource_message:28d0d059
 9bc4296ef90163ff	17.5x5	紧急要击任务中获得的点数。\n在限时素材商店，\n可兑换各种奖励。\n点数设有期限。\n※将于4/22（四）14:59消失	m:item_exchange_resource_message:28d2dd44
+3ef550f87f0c526c	19x3	2024年6月「机甲爱丽丝×\n创彩少女庭园」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:28f5ea20
+8eb5fa2dc67dc8fd	17.5x5	2022年5月\n「N・M・T　～Narukozaka　Mysterious\nTrack down～」中获得的摩艾。\n在「N·M·T」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:29ad8e3c
+a158b6d620044792	8x3	2022年2月复刻\n小玉探险队\n兑换所用道具	m:item_exchange_resource_message:30b2a256
+991668d0296cdd04	8x3	委托点\nWINTER\n兑换所用道具	m:item_exchange_resource_message:30c699c6
+7d8ab284f953ed8f	8.5x1	茁壮'20勋章	m:item_exchange_resource_message:030d3d5d
+81548e43d142e802	21x4	2022年7月\n「追忆的梦幻曲」中获得的勋章。\n在「追忆的梦幻曲」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:31a6f850
+dd3c797c327ed0bb	8x3	2025年5月复刻\n竞速文鸟皮皮\n兑换所用道具	m:item_exchange_resource_message:31d2126b
 ecaa78c84d633b0e	7x1	剧情券IV	m:item_exchange_resource_message:32b7d537
 bb65a84ab6bfbd97	7x1	志愿活动勋章	m:item_exchange_resource_message:32c38344
+09fd930a231a2615	19x4	2019年「秋日丰收祭\n～新米能吃几合？～」中获得的券。\n可在「秋日丰收祭　～新米能吃几合？～」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:32eec42b
+416df0c6b1d5bd84	21x5	2023年12月复刻「女神装置\nSOL 猛禽联动 成子坂塑料模型部」\n中获得的勋章。\n在「成子坂塑料模型部」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:33a768ab
 617d0fbbe58932f7	19x4	2026年1月「成子坂的新年 -午年篇-」中\n获得的马。\n在新年特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:33d0072e
+05f65bfcbb1ce903	19x5	2023年5月\n「强袭魔女 × 机甲爱丽丝\n联动活动 交换的天空」\n中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:34a8be84
+d559b07448e28f2f	6x1	魔鹫勋章	m:item_exchange_resource_message:34f1af98
+c76d516adc385e47	19x4	2018年「欢迎来到 圣阿玛尔忒娅\n女子学院」中获得的照片。可在小卖部的\n「欢迎来到 圣阿玛尔忒娅女子学院」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:34fd6bf7
+4f84c6b97e9a2e76	8x3	2025年1月\n最终进化武装\n兑换所用道具	m:item_exchange_resource_message:37b420d8
+1678ed015e7bf450	19x5	2026年5月「安全运动×哥特式魔法少女\n联动 ～快点给我提案！～　\n继续」中获得的勋章。\n在安全运动×哥特式魔法少女特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:37e082ff
+7fb7ad193c4d9ef8	10x5	2022年4月复刻\n机甲爱丽丝 ×\n战斗女子学园\n联动\n兑换用道具	m:item_exchange_resource_message:38df2c7b
+9392e6ef7732fb8c	8x5	2021年6月\n水花飞溅Gear\n全国大会篇\n-芦原VS桃学-\n兑换所用道具	m:item_exchange_resource_message:38ea535c
+9740f396436cb89a	20x3	2019年「画得出来吗？」中获得的勋章。\n可在「画得出来吗？」特设兑换所\n兑换各种道具。	m:item_exchange_resource_message:39a9cc68
+c22bbdb55d2d6236	8x3	2021年1月复刻\n饭团狂想曲\n兑换所用道具	m:item_exchange_resource_message:39bf9c46
+8b62c189c75398dc	7x1	小勋章	m:item_exchange_resource_message:39e1cde9
+f448103477d04ab3	19x4	2022年6月复刻「加油！跳鲣队」中\n获得的冰淇淋苏打。\n加油！跳鲣队\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:40a7515a
+883040bc45f20618	8x3	2026年1月\n最终进化武装\n兑换所用道具	m:item_exchange_resource_message:40b3104e
 cc0a0eb1b5c8f8d3	7x1	阿卡纳勋章	m:item_exchange_resource_message:42c95fd5
 d36f427fe891252c	8x1	鱼儿印章	m:item_exchange_resource_message:42eb3d22
+14e293b59e1d6425	8x4	2025年3月复刻\n代理队长\n攻击手薰子\n兑换所用道具	m:item_exchange_resource_message:43d06c78
+f9a87fe8f31363d1	8x3	委托点\nSPRING\n兑换所用道具	m:item_exchange_resource_message:47c1a950
+cb62de99c3b4056f	8x4	2022年1月\n成子坂的新年\n-寅年篇-\n兑换所用道具	m:item_exchange_resource_message:48b6bb49
+a4e9a5ea64382ad8	6.5x1	周年勋章2	m:item_exchange_resource_message:48e7accb
+0fbc84578843c6f5	7x4	2021年11月复刻\n魔法织姬\n莉莉安娜\n兑换用道具	m:item_exchange_resource_message:49bab6af
+504dbb858a2dd933	14x2	可在武装兑换所\n兑换特别武装的勋章。	m:item_exchange_resource_message:49f5247d
+e835777916a18bc0	9x3	2024年7月复刻\nGRUST日记☆迷你\n兑换所用道具	m:item_exchange_resource_message:50aaa065
+a6b09edcbac7b7b8	15x5	2021年9月\n「TOKYO UNDERSHARD」\n中获得的员工证。\n在TOKYO UNDERSHARD特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:50d18189
 7696749d0aaae007	20x5	2024年1月最终进化武装赠礼\n活动中获得的券。\n在最终进化武装兑换所，可兑换武装。\n※2/7（三）14:59后将按金币×1000\n　进行转换	m:item_exchange_resource_message:51cd207b
+13f5783a56e4db17	8x2	许可证\n兑换所用道具	m:item_exchange_resource_message:051f3c8e
+5ac9b12f1691a0ec	17x4	2018年「拥抱马鞭草」中\n获得的勋章。\n可在「拥抱马鞭草」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:51fe5211
+100ef7d45ebff7ad	19x5	2026年6月「BU选拔点获取任务」中\n获得的勋章。\n特设兑换所兑换各种奖励。\n※6/22（一）14:59后将按金币×1\n　进行转换	m:item_exchange_resource_message:52c1d9ee
+e6721bcc7b30ee4c	19.5x4	2026年6月复刻「江户川名胜漫步」中\n获得的勋章。\n在「江户川名胜漫步」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:52efbcae
+085a2e7f8070e942	8x4	2020年10月\nEXHAUST\nNOTE 4HOURS\n兑换所用道具	m:item_exchange_resource_message:53d793a9
+266a0e9a8974d1cf	8x3	2019年\n成长期任务\n兑换用道具	m:item_exchange_resource_message:53dd931d
 92df864bdb80cecc	17x4	在委托点兑换所AUTUMN\n可兑换各种道具。\n点数设有期限。\n※将于12/14（四）14:59消失	m:item_exchange_resource_message:54f014c5
 188be95ff3c839b7	20x5	2027年1月最终进化武装赠礼\n活动中获得的券。\n在最终进化武装兑换所，可兑换武装。\n※x/x（一）14:59后将按金币×1000\n　进行转换	m:item_exchange_resource_message:56a0e462
+9f06e5d526ad0eaa	9x5	2026年1月复刻\n机甲少女 Frame Arms\nGirl with\n创彩少女庭园联动\n兑换所用道具	m:item_exchange_resource_message:56ac2cc1
 eb9d257dc685b6a5	2x1	虎	m:item_exchange_resource_message:56ceea3a
 e711d5b71c526056	5x1	解答勋章	m:item_exchange_resource_message:56ec88cd
+0107777ae7a559ca	18x5	2026年12月复刻「圣诞悬疑\n北海道特快」中获得的\n套娃。\n在「圣诞悬疑」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:59b74790
 3997fa73d89964f5	9x1	滋滋气泡勋章	m:item_exchange_resource_message:059d45ab
+5f182013542c1394	19x4	2023年12月复刻「机甲爱丽丝 ×\n战斗女子学园 联动」\n中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:59f74308
+d03289510703f534	19.5x5	2024年2月复刻\n「谐律者 花腔」中获得的\n预售票。\n在「谐律者 花腔」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:60cf913a
 da1a611b2a3e787b	6x1	金币巧克力	m:item_exchange_resource_message:60dab9a3
+78441047d9fefc0c	8x1	夏威夷杏奈玩偶	m:item_exchange_resource_message:60fa367f
 38fd95d5c6cc3dd3	21x5	2023年6月活动剧情精选\n「杏奈的综艺★大冒险」中获得的\n券。在特设兑换所，可兑换各种奖励。\n※6/26（一）14:59后将按解析电池×2\n　进行转换	m:item_exchange_resource_message:61bd6bba
+27be553dacdea584	8x3	2023年8月\n勇者萌的传说\n兑换所用道具	m:item_exchange_resource_message:61f345e1
+90aba312a5502eba	6x1	交付的录像带	m:item_exchange_resource_message:63ec4396
 1e24e2d123961d1d	19x4	2022年3月「第63届乡湾育英高中\n体育祭」中获得的金牌。\n在第63届乡湾育英高中体育祭特设兑换所，\n可兑换服装。	m:item_exchange_resource_message:64b32d6e
 041e44ecfecda00a	21x5	2022年10月「大流士爆裂CS核心\n＋ 太东／世嘉 组合包×机甲爱丽丝\n联动」中获得的勋章。\n在「大流士联动」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:065a6a95
+4beca7ee0a709a1e	19x4	2025年8月复刻「加油！跳鲣队」中\n获得的冰淇淋苏打。\n加油！跳鲣队\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:65cc0e86
+c87172a290674041	9x5	2025年8月\n强袭魔女联动\n相连的天空\n兑换所用道具	m:item_exchange_resource_message:66ed5b52
+5da584c1cc250eda	19x5	2021年7月\n「强袭魔女 × 机甲爱丽丝\n联动活动」中\n获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:67a9ada3
+7724009844869b7e	19x4	2024年9月「杏奈与小结的\n电视购物」中获得的勋章。\n杏奈与小结的电视购物\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:68bfeeed
+da1b7237f9da7ea4	9x4	2024年11月\n调查任务ver.2β\n指挥官击破任务\n兑换所用道具	m:item_exchange_resource_message:68d3a241
+c054117f867e711d	9x4	2024年2月\n人会变成\n制服那样的人\n兑换所用道具	m:item_exchange_resource_message:68f1c0b6
+205f74e0946ba6e6	‰ ‰ 19x4	2020年1月「事务员天使‰欢迎你阳子」\n中获得的勋章。\n可在「事务员天使‰欢迎你阳子」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:69b9c363
+afc9a516ff1c0aea	15.5x4	2025年9月复刻「雌山羊与雏鸟」中\n获得的勋章。\n在「雌山羊与雏鸟」兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:70d2b9e0
 0876e4b608443fbb	7x1	执事眼镜勋章	m:item_exchange_resource_message:70ed899d
+a4580e26a216fe2a	17x4	2020年1月复刻「紧拥马鞭草」\n中获得的勋章。\n可在「拥抱马鞭草」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:72a4c0e6
 14f3090a321e8768	7x1	马鞭草勋章	m:item_exchange_resource_message:72abe57e
+31f316f30941d202	10x4	2020年2月\n美妙世界之旅\n～啊，新宿慕情篇～\n兑换用道具	m:item_exchange_resource_message:72c88c4a
 a6c661f555f26d7b	6x1	出片勋章	m:item_exchange_resource_message:72fdd1fa
 c2c235ded64439c2	17x2	指挥官模式中使用的券。\n券设有期限。	m:item_exchange_resource_message:73a67633
+6e5fd205ad507626	18.5x4	2024年2月「快乐巧克力豆」中\n获得的豆子。\n在「快乐巧克力豆」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:74a67fa7
 f8d807468c5baa45	9x1	指挥官勋章β	m:item_exchange_resource_message:76abf332
+51b2a339d58b0228	10x5	2018年\n欢迎光临\n不动路商店街\n女服务生是Actress\n兑换所用道具	m:item_exchange_resource_message:76b6ccc1
+285861e5bd33475f	9x4	2022年12月复刻\n成子坂塑料模型部\n兑换所用道具	m:item_exchange_resource_message:77e45804
+0b6b014715844a7b	19x4	2020年10月「东京之祭\n～有神轿的风景～」中获得的勋章。\n可在「东京之祭」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:78b03058
+0338494a62b705e5	19.5x5	2023年5月活动剧情精选\n「偶像诞生！」中获得的券。\n特设兑换所兑换各种奖励。\n※5/22（一）14:59后将按解析电池×2\n　进行转换	m:item_exchange_resource_message:79b61dd6
+af9e72e655d542ef	20x4	2026年3月复刻「人会变成\n制服那样的人」中获得的山姥辣妹。\n在「人会变成制服那样的人」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:79df87f0
 9a05d365d52ec6bc	15.5x1	【β版】2026年02月_BU蓝奈＆阳子	m:item_exchange_resource_message:79ea537f
+ab7aeb37e9c04720	8x3	2023年9月\n钓鱼之日\n兑换所用道具	m:item_exchange_resource_message:79f8338d
+a17c40139b91a7dd	10x4	2020年2月\n西新宿爱情故事\n～突如其来的离别～\n兑换用道具	m:item_exchange_resource_message:80a25497
 006011fec24bc376	6.5x1	剧情券X	m:item_exchange_resource_message:80b56bd0
+9386615eddcf21e2	20x4	2026年2月「情人节消息\n～一直以来谢谢你～」中获得的巧克力。\n在「情人节消息」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:81d2b9c9
+9ee411e911a3b26e	17.5x4	2021年8月复刻「偶像诞生！」中\n获得的勋章。\n可在AEGiS的「偶像诞生！」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:83fba16a
+f10938ae7d760f19	5.5x1	SOL03勋章	m:item_exchange_resource_message:84fb284f
 4478dea69ba07911	7x1	金牌	m:item_exchange_resource_message:85bb2d04
 5da3ee6d537dc9b8	12x1	后援抽卡测试	m:item_exchange_resource_message:86e32ca1
+4c4127c519a87393	8x4	2023年10月\n诺艾尔与\n万圣节之夜\n兑换所用道具	m:item_exchange_resource_message:86e42e38
+d6d82925662b472c	5.5x1	2周年勋章	m:item_exchange_resource_message:88b1c309
+934ae3422658eb1b	18x4	2020年11月复刻「代理队长攻击手\n薰子」中获得的券。\n在「代理队长攻击手薰子」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:88f1cb80
 dbb03687afef2ef6	9x1	购物勋章	m:item_exchange_resource_message:89b7ee87
+f9108380d572e878	8x3	2018年\n中野夜之梦\n兑换所用道具	m:item_exchange_resource_message:91a1a718
+0ff70effb673167d	8x4	2025年1月复刻\n快乐\n巧克力豆\n兑换所用道具	m:item_exchange_resource_message:91a3957b
+00838abb384fb116	19x5	2021年1月\n「恭贺新春!!! ～成子坂的邀请函～」\n中获得的勋章。\n「恭贺新春!!! ～成子坂的邀请函～」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:91e589f7
+b54e6dbead8eb7a4	19x4	2026年10月「马鞭草\n绽放日记」中\n获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:93a3e514
+53eaae775204c44d	19x5	2019年「Crystal Quest Online\n～美里江的挑战书～」中获得的水晶。\n可在「Crystal Quest Online\n～美里江的挑战书～」特设兑换所\n兑换各种道具。	m:item_exchange_resource_message:93a004e3
+42c443889231e330	8x2	礼节令\n兑换所用道具	m:item_exchange_resource_message:93c5a90c
+8fe547aa56a31ac4	19.5x4	2025年11月「Quiz 江户川名胜漫步」\n中获得的金鱼。\n在「Quiz 江户川名胜漫步」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:093cf79a
 3f19c801ce9dbf87	19x5	2020年4月复刻「未亡人搜查官阿拉克涅\n来自松茸的爱」中获得的香气浓郁的\n松茸。在「未亡人搜查官阿拉克涅\n来自松茸的爱」特设兑换所\n可兑换各种道具。	m:item_exchange_resource_message:93e689b0
+79480eac8998b379	19x4	2023年12月「彗星的初次触碰」中\n获得的勋章。\n在「彗星的初次触碰」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:93f5d190
 ecf7ca3fe8aa0b5b	3x1	豆豆	m:item_exchange_resource_message:95ae7fcd
+03a4304402d3f2cb	19x4	2024年11月「调查任务ver.2β\n指挥官击破任务」中获得的勋章。\n「调查任务ver.2β 指挥官击破任务」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:97a3f358
 4a26d7d3d4d47240	16x5	2022年6月「死或生 Xtreme\nVenus Vacation × 机甲爱丽丝\n联动」中获得的泳池包。\n在特设泳装兑换所，\n可兑换霞的泳装。	m:item_exchange_resource_message:97b5c03a
+87a88ac890e9f4fe	9x4	2024年9月\n杏奈与小结的\n电视购物\n兑换所用道具	m:item_exchange_resource_message:97cfbff4
+667c057f7ed1b71e	8x4	2026年10月复刻\n诺艾尔与\n万圣节之夜\n兑换所用道具	m:item_exchange_resource_message:98aeab6b
 737766b502bd021a	7x1	剧情券VI	m:item_exchange_resource_message:98be1dbc
+2f87ff03e16e78ab	15.5x4	2019年「上野国 未知的彷徨」中\n获得的新鲜魔芋。\n在上野国 未知的彷徨特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:98e70ca0
+6157230ce7ebd7d5	21x5	2025年12月复刻「女神装置\nSOL 猛禽联动 成子坂塑料模型部」\n中获得的勋章。\n在「成子坂塑料模型部」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:99aea020
+f5235b2a6d21eb4c	8x1	嘿咻勋章	m:item_exchange_resource_message:99b83032
+fe4cbb886ac91cda	18x4	2018年「万圣节登录奖励」\n中获得的糖果。\n可在「万圣节」特设兑换所\n兑换饰品。	m:item_exchange_resource_message:099d4247
+dcea12e91bec7d42	9x4	2021年3月复刻\n加油！跳鲣队\nJACCS\n兑换所用道具	m:item_exchange_resource_message:128fa718
+bcb4c2bb4cd1facf	8x4	2018年\n代理队长\n主攻手薰子！\n兑换所用道具	m:item_exchange_resource_message:147de9cd
 b71f89fa65b71acd	3x1	爱心	m:item_exchange_resource_message:157c77cc
+4c207f21ac616c2f	19x5	2019年「有多少巧克力就有多少拥抱」中\n获得的便条。上面写了什么，\n只有收到的人和写的人才知道。\n可在「有多少巧克力就有多少拥抱」\n特设兑换所兑换回礼。	m:item_exchange_resource_message:165e28c1
+02ca33e5ac8949c9	9x4	2022年2月复刻\n小玉欢喜之诗\n-冬之阵-\n兑换所用道具	m:item_exchange_resource_message:184aae01
 48351a754b3c2b07	5x1	约会照片	m:item_exchange_resource_message:184e774a
+2bc2ff2e2356e131	10x4	2026年12月复刻\n圣诞悬疑\n北海道特快\n兑换所用道具	m:item_exchange_resource_message:192a1e3c
+21c514eb835ac29d	7x1	茁壮勋章	m:item_exchange_resource_message:192c10f6
+04889b1ee28de584	8x5	2025年12月\n寿屋\nGRANDE FES\n联动\n兑换所用道具	m:item_exchange_resource_message:214d2182
+28fd241c3bb1a5af	8x5	2022年11月\n搞怪拍档 ×\n机甲爱丽丝\n联动\n兑换所用道具	m:item_exchange_resource_message:235d79e5
+0f79794e5ba4588c	8x1	谕吉水晶	m:item_exchange_resource_message:246e5bb1
 2c1aaf48d6a7d843	4x1	瓦片勋章	m:item_exchange_resource_message:252e5efa
+1f03e1e96188ef3a	15.5x4	2023年5月「茁壮成长任务」中\n获得的勋章。\n可在「成长期任务」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:261d116a
+8410f412bfbf6b84	8x3	2024年5月复刻\n中野夜之梦\n兑换所用道具	m:item_exchange_resource_message:290d6752
+964cf36fe947ac35	8x3	2018年\n小琳探险队\n兑换所用道具	m:item_exchange_resource_message:291dc07d
 6cb9b3d0d32ba081	7x1	许可证兑换券/A	m:item_exchange_resource_message:328df6fd
+42c42034a8783736	9x1	粉丝俱乐部会员证	m:item_exchange_resource_message:335f146b
 01c7bc1bab5f2881	3x1	车票	m:item_exchange_resource_message:374df34d
+ad47dc48ce761716	9x3	2024年6月\n秋叶原咖啡厅奋斗记\n兑换所用道具	m:item_exchange_resource_message:375acc0a
 f99b82af3bf35d02	10x1	限时素材点	m:item_exchange_resource_message:376f91ba
+6b32c33334277edd	8x5	2020年2月\n致最喜欢的队长\n～来自Actress\n的爱～\n兑换用道具	m:item_exchange_resource_message:381e33f2
+8b59dd77fa31886d	6.5x1	周年勋章7	m:item_exchange_resource_message:388d5844
+52bc16fa77eea389	9x4	2025年12月复刻\n成子坂塑料模型部\n兑换所用道具	m:item_exchange_resource_message:403aa836
 eea36a650441dcf6	20x4	2026年10月复刻「诺艾尔与万圣节之夜」\n中获得的南瓜。\n在「诺艾尔与万圣节之夜」特设兑换所，\n可兑换服装。	m:item_exchange_resource_message:413aa37d
+233e8e5eb3cff2f7	8x1	鲜奶勋章	m:item_exchange_resource_message:414f00a0
+d265ceff62c655d4	19x5	2018年「暑假特别任务 Actress\n魔鬼特训!!」中获得的印章。\n可在AEGiS的「暑假特别任务 Actress\n魔鬼特训!!」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:434bfdff
+aca868644de6a52e	10x3	2025年11月\n睦海的设备探访记\n兑换所用道具	m:item_exchange_resource_message:444e1864
+2f5b609caca80b43	20x5	2019年「第一次出Cos就选漫展\n也能原谅我吗？」中获得的券。\n可在「第一次出Cos就选漫展\n也能原谅我吗？」特设兑换所\n兑换各种道具。	m:item_exchange_resource_message:464e27ca
+54b6e1b5e37ab2a3	8x4	2021年4月\n纪录片\n模型师的风范\n兑换所用道具	m:item_exchange_resource_message:509fafd2
+9b61f9dbb9c94bbc	9x4	2024年12月复刻\n成子坂塑料模型部\n兑换所用道具	m:item_exchange_resource_message:528f07d8
+444d6a45ddf0c5d4	19x4	2023年1月「成子坂的新年 -卯年篇-」中\n获得的兔。\n在「成子坂的新年 -卯年篇-」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:534fbfab
 59eec442341a3212	5x1	积玩勋章	m:item_exchange_resource_message:544c75ea
+d994c76068325015	4.5x1	P-1勋章	m:item_exchange_resource_message:563a8a94
+c4e87ff126472f62	4.5x1	f*f勋章	m:item_exchange_resource_message:565c2d8d
 fe53c113130ba952	8x1	特别任务点	m:item_exchange_resource_message:595c179b
+485d18c79170b4b2	9x5	2024年3月\n机甲爱丽丝\nExpansion\n联动活动\n兑换所用道具	m:item_exchange_resource_message:624f1934
 170d2fb8b7687748	4x1	配给票	m:item_exchange_resource_message:628e242a
+d07081e054d49aea	9x3	2021年2月\n巧克力混成曲\n兑换所用道具	m:item_exchange_resource_message:642b016c
 4e32fea8df11fe07	8x1	霹雳舞勋章	m:item_exchange_resource_message:692c5c5a
+755fde27a91d1ae0	20x1	兑换道具时使用的勋章。	m:item_exchange_resource_message:704b64ce
+2e2a33b9e418fad9	8x4	2025年7月复刻\n屋岛重工·\n武装工厂参观\n兑换所用道具	m:item_exchange_resource_message:715f9222
+84fb90d8cb18f3ac	10x4	2018年\n机甲少女\nFrame Arms Girl联动\n兑换所用道具	m:item_exchange_resource_message:717ed02b
+32f7657d9c6c23c7	8x5	2021年8月\n强袭魔女\n联动活动\n兑换所用道具	m:item_exchange_resource_message:723cece4
 cbf3d3f4f9fd3125	4x1	∞勋章	m:item_exchange_resource_message:726f164d
+05120e962c93e852	19x5	2023年5月复刻\n「强袭魔女 × 机甲爱丽丝\n联动活动」中\n获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:751c024d
+be1c297642527782	20x4	2019年「苍天的双鹰球\n－修女X的陷阱－」中获得的勋章。\n可在「苍天的双鹰球 －修女X的陷阱－」\n特设兑换所兑换各种道具。	m:item_exchange_resource_message:754ebefb
 d33545ae5fd94a84	6x1	新手勋章	m:item_exchange_resource_message:765f939c
+c7bc2a5edae03140	18x4	2020年6月「竞速文鸟皮皮」中\n获得的勋章。\n可在「竞速文鸟皮皮」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:785edc8a
+b1f5f2e2199586ae	21x4	2021年5月\n「GRUST日记☆迷你」中获得的勋章。\n在「GRUST日记☆迷你」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:803a7895
+9273e5e44c3d1eb1	7x4	2019年·2020年\n窈窕淑女\n兑换用道具	m:item_exchange_resource_message:0808df2a
+ed386d0041f5b6fe	6x1	菊石	m:item_exchange_resource_message:815daa8c
 d172561e93ddc9a5	10x1	黄金茁壮勋章	m:item_exchange_resource_message:832b55f2
+95068fe354bdeb91	8x5	2024年6月\n疾驰！\n迷你四驱车\n成子坂GP\n兑换所用道具	m:item_exchange_resource_message:00843c38
+3cbbd9d3391abe17	8x3	2020年6月\n竞速文鸟皮皮\n兑换所用道具	m:item_exchange_resource_message:872e8d93
+35103dc64091e27a	18.5x4	2024年7月复刻「GRUST日记☆迷你」中\n获得的勋章。\n在「GRUST日记☆迷你」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:893ea873
+4678d6cd495b2d94	19.5x4	2021年11月复刻「魔法织姬 莉莉安娜」中\n获得的应募券。\n可在「魔法织姬 莉莉安娜」\n特设兑换所兑换各种道具。	m:item_exchange_resource_message:902ebeb9
+033e72010dd547d3	8x4	2026年5月复刻\nChange My\nMind\n兑换所用道具	m:item_exchange_resource_message:926ba272
+8e2e916e687f1a8a	20x4	2019年「眼镜桥华子的挑选\n特别篇 公开纪念」中获得的测量结果表。\n可在「眼镜桥华子的挑选 特别篇 公开\n纪念」特设兑换所兑换特别的眼镜。	m:item_exchange_resource_message:927bb7d5
+7e57001964a098f2	19.5x4	2021年11月复刻「魔法织姬 莉莉安娜」中\n获得的美味软糖。\n可在「魔法织姬 莉莉安娜」\n特设兑换所兑换各种道具。	m:item_exchange_resource_message:0927ef03
+ceff36c00ab9d481	8x4	2025年4月\n她换上XX\n之后？\n兑换所用道具	m:item_exchange_resource_message:936dfd92
+4b440700476225e8	7x1	跨年勋章	m:item_exchange_resource_message:964e87a1
+8ba11ce683acf938	8x5	2023年4月复刻\n水花飞溅Gear\n全国大会篇\n-芦原VS桃学-\n兑换所用道具	m:item_exchange_resource_message:970aca11
 279410ffd58403dc	4x1	南瓜	m:item_exchange_resource_message:989c7f4b
+7621f1bbe00b77be	19.5x4	2018年·2019年「机甲爱丽丝\n× 强袭魔女联动　交错的天空」中\n获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:993cbf96
+8470319d35b59dce	20x4	2025年8月「强袭魔女×\n机甲爱丽丝联动　相连的天空」\n中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:999d0a4b
+05146335e892d69e	8x4	2025年7月\n枢纽·头奖\n兑换所用道具	m:item_exchange_resource_message:1179afad
 b7df120c769158e6	4x1	Pay点	m:item_exchange_resource_message:1268f942
+46f79361f974d6ca	9x4	2021年7月复刻\n苍天双鹰球\n－修女X的陷阱－\n兑换用道具	m:item_exchange_resource_message:1340c4eb
 a57f368015d9c0d8	2x1	熊手	m:item_exchange_resource_message:1538b222
+ed58eb3f9bf92805	19x4	2024年7月「【#GRUST】边攒代币\n边闲聊练级 有剧透\n【伊户仓音绪】」中获得的好评。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:1595c390
 d54a4a8a288cb0b4	5x1	杯垫	m:item_exchange_resource_message:1684eef7
 f5a34a5fd5450781	8x1	万圣节勋章	m:item_exchange_resource_message:01952ef1
+e2a11ad8b7372440	21x5	2026年12月复刻「女神装置\nSOL 猛禽联动 成子坂塑料模型部」\n中获得的勋章。\n在「成子坂塑料模型部」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:2112c745
+c5f9a7614731e805	19x4	2025年12月「我编织的故事 -圆梦\n调色记录-」中获得的勋章。\n我编织的故事 -成真的调色记录-\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:2165a8c0
+0b382e5118729529	18x3	2018·2019年「跨年活动」中\n获得的勋章。可在「跨年」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:2180d8f3
+5ebf6b10b9277506	8x3	2022年4月复刻\n竞速文鸟皮皮\n兑换所用道具	m:item_exchange_resource_message:2367bd85
+aa7554c4e83d91fa	9.5x1	泳池包/霞	m:item_exchange_resource_message:2534d286
+dec6748fb59baef9	8x5	2025年1月\n快乐\n新年\n编年史\n兑换所用道具	m:item_exchange_resource_message:2589c4fd
+4dae0559f8458e54	7x3	限时\n素材商店\n兑换用道具	m:item_exchange_resource_message:2917c0c9
+0cbbdabdf6303f2a	10x4	2020年12月\n圣诞悬疑\n北海道特快\n兑换所用道具	m:item_exchange_resource_message:2935a23e
+450f1848c6dc4ffc	10x4	2018年\n桑蒂·拉娜的\n大型VICE战斗训练\n兑换所用道具	m:item_exchange_resource_message:3116b611
 7771317eb47e9014	7x1	橡皮勋章	m:item_exchange_resource_message:3295b7c0
+0dba52bc19fdd443	9x4	2019年12月复刻\n成子坂塑料模型部\n兑换所用道具	m:item_exchange_resource_message:3568f69a
+c9410a02e999bc1c	20x5	2022年8月复刻「年末赶稿 文艺殉情\n～虚幻、脆弱、癫狂。这就是写作～」中\n获得的原稿。「年末赶稿 文艺殉情\n～虚幻、脆弱、癫狂。这就是写作～」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:3659b50d
 cede2dc4c4f8ae62	7x1	豪麻勋章β	m:item_exchange_resource_message:4227b307
+4072c85107e9106c	10x3	2022年1月\n联盟共同战线\n兑换所用道具	m:item_exchange_resource_message:4584bbcf
+6bc565ab478a202a	19x5	2025年10月复刻\n「东京偶像计划 ×\n机甲爱丽丝联动」\n中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:4594a8ed
+1ef38f6404f15e8e	8x4	2019年\nAEGiS P-1GP\n热乎乎传说\n兑换所用道具	m:item_exchange_resource_message:4842dbe7
+ea71882b492498a5	8x4	2021年5月\nQuiz\n伴随星辰流转\n兑换所用道具	m:item_exchange_resource_message:4894d9be
+0040c5b2371f7496	9x4	2019年\n暑假特别任务\nActress魔鬼特训!!\n兑换用道具	m:item_exchange_resource_message:5049ad8b
+b58178bdb842397c	8x4	2020年11月复刻\n代理队长\n攻击手薰子\n兑换所用道具	m:item_exchange_resource_message:5165c396
+012a7934364a0ba5	19x4	2021年3月复刻「加油！跳鲣队」中\n获得的冰淇淋苏打。\n加油！跳鲣队\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:5212feb4
+1a3451ffb460c09a	9.5x1	泳池包/玛丽	m:item_exchange_resource_message:5233e210
 293c990c29429948	8x1	最强星守勋章	m:item_exchange_resource_message:5316aeb7
+9f7490a240ddfcab	8x5	2025年10月复刻\n疾驰！\n迷你四驱车\n成子坂GP\n兑换所用道具	m:item_exchange_resource_message:5404abf5
+7189c5dc2bc0b5e5	19x4	2023年11月「温泉雾气纪行 ～前往红叶\n秘汤～」中获得的温泉馒头。\n「温泉雾气纪行 ～前往红叶秘汤～」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:5641f97f
+c1d04152eed298b7	19x4	2020年5月「硬核露营△ ─野外的\n证明─」中获得的菊石化石。\n可在「硬核露营△ ─野外的证明─」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:6055aae6
+0c36cc16a0fd1775	9x3	2023年3月复刻\n桃学水花飞溅！\n兑换所用道具	m:item_exchange_resource_message:6142baf8
+5c48a1d64c3e2684	19.5x3	庆祝纪念日的特别勋章。\n感谢一路支持至今的队长。\n可在AEGiS的特别兑换所兑换纪念品。	m:item_exchange_resource_message:6620a223
+9d3aacd7c090e9f4	9x4	2026年4月\n由芽美Actress\n（暂定）日记\n兑换所用道具	m:item_exchange_resource_message:6827c2ef
+7d2f902cc73a8ced	6x1	兔兔勋章	m:item_exchange_resource_message:7159ec78
+ab15dec7f4cd27ad	8x5	2020年11月\n代理队长\n攻击手薰子\nSEASON2\n兑换所用道具	m:item_exchange_resource_message:7174d09f
+48b3299e51a0c5ce	10x4	2025年4月复刻\n校园祭的三人拦网\n～请一定要来～\n兑换所用道具	m:item_exchange_resource_message:7358c6d8
+fe75b6e64730fe07	5x1	测量结果表	m:item_exchange_resource_message:7373b7bf
+472db79317e40acc	10x3	2023年1月复刻\n池袋血腥之路\n兑换用道具	m:item_exchange_resource_message:7852ac32
 092cafc0b86f7bb6	16.5x4	2021年1月复刻「饭团狂想曲」中\n获得的新米。\n在「饭团狂想曲」新米特设兑换所，\n可兑换各种奖品。	m:item_exchange_resource_message:7922c5ea
+5873e3eeb8d0edfe	21x5	2019年4月复刻「女神装置\nSOL 猛禽联动 成子坂塑料模型部」\n中获得的勋章。\n在「成子坂塑料模型部」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:8115ab0d
+5ed44faf7c3e2d8e	8x4	2024年10月复刻\nMia in smal\nworlds\n兑换所用道具	m:item_exchange_resource_message:8510b631
+0c0b8d484b0f952f	18x4	2019年「万圣节登录奖励」\n中获得的糖果。\n在万圣节特设兑换所，\n可兑换各种道具。	m:item_exchange_resource_message:9259d522
+a96bb08bb4e62865	6x1	码数勋章	m:item_exchange_resource_message:9446be91
+3d8b3bf1a08e8f31	9x4	2023年5月\n活动剧情\n精选\n兑换所用道具	m:item_exchange_resource_message:9473e321
 806455c5ad8cc62b	21x5	2023年10月复刻「大流士爆裂CS核心\n＋ 太东／世嘉 组合包×机甲爱丽丝\n联动」中获得的勋章。\n在「大流士联动」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:9480b529
+e3b728df2340349b	5x1	雏鸟勋章	m:item_exchange_resource_message:9956dce0
 a123eb099dd8d729	17x4	2026年9月复刻\n「钓鱼之日」中获得的鲣鱼。\n在「钓鱼之日」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:13028cda
+de320c51fa9b86f8	8x5	2025年9月复刻\n强袭魔女\n联动活动\n兑换所用道具	m:item_exchange_resource_message:14346d3e
+b791f74056ba261f	5x1	薄本	m:item_exchange_resource_message:16708e59
+46c90e6d6e55231e	8x3	2026年6月复刻\n江户川活动\n兑换所用道具	m:item_exchange_resource_message:17411cb5
 a39d33f72f698632	7.5x1	剧情券VII	m:item_exchange_resource_message:20027ad9
+5e2faa4379968e1d	8x3	2024年4月复刻\n小玉探险队\n兑换所用道具	m:item_exchange_resource_message:22070db8
+4889ad3104d7b587	8x5	2023年12月\n年末中野巨奖梦\n奖池累积\n兑换所用道具	m:item_exchange_resource_message:26533f31
+1c6a069f7be8935d	8x4	2020年6月\nMia in smal\nworlds\n兑换所用道具	m:item_exchange_resource_message:27999c9a
 5961759b57525f01	8x1	山峰芭菲	m:item_exchange_resource_message:29229d79
+5534fc78e6b927c0	16.5x4	2025年2月「快去告白确认心意」中\n获得的收据。\n在「快去告白确认心意」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:30983b55
+f950be9223ff5a6c	10x5	2023年11月\n机甲爱丽丝 ×\n战斗女子学园\n联动\n兑换用道具	m:item_exchange_resource_message:033860ed
 a2b74ae10a00081c	7x1	剧情券XI	m:item_exchange_resource_message:38090cb5
+3401326df1981515	7x4	2019年\n危险原型师\n完结篇\n兑换用道具	m:item_exchange_resource_message:41683cf3
+4f25daf4a8089b8e	20x5	2021年9月\n「肮脏天使\n～中野白日梦～」中获得的勋章。\n在「肮脏天使」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:42642e67
+52bc84a25212ecda	9x5	2019年\n圣阿玛尔忒娅女子学院\n体育祭\n－新兵训练营－\n兑换用道具	m:item_exchange_resource_message:45341e8f
+37c1130527f4fb8a	4x1	炎之勋章	m:item_exchange_resource_message:47111b58
+8b1a3dc9832c49e8	10x5	2020年8月\n机甲爱丽丝 ×\n战斗女子学园\n联动\n兑换用道具	m:item_exchange_resource_message:48247cfe
+786bde79ebf246e8	19.5x4	2025年1月复刻「快乐巧克力豆」\n中获得的豆子。\n在「快乐巧克力豆」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:48379d6d
+376ed6a65e2d7f3c	20x5	2019年「年末赶稿 文艺殉情　～虚幻、\n脆弱、疯狂。这就是执笔～」中获得的原稿。\n可在「年末赶稿 文艺殉情　～虚幻、\n脆弱、疯狂。这就是执笔～」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:051256ee
+7cba607345d6e157	19x5	2024年8月复刻「桌面军队×\n机甲爱丽丝联动」中获得的勋章。\n「桌面军队×机甲爱丽丝联动」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:051928a4
 8279b563e52665ba	7x2	武装拍卖所\n购买用道具	m:item_exchange_resource_message:58997aa9
+3e25c0febe26a604	8x5	2020年9月\n武运\n-MARTIAL\nDESTINY-\n兑换所用道具	m:item_exchange_resource_message:59694a2b
+620a8582894d3154	8x5	2025年2月复刻\n第一次ABO\n～打工的双胞胎～\n兑换用道具	m:item_exchange_resource_message:60220ac5
+dbce6fbdfefe6ebd	8x2	大型VICE素材\n兑换所用道具	m:item_exchange_resource_message:62931bd9
+c713febd72b60b06	8x4	2026年5月\n安全运动×\n哥特式魔法少女\n兑换所用道具	m:item_exchange_resource_message:62991b6d
+58a4b3b67fb40d39	19x4	2020年8月复刻「机甲爱丽丝 ×\n战斗女子学园\n 联动 神树峰篇」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:64619aaa
+2d13021560c2bedf	9x3	2021年3月\n神南在贺奈奈派遣传\n兑换所用道具	m:item_exchange_resource_message:67415fe0
+7f9b779eb0a3ad79	8.5x3	2019年\n上野国 未知的彷徨\n兑换所用道具	m:item_exchange_resource_message:67975db9
+21f7ffc2b53730ee	3x1	薄本	m:item_exchange_resource_message:69529a14
+65ea1c38c3ba0f0b	4x1	红色信封	m:item_exchange_resource_message:76858eff
+04f12e08424312de	8x3	2025年2月\nBreakin' Out\n兑换所用道具	m:item_exchange_resource_message:77540d29
 3773581b100cc3fd	8x1	剧情券VIII	m:item_exchange_resource_message:78616a8f
 3c343f6df2e44ab2	4.5x1	SW勋章S	m:item_exchange_resource_message:78950a21
+176e984e4b2d530d	8x3	2022年5月复刻\n小琳探险队\n兑换所用道具	m:item_exchange_resource_message:79321c0f
 7a9d5d4b49b9b530	4x1	神南之玉	m:item_exchange_resource_message:79390e93
 5150ce40c9e9b207	19x4	2023年10月「诺艾尔与万圣节之夜」中\n获得的南瓜。\n在「诺艾尔与万圣节之夜」特设兑换所，\n可兑换服装。	m:item_exchange_resource_message:79947f21
+fc6773f8f61a3978	10x5	2023年12月复刻\n机甲爱丽丝 ×\n战斗女子学园\n联动\n兑换用道具	m:item_exchange_resource_message:80634b1e
 47a497e036632fcf	21x5	2024年10月复刻「大流士爆裂CS核心\n＋ 太东／世嘉 组合包×机甲爱丽丝\n联动」中获得的勋章。\n在「大流士联动」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:86351ac7
+b5680280d3ced4c7	19.5x3	2024年7月复刻「机甲少女 Frame Arms Girl\n联动活动」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:86885c45
+e006cdcdeb924e15	13.5x4	2025年2月「Breakin' Out」中\n获得的勋章。\n在Breakin' Out特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:88245c30
+3e008854f1e14aa3	19x4	2021年3月\n「神南在贺奈奈派遣传」中获得的玉。\n在「神南在贺奈奈派遣传」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:98310ef9
 7059520ba582ee65	21x5	2023年5月活动剧情精选\n「代理队长攻击手薰子 SEASON1」中\n获得的券。在特设兑换所可兑换奖励。\n※6/5（一）14:59后将按解析电池×2\n　进行转换	m:item_exchange_resource_message:99696ae5
+3cea7ca5f19c8d7e	8x5	2024年4月\nCode Geass\n反叛的鲁路修\n联动活动\n兑换所用道具	m:item_exchange_resource_message:123193d6
+03dfe23e1ac0744b	10x1	妞妞印章	m:item_exchange_resource_message:0127669a
+6b69f47197321d4b	8x3	限时\n素材商店\n兑换所用道具	m:item_exchange_resource_message:0128388a
+3eef9cd02e7825be	8x4	2026年9月\n看不见的战斗\n-BLACK BOX-\n兑换所用道具	m:item_exchange_resource_message:282903cc
+5dbaaeff6c0d7116	8x4	2026年8月\n初音未来\n联动活动\n兑换所用道具	m:item_exchange_resource_message:302275a0
 e43c94b5d7e705e6	6x1	测试报告书	m:item_exchange_resource_message:365152bf
+ac4cc14a24191c33	19x4	2024年3月「成子坂喜剧 浪速道顿堀\n全席大餐」中获得的勋章。\n「成子坂喜剧 浪速道顿堀全席大餐」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:373680a6
+f11a341e40db1a02	8x4	2021年11月\nSTEINS;GATE\n联动\n兑换所用道具	m:item_exchange_resource_message:420862cb
+f302070a5e90b8eb	19x4	2025年9月「后翼弃兵」\n中获得的报告。\n在「后翼弃兵」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:442254c8
+249a836a8a2ff15c	8x3	2025年5月\n特别联合任务\n兑换所用道具	m:item_exchange_resource_message:472446e8
+ea87afb74370077d	19x4	2020年3月「突击！工作参观物语」中\n获得的勋章。\n可在「突击！工作参观物语」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:500783d0
+a3ebe5c86fc73f25	8x3	2022年6月\n狼人与妖狐共舞\n兑换所用道具	m:item_exchange_resource_message:530191f0
+21a26107c6d843d8	19x5	2020年11月\n「东京偶像计划 ×\n机甲爱丽丝联动」\n中获得的申请书。「游泳少女」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:609924c3
+ce65cf377b070f29	8x4	2025年10月\n雪华绚烂\n冰上秀\n兑换所用道具	m:item_exchange_resource_message:612547b8
 dce12b419e8d7688	5.5x1	AGGGW勋章	m:item_exchange_resource_message:613278ff
 594355d3332c9143	21x5	2027年1月快乐新年编年史中\n获得的勋章。在快乐新年编年史\n兑换所可兑换各种奖励。\n※2/7（日）14:59后将按金币×1\n　进行转换	m:item_exchange_resource_message:662343d4
+a6a468cdca7c7b62	7x4	2019年\n魔法织姬\n莉莉安娜\n兑换用道具	m:item_exchange_resource_message:750090a0
 d41e1c353ac13881	4x1	山姥辣妹	m:item_exchange_resource_message:768991c5
 bb4fdcc086228e93	20x4	2022年4月复刻「机甲爱丽丝 ×\n战斗女子学园 联动」\n中获得的勋章。\n在特设兑换所，可兑换饰品。	m:item_exchange_resource_message:784275d7
+7186933370f6ca35	8x3	2018年\n偶像诞生！\n兑换所用道具	m:item_exchange_resource_message:831408f6
+e276aee7f42cfcd4	4x1	视察照片	m:item_exchange_resource_message:833334a5
+da29acd7b9f1fab4	8x4	2022年8月\n谐律者\n致谢\n兑换所用道具	m:item_exchange_resource_message:840016f1
+c480593ad1ec77ef	19x4	2026年4月「由芽美Actress（暂定）\n日记」中获得的勋章。\n由芽美亲Actress（暂定）日记\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:975793f6
+894b8696490c80ab	21x4	2024年2月「人会变成制服那样的人」\n中获得的山姥辣妹。\n在「人会变成制服那样的人」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:978191af
+cc3916af13262441	8x5	2027年1月\n快乐\n新年\n编年史\n兑换所用道具	m:item_exchange_resource_message:995312cd
+ad473ba769c2b929	9x4	2025年8月复刻\n加油！跳鲣队\nJACCS\n兑换所用道具	m:item_exchange_resource_message:2551572a
 b8feade0b69dda7a	4x1	雨王堕亚	m:item_exchange_resource_message:2692022f
+ed32f30af5249a12	19.5x5	2018年「女神装置 SOL 猛禽联动\n成子坂塑料模型部」中获得的勋章。\n可在「成子坂塑料模型部」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:3335771d
+49f16a2ba3b40c89	18.5x4	2025年7月「Change My Mind」中\n获得的勋章。\n在「Change My Mind」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:4400363f
+8713276b98dabc60	9x5	2024年6月复刻\n机甲少女 Frame Arms\nGirl with\n创彩少女庭园联动\n兑换所用道具	m:item_exchange_resource_message:4419832f
 bb4e85b00c752da1	7x1	章鱼烧勋章	m:item_exchange_resource_message:4501433f
+190b66575c76ef67	21x5	2020年12月复刻「女神装置\nSOL 猛禽联动 成子坂塑料模型部」\n中获得的勋章。\n在「成子坂塑料模型部」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:04799899
+a645f0f8f9e6e9b2	19x4	2019年「机甲爱丽丝 ×\n战斗女子学园 联动\n成子坂篇」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:05303419
 c6dd6a2136113c64	6.5x1	剧情券I	m:item_exchange_resource_message:05692505
+83789c73fbede188	9x4	2022年12月\n＃可以当作\n圣诞约会照来用哦\n兑换所用道具	m:item_exchange_resource_message:06362639
+9b593b4908a1fb56	9x5	2018年·2019年\n强袭魔女联动\n交错的天空\n兑换所用道具	m:item_exchange_resource_message:6403632f
+e3994893db2cc7f4	10x5	2019年\n剧场版上映纪念!\n机甲少女\nFrame Arms Girl联动\n兑换所用道具	m:item_exchange_resource_message:9235998e
+d4a2a970a8041c59	9x4	2023年7月\nCQO\n～美里江的挑战书～\n兑换所用道具	m:item_exchange_resource_message:11479011
+4eaf26197de5fa71	16.5x4	2019年「魔法织姬 莉莉安娜」中\n获得的美味软糖。\n可在「魔法织姬 莉莉安娜」\n特设兑换所兑换各种道具。	m:item_exchange_resource_message:13799003
 1ed746211dfaeec0	7x1	Dolls勋章	m:item_exchange_resource_message:18987513
+9bab1b050d1381fe	10x5	2019年\n第一次出Cos\n就选漫展\n也能原谅我吗？\n兑换用道具	m:item_exchange_resource_message:20372769
+58ce69026fdfc188	18x4	2019年·2020年「哟～圣诞快乐♪」中\n获得的勋章。\n可在「哟～圣诞快乐♪」特设兑换所\n兑换各种道具。	m:item_exchange_resource_message:20790932
+e9748b43310f1cdb	20x5	2022年9月「Actress安全运动实施中！\n～秋意深　中野音绪　一日队长～」\n中获得的委任状。\n在「Actress安全运动实施中！」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:23313549
+2d02a082f5f36ec8	6x1	少女心	m:item_exchange_resource_message:26666281
+6de86d5cef1f1a7c	20x5	2018年「未亡人搜查官阿拉克涅\n来自松茸的爱」中获得的黄色信封。\n可在「未亡人搜查官阿拉克涅\n来自松茸的爱」特设兑换所\n兑换各种道具。	m:item_exchange_resource_message:28287498
 9a87ff805c456161	11x1	大型VICE素材勋章	m:item_exchange_resource_message:28629832
 5a82b2e41c003ff7	7x1	课外活动勋章	m:item_exchange_resource_message:30172810
+8c6bc4ff710fd982	17x4	2022年9月复刻「紧拥马鞭草」\n中获得的勋章。\n可在「拥抱马鞭草」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:35918204
+5c086c7ae03306f4	17x4	2019年「池袋血腥之路」中\n获得的勋章。\n可在「池袋血腥之路」特设兑换所\n兑换各种道具。	m:item_exchange_resource_message:45585223
 de0d1cd23766e93d	4x1	胶卷	m:item_exchange_resource_message:49494552
+0619472657e63023	8x4	2022年2月\n小小巧克力\n摄影会\n兑换所用道具	m:item_exchange_resource_message:57311421
+8c63816695e6621f	19x5	2021年1月\n「成子坂的新年 -哞，开工了？-」\n中获得的牛。\n「成子坂的新年 -哞，开工了？-」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:59276470
+2163f1c2d4d0eb08	19x4	2024年11月复刻「加油！跳鲣队」中\n获得的会员证。\n加油！跳鲣队\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:61126785
+aa7c6be425336a0b	19x4	2024年5月「黄金乡 茁壮成长任务」中\n获得的勋章。\n在「黄金乡 茁壮成长任务」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:62235598
+8912425f1ebe2511	8x5	2019年\n第一次的ABO\n～工作的双胞胎～\n兑换用道具	m:item_exchange_resource_message:80803660
+68493d91de9b48a3	20x5	2022年8月\n「幼女战记 × 机甲爱丽丝联动」\n中获得的票。\n在「幼女战记联动」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:83862440
 b1c9fc1af125f177	17x4	2023年9月「钓鱼之日」中获得的\n鲣鱼。\n在「钓鱼之日」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:86886294
+f6c3537682209a8e	19x5	2026年1月「Let's ∞　（Let's\nInfinity）～来试试看！\n强身健体～」中获得的勋章。\n「Let's ∞　（Let's Infinity）」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:93671627
 78af7769844d0864	17.5x4	2022年5月复刻「小琳探险队」中\n获得的摄影带。\n在「小琳探险队」特设兑换所，\n可兑换各种奖品。	m:item_exchange_resource_message:a0a61419
 fab690a73f920a6c	10x3	2021年1月复刻\n饭团狂想曲\n新米兑换所用道具	m:item_exchange_resource_message:a0b6cdfc
+b5acb465c296e4d5	19.5x4	2023年1月复刻「池袋血腥之路」中\n获得的勋章。\n可在「池袋血腥之路」特设兑换所\n兑换各种道具。	m:item_exchange_resource_message:a1c6a424
+144a9ff66862b49a	19x4	2023年7月「† 漆黑的塔罗天使 †\n阿卡奈奈」中获得的勋章。\n「† 漆黑的塔罗天使 †阿卡奈奈」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:a3c15fbf
+23e8df5092bc2266	20x5	2024年8月复刻\n「啪嗒啪嗒打水蝶泳」\n中获得的勋章。\n在「啪嗒啪嗒打水蝶泳」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:a3cae04f
+dc04bc4d2b19f7e7	18x5	2023年9月「重逢的海景露台\n～海洋世界·大洗～」中获得的\n印章。\n在「重逢的海景露台」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:a3e33d48
+14e30ef21c0364d9	9x4	2026年3月复刻\n人会变成\n制服那样的人\n兑换所用道具	m:item_exchange_resource_message:a04b8fe6
 bad5f3a714398567	13x2	可在武装拍卖所\n购买特别道具。	m:item_exchange_resource_message:a5a6a610
 71d1271eda183ce2	9x1	特快勋章	m:item_exchange_resource_message:a6f12411
 88b0c98df58e181d	19x4	2025年7月复刻「屋岛重工·武装工厂\n参观」中获得的勋章。\n在「屋岛重工·武装工厂参观」特设兑换所，\n可兑换各种道具。	m:item_exchange_resource_message:a8cb9a34
+f950470863853605	8x3	委托点\nAUTUMN\n兑换所用道具	m:item_exchange_resource_message:a9cfc87c
+ee72d39017d96350	8x3	2027年1月\n最终进化武装\n兑换所用道具	m:item_exchange_resource_message:a9d0b57b
+307faa99bba7f0a3	9x3	2023年2月\n女王陛下的差分机\n兑换所用道具	m:item_exchange_resource_message:a10dee34
+27bd2f7a1ba83005	20x5	2021年3月复刻「欢迎光临不动路商店街\n女服务生是Actress」中获得的券。\n可在「欢迎光临不动路商店街\n女服务生是Actress」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:a20e932d
+d037411d45adf2a8	20x4	2026年9月复刻「大流士×\n机甲爱丽丝联动」中获得的勋章。\n在「大流士联动」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:a35e451b
 523829452140e738	5x1	太阳勋章	m:item_exchange_resource_message:a36c2e0d
 086e1fbe809670c2	8x1	联合演习报告	m:item_exchange_resource_message:a52a54a2
+270a1e7e1634c459	10x3	2018年\n成子坂的情人节\n兑换所用道具	m:item_exchange_resource_message:a67f572a
+80399b63169e4c6b	8x4	2020年3月\nDOAXVV×\n机甲爱丽丝联动\n兑换所用道具	m:item_exchange_resource_message:a245d24f
+0070ebf94b69dcbe	8x4	2023年11月\n温泉雾气纪行\n～前往红叶秘汤～\n兑换所用道具	m:item_exchange_resource_message:a931a866
+abb2330be828dae5	8x3	2025年9月复刻\n雌山羊与雏鸟\n兑换所用道具	m:item_exchange_resource_message:a946b1f6
+cb94ed4ab9207fc2	19x4	2020年9月「武运 -MARTIAL\nDESTINY-」中获得的勋章。\n武运 -MARTIAL DESTINY-\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:a6191b32
+ba558721fc47cdbd	6.5x1	周年勋章4	m:item_exchange_resource_message:a18409fe
+58d44532f0e19a87	10x5	2026年6月复刻\n机甲爱丽丝 ×\n战斗女子学园\n联动\n兑换用道具	m:item_exchange_resource_message:a50814c2
+89135de8a90bcc7c	5x1	致敬之作	m:item_exchange_resource_message:a74627a0
+d664846e0d6c85bb	9x5	2024年8月复刻\n第一次出cos\n就在漫展，\n也能原谅我吗？\n兑换用道具	m:item_exchange_resource_message:a78260b1
+a31520727d53ca17	6.5x1	周年勋章8	m:item_exchange_resource_message:a83245d5
+4276ec79f971121f	5x1	回礼便条	m:item_exchange_resource_message:a1907793
+bcddfdb45062d853	20.5x4	2023年4月「成子坂喜剧 道顿堀美人鱼」\n中获得的勋章。\n在「成子坂喜剧 道顿堀美人鱼」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:a4094355
+48ab3559125bd34b	5x1	番长勋章	m:item_exchange_resource_message:a4505249
 a39cd9b25c386c85	7x1	偷窥勋章	m:item_exchange_resource_message:a5083655
+f5f8ba545018907c	8x4	2021年1月\n成子坂的新年\n-哞，开工了？-\n兑换所用道具	m:item_exchange_resource_message:a6573569
 2fa3077d414c150d	20x5	2022年2月「情人节登录奖励」\n中获得的胶卷。\n在特设兑换所，可兑换饰品。\n※3/21（一）14:59后将按金币×50\n　进行转换	m:item_exchange_resource_message:a8414538
+d381c8a1951f65f4	7x1	冰淇淋苏打	m:item_exchange_resource_message:aa5645d1
 96ac17b9cac33862	20x5	2025年4月复刻「校园祭的三人团\n～请务必前来～」中获得的钱币。\n在「校园祭的三人团　～请务必前来～」\n特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:aacccece
 81e1513f3d7beb8b	7x1	许可证兑换券/B	m:item_exchange_resource_message:ab84a747
+8a2daf6b851edd4d	19x4	2019年「秋日丰收祭\n～新米能吃几合？～」中获得的高级券。\n可在「秋日丰收祭　～新米能吃几合？～」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:abe79591
 b71267dd63e23310	4x1	汉堡	m:item_exchange_resource_message:ac0ab302
+1619baafa6b879c7	8x4	2023年1月\n成子坂的新年\n-卯年篇-\n兑换所用道具	m:item_exchange_resource_message:ac3feeb2
 702ad03042e751c6	7x1	宝石芭菲	m:item_exchange_resource_message:ac28d1f5
+0fb24b3a8a035b87	20x4	2022年6月\n「狼人与妖狐共舞」中获得的勋章。\n在「狼人与妖狐共舞」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:ac71c0e9
+8aedb1473b4f497d	8x5	2023年5月复刻\n强袭魔女\n联动活动\n兑换所用道具	m:item_exchange_resource_message:ac880a5b
+5239959453e431b2	19x4	2020年10月「EXHAUST NOTE\n4HOURS」中获得的勋章。\nEXHAUST NOTE 4HOURS\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:aca7c2b0
+7412e62baaad1979	10x3	2018年\n拥抱马鞭草\n兑换所用道具	m:item_exchange_resource_message:acc18ea8
+97ca45ad6b94051d	8x4	2026年6月\nBU选拔点\n获取任务\n兑换所用道具	m:item_exchange_resource_message:adb188f7
 f20b9e8d077e808d	7x1	套娃	m:item_exchange_resource_message:ae44a2f7
+e545af446fcf0322	21x5	2022年12月复刻「女神装置\nSOL 猛禽联动 成子坂塑料模型部」\n中获得的勋章。\n在「成子坂塑料模型部」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:ae705012
+a5e710d8678fdebd	8x3	2024年1月\n最终进化武装\n兑换所用道具	m:item_exchange_resource_message:aebd7162
+b66623b80543e7c1	3x1	红包袋	m:item_exchange_resource_message:aecce93c
+77f742151bfd01d7	15x4	2019年「成长期任务」中\n获得的勋章。\n可在「成长期任务」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:aee24fa4
+6075aaa9b339f0aa	19x5	2019年「暑假特别任务 Actress\n魔鬼特训!!」中获得的印章。\n可在AEGiS的「暑假特别任务 Actress\n魔鬼特训!!」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:af39fc92
 bb24dee6d208c3a9	7.5x1	剧情券III	m:item_exchange_resource_message:af60ed8e
+1e4a29b50bc11e65	8x4	2020年3月\n突击！\n工作参观物语\n兑换用道具	m:item_exchange_resource_message:af77d2c9
+bcde3964393f3be3	8x4	2021年9月\nTOKYO\nUNDERSHARD\n兑换所用道具	m:item_exchange_resource_message:afa1d090
+434907e45df44f14	19x5	2021年4月\n「纪录片 模型师的风范」\n中获得的点数。\n「纪录片 模型师的风范」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:afeffecb
+6c32c667aa37d27c	10x5	2020年\n元旦总该休息吧？\n～Actress\n全年无休～\n兑换用道具	m:item_exchange_resource_message:b0b4b84f
 514c7d9494cb545b	9x1	最终进化武装兑换券	m:item_exchange_resource_message:b0c52011
 b6d0afcb9d090421	3x1	员工证	m:item_exchange_resource_message:b1d981e3
 7c636e76d1752ae4	17.5x5	紧急要击任务中获得的点数。\n在限时素材商店，\n可兑换各种奖励。\n点数设有期限。\n※将于12/24（四）14:59消失	m:item_exchange_resource_message:b1db8cfe
 4d1431ffbe7edae3	4x1	CP勋章	m:item_exchange_resource_message:b3c9d984
+821be5ed268bea2c	7x2	在武装兑换所\n使用的勋章	m:item_exchange_resource_message:b4caf8c4
+98fe184a252ff33e	20x4	2019年「续·酪农物语 ～在父亲牧场\n决斗!?～」中获得的印章。可在\n「续·酪农物语 ～在父亲牧场决斗!?～」\n特设兑换所兑换各种道具。	m:item_exchange_resource_message:b6e939c8
+fa0d1c8dfc63d3e6	18.5x5	2022年1月\n「成子坂的新年 -寅年篇-」\n中获得的虎。\n在「成子坂的新年 -寅年篇-」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:b7c6ea50
+bf366d3cebbe3210	17.5x5	2021年5月\n「Quiz 伴随星辰流转」\n中获得的勋章。\n在「Quiz 伴随星辰流转」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:b7e488a7
+754f5fd77987422e	18.5x4	2023年3月复刻「桃学水花飞溅！」中\n获得的勋章。\n在「桃学水花飞溅！」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:b8d6b2ee
 f1d83379861298f0	18x5	2025年2月复刻「第一次ABO\n～打工的双胞胎～」中获得的勋章。\n在「第一次ABO ～打工的双胞胎～」\n特设兑换所，\n可兑换各种道具。	m:item_exchange_resource_message:b9b602d3
+bf1597ba97f90e72	6x1	屋岛勋章	m:item_exchange_resource_message:b10f83ba
+b512b81e3a3edf1f	19.5x4	2026年6月「机甲爱丽丝 ×\n战斗女子学园 联动\n最强星守篇」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:b21eaedd
+c5ba494c99d7604c	20x5	2020年3月「死或生 Xtreme\nVenus Vacation × 机甲爱丽丝\n联动」中获得的泳池包。\n可在特设兑换所兑换玛丽的泳装。	m:item_exchange_resource_message:b33be27a
 f0ed26eb79b4d328	13.5x3	在许可证兑换所\n可兑换许可证。\n※将于6/12（三）14:59消失	m:item_exchange_resource_message:b75f087a
 8d54f17632584578	2x1	牛	m:item_exchange_resource_message:b82f641a
+5374056220e9ea63	8x4	2024年2月复刻\n谐律者\n花腔\n兑换所用道具	m:item_exchange_resource_message:b95b992c
 68ad9a5c44bb363e	17.5x4	2020年5月复刻「小琳探险队」中\n获得的摄影带。\n在「小琳探险队」特设兑换所，\n可兑换各种奖品。	m:item_exchange_resource_message:b213bbf7
 3e522f4651ca8f3a	3x1	兔	m:item_exchange_resource_message:b247bfc1
+87b8eb84b5e92dc7	8.5x4	2026年7月\nGood Old American\nTrouble\n兑换所用道具	m:item_exchange_resource_message:b272e271
+14399909fd0b7cd4	8.5x4	2019年\n杏奈的问答\n蹦！蹦！\n兑换用道具	m:item_exchange_resource_message:b302e42e
+7f020415ed6bdbe1	5x1	SW02勋章	m:item_exchange_resource_message:b325d87d
+50d86e26d0a3063f	9x5	2022年2月复刻\n第一次出cos\n就在漫展，\n也能原谅我吗？\n兑换用道具	m:item_exchange_resource_message:b537cf5f
 103f6cf7f95a10d0	7x1	温泉馒头	m:item_exchange_resource_message:b749f915
+f6c4b3315bd17676	19.5x4	2026年8月复刻「彗星的初次触碰」\n中获得的勋章。\n在「彗星的初次触碰」兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:b772d394
+005ec582d1321565	19x4	2019年「AEGiS P-1GP 热乎乎传说」中\n获得的勋章。\n可在「AEGiS P-1GP 热乎乎传说」\n特设兑换所兑换各种道具。	m:item_exchange_resource_message:b7328afe
+542ba92f88de81c8	19x4	2020年8月「机甲爱丽丝 ×\n战斗女子学园 联动\n再会篇」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:b7542de7
+d9c1a43e24dd081e	9x4	2024年11月复刻\n加油！跳鲣队\nJACCS\n兑换所用道具	m:item_exchange_resource_message:b8866f93
 2921c9ccddba0a67	21x5	特别联合任务中获得的点数。\n在特别联合任务兑换所可兑换各种奖励。\n点数设有期限。\n※6/5（四）14:59后将按金币×1\n　进行转换	m:item_exchange_resource_message:b85417f1
+161f3bc502915bc7	19x4	2026年8月复刻\n「初音未来 × 机甲爱丽丝\n联动活动」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:b575876e
+78d2aa1e8f49fe8e	20x5	2018年「未亡人搜查官阿拉克涅　来自松茸\n的爱」中获得的香气浓郁的松茸。\n可在「未亡人搜查官阿拉克涅\n来自松茸的爱」特设兑换所\n兑换各种道具。	m:item_exchange_resource_message:b1212522
+ca931c4274b8404d	8x3	2026年3月\n少女们的宝箱\n兑换所用道具	m:item_exchange_resource_message:b2508086
+2821284e81dbf8e5	14.5x4	2025年1月「现在的搭档」中\n获得的勋章。\n在「现在的搭档」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:b5447580
+de4a6dad0e165d13	19x5	2019年「圣阿玛尔忒娅女子学院 体育祭\n－新兵训练营－」中获得的勋章。\n可在「圣阿玛尔忒娅女子学院 体育祭\n－新兵训练营－」特设兑换所\n兑换各种道具。	m:item_exchange_resource_message:ba444f96
+2e686e45133fe308	10x3	2019年\n池袋血腥之路\n兑换用道具	m:item_exchange_resource_message:ba28033a
+ff45cc0d9d4cc859	17x5	2022年1月\n「联盟共同战线」\n中获得的勋章。\n在「联盟共同战线」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:baf4ead6
 a579b62bee0aa47a	17x4	在委托点兑换所SPRING\n可兑换各种道具。\n点数设有期限。\n	m:item_exchange_resource_message:bafe75e9
+3e86ce01d7ce7fff	17x4	2025年11月「睦海的设备探访记\n～最短输入的彼方～」中获得的数值。\n在「睦海的设备探访记」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:bb3e497d
+52ec075123e9dec5	8x4	2025年9月\n后翼弃兵\n兑换所用道具	m:item_exchange_resource_message:bb5205d1
+00724a1d8afc29df	8x4	2025年7月\nChange My\nMind\n兑换所用道具	m:item_exchange_resource_message:bb706726
+203193cd99422960	8x1	维纳斯勋章	m:item_exchange_resource_message:bc3d833c
+c3cc3e23d37cd2e3	16.5x4	2019年「危险原型师 完结篇」中\n获得的勋章。\n可在「危险原型师」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:bc57e04a
+630f8b525b7dcbb9	8x5	2021年9月\n肮脏\n天使队\n～中野白日梦～\n兑换所用道具	m:item_exchange_resource_message:bd147f7e
+a5725f120b42f747	17x5	2021年11月\n「命运石之门 × 机甲爱丽丝联动」\n中获得的勋章。\n在「命运石之门联动」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:bd7833d2
+5cdebfb68d63a6d2	8x5	2021年7月\n强袭魔女\n联动活动\n兑换所用道具	m:item_exchange_resource_message:be3da5b5
+0c1553a3a06c66b1	10x1	万圣节糖果	m:item_exchange_resource_message:be531d15
+ab11f7c4704c39fb	9x4	2018年\n暑假特别任务\nActress魔鬼特训!!\n兑换用道具	m:item_exchange_resource_message:be742146
 06f10c5363fa1554	8x1	芦原小卖部兑换券	m:item_exchange_resource_message:bf9b5395
 e460c3867b1915e0	7x1	蒸汽勋章	m:item_exchange_resource_message:bf75bf47
 aeb43cacbf0fbaee	20x5	2026年1月最终进化武装赠礼\n活动中获得的券。\n在最终进化武装兑换所，可兑换武装。\n※2/9（一）14:59后将按金币×1000\n　进行转换	m:item_exchange_resource_message:bfc34157
+01bfa3a33fb9ebf3	20x4	2026年12月复刻「圣诞悬疑\n北海道特快」中获得的车票。\n在「圣诞悬疑」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:c0be162a
 b777d108b3fc47fe	7x1	剧情券IX	m:item_exchange_resource_message:c0dd0dea
 9c58a21d4519ae60	20x4	2023年12月复刻「机甲爱丽丝 ×\n战斗女子学园 联动」\n中获得的勋章。\n在特设兑换所，可兑换饰品。	m:item_exchange_resource_message:c0fe12b2
 c113b5d1466868d7	20x4	2022年2月复刻「小玉欢喜之诗\n-冬之阵-」中获得的勋章。\n在「小玉欢喜之诗 -冬之阵-」\n特设兑换所可兑换各种道具。	m:item_exchange_resource_message:c1dea617
+8275e988cc41c8a4	8x4	2024年11月\n摇曳露营△\n第三季联动\n兑换所用道具	m:item_exchange_resource_message:c2da6aca
+74bb45d1f69f1d2e	19.5x5	2022年7月\n「谐律者 花腔」中获得的\n预售票。\n在「谐律者 花腔」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:c3cc208d
+8a67626d438a6954	17x4	2021年3月\n「春天来临」中获得的勋章。\n在「春天来临」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:c4b49927
+4f7ceedc14ed7cb8	10x4	2020年7月复刻\n欢迎来到\n圣阿玛尔忒娅女子学院\n兑换所用道具	m:item_exchange_resource_message:c4fd8645
 55ae158351a89c05	8x1	指挥官模式专用	m:item_exchange_resource_message:c5ec15c5
+0c370df0bddbb288	19x5	2026年7月复刻\n「谐律者活动」中获得的\n预售票。\n在「谐律者活动」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:c6b89a8e
 1c19d2141bebc992	5x1	涂料勋章	m:item_exchange_resource_message:c06da8aa
 ae214c70e8b2390e	7x1	小摩艾	m:item_exchange_resource_message:c8a58e56
 a5a041ddf05aef11	20x5	2025年1月最终进化武装赠礼\n活动中获得的券。\n在最终进化武装兑换所，可兑换武装。\n※2/8（六）14:59后将按金币×1000\n　进行转换	m:item_exchange_resource_message:c8c471c1
 0f9b4f2923da5062	20x5	2023年7月「RPG Maker 系列联动\nCQO ～美里江的挑战书～」\n中获得的水晶。在「CQO\n～美里江的挑战书～」特设兑换所，\n可兑换各种道具。	m:item_exchange_resource_message:c8d39807
+527a116c446cc6ee	10x4	2018年\n欢迎来到\n圣阿玛尔忒娅女子学院\n兑换所用道具	m:item_exchange_resource_message:c9c2b74e
+3b80fe3c6e373bb5	15x5	2021年9月\n「TOKYO UNDERSHARD」\n中获得的申请书。\n在TOKYO UNDERSHARD特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:c9d8d033
+ba36e623489a1655	8x1	Actress庆典勋章	m:item_exchange_resource_message:c9e58b1d
 b9d3952f032ccb08	5x1	创彩勋章	m:item_exchange_resource_message:c9fdea4a
+bd513dcbd7f0818b	21x5	2023年5月活动剧情精选\n「屋岛重工·武装工厂参观」中获得的券。\n特设兑换所兑换各种奖励。\n※5/29（一）14:59后将按解析电池×2\n　进行转换	m:item_exchange_resource_message:c10a7ab3
+4c08387fb370ec90	20x5	2018年「未亡人搜查官阿拉克涅\n来自松茸的爱」中获得的红色信封。\n可在「未亡人搜查官阿拉克涅\n来自松茸的爱」特设兑换所\n兑换各种道具。	m:item_exchange_resource_message:c14bd1ad
+633697ee4ba13bd0	5.5x1	FG002勋章	m:item_exchange_resource_message:c35b529f
+70ad0daaa510ba27	20x5	2020年3月「死或生 Xtreme\nVenus Vacation × 机甲爱丽丝\n联动」中获得的泳池包。\n可在特设兑换所兑换霞的泳装。	m:item_exchange_resource_message:c43cd2ec
+8e88c66e73bdbbba	8.5x5	2022年8月\n祝100届夏日祭典！\n谐律者\nSymphony\n兑换所用道具	m:item_exchange_resource_message:c44a123c
+49140185356de320	21x5	2020年2月「致最喜欢的队长\n～来自Actress的爱～」中获得的少女心。\n可在「致最喜欢的队长\n～来自Actress的爱～」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:c76e62eb
+fff22651f394a05f	20x5	2021年6月\n「水花飞溅Gear全国大会篇\n-芦原VS桃学-」中获得的水。\n在「水花飞溅Gear全国大会篇」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:c79a0245
+fa1639f2fcdeac0e	16.5x4	2024年6月「秋叶原咖啡厅奋斗记」中\n获得的芭菲。\n在「秋叶原咖啡厅奋斗记」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:c82a9d13
+8aacbd3d7a0ea098	10x5	2021年2月\n大流士\nCOZMIC\nREVELATION联动\n兑换所用道具	m:item_exchange_resource_message:c310c961
+3d2be0eaa5049577	9x4	2025年1月\n调查任务ver.2β2\n指挥官击破任务\n兑换所用道具	m:item_exchange_resource_message:c556b3ce
+46455ee659688df1	20x4	2018年「杏奈的试★一试」中\n获得的勋章。\n可在电视台的「杏奈的试★一试」\n特设兑换所兑换各种奖品。	m:item_exchange_resource_message:c697b32a
+64dcb76de3b20868	19x5	2021年12月\n「年末中野巨奖梦 -啾哩～\n圣诞咯♪-」中获得的勋章。\n在「年末中野巨奖梦」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:c0707c58
+68d76351e75cc48d	8x5	2024年3月\n成子坂喜剧\n浪速道顿堀\n全席大餐\n兑换所用道具	m:item_exchange_resource_message:c846d1bf
+2d896db5769c5513	8x5	2026年5月\n安全运动×\n哥特式魔法少女\n继续\n兑换所用道具	m:item_exchange_resource_message:c890d3e6
+d7c1c99be807df70	19x4	2025年4月复刻「机甲爱丽丝 ×\n战斗女子学园 联动」\n中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:c4207bb1
+e26a5645adaa57f3	19x4	2022年12月「难攻不落！ 风云肌肉·\n城堡乐园」中获得的勋章。\n「风云肌肉·城堡乐园」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:c4265e90
+028e19f73067cf0e	8x1	活动用勋章	m:item_exchange_resource_message:c7853b9c
+4ea40402f753ce3c	8x4	2023年8月\n初音未来\n联动活动\n兑换所用道具	m:item_exchange_resource_message:c14454e8
+ce7c7be726824224	10x5	2022年4月\n机甲爱丽丝 ×\n战斗女子学园\n联动\n兑换所用道具	m:item_exchange_resource_message:c46870cb
+c5831a3832f4c915	8x3	2019年\n画得出来吗？\n兑换所用道具	m:item_exchange_resource_message:c49610d1
+68847c2161e2b1b3	8x1	圣诞勋章	m:item_exchange_resource_message:c1710958
 510b1e94b2e83eb9	3x1	委任状	m:item_exchange_resource_message:c2393523
+9266c4f87bf07e12	8.5x1	茁壮'23勋章	m:item_exchange_resource_message:c7151100
+a99880f2a92c79e3	21x5	2019年12月复刻「女神装置\nSOL 猛禽联动 成子坂塑料模型部」\n中获得的勋章。\n在「成子坂塑料模型部」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:ca18a783
+9c8845fadd48610a	8x3	2026年9月复刻\n钓鱼之日\n兑换所用道具	m:item_exchange_resource_message:ca9684cc
 f570a32b556d4e11	20x4	2021年7月复刻「苍天双鹰球\n－修女X的陷阱－」中获得的勋章。\n在「苍天双鹰球 －修女X的陷阱－」\n特设兑换所可兑换各种道具。	m:item_exchange_resource_message:cad4ccfd
+db110acabf38f7d4	19x4	2021年3月复刻「加油！跳鲣队」中\n获得的会员证。\n加油！跳鲣队\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:cb1baf0e
 b27b6adf6f4cbc89	5x1	作业确认书	m:item_exchange_resource_message:cb3bb074
+47c3d2acab7153ec	19.5x5	2023年6月活动剧情精选\n「奶农天国!」中获得的券。\n特设兑换所兑换各种奖励。\n※7/10（一）14:59后将按解析电池×2\n　进行转换	m:item_exchange_resource_message:cbb4a331
+833e8335c7fa547a	8x5	2023年5月\n强袭魔女\n联动活动\n兑换所用道具	m:item_exchange_resource_message:cbd8ef9d
+db1619a26218fb30	19x5	2018年「桑蒂·拉娜的大型VICE\n战斗训练」中获得的报告书。\n可在AEGiS的「桑蒂·拉娜的大型VICE\n战斗训练」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:cc296aa8
+9659eb043414dfea	8x4	2026年1月\n成子坂的新年\n-午年篇-\n兑换所用道具	m:item_exchange_resource_message:cca05637
+932b546b41eb82ab	7x5	2019年\n秋日丰收祭\n～新米\n能吃几合？～\n兑换用道具	m:item_exchange_resource_message:cd9e9532
+3020bfa158ee37a8	19x5	2025年9月复刻\n「强袭魔女 × 机甲爱丽丝\n联动活动」中\n获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:cda06528
 171d9c87c343c929	17x4	在委托点兑换所WINTER\n可兑换各种道具。\n点数设有期限。\n※将于3/7（四）14:59消失	m:item_exchange_resource_message:cdf9457f
+c27e07a9e1d653e0	9x4	2018年\n成子坂塑料模型部\n兑换所用道具	m:item_exchange_resource_message:ce0aaba4
+e8c5f4769f853786	10x4	2021年11月复刻\n桌面军队\n联动\n兑换所用道具	m:item_exchange_resource_message:ce388f5c
+4a16028d6973e3f0	9x3	2022年7月\n追忆的梦幻曲\n兑换所用道具	m:item_exchange_resource_message:ced6a949
+96f7629a9a0604cf	16.5x4	2026年6月复刻「江户川活动」中\n获得的勋章。\n在江户川活动特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:ced514a3
+76ebb9ba1eae5e73	9x4	2021年12月复刻\n成子坂塑料模型部\n兑换所用道具	m:item_exchange_resource_message:cf583f61
+d9692aa5b61b0871	19x4	2026年8月\n「初音未来 × 机甲爱丽丝\n联动活动」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:cf5224b9
+44b916a0ebe72049	9x3	2025年2月\n快去告白确认心意\n兑换所用道具	m:item_exchange_resource_message:cfe86a4c
 d39a73bc08998574	5x1	追忆勋章	m:item_exchange_resource_message:d0aef83a
+9c0a16e10e73148a	10x1	周年勋章	m:item_exchange_resource_message:d1eefd71
 ecd024177f3e8b1f	2x1	马	m:item_exchange_resource_message:d2d80744
+2d3312e81afa0067	20x5	2023年4月活动剧情精选\n「欢迎光临不动路商店街」中获得的券。\n特设兑换所兑换各种奖励。\n※5/8（一）14:59后将按解析电池×2\n　进行转换	m:item_exchange_resource_message:d3bfd55d
+5715b74cbbc37719	19x4	2026年12月「银河特急\n银河☆地铁联动活动」中\n获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:d3cb832e
+e84ff9436b6cc952	10x1	星区通用大米券	m:item_exchange_resource_message:d3e6c441
+58be74a5f01686b0	5x1	加油勋章	m:item_exchange_resource_message:d4a69360
+194cc902080cb6ab	9x4	2023年8月\nCQO\n～复活的美里江～\n兑换所用道具	m:item_exchange_resource_message:d4e0ae9f
 4f24435338bbb3c9	4.5x1	SW勋章R	m:item_exchange_resource_message:d5a0beee
+e678226dbac008f6	8x3	2022年5月\nN・M・T\n兑换所用道具	m:item_exchange_resource_message:d6dddf25
 3ff028a8ce5eabdc	7x1	哥特勋章	m:item_exchange_resource_message:d6e88295
+29bd0e0db0bd8e83	20x5	2020年6月「Mia in small worlds\n～米娅的奇妙世界之旅～」中获得的勋章。\n可在「Mia in small worlds\n～米娅的奇妙世界之旅～」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:d8e9cd83
+659e3a462a3e3908	19x4	2022年6月复刻「加油！跳鲣队」中\n获得的会员证。\n加油！跳鲣队\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:d9ae00e0
+8ae5b5176716a1f0	19x4	2023年3月「机甲爱丽丝×\n机甲少女 Frame Arms Girl with\n创彩少女庭园」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:d11f287a
+9d4774a5f54ce772	20x4	2024年12月复刻「圣诞悬疑\n北海道特快」中获得的车票。\n在「圣诞悬疑」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:d20bb9c4
 7c4d71bd1f4292af	19x4	2023年10月「雌山羊与雏鸟」中获得的\n勋章。\n在「雌山羊与雏鸟」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:d39db7aa
+46c4ef131e9a6a77	8x5	2024年7月复刻\n武运\n-MARTIAL\nDESTINY-\n兑换所用道具	m:item_exchange_resource_message:d52fcd6c
 8ae63a70b418785f	8x1	大阪烧勋章	m:item_exchange_resource_message:d63e80cc
+04a65855fc032365	8x3	2023年5月\n成长期任务\n兑换所用道具	m:item_exchange_resource_message:d96d4073
+6bd7f766d8f8e456	8x5	2021年5月\n一看就懂！\n这样的事、\n那样的事\n兑换所用道具	m:item_exchange_resource_message:d543e107
+d2b6a420e9fbc912	9x5	2019年\nCrystal Quest\n在线\n～美里江复活～\n兑换用道具	m:item_exchange_resource_message:d623bf3f
+b14c10f96d234795	18x5	2020年12月\n「圣诞悬疑　北海道特快」\n中获得的车票。\n在「圣诞悬疑」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:d645f327
+a5f85ac2525ea10d	9x3	2024年6月\n创彩少女庭园联动\n兑换所用道具	m:item_exchange_resource_message:d785bb39
+8dd6b5a663942195	20x4	2026年10月复刻「诺艾尔与万圣节之夜」\n中获得的勋章。\n在「诺艾尔与万圣节之夜」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:d833f2c7
 41c3a81244a60719	3x1	收据	m:item_exchange_resource_message:d1903b3f
+894a3745b3ec065a	15x4	2018年「小琳探险队」中\n获得的摄影带。\n可在「小琳探险队」特设兑换所\n兑换各种奖品。	m:item_exchange_resource_message:d4221cc4
 35a590edb6f4a20b	21x5	2023年6月活动剧情精选\n「杏奈的问答蹦！蹦！」中\n获得的券。在特设兑换所可兑换奖励。\n※7/3（一）14:59后将按解析电池×2\n　进行转换	m:item_exchange_resource_message:d9010cdf
+31bd01afd577e8b0	21x5	2023年12月「年末中野巨奖梦\n奖池累积　啾哩～圣诞咯♪」\n中获得的勋章。\n「年末中野巨奖梦 奖池累积」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:d9236e28
 fc38d36bc6ea82d9	6x1	礼节令	m:item_exchange_resource_message:d9342ae7
+9448ef97b3ce3faa	16x5	2024年9月「命运石之门 ×\n机甲爱丽丝联动」中\n获得的勋章。\n在「命运石之门联动」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:d0038988
+4285dcb73004fdd5	10x4	2022年12月复刻\n欢迎来到\n圣阿玛尔忒娅女子学院\n兑换所用道具	m:item_exchange_resource_message:d64829ab
 95e74cb2ca45adfd	17.5x5	紧急任务β中获得的点数。\n在限时素材商店，\n可兑换各种奖励。\n点数设有期限。\n※将于9/8（二）14:59消失	m:item_exchange_resource_message:d66791d0
+3fc60b92e663111c	19x3	2026年9月「看不见的战斗-BLACK BOX-」\n中获得的报告书。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:d75952d5
+6a616010f71bc152	20.5x4	2023年4月复刻「水花飞溅Gear全国\n大会篇 -芦原VS桃学-」中获得的兑换券。\n在「水花飞溅Gear全国大会篇」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:d79793bd
+f0530d7140ced910	21x5	2020年4月「加油！跳鲣队\n～出发吧成子坂军团～」中获得的会员证。\n可在「加油！跳鲣队\n～出发吧成子坂军团～」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:d2571401
+4b86ac8bb774e931	6x1	若叶勋章	m:item_exchange_resource_message:d5309472
+8f3d5a57a98ddf80	6.5x1	周年勋章5	m:item_exchange_resource_message:d6833968
+60468b98244c0e2e	8x4	2022年6月\nDOAXVV×\n机甲爱丽丝联动\n兑换所用道具	m:item_exchange_resource_message:d7289996
 cbca8187c29f8e82	20x4	2024年1月复刻「苍天双鹰球\n－修女X的陷阱－」中获得的勋章。\n在「苍天双鹰球 －修女X的陷阱－」\n特设兑换所可兑换各种道具。	m:item_exchange_resource_message:d8616313
 e09b526216f71b82	8x1	海岛勋章	m:item_exchange_resource_message:da1021b8
 510bcb0335dc32fc	3x1	战利品	m:item_exchange_resource_message:da32434f
+1572cf4edaef1c65	19x4	2024年8月「调查任务ver.2α\n指挥官击破任务」中获得的勋章。\n「调查任务ver.2α 指挥官击破任务」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:dabd500a
 306af40a98adb55f	21x5	2025年1月快乐新年编年史中\n获得的勋章。在快乐新年编年史\n兑换所可兑换各种奖励。\n※2/7（五）14:59后将按金币×1\n　进行转换	m:item_exchange_resource_message:daf995e4
+33bd2e93b3c4d546	10x1	康乃馨勋章	m:item_exchange_resource_message:db5024f3
+598f9f926662fa09	16x5	2022年11月「搞怪拍档 ×\n机甲爱丽丝 联动」\n中获得的勋章。\n在「搞怪拍档联动」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:dc2d28fc
+0563e9632c036a4b	10x4	2024年8月复刻\n桌面军队\n联动\n兑换所用道具	m:item_exchange_resource_message:dc8d20b2
+37ed3abe1e40d9cc	19x5	2025年10月复刻\n「东京偶像计划 ×\n机甲爱丽丝联动」\n中获得的申请书。「游泳少女」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:dc9df957
+d7a76b96778e351b	16x4	2025年11月复刻「江户川CLIMAX」中\n获得的勋章。\n在江户川CLIMAX特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:dc60bb4d
 ddfe3f9b9bfc6450	6x1	道顿堀勋章	m:item_exchange_resource_message:dc081285
+bef4fc7060e434bb	8x4	2022年9月\nActress\n安全运动实施中！\n兑换所用道具	m:item_exchange_resource_message:dc416450
 b82903124769daee	9x1	摇曳露营△勋章	m:item_exchange_resource_message:dca23bb9
+3fe96e1afce42d2f	8x3	2018·2019年\n跨年活动\n兑换所用道具	m:item_exchange_resource_message:dcbf044a
 704e8ee0e9fd87ea	8x1	编年史勋章	m:item_exchange_resource_message:dd689812
+3c39407b50ef4dd0	9x4	2020年12月复刻\n成子坂塑料模型部\n兑换所用道具	m:item_exchange_resource_message:dded908f
+a4c4ad03cf32f59f	17x4	2025年12月「寿屋 GRANDE FES\n联动活动」中获得的勋章。\n在联动活动特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:de3d709b
+c36045330c07d5e9	19x4	2018年「小玉探险队」中获得的战利品。\n大家的粉丝活动给了开发组全员\n莫大的鼓励。在此致以谢意，\n同时也请让我们为大家加油。	m:item_exchange_resource_message:de9cc546
+1d7aea80abad8d7a	8x4	2025年12月\n我编织的故事\n-圆梦调色记录-\n兑换所用道具	m:item_exchange_resource_message:de15f9d9
+b4801803eebad70c	7x4	2026年4月复刻\nAEGiS P-1GP\n热乎乎传说\n兑换用道具	m:item_exchange_resource_message:de25a786
 e027265b59e63019	17x5	2024年1月新春联合作战任务中\n获得的点数。在新春联合作战任务\n兑换所可兑换各种奖励。\n※1/29（一）14:59后将按金币×1\n　进行转换	m:item_exchange_resource_message:deafb72c
+26aac3b1a93449e5	8x3	2026年7月\n最终进化武装\n兑换所用道具	m:item_exchange_resource_message:ded785ed
 a8f09b2070397386	4x1	39勋章	m:item_exchange_resource_message:df3c059b
+990d3195b519b076	7x4	2019年·2020年\n哟～\n圣诞快乐♪\n兑换用道具	m:item_exchange_resource_message:df09582b
+c0b40006fcf2390c	6.5x1	周年勋章9	m:item_exchange_resource_message:df357543
+66b998abc5df24f3	20x5	2019年「第一次出Cos就选漫展\n也能原谅我吗？」中获得的名片。\n可在「第一次出Cos就选漫展\n也能原谅我吗？」特设兑换所\n兑换各种道具。	m:item_exchange_resource_message:df477670
+52cc0e91374b07ca	19.5x5	2021年10月\n「沙虎鲨 ～海洋世界·大洗～」\n中获得的勋章。\n「沙虎鲨 ～海洋世界·大洗～」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:dfb316de
 db41e3954a56a895	16x5	2022年6月「死或生 Xtreme\nVenus Vacation × 机甲爱丽丝\n联动」中获得的泳池包。\n在特设泳装兑换所，\n可兑换玛丽的泳装。	m:item_exchange_resource_message:e0b2f0ac
+3f1f546d426d7e30	19x4	2020年10月「东京之祭　～有神轿的\n风景～」中获得的黄豆粉棒糖。\n可在「东京之祭」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:e1b961e2
+ef20c413e2ad5613	10x4	2020年7月\n桌面军队\n联动\n兑换所用道具	m:item_exchange_resource_message:e1d52d4e
 3591acbe6e815df0	6x1	神树祭勋章	m:item_exchange_resource_message:e2a84c85
 4b5cef47ff4f9281	7x1	摸摸头勋章	m:item_exchange_resource_message:e2b6892e
 ae3ba5844423ee52	20x4	2021年1月复刻「饭团狂想曲」中\n获得的饭团。\n在「饭团狂想曲」特设兑换所，\n可兑换各种奖品。	m:item_exchange_resource_message:e02b9450
+459717cda25f7f39	21x4	2021年6月\n「桃学水花飞溅！」中获得的勋章。\n在「桃学水花飞溅！」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:e2f15d99
+dda478f034f1c2c1	13.5x4	2023年6月「6月的Mariage」中\n获得的勋章。\n在6月的Mariage特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:e3a93985
+644386f4035d8dba	9x4	2026年10月\n参宫桥高尔夫俱乐部\n-华丽的竞演-\n兑换所用道具	m:item_exchange_resource_message:e3b1235a
 186958cd39955113	2x1	新米	m:item_exchange_resource_message:e3d63913
 9ad17eaf6c59abb7	19x4	2027年1月「成子坂的新年 -未年篇-」中\n获得的羊。\n在新年特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:e3dd6ff6
+4cbf7c238601adfc	18x4	2025年3月复刻「代理队长攻击手\n薰子」中获得的勋章。\n在「代理队长攻击手薰子」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:e3e3a359
+81dc9ceecd37c4c0	13x4	2018年「饭团狂想曲」中\n获得的饭团。\n在AEGiS的饭团兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:e3fcecf6
+ad5c5cc33249b2c4	13.5x4	2025年6月「江户川CLIMAX」中\n获得的勋章。\n在江户川CLIMAX特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:e4b72736
 5f254e2da54fdff5	3x1	奶酪	m:item_exchange_resource_message:e4cc54dd
+131dd46e4023abc2	19.5x5	2023年9月复刻\n「沙虎鲨 ～海洋世界·大洗～」\n中获得的勋章。\n「沙虎鲨 ～海洋世界·大洗～」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:e4dc1e85
+e39720961a1d8dc4	10x4	2023年3月复刻\n机甲少女 Frame Arms\nGirl联动活动\n兑换所用道具	m:item_exchange_resource_message:e7a03336
+44b1e2052c35b6e2	8x3	2024年10月\n幻影娘娘\n兑换所用道具	m:item_exchange_resource_message:e7b13516
 eef47a4b7440a1b4	15.5x2	【β版】2026年02月_BU蓝奈＆阳子\n※注意事项	m:item_exchange_resource_message:e8a92fea
+3457c6b1084b1bf6	8x4	2026年2月\n桑蒂的\n强行军\n兑换所用道具	m:item_exchange_resource_message:e08d4952
+debdde0c5ef4fb0f	4x1	黑色信封	m:item_exchange_resource_message:e8e11b5c
+8ddf00f5f13c1966	19x4	2025年5月「桃园结义\n～桃荫学园文化祭～」中获得的勋章。\n在「桃园结义」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:e9c1e25e
+451ada9a4a42100f	8x4	2025年12月\n年末中野巨奖梦\nFINAL\n兑换所用道具	m:item_exchange_resource_message:e9cb09eb
+d0416f255e5f99f2	19x4	2023年10月「诺艾尔与万圣节之夜」中\n获得的勋章。\n在「诺艾尔与万圣节之夜」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:e09d2e9b
+61ecee864dbe5d0b	19x4	2022年4月复刻「机甲爱丽丝 ×\n战斗女子学园 联动」\n中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:e14b246d
+b4cf4b3003023264	15.5x4	2021年9月复刻「中野夜之梦」中\n获得的勋章。\n在「中野夜之梦」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:e22cc0aa
 e6097df5b8c9ac4f	8x1	委托点/AUT	m:item_exchange_resource_message:e33e4b97
 f5549d6c45408444	20x5	2020年4月复刻「未亡人搜查官阿拉克涅\n来自松茸的爱」中获得的红色信封。\n在「未亡人搜查官阿拉克涅\n来自松茸的爱」特设兑换所\n可兑换各种道具。	m:item_exchange_resource_message:e38c7d3f
+680f9d34f480b88b	9x5	2023年6月\n机甲爱丽丝\nExpansion\n联动活动\n兑换所用道具	m:item_exchange_resource_message:e40d69c3
+611ed29f639f1ae6	4x1	完成原稿	m:item_exchange_resource_message:e41a5684
 9b71db397e320708	20x5	2024年8月复刻「第一次出cos就在漫展，\n也能原谅我吗？」中获得的券。\n在「第一次出cos就在漫展，\n也能原谅我吗？」特设兑换所\n可兑换各种道具。	m:item_exchange_resource_message:e71f391d
+b838dcc50477d4dc	8x4	2024年8月复刻\n啪嗒啪嗒\n打水蝶泳\n兑换所用道具	m:item_exchange_resource_message:e357b9e3
 be38d3c2d2e9728d	5x1	江户川金鱼	m:item_exchange_resource_message:e834f7f0
 8a7757cb93232466	19x5	2022年2月复刻「小玉探险队」中\n获得的战利品。\n各位的粉丝活动，\n让开发组全体成员备受鼓舞。\n在此致以感谢，也会一直支持大家。	m:item_exchange_resource_message:e926aa40
+fc93bc03facaf890	18x4	2020年1月「2周年纪念活动\n成长期任务」中获得的勋章。\n可在「成长期任务」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:e2053d37
 221993f624892fca	20x4	2026年6月复刻「机甲爱丽丝 ×\n战斗女子学园 联动」\n中获得的勋章。\n在特设兑换所，可兑换饰品。	m:item_exchange_resource_message:e5954d6e
+dab79550a3472a34	6x1	感伤勋章	m:item_exchange_resource_message:e6300d43
+43858dede6843bf4	9x5	2024年9月\n天才美女科学家艾玛\n～被盯上的\nOutland杯～\n兑换所用道具	m:item_exchange_resource_message:e07929fc
+f6f1f2987f118fae	18x4	2025年5月复刻「竞速文鸟皮皮」中\n获得的勋章。\n可在「竞速文鸟皮皮」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:e8461a7d
 a60127ad00c56575	9x1	限时战术计划书	m:item_exchange_resource_message:e9528aca
 98c5ab0b32bee810	9.5x1	泳池包/女天狗	m:item_exchange_resource_message:e42299f6
+3da58a183659ace2	13.5x4	2025年8月「致有你的夏天」中\n获得的勋章。\n在致有你的夏天特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:e49545c1
 5bb8ada5d736e09a	20.5x5	2023年4月活动剧情精选\n「加油!跳鲣队」中获得的券。\n在特设兑换所可兑换各种奖励。\n※4/17（一）14:59后将按解析电池×2\n　进行转换	m:item_exchange_resource_message:e461256f
 d318d6070839cf34	7x1	Lyrical勋章	m:item_exchange_resource_message:e1141050
+12a4430296d756c3	5x1	星守勋章	m:item_exchange_resource_message:e4383473
+495c3b675fceafd1	20x3	2018年「代理队长主攻手薰子！」中获得的\n券。可在「代理队长主攻手薰子！」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:e9423574
+f1a0aec6d4507e83	9x4	2023年12月复刻\n成子坂塑料模型部\n兑换所用道具	m:item_exchange_resource_message:ea3360bd
+86c2ee6bbfcbd275	9.5x5	2024年7月\n边攒代币\n边闲聊练级\n有剧透\n兑换所用道具	m:item_exchange_resource_message:eae59289
 5135e8d342b4ea4a	6x1	启程勋章	m:item_exchange_resource_message:eb5ea97c
+dc6d905be1320b02	7x4	2019年\n有多少巧克力\n就有多少拥抱\n兑换用道具	m:item_exchange_resource_message:eb61f478
 e4196f7262f22ee1	7x1	BU强化程序勋章	m:item_exchange_resource_message:eb88ab25
+00e313004fd9b7c1	9x1	情人节勋章	m:item_exchange_resource_message:ec8ed4c1
+9e39708f5db8e5f1	10x3	2022年9月复刻\n紧拥马鞭草\n兑换所用道具	m:item_exchange_resource_message:ec058a12
+927b031697ea804c	19.5x5	2024年4月\n「Code Geass 反叛的鲁路修 ×\n机甲爱丽丝 联动活动」\n中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:ed41c2cf
 3bba5dc738c22d89	7x1	夹心糖勋章	m:item_exchange_resource_message:edced18a
+9ed2caf4226e6c24	9x3	2026年6月\n江户川假期\n兑换所用道具	m:item_exchange_resource_message:edd9eecd
+64cfa3004d50c11d	19x4	2025年7月「枢纽·头奖」\n中获得的勋章。\n枢纽·头奖\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:ee09feb4
+4d8d08403d785a0e	10x3	2023年7月\n成子坂回忆录\n兑换所用道具	m:item_exchange_resource_message:ee91d2b6
+43d2644bf32f44f1	20x3	2026年11月「Actress雀士安洁莉卡」\n中获得的点棒。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:eeabaa9e
 857d35e969adf450	20.5x4	2023年4月「成子坂喜剧 浪速大满贯」\n中获得的网球。\n在「成子坂喜剧 浪速大满贯」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:eedffced
+3112c4babf711c18	9.5x5	2022年8月\n年末赶稿 文艺殉情　\n～虚幻、脆弱、癫狂。\n这就是写作～\n兑换所用道具	m:item_exchange_resource_message:efcdbd1b
+0629c1cf9015509a	‰ ‰ 19x4	2020年1月「事务员天使‰欢迎你阳子」\n中获得的试镜照。\n可在「事务员天使‰欢迎你阳子」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:f0b092d9
 92552b23dfeeb447	7x1	朋友勋章	m:item_exchange_resource_message:f0e983c5
 f9a5416fcc7b5ae7	6x1	放松勋章	m:item_exchange_resource_message:f3a1bfbe
+9037ea876ccdb56b	9x3	2022年11月\n米娅与魔法点心\n兑换所用道具	m:item_exchange_resource_message:f3b680f9
+eab8ede1a18cbc15	20x5	2022年3月\n「啪嗒啪嗒打水蝶泳」\n中获得的泳池包。\n在「啪嗒啪嗒打水蝶泳」特设兑换所，\n可兑换服装。	m:item_exchange_resource_message:f3dacc55
+52eb60efffd1fb8f	19x4	2020年8月复刻「机甲爱丽丝 ×\n战斗女子学园\n 联动 成子坂篇」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:f3fe8b83
+aa6a102e5ed66035	8x3	2018年万圣节\n登录奖励\n兑换用道具	m:item_exchange_resource_message:f4a29efe
+385adf1698b290ab	20x5	2020年9月「学园祭的三人方阵\n～请务必要来～」中获得的游戏币。\n可在「学园祭的三人方阵\n～请务必要来～」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:f4c4d2e6
 4e3f2975008aeed0	20x5	2022年2月复刻「第一次出cos就在漫展，\n也能原谅我吗？」中获得的券。\n在「第一次出cos就在漫展，\n也能原谅我吗？」特设兑换所\n可兑换各种道具。	m:item_exchange_resource_message:f5aa96f3
+c9e2601ed421919c	8x4	2026年4月\nBU强化程序\n蛇神-I型\n兑换所用道具	m:item_exchange_resource_message:f5f0fa56
+4b90bce6a2269981	19.5x5	2023年4月活动剧情精选\n「中野夜之梦」中获得的券。\n特设兑换所兑换各种奖励。\n※4/24（一）14:59后将按解析电池×2\n　进行转换	m:item_exchange_resource_message:f6d48a81
+0064dbca7cb095a3	8x4	2025年6月复刻\nQuiz\n伴随星辰流转\n兑换所用道具	m:item_exchange_resource_message:f6ddabd1
 393583db3b509cfe	2x1	灵符	m:item_exchange_resource_message:f9c96465
+f2d068912a00c748	9x5	2019年\n强袭魔女联动\n想要归去的天空\n兑换所用道具	m:item_exchange_resource_message:f9d45b96
+70b387e9a12c59b5	8x1	小杏奈玩偶	m:item_exchange_resource_message:f9f367c5
 ba219862b99f515e	21x5	紧急要击任务中获得的点数。\n在限时素材商店，可兑换各种奖励。\n点数设有期限。\n※6/15（二）14:59后将按金币×1\n　进行转换	m:item_exchange_resource_message:f044f277
 1e89b11f0b715d6f	3x1	好评	m:item_exchange_resource_message:f49dc3fa
+494f5495cf9e2693	10x4	2025年11月\nQuiz\n江户川名胜漫步\n兑换所用道具	m:item_exchange_resource_message:f64ca683
+0f8b89e9a90a1ef5	16.5x5	2021年4月\n「Quiz 苍月之夜」中获得的\n杯垫。\n在「Quiz 苍月之夜」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:f78cee9d
+3eab4cd124f50000	19x4	2024年11月复刻「加油！跳鲣队」中\n获得的冰淇淋苏打。\n加油！跳鲣队\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:f81b363f
+4621fbd9fdf802d6	9.5x5	2022年10月\n大流士爆裂\nCS核心＋太东\n／世嘉 组合包联动\n兑换所用道具	m:item_exchange_resource_message:f92a3b8c
+74d01b70c63077bc	19x4	2022年10月「酉市 哟哟哟咿 哟哟哟咿\n御徒町」中获得的熊手。\n「酉市 哟哟哟咿 哟哟哟咿 御徒町」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:f430b248
+ddc773ca0ced6cfd	8.5x1	达成印章'18夏	m:item_exchange_resource_message:f485a2ad
+023fa0341c655d5d	8x5	2024年3月\n交叉路口\n改变的\n与不变的\n兑换所用道具	m:item_exchange_resource_message:f526f80f
 a8db253ef17ad77d	9x1	每日战术计划书	m:item_exchange_resource_message:f529cca9
+1343c50a5f8a2af9	20x4	2026年5月复刻「难攻不落！ 风云肌肉·\n城堡乐园」中获得的勋章。\n「风云肌肉·城堡乐园」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:f557d4e9
+97a4c3adaa4bcc9c	19.5x5	2022年10月复刻\n「沙虎鲨 ～海洋世界·大洗～」\n中获得的勋章。\n「沙虎鲨 ～海洋世界·大洗～」\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:f669b16b
+e7ca30e889a269a8	9x4	2026年12月复刻\n成子坂塑料模型部\n兑换所用道具	m:item_exchange_resource_message:f886cf53
+7c9010c89638ed4f	15.5x4	2024年5月复刻「中野夜之梦」中\n获得的勋章。\n在「中野夜之梦」特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:f0996f44
+f34c17c90c3e4bfe	10x4	2020年5月复刻\n机甲少女 Frame Arms\nGirl联动活动\n兑换所用道具	m:item_exchange_resource_message:f5159cd8
+7b5840493f256c9d	20x4	2019年「酪农物语\n～寻奶千里暴走半岛～」中获得的勋章。\n可在「酪农物语 ～寻奶千里暴走半岛～」\n特设兑换所兑换各种道具。	m:item_exchange_resource_message:f6815ff2
+da2e1137fef8a473	17x4	2019年·2020年「窈窕淑女」中\n获得的战利品。\n可在「窈窕淑女」特设兑换所\n兑换各种道具。	m:item_exchange_resource_message:f7788e33
+91e9c6263b0c4b99	19x4	2023年2月「活死人巧克力」\n中获得的爱心。\n活死人巧克力\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:f47477a6
+812e4b044f61c096	7x1	莉莉安娜软糖	m:item_exchange_resource_message:f2719069
+fad53d271c7c1166	19x4	2022年12月「＃可以当作\n圣诞约会照来用哦」中获得的照片。\n＃可以拿去当圣诞约会照哦\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:f9467720
+341ae15c69be8c9c	19x5	2020年11月\n「东京偶像计划 ×\n机甲爱丽丝联动」\n中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:f9907579
 ae926c0e86cdcee7	14.5x2	【β版】2026年02月_BU蓝奈必得\n※注意事项	m:item_exchange_resource_message:fa1c8004
+ae7d70d2e21dac75	9.5x5	2019年\n年末赶稿 文艺殉情\n～虚幻、脆弱、疯\n狂。这就是执笔～\n兑换所用道具	m:item_exchange_resource_message:fa6207f7
 5ef7accbe83445aa	4x1	EX勋章	m:item_exchange_resource_message:fa7538b0
+cfc688ec754a2720	10x5	2019年\n机甲爱丽丝 ×\n战斗女子学园\n联动\n兑换用道具	m:item_exchange_resource_message:fa406500
+46a497ea3657f4ec	8x3	2021年10月\n牛与山羊与父亲\n兑换所用道具	m:item_exchange_resource_message:fab405ae
+659eb72740084620	18x4	2022年4月复刻「竞速文鸟皮皮」中\n获得的勋章。\n可在「竞速文鸟皮皮」特设兑换所\n兑换各种奖励。	m:item_exchange_resource_message:faf3b593
 97803ef1c7e48343	21x5	紧急要击任务中获得的点数。\n在限时素材商店，可兑换各种奖励。\n点数设有期限。\n※11/4（四）14:59后将按金币×1\n　进行转换	m:item_exchange_resource_message:fafa2bf5
+03abc72feacc8ea1	10x3	2026年2月复刻\n成子坂回忆录\n兑换所用道具	m:item_exchange_resource_message:fb7e9e51
 186ab3709e80b4f3	19x5	2024年4月复刻「小玉探险队」中\n获得的战利品。\n各位的粉丝活动，\n让开发组全体成员备受鼓舞。\n在此致以感谢，也会一直支持大家。	m:item_exchange_resource_message:fb9305ae
+457bac7cde2ab600	14.5x4	2024年1月「盗贼所缘千金樱」中\n获得的埋藏金。\n在盗贼所缘千金樱特设兑换所，\n兑换各种奖励。	m:item_exchange_resource_message:fbc4e8f0
 1d3d0bd9718332c9	21x5	紧急要击任务中获得的点数。\n在限时素材商店，可兑换各种奖励。\n点数设有期限。\n※5/8（一）14:59后将按金币×1\n　进行转换	m:item_exchange_resource_message:fc6a5303
+43ac462ca3e32a04	20x4	2023年11月「机甲爱丽丝 ×\n战斗女子学园 联动\n失落的圣诞节篇」中获得的勋章。\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:fc4831f4
+dd47a18a0c92de6b	19x4	2025年8月复刻「加油！跳鲣队」中\n获得的会员证。\n加油！跳鲣队\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:fcc55f3c
+253071cb2e12a7fe	10x5	2025年3月\n机甲爱丽丝 ×\n战斗女子学园\n联动\n兑换用道具	m:item_exchange_resource_message:fcd01df6
 869eade9b7e29b3a	4x1	SW勋章	m:item_exchange_resource_message:fd5d515a
+6a8713d7bfe7440b	8x3	2021年9月\nAEGiS官配眼镜\n兑换所用道具	m:item_exchange_resource_message:fd7c1944
 1903a4f6c2e3ef60	21x4	2026年4月复刻\n「追忆的梦幻曲」中获得的勋章。\n在「追忆的梦幻曲」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:fd63db81
 4cda6156367bf150	19x4	2022年3月「第63届乡湾育英高中\n体育祭」中获得的饭团。\n在第63届乡湾育英高中体育祭特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:fdba7cd4
 bf0bc22f0a056e6e	6x1	高尔夫球	m:item_exchange_resource_message:fdc97229
+114111f87e330571	5x1	武装勋章	m:item_exchange_resource_message:fe3b7b2f
 40b7a2c45e1e5621	9x1	足球勋章	m:item_exchange_resource_message:fe01788f
 64e985ae96d4978a	17.5x5	紧急要击任务β中获得的点数。\n在限时素材商店，\n可兑换各种奖励。\n点数设有期限。\n※将于10/14（三）14:59消失	m:item_exchange_resource_message:fe586993
 0af438dd9b30028d	20x4	2023年1月「百家聪鸣 ～执着的前方～」\n中获得的勋章。\n在「百家聪鸣 ～执着的前方～」特设兑换所，\n可兑换各种奖励。	m:item_exchange_resource_message:fecaae24
 b0b20d54f660db65	6x1	登机牌	m:item_exchange_resource_message:fef51821
+0d70bde8c47881d5	8x5	2026年7月\n魔法少女奈叶\n联动活动\n兑换所用道具	m:item_exchange_resource_message:ff6c4123
+3b5edc0106e7ad94	9x1	希尔菲II勋章	m:item_exchange_resource_message:ffad7c3d
+95a20637486d1f08	19x4	2024年6月「疾驰！迷你四驱车\n成子坂GP」中获得的贴纸。\n疾驰！迷你四驱车成子坂GP\n特设兑换所兑换各种奖励。	m:item_exchange_resource_message:fff46d21

@@ -1,0 +1,38 @@
+h	sig	zh	ctx
+f371eb37a3dab90e	{0} 7x1	{0}天有效功能	m:subsc_message:0c4199e6
+f3a9e88a2fad0fec	15x1	每日获得的道具（首日份）	m:subsc_message:5a16a355
+33c5a8bc5f6dfd11	11x1	立即获得的道具	m:subsc_message:6c247350
+84bbda687b9836e8	{0} 3x1	{0}天	m:subsc_message:6f57d5ec
+a8893f815979cc00	{0:#,#} 7x1	DMM点数 {0:#,#}	m:subsc_message:6ffbf04a
+96afecddabb336dc	{0} 47x3	在该通行证有效期内，可以预约要解析的贝壳。\n每台解析机1次最多可预约{0}个要解析的贝壳。\n根据各通行证的使用情况，可能会达到5台以上，但最多只能使用4台。	m:subsc_message:025d41f4
+f699bb8760ac028b	7x1	高级通行证	m:subsc_message:33c08656
+9fbf38faf070068b	10x1	每日获得的道具	m:subsc_message:35d6e540
+7a40416513843492	{0} {1} 6x1	{0}（{1}天）	m:subsc_message:59e613d9
+4c1e9b5606a63288	18x1	已持有同一通行证，无法购买	m:subsc_message:72c67fdf
+67da2529fc7c7bca	{0} 5x1	{0}开始使用	m:subsc_message:78ab08a8
+fcc8a6692575a10a	{0} 10x1	贝壳解析预约＋{0}台	m:subsc_message:87a55f5f
+b968b0b5c22b9fd6	{0} {1} {2} {3:00} {4:00} 7x2	{0}/{1}/{2} {3:00}:{4:00}\n自动开始	m:subsc_message:123d342f
+2bdb5185c09d5f91	{0} 9x1	贝壳持有上限＋{0}格	m:subsc_message:730d87f6
+9934bc58f133bf2f	{0} 18x1	是否消耗{0}个克拉购买？	m:subsc_message:821ecbfb
+c357582c0a2a86cf	{0} {1} {2} 13x3	{2}：未领取的{0}天份\n每日获得的道具\n{1}	m:subsc_message:2877dbfe
+57883fd1a6b62787	17x1	该通行证使用中，无法购买	m:subsc_message:3967df90
+40a616662bfe140a	{0} {1:00} {2:00} {3:00} {4:00} 11.5x1	有效期至{0}/{1:00}/{2:00} {3:00}:{4:00}	m:subsc_message:31441d8b
+c3735c052c16b09c	16x1	通行证已自动开始使用	m:subsc_message:57958c16
+aff50eabb92cf8e4	7x1	动作测试通行证	m:subsc_message:93627a2d
+7bbf06f17c1a1fed	5x1	各商品详情	m:subsc_message:567321ee
+4ec0870d5f2520dc	18x1	同一通行证使用中，无法购买	m:subsc_message:871977d6
+baf404d6be17a099	16x1	立即获得的道具（已领取）	m:subsc_message:948386d8
+f4b878a2b91c3f8c	5x1	未用通行证	m:subsc_message:5492378b
+3bf042eab7efbceb	80x2	在该通行证有效期内，贝壳的持有上限会扩展。\n该通行证有效期结束时，如持有的贝壳数量超过上限，将进入贝壳持有数超限状态，但已持有的贝壳不会消失。	m:subsc_message:a7d3f550
+81b6a56e414ef2a9	4x1	便利功能	m:subsc_message:a7035725
+c05225cebe90be50	4x1	使用	m:subsc_message:b6ce43f2
+636527d735460d52	21x1	持有未使用的通行证，无法购买	m:subsc_message:b313f087
+33f99e4907d16877	4x1	使用情况	m:subsc_message:d3d9a89c
+5ef7854398d2ce2b	24x5	选择「否」时，通行证会保留在持有中，\n但在开始使用前无法享受特典。\n\n若到上述时间仍未使用通行证，\n将自动开始使用。	m:subsc_message:d4bb5721
+4caa716828e52e3a	24x1	※有效期内登录时可获得道具※	m:subsc_message:d7903bd5
+857e397744ffce26	{0} 4x1	{0}使用中	m:subsc_message:e0dd5223
+dd7e0a26f636305f	6x1	购买定期通行证	m:subsc_message:e5bd8915
+5c90f8b68ef1520a	3x1	使用中	m:subsc_message:e763eeac
+d30962a188f5c36b	12x1	没有使用中的通行证	m:subsc_message:eb56b095
+217eb062df031e1c	{0} {1} 10x2	是否开始使用\n{0}（{1}天）？	m:subsc_message:f6cd25b6
+8de9368ba678e539	{0} 10x2	是否开始使用\n{0}？	m:subsc_message:f65bf4b7
