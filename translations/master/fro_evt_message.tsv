@@ -4,7 +4,7 @@ a081ab944f59383e	6x1	多功能厅	m:fro_evt_message:0a19e1be
 9dbf3336bfc2051c	7x1	希纳里瓦废矿	m:fro_evt_message:0a3581df
 5599038d35b3b318	9x1	大型VICE攻略战	m:fro_evt_message:0a4859d8
 c3d4556bde2507f8	8.5x1	大型VICE讨伐1	m:fro_evt_message:0a121636
-03d426b24c3dd0fb	14.5x1	#02『请放过我吧！』	m:fro_evt_message:0b3d6128
+03d426b24c3dd0fb	14.5x1	#02『请放我一马嘛！』	m:fro_evt_message:0b3d6128
 29750c7757e65ce1	4x1	感谢之心	m:fro_evt_message:0b6f6471
 1378d77a0fe62080	10.5x1	秋季作战·不期遭遇战3	m:fro_evt_message:00b8b1d9
 4927f92f226a815e	3x1	未中	m:fro_evt_message:0b9ac500
@@ -80,7 +80,7 @@ a94bab2e5e8e8edf	7x1	探索课：洞窟	m:fro_evt_message:1efaf27c
 f918a5eb9e95c978	6x1	预备姿势	m:fro_evt_message:1f95afe8
 428aed1be9390ad7	10.5x1	赫尔莫波利斯宙域 α带	m:fro_evt_message:1f4774f9
 ef487182c8b328ec	8.5x1	漫展会场(第1天)	m:fro_evt_message:1fb379d8
-41aba3536d13075f	12x1	一句话演出确认一句话	m:fro_evt_message:1fcca43f
+41aba3536d13075f	12x1	一言演出确认一言	m:fro_evt_message:1fcca43f
 edddeeaee37ad60b	13x1	停留在一处很危险	m:fro_evt_message:1fe9b85d
 457b328c3d9f1cbd	9x1	佐渡内陆的寒冷	m:fro_evt_message:2a8c5105
 c20f8eac9a0428ea	10.5x1	调查任务ver.2α／HARD	m:fro_evt_message:02a989eb
@@ -359,7 +359,7 @@ aa53a3a1260f88f1	7x1	演习：冷冻 D.2	m:fro_evt_message:8c235fe9
 5df22959d40f22dd	8x1	洞窟逃脱记	m:fro_evt_message:8d63941f
 bc2fd3b5be0af7ec	11x1	【周回用】探险：V-HARD	m:fro_evt_message:8d915842
 eb49f7deb83f114c	14x1	试用：加纯/京/安洁莉卡	m:fro_evt_message:8dc7167d
-8c870459bc1f9c7e	6x1	玛姬娜女王	m:fro_evt_message:8dd08d13
+8c870459bc1f9c7e	6x1	马吉娜女王	m:fro_evt_message:8dd08d13
 9b9ef8ba1507b4d8	8x1	默克伍德宙域	m:fro_evt_message:8e2a7c4c
 6ef28c197f5ae86b	8x1	把糖果交出来～	m:fro_evt_message:8e0266d8
 345558cce542a4e6	5x1	战祸的预兆	m:fro_evt_message:8e573eb5
@@ -683,7 +683,7 @@ add379c2ec605dbc	5x1	起飞	m:fro_evt_message:97b4d85f
 c2ca1e53698133c0	11x1	极限任务：古代秘宝	m:fro_evt_message:97b776c5
 1a286d11984f7ed1	4x1	真相之门	m:fro_evt_message:97c2e404
 15f6e533b1b8259d	4x1	休息时间	m:fro_evt_message:97e19397
-2df902f4303689f1	7.5x1	一句话确认MAP	m:fro_evt_message:98b300dd
+2df902f4303689f1	7.5x1	一言确认MAP	m:fro_evt_message:98b300dd
 690b6ecdeb5baea1	8x1	喜欢小的！	m:fro_evt_message:98caf4fa
 b4e03b36895cd08b	5x1	凯奥斯宙域	m:fro_evt_message:98cd3719
 53861c8e25a0dd3f	9x1	A:邂逅之海区	m:fro_evt_message:98e77dd0
@@ -892,7 +892,7 @@ ee1b6cf949e10e70	7x1	警卫部长	m:fro_evt_message:3755a86f
 3b4e43793229d695	6x1	终末的前方	m:fro_evt_message:3772fef3
 747a6a860b2bd9fa	10.5x1	攻击用大型VICE群2	m:fro_evt_message:3776e1ef
 4dd5ec2b4c54107f	4x1	挤奶中	m:fro_evt_message:3891ecea
-2838de78df98f1d5	9x1	突击助推器	m:fro_evt_message:4025cf9b
+2838de78df98f1d5	9x1	突击推进器	m:fro_evt_message:4025cf9b
 9cf8414bf5285a02	10.5x1	攻击用大型VICE群1	m:fro_evt_message:4071d179
 aa857ff85517e8d9	4x1	潜伏训练	m:fro_evt_message:4152f3cc
 7f153b241d1a69af	12x1	高难度地图验证用NORMAL	m:fro_evt_message:4177efae
@@ -962,7 +962,7 @@ acc45f3374d3d756	5.5x1	补休：第3天	m:fro_evt_message:8807a261
 34d01535b39f5be4	10.5x1	特殊宙域地图验证用3	m:fro_evt_message:9219a732
 378cb9ca7f02445a	7x1	栎木宙域	m:fro_evt_message:9412d7bb
 8c7bc11cdcae1301	5.5x1	极地宙域A案	m:fro_evt_message:9524c6f8
-ab0aab1719a63741	13.5x1	#05『头汤我先泡了』	m:fro_evt_message:9559f48b
+ab0aab1719a63741	13.5x1	#05『头汤我就收下了』	m:fro_evt_message:9559f48b
 c578c3e3105a7590	3x1	谜之门	m:fro_evt_message:10751c8d
 f5bded1fe95dbe0e	10.5x1	秋季作战·不期遭遇战8	m:fro_evt_message:12803a1e
 5548de05db7265c2	9x1	稀有：需要游玩	m:fro_evt_message:13291f7b
@@ -1449,7 +1449,7 @@ d5cb4969f5d2d814	4x1	不祥之风	m:fro_evt_message:cc003ace
 11e43ca4077c0414	12x1	模拟器：蝎之型	m:fro_evt_message:cca634db
 a6b232b537534c3c	6x1	混沌的介入	m:fro_evt_message:ccb1bc10
 e0bb50468305d606	8.5x1	目标预定探查地点B	m:fro_evt_message:cd5df8b9
-c9c979efaf45bd17	11x1	改变我的心意	m:fro_evt_message:cd8da114
+c9c979efaf45bd17	11x1	改变心意	m:fro_evt_message:cd8da114
 12209a36f1f5eec0	8x1	超强的稀有敌人	m:fro_evt_message:cd13eb9a
 3156fe90fc958467	5x1	大街	m:fro_evt_message:cd879bf4
 eb602e5a72965f0f	10x1	杂兵：限时挑战	m:fro_evt_message:cd975c05
@@ -1477,7 +1477,7 @@ c76f6bd6ac765c0c	5x1	雄伟的大自然	m:fro_evt_message:d1f249df
 9a569220ab80a267	5x1	帕迪宙域	m:fro_evt_message:d2be6d4f
 30ec367ec8658905	10x1	幻觉、幻听、社长……	m:fro_evt_message:d2d0c183
 b99dbea14ff5cf57	9x1	漫展训练活动	m:fro_evt_message:d2e9bec0
-4d4f3679bcc4c652	6x1	猪排咖喱	m:fro_evt_message:d3e96ae0
+4d4f3679bcc4c652	6x1	凯旋猪排咖喱	m:fro_evt_message:d3e96ae0
 cd85b1e119a49f4e	5x1	平日的感谢	m:fro_evt_message:d4c83d6a
 7ea1286d1ad287e7	5x1	天狼宙域	m:fro_evt_message:d4efaa7d
 cd1eaa5b9c1929da	8x1	一日队长的绶带	m:fro_evt_message:d5bd059a
@@ -1676,7 +1676,7 @@ a20964e17ec53554	12x1	东之洞窟「劳德诺奇」	m:fro_evt_message:eae068c1
 e6f708e5c6c53bcc	4x1	仆从	m:fro_evt_message:eb479822
 a192cec9de94c697	4x1	涩谷神南	m:fro_evt_message:ebba8d6f
 e9a22bb7c51c751c	8x1	时空的　扭曲	m:fro_evt_message:ebba6030
-fa17da9e72877534	13.5x1	#08『猪排咖喱的香气』	m:fro_evt_message:ebe88836
+fa17da9e72877534	13.5x1	#08『凯旋猪排咖喱的香气』	m:fro_evt_message:ebe88836
 07c954ccaf63dcaa	9x1	指挥官击破报告	m:fro_evt_message:ec2a5c3b
 92405fa67a1aa669	12x1	重力防护	m:fro_evt_message:ec3ce5b8
 2e8baae24f9db245	6.5x1	农业工厂F	m:fro_evt_message:ec006fa9

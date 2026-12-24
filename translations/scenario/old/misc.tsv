@@ -85,7 +85,7 @@ a6ebb52d5eab9788	\\@ 6x1	        拼图游戏\\@\\n    	s:minigame_PuzzleArrange
 7cdb2008cf1ff551	\\@ 12x1	        虚假爱情故事\\@\\n    	s:minigame_TRStory:0
 f90a58cba4e731b5	9x1	远打小游戏	s:minigame_Timing:0
 63ba201509182b99	4.5x1	250yd以上	s:minigame_Timing:2
-19bb24137d96c9b5	4x1	远打	s:minigame_Timing:3
+19bb24137d96c9b5	4x1	远打赛	s:minigame_Timing:3
 37aea9276b27bd78	4x1	无法测量	s:minigame_Timing:5
 a2dafa2ddd9786df	\\@ 8x1	            大幅超额完成目标!!\\@\\n        	s:minigame_Timing:10
 8d0c8cb9ee0c81be	\\@ 6x1	            完成目标!!\\@\\n        	s:minigame_Timing:11

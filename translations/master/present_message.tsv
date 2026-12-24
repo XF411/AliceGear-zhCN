@@ -62,7 +62,7 @@ af465bc6be90490e	15x5	和睦海一起做的Proj109。\n唤起制作手柄的\n�
 8bb6e4ab02e5ca61	19x5	情人节当天\n从阿德莱德那里收到的巧克力。\n口感顺滑，非常美味。\n2026年情人节\nActress信赖度＋100	m:present_message:2c45d58f
 1ab5ec2344194193	19x5	【雪莉 专用】\n雪莉喜欢的汉堡。据说用牛肉饼做的\n才叫汉堡，除此之外的\n都叫三明治。\nActress信赖度＋100	m:present_message:2c767494
 f7acc74ef0fcaa5b	9.5x4	【新居目安里 专用】\n赠送后\n信赖度上升\n效果：100	m:present_message:2d8c15e4
-28fe510e85891b3b	11.5x2	【队伍丛云 专用】\nActress信赖度＋100	m:present_message:2d9aeac4
+28fe510e85891b3b	11.5x2	【丛云队 专用】\nActress信赖度＋100	m:present_message:2d9aeac4
 d2785f7750b71351	16x5	情人节当天\n从直美那里收到的巧克力。\n入口即化的甜味在口中散开。\n2024年情人节\nActress信赖度＋100	m:present_message:2d68a19e
 714765835d168364	16x5	和勇一起做的烈焰之矛。\n唤起制作迷你四驱车的\n快乐回忆。\n信赖度不会上升。\n※使用期限：7/8（周一） 14:59	m:present_message:02e0090d
 44f5d05c69aa3fd9	16x5	情人节当天\n从光那里收到的巧克力。\n让身心都融化的甜蜜。\n2023年情人节\nActress信赖度＋100	m:present_message:2e744a5a
@@ -418,7 +418,7 @@ ef57c0b9e40eaaf3	15x5	情人节当天\n从薰子那里收到的巧克力。\n收
 47fb091a2ea7cb29	8x1	御神小姐的巧克力	m:present_message:531a5339
 0c3687f38e0b4832	15x5	情人节当天\n从盟华那里收到的巧克力。\n让身心都融化的甜蜜。\n2023年情人节\nActress信赖度＋100	m:present_message:546e7a06
 eabe62294e165b80	19x5	【法蒂玛 专用】\n法蒂玛喜欢的网纹蜜瓜。\n据说在故乡也常吃。可以配面包\n或奶酪，也可以当饭后甜点。\nActress信赖度＋100	m:present_message:550a7b21
-cf933ed78fd033b2	7x1	舜的巧克力	m:present_message:555e3d58
+cf933ed78fd033b2	7x1	小舜的巧克力	m:present_message:555e3d58
 7ba761bca4efe842	6x1	龙子的巧克力	m:present_message:556b4042
 2092f7eb2c0afbf2	8.5x4	【须贺乙莉 专用】\n赠送后\n信赖度上升\n效果：100	m:present_message:574c4684
 eac546d8a375029a	2x1	最中饼	m:present_message:578b3cb3
@@ -430,7 +430,7 @@ c2958ca864ec22f6	6x1	红花的巧克力	m:present_message:634ec638
 a2e372a30dc57b97	8.5x4	【在贺奈奈 专用】\n赠送后\n信赖度上升\n效果：100	m:present_message:673c0d45
 450023ac2d6dc0c2	16x5	情人节当天\n从冈村小姐那里收到的巧克力。\n非常香甜美味。\n2022年情人节\nActress信赖度＋100	m:present_message:679eacda
 65bdc706d18c0ba3	19x5	【新居目安里 专用】\n安里喜欢的冲绳开口笑。\n房间里常备着小一号的，\n肚子有点饿时就能随手拿来吃。\nActress信赖度＋100	m:present_message:686a5291
-f6423f574b0bab7f	16x3	【队伍丛云 专用】\n赠送后信赖度上升\nActress信赖度＋100	m:present_message:687cadb1
+f6423f574b0bab7f	16x3	【丛云队 专用】\n赠送后信赖度上升\nActress信赖度＋100	m:present_message:687cadb1
 e21245d186760574	6x1	裕美的巧克力	m:present_message:693e02eb
 83504c6bdcfc264e	18x5	情人节当天\n从奈奈那里收到的巧克力。\n口感顺滑，非常美味。\n2026年情人节\nActress信赖度＋100	m:present_message:706fb6da
 b5b3685ab75d4721	7x1	葵的巧克力	m:present_message:709d9bb3
@@ -700,7 +700,7 @@ a880566c767a94a5	3x1	萩饼	m:present_message:b4a9f3c3
 c496a5f7f079ca7b	15x5	情人节当天\n从桃歌那里收到的巧克力。\n入口即化的甜味在口中散开。\n2024年情人节\nActress信赖度＋100	m:present_message:b7a778dc
 af40d4bb31b0f29b	21x4	和米娅一起做的柠檬挞。\n唤起制作点心的快乐回忆。\n信赖度不会上升。\n※保质期至：12/19（周一） 14:59	m:present_message:b7ad1104
 5823c9e81ba626bb	15x5	情人节当天\n从来弥那里收到的巧克力。\n好好品尝才是礼数。\n2020年情人节\nActress信赖度＋100	m:present_message:b7c16d90
-70f98ddfa9fa9be1	20x5	【兼志谷星 专用】\n星常买的威化饼。最近正在收集\n七人的十一人卡，还没抽到最爱的。\n（全26种/其中隐藏款2种）\nActress信赖度＋100	m:present_message:b7e73682
+70f98ddfa9fa9be1	20x5	【兼志谷星 专用】\n星常买的威化饼。最近正在收集\n七人的Eleven卡，还没抽到最爱的。\n（全26种/其中隐藏款2种）\nActress信赖度＋100	m:present_message:b7e73682
 db732f5cd0baa2eb	6.5x1	2周年贺礼	m:present_message:b8c5bcda
 42134d944875555a	15x5	情人节当天\n从丽塔那里收到的巧克力。\n让身心都融化的甜蜜。\n2023年情人节\nActress信赖度＋100	m:present_message:b010dff9
 3bf1f145232aef6a	20x5	【四谷裕美 专用】\n裕美喜欢的居酒屋烤鸡串。蘸满秘制\n酱汁，用炭火慢慢烤成。\n自己的规矩是第一单先点葱肉串。\nActress信赖度+100	m:present_message:b45b6a57

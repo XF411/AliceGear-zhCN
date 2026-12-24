@@ -8,7 +8,7 @@ a2c4de908a878a4e	3x1	扩容	m:page_armament_message:1ba2f27e
 d3e81ff14798a108	{1} {2} ℡ 11x1	℡Factor★{1} Lv.{2}	m:page_armament_message:1c0b9bc3
 91e4cd6e2e56921d	4x1	双枪	m:page_armament_message:1c18b1b7
 d5b86c693cbe710c	</color> <color=#e61836ff> 23x2	是否装备此插件？\n<color=#e61836ff>※当前装备的插件将被卸下</color>	m:page_armament_message:1f4c7fcf
-92fd408ce02ebfe2	{0} {1} 16x2	消耗{0}，\n以{1}格为单位扩展武装持有栏	m:page_armament_message:2ac0509b
+92fd408ce02ebfe2	{0} {1} 16x2	消耗{0}，\n以{1}格为单位扩展武装持有上限	m:page_armament_message:2ac0509b
 089555fcbbb81cc2	1x1	型	m:page_armament_message:2e0f4502
 92e6690404fb583d	{0} 4x1	·播放{0}	m:page_armament_message:2ec7c438
 079a1596058370ee	2x1	目的	m:page_armament_message:2f3e7339
@@ -43,7 +43,7 @@ ea06d2dec061d77c	2x1	特长	m:page_armament_message:8e5ea336
 f1eb881cc411d9c4	3.5x1	插件	m:page_armament_message:9ae863ce
 22a86b940909f976	7.5x1	EXCEEDS加入理由	m:page_armament_message:9c9bb0b5
 ec5c3dbe5db00288	3x1	技能	m:page_armament_message:9cd76d76
-a836d0d6a4a8698b	17x1	武装持有栏已扩展至上限	m:page_armament_message:9e88bfac
+a836d0d6a4a8698b	17x1	武装持有上限已扩展至最大	m:page_armament_message:9e88bfac
 5f77d5ad49b54109	1x1	月	m:page_armament_message:19c6189c
 2e9648f14508ffb0	8x1	主动技能	m:page_armament_message:32a0720b
 de16b7dcdb338cfa	{1} 9.5x1	™持有Stellar★{1}	m:page_armament_message:32e0d83d
@@ -79,7 +79,7 @@ f862ffdf3ca15e2f	4x1	步枪	m:page_armament_message:659d8503
 ac2dbceab82e9378	{0} {1} 6x1	·播放{0}:{1}	m:page_armament_message:3525e6db
 2fd5a0e05893fff2	{1} ℡ 9.5x1	℡持有Stellar★{1}	m:page_armament_message:6938bd84
 a710f0d1a2943ae6	17x1	是否装备此插件？	m:page_armament_message:8128ea6c
-9e7acec92a14807d	{0} {1} {2} 11.5x3	是否消耗克拉×{0}，\n将武装持有栏从 {1}\n扩展至 {2}？	m:page_armament_message:25102fce
+9e7acec92a14807d	{0} {1} {2} 11.5x3	是否消耗克拉×{0}，\n将武装持有上限从 {1}\n扩展至 {2}？	m:page_armament_message:25102fce
 5c88e4aab75fe5d2	{0} 8x1	已装备{0}	m:page_armament_message:67535ab5
 57c69d4eba2871ea	{0} {1} {2} {3} ℡ 13x1	℡【{2}】{3}或【{0}】{1}	m:page_armament_message:67701c02
 5c0507f6d3dbaaa9	2x1	年龄	m:page_armament_message:175349b1
@@ -91,7 +91,7 @@ efb2bbd266e83abc	{0} 4x1	™播放{0}	m:page_armament_message:6881194c
 c9e1f72613970402	19x1	没有可阅览的角色剧情	m:page_armament_message:41409251
 e65abf63c1b8fd28	6x1	想做的事	m:page_armament_message:54083910
 769e91928cd8cb50	2x1	备注	m:page_armament_message:61920632
-a38ebd54e3344792	</color> <color=#3f58d9> {0} {1} 12x5	已扩展武装持有栏\n\n武装持有栏：{0}\n↓\n武装持有栏：<color=#3f58d9>{1}</color>	m:page_armament_message:a9a7b021
+a38ebd54e3344792	</color> <color=#3f58d9> {0} {1} 12x5	已扩展武装持有上限\n\n武装持有上限：{0}\n↓\n武装持有上限：<color=#3f58d9>{1}</color>	m:page_armament_message:a9a7b021
 cad206d3e2c8b618	10x1	有无Actress经验	m:page_armament_message:a22a3f5e
 596019331dcc2e95	2x1	所属	m:page_armament_message:a28a3955
 55b6ddd489c0d8d0	3x1	长枪	m:page_armament_message:a30be0c9

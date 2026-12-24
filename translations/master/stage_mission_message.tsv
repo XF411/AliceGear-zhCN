@@ -125,7 +125,7 @@ f4aafb01e42afafe	10x1	累计获得金币量09	m:stage_mission_message:5e14fa6c
 40da1b2fe1ee425f	11x1	使用双手剑并通关	m:stage_mission_message:5f8c0009
 6ccf3cb0ddaab22e	9x1	累计登录天数28	m:stage_mission_message:5fa737cf
 9f0504ad0be4ce0e	3x1	葵	m:stage_mission_message:5fff4816
-cc0a64b42e2c196e	15x1	用武装技能给BOSS最后一击	m:stage_mission_message:6a6b239e
+cc0a64b42e2c196e	15x1	用武装技能给首领最后一击	m:stage_mission_message:6a6b239e
 1be4768667ab0dca	8x1	回收次数09	m:stage_mission_message:06a8c316
 45e7ba0d2b27142e	9x1	击破10个库里欧斯	m:stage_mission_message:6a74db3d
 3ea51d08410a651c	16.5x1	得分达到50000以上并通关	m:stage_mission_message:6a595660
@@ -390,7 +390,7 @@ d428b119a867da11	8x1	回收次数06	m:stage_mission_message:9617de87
 485c78ed0857ea5d	14x1	以有一条绫香的队伍通关	m:stage_mission_message:9858c4fc
 8b55a068970fc641	7x1	武装合成次数14	m:stage_mission_message:16470b10
 dc479ecb2b4878b1	9x1	在2分0秒内通关	m:stage_mission_message:18410e9a
-66982179cc0927ac	14x1	用SP技能给BOSS最后一击	m:stage_mission_message:19715a14
+66982179cc0927ac	14x1	用SP技能给首领最后一击	m:stage_mission_message:19715a14
 8802b761eea4b6ac	9x1	累计登录天数25	m:stage_mission_message:21164b72
 c5754cf7cfcb8dff	9x1	最高等级武装数11	m:stage_mission_message:21482d46
 a3693fb81ed0fe0d	14x1	击破大型VICE并通关	m:stage_mission_message:22844f83
@@ -630,7 +630,7 @@ b498d79f0609c938	8.5x1	在220秒内通关	m:stage_mission_message:da76f242
 50560954750f6710	3x1	直美	m:stage_mission_message:da2306c3
 cc683a871a97d84e	9x1	累计获得能量数06	m:stage_mission_message:daf9ef99
 ab38a48f36e18134	12x1	使用火箭炮武装吧！	m:stage_mission_message:dba7ba36
-e9318227cb52f92c	13x1	完成BOSS部位破坏并通关	m:stage_mission_message:dcb0c991
+e9318227cb52f92c	13x1	完成首领部位破坏并通关	m:stage_mission_message:dcb0c991
 e17ed20d176af0dc	8x1	任务通关次数08	m:stage_mission_message:dcca4f3e
 806bfdbefcb7c1ef	7x1	武装进化次数20	m:stage_mission_message:dd0f98a1
 1ce5053557674776	16.5x1	得分达到13500以上并通关	m:stage_mission_message:dd71fecd

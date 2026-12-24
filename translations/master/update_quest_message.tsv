@@ -61,7 +61,7 @@ ac5ba1ebd6d43375	23x1	联合任务-活动测试8（限时）-VERY HARD	m:update_
 4acbee20789524bc	17.5x1	协力验证用场景：2区域测试	m:update_quest_message:543fb0f9
 a72481e5882f6cff	15.5x1	任务-活动测试1（一）-EASY	m:update_quest_message:558c0395
 07a9e08cd65562f7	18.5x1	VICE WORKERζ动作确认-Normal-4只	m:update_quest_message:566e06ff
-58b3c37840d80239	11x1	柱头目动作确认场景	m:update_quest_message:580eb67e
+58b3c37840d80239	11x1	柱首领动作确认场景	m:update_quest_message:580eb67e
 ec68d78a3885db09	7x1	星期日任务	m:update_quest_message:648c84d2
 1e53eb776b87d630	13.5x1	VS VICE WORKER 【EASY】	m:update_quest_message:656e9fce
 db62e8a22491b5e0	18.5x1	VICE WORKERα动作确认-Normal-4只	m:update_quest_message:816f81fe
@@ -100,7 +100,7 @@ aabd779a8f6eb63d	7x1	东京上空防卫战	m:update_quest_message:54868553
 0907c84a64d36a3b	10x1	内部开发用：蝎之型	m:update_quest_message:a65ff609
 ae4d2ff6219669c2	10.5x1	星期四任务-NORMAL	m:update_quest_message:a8690b7c
 45de7432cdbc887d	9.5x1	星期三任务-EASY	m:update_quest_message:acb7627f
-9f3de7f57d2ea63a	9x1	内部开发用：柱头目	m:update_quest_message:b19f4f7a
+9f3de7f57d2ea63a	9x1	内部开发用：柱首领	m:update_quest_message:b19f4f7a
 f0f2d301f1a4d0ec	20x1	联合任务-活动测试7（日）-VERY HARD	m:update_quest_message:b8593eac
 0d2fa92fa351dbcd	14x1	召集伙伴，与VICE战斗！	m:update_quest_message:ba31d1d5
 5b592cb90d48cb35	10.5x1	星期日任务-NORMAL	m:update_quest_message:badca492

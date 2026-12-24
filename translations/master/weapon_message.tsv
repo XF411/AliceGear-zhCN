@@ -373,7 +373,7 @@ e9171c5729069c78	10x1	暮光鹤SMk3	m:weapon_message:2f7a203a
 e5f991502a73d4e2	27x3	与AIT用的LSHB-001 DUA采用相同框架的双枪。\n由于未使用传奇的部件，输出方面有所逊色，\n但应用飞鸠系统，实现了相近的运用理念。	m:weapon_message:2f23babc
 62d938436c50353d	20x3	【笼目深沙希 专用】将振荡时的隐蔽性能\n追求到极致的短步枪。相对枪管长度\n而言射程很长。	m:weapon_message:2f37a601
 8590aca8119d4602	10.5x1	拳刃Mk2	m:weapon_message:2f56f6a0
-5e85018cbb613da4	26x3	【红月卡莲 专用】\n受研究所委托进行测试的远程武器。\n据说与卡莲驾驶的机体上搭载的武装很相似。	m:weapon_message:2f63acc8
+5e85018cbb613da4	26x3	【红月卡莲 专用】\n受实验室委托进行测试的远程武器。\n据说与卡莲驾驶的机体上搭载的武装很相似。	m:weapon_message:2f63acc8
 7a6c2d0deb40eecb	12.5x1	捕鲸枪Mk3	m:weapon_message:2f713ec9
 76ebf8046144e72e	5.5x1	TR步枪H	m:weapon_message:2f067706
 5a7b7385286c53a2	9x1	机关手枪·火狩六神	m:weapon_message:2f495851
@@ -860,7 +860,7 @@ c2499120d5ca68db	18.5x3	【小鸟游怜 专用】以提升\n二一式大口径�
 4a37d5ef89cab4b5	26x3	【文岛明日翔 专用】\n散发复杂光彩的长枪。刀刃部分非常轻，\n但与加速器配合后拥有很高的贯彻力。	m:weapon_message:6d8370c3
 067f5d947e03916a	30x3	【王红花 专用】\n华铃武装技术制造的冲锋枪。为配合红花的习惯进行极限调整，\n左右两侧装入了不同的控制单元	m:weapon_message:6d8992c4
 82ea57c831b8057d	12x2	与AIT用的LSHB-002 DSW\n采用相同框架的单手剑。	m:weapon_message:6d214928
-11333a2b937d501e	18x3	【C.C. 专用】受研究室委托测试的\n远程武器。据说与C.C.的座机上\n搭载的武装十分相似。	m:weapon_message:6d460262
+11333a2b937d501e	18x3	【C.C. 专用】受实验室委托测试的\n远程武器。据说与C.C.的座机上\n搭载的武装十分相似。	m:weapon_message:6d460262
 2326f6843aa73fda	5x1	TR-22MHs改	m:weapon_message:6db6a792
 a33ff92cd800ad39	9x1	傀剑卡尔迪亚TH S	m:weapon_message:6db825a8
 d0ebcde1d67f1e34	7.5x1	步枪测试8	m:weapon_message:6dbc24a3
@@ -1061,7 +1061,7 @@ c2eaccffa60b0399	7x1	神器彼岸花β	m:weapon_message:8b1ab5c8
 1a4ff77333a4d567	8.5x1	傀枪泰克涅BAZ S	m:weapon_message:8b9f1b36
 8c0774762b6e8037	5x1	一式大剑乙	m:weapon_message:8b54bc6b
 a8b58fc2c98c3a22	8x1	雅纳Y07AGEN2	m:weapon_message:8b77d8f8
-463a4726ffda0a49	18x3	【C.C. 专用】受研究所委托进行测试的\n近战武器。据说与C.C.座机上\n搭载的武装很相似。	m:weapon_message:8b613cfc
+463a4726ffda0a49	18x3	【C.C. 专用】受实验室委托进行测试的\n近战武器。据说与C.C.座机上\n搭载的武装很相似。	m:weapon_message:8b613cfc
 4bb88014f9057f9f	27x3	以为SOL系列设计的光束枪刃B为基础，\n调校得更易于操控的型号。\n要运用自如仍需训练一段时间。	m:weapon_message:8b666a90
 69a9aeb788aa723e	19x3	【源内苍 专用】基于轰雷迄今的试验数据\n开发的火箭炮，\n机构与自由式火箭炮相近。	m:weapon_message:8b670e3a
 2c8f26dd13ab1c2d	9x1	克雷塞尔·赤红	m:weapon_message:08b06700
@@ -1100,7 +1100,7 @@ befe11c772df1920	6x1	毒液NKsMk2	m:weapon_message:8ce9dcf2
 e1689fe43e22b6af	17x3	为初学者开发的火箭炮。\n输出虽然偏低，但搭载了\n多种辅助功能，设计令人放心。	m:weapon_message:8cf89e61
 540f2a32a98dce69	8.5x1	试验用小火器Y型六	m:weapon_message:8cfeb025
 d7cf9869acff622f	30x2	训练用的授权生产品。威力也压到了最低限度，\n新人也能放心使用。	m:weapon_message:8d2a9db2
-874ff8755b7fd8bb	18.5x3	【下落合桃歌 专用】内置使用特殊气体的\n试制型荷电装置的双手剑。\n维护由研究室进行。	m:weapon_message:8d2b2948
+874ff8755b7fd8bb	18.5x3	【下落合桃歌 专用】内置使用特殊气体的\n试制型荷电装置的双手剑。\n维护由实验室进行。	m:weapon_message:8d2b2948
 055c0559bf04b904	15x2	2018年 插画大赛\n武装优秀奖 高丸重工 作品	m:weapon_message:8d3ca2fc
 ceb2eb0b620f23f3	6x1	帕斯特里德	m:weapon_message:8d4c55c9
 74e99a730c59dd29	18x3	将MG42机关枪调整得人人都能使用的\n武装。为提高命中精度，\n威力略有抑制。	m:weapon_message:8d4e7282
@@ -1351,7 +1351,7 @@ ebc2d6579ee0511b	20x3	以为FA Girl设计的射刃连环枪为基础，\n调整�
 df28b147dde6c78a	4x1	梓改	m:weapon_message:018b59e4
 aef9026a86c2781b	12.5x1	战斗餐具SM3	m:weapon_message:18c46c1e
 b144db879e129685	8.5x1	十字军HYsG2	m:weapon_message:18d6ddb5
-fab9c8414e1d3e5e	26x3	【下落合桃歌 专用】\n内置使用特殊气体的试制型荷电装置的双手剑。\n因处于实证实验阶段，保养在研究所进行。	m:weapon_message:18ecf055
+fab9c8414e1d3e5e	26x3	【下落合桃歌 专用】\n内置使用特殊气体的试制型荷电装置的双手剑。\n因处于实证实验阶段，保养在实验室进行。	m:weapon_message:18ecf055
 7f2c076e5e31f34b	29x2	新一代试制型号。搭载的不是盾而是电容器，\n有助于提升威力。	m:weapon_message:18ef8ad3
 e92c6ceb8e6d1b79	9x1	勇气NKsSM2	m:weapon_message:18efd116
 1cb3725ae052192f	26x3	【巽龙子 专用】\n重新调整了重量平衡，换装为专门开发的刀刃。\n她说不需要盾牌，因此完全省去。	m:weapon_message:18f6e1c9
@@ -1810,7 +1810,7 @@ e6e4a39daf30f829	9x1	闪电SOsSG2	m:weapon_message:074db061
 a73b4ee1fee60eba	30x3	【大关小结 专用】\n搭载小型引力子对撞装置的锤。以打击时产生的重力场\n压垮目标。对撞装置寿命短，维护困难。	m:weapon_message:74e00356
 7032f4e0eab2e30d	7.5x1	雄鹰AGsG1	m:weapon_message:74e3701e
 f8b1b590874ab13d	4x1	二曲轮改	m:weapon_message:74f83cfd
-9283026794ed1fca	30x3	【州天顷椎奈 专用】\n因阿玛女中学生会长一句「什么都不拿反而更强」而发奋，\n找火器开发部门商量后完成的可变型武器，是研究室的得意之作。	m:weapon_message:74f165a3
+9283026794ed1fca	30x3	【州天顷椎奈 专用】\n因阿玛女中学生会长一句「什么都不拿反而更强」而发奋，\n找火器开发部门商量后完成的可变型武器，是实验室的得意之作。	m:weapon_message:74f165a3
 12aef1bd0721f176	11x1	埃卡登特·醍醐AMk2	m:weapon_message:74f3690e
 c7c37efa61d1726b	9x1	护手STsMk2	m:weapon_message:75a2fed1
 cf5a7bfe61fc07fe	20x3	玛丽用小型武装的复制型号。\n虽未进行专用调校，但能够活用机动性，\n发动变幻莫测的攻击。	m:weapon_message:75b4cd87
@@ -2661,7 +2661,7 @@ e5f36ef933762fe6	9x1	黑鲨KMsS	m:weapon_message:6331c6a8
 fe5f198b9b17145b	6x1	EV_010近战	m:weapon_message:06420f4e
 46b2483e6afad6ff	8.5x1	库库里·拉胡雷SA1	m:weapon_message:6462cfe0
 ab68475977ea29b8	9.5x1	角斗士Mk2	m:weapon_message:6515a2d6
-907ddf4777a7b75a	28x3	武士大师剑的定制型号。\n名为剑鞘之刃的大型大剑具备收纳另一把剑的功能，\n可根据情况分别使用。	m:weapon_message:6547fce7
+907ddf4777a7b75a	28x3	武士大师剑的定制型号。\n名为鞘刃的大型大剑具备收纳另一把剑的功能，\n可根据情况分别使用。	m:weapon_message:6547fce7
 ed0abed9e26d4d25	27x3	HURRY-1000发售后，应各方要求诞生的双重吐槽用衍生型号。\n握把部分经过改造，\n可以灵活运用手腕来吐槽，广受好评。	m:weapon_message:06548b2a
 40ad2821572b363a	3x1	回旋	m:weapon_message:6580f4ce
 6e9df85f947ce1ef	29x3	初始军火制的突击步枪杰作。\n与其庞大的外观和重量相反，易于使用，也便于分解，\n维护性也高。有许多定制部件可供选择。	m:weapon_message:6593a21d
@@ -2964,7 +2964,7 @@ bc807f4c218a10f9	6.5x1	台风Mk3	m:weapon_message:168384d2
 58f9a70d3d1823d3	3x1	梓	m:weapon_message:189068a5
 bdba7ae78f9f74e2	18.5x3	【芹泽莲华 专用】成子坂制作所在\n神树峰女子学园协助下开发的\n星守用武装。	m:weapon_message:190742f5
 a609c199a26bfc95	5.5x1	芥末SRsV2	m:weapon_message:193248f2
-6ea5e20c02e63d91	19x3	【下落合桃歌 专用】内置使用特殊气体的\n试制型荷电装置的双手剑。因处于\n实证实验阶段，保养在研究所进行。	m:weapon_message:200652ed
+6ea5e20c02e63d91	19x3	【下落合桃歌 专用】内置使用特殊气体的\n试制型荷电装置的双手剑。因处于\n实证实验阶段，保养在实验室进行。	m:weapon_message:200652ed
 7bd330c120082159	9.5x1	格列茨格鲁斯AM3	m:weapon_message:210925f1
 d39b7e0b413129fa	3x1	百合	m:weapon_message:225600fb
 e89ecf1b0c7ab5dd	6x1	克瓦尔达MP	m:weapon_message:226162b4
@@ -3165,7 +3165,7 @@ fefd90ca56871212	9.5x1	三式自动步枪一型改F	m:weapon_message:37141659
 ad7928ed3f3996ed	10.5x1	德尔斐清扫者Mk5	m:weapon_message:38519957
 de745f4fb858c3fa	11.5x1	自由式火箭炮R	m:weapon_message:39758292
 0afc78f9e7b5e49f	11x1	沃珀丁格45	m:weapon_message:40119735
-f43becc0a18ff3a7	30x3	【佐士原七海 专用】\n能让人体会操控乐趣的多功能步枪。与看上去的存在感相反，\n十分轻巧，稳定性则由主动稳定机构牢牢保障。	m:weapon_message:40355557
+f43becc0a18ff3a7	30x3	【佐士原七海 专用】\n能让人体会操控乐趣的多功能步枪。与看上去的存在感相反，\n十分轻巧，稳定性则由主动稳定器牢牢保障。	m:weapon_message:40355557
 ec69204f21db3b0b	8x1	勿忘草β	m:weapon_message:40516311
 ebafa39daf250b7c	19.5x2	【妮可尔 专用】为发挥高贯彻力\n而重新调整了能量传导效率的型号。	m:weapon_message:41985130
 247e124043c79ef3	13.5x1	试制引力子对撞机A凸改	m:weapon_message:43203823
@@ -3185,7 +3185,7 @@ c7e878f45a4678ce	5.5x1	TS32-MFsS改	m:weapon_message:54307966
 0c878da5d324f3a3	7.5x1	S火焰MAsMk3	m:weapon_message:55106627
 f12f38e4143c5a50	28x3	【蛙坂来弥 专用】\n在计划参加下期制式采用选型的试制型SMG上，\n装入来弥老家提供的燃烧插件的定制型。	m:weapon_message:56307552
 db66bcdbe7f9097f	5.5x1	盖亚KMs	m:weapon_message:56574221
-6a354e9b54ef9562	20x3	武士大师剑的定制型号。\n名为剑鞘之刃的大型大剑，\n具备收纳另一把剑的功能。	m:weapon_message:57278045
+6a354e9b54ef9562	20x3	武士大师剑的定制型号。\n名为鞘刃的大型大剑，\n具备收纳另一把剑的功能。	m:weapon_message:57278045
 a50ba9d964be402e	5.5x1	TR步枪G	m:weapon_message:58014790
 ce37afdc746ab21e	10.5x1	试制花瓶A	m:weapon_message:58045811
 e3b95bd9b278255d	9.5x1	神器银莲·花·SNI	m:weapon_message:58838677
@@ -3470,7 +3470,7 @@ ea215dda7738563a	20x3	【小芦睦海 专用】装有大型锤头与\n加速推�
 10107d04a2dcfa62	9x1	吉尔什耶格尔	m:weapon_message:acb7f34d
 16403abe8e7a44fa	19.5x3	【天狐天 专用】针对挥舞式的用法\n进行了定制。为避免重心偏移，\n缩小了刀刃。	m:weapon_message:acb47c0e
 eeae3cdb59e86950	12.5x1	神器勿忘草·RIFβ	m:weapon_message:acb35496
-c58a5ffc6d395a7e	19x3	【红月卡莲 专用】受研究所委托进行测试的\n远程武器。据说与卡莲座机上\n搭载的武装很相似。	m:weapon_message:acc8dda2
+c58a5ffc6d395a7e	19x3	【红月卡莲 专用】受实验室委托进行测试的\n远程武器。据说与卡莲座机上\n搭载的武装很相似。	m:weapon_message:acc8dda2
 7997b545d3481bbe	28x3	【琴村朱音 专用】\n配合使用者用柄殴打的习惯，在两端配置刀刃的长枪。\n以护手为原型。	m:weapon_message:accb6bbd
 696ffb8e67eb9507	8x1	安库夏SMk2	m:weapon_message:acd98fd8
 c411db7a8b0b303a	30x3	【佐士原七海 专用】\n追加了缓和打击冲击机构的齐柏林定制款。\n此外，通过大幅轻量化，操控性大为提升。	m:weapon_message:acd762d0
@@ -4833,7 +4833,7 @@ dc8bddb66fe1a9b4	7x1	斯佩林NFsMk3	m:weapon_message:ee264811
 881448f181753883	7.5x1	MG42S改机关枪x2	m:weapon_message:eece3df0
 72e6a23c0b450963	19.5x3	【莉涅特 专用】仿照魔女携带的\n步枪开发的武装。\n具有很高的破坏力与贯穿力。	m:weapon_message:eee5f99c
 3f6b6f4f497aec1f	27x3	【源内苍 专用】\n跨越企业界限开发的大型双手剑。\n被称为鞘刃的剑还带有收纳另一把剑的功能。	m:weapon_message:eeeb41ce
-d52e90510d7ba36d	25x3	【C.C. 专用】\n受研究所委托进行测试的远程武器。\n据说与C.C.座机上搭载的武装很相似。	m:weapon_message:eeed7308
+d52e90510d7ba36d	25x3	【C.C. 专用】\n受实验室委托进行测试的远程武器。\n据说与C.C.座机上搭载的武装很相似。	m:weapon_message:eeed7308
 a9c657f28b9cdb02	7x1	祖母绿之剑	m:weapon_message:eeffe109
 c9247928a0f3dd51	12x1	动力链锯	m:weapon_message:ef0b334e
 e404c38ee41ac99c	7x1	浇水壶	m:weapon_message:ef0d4902

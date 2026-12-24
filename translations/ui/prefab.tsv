@@ -1,6 +1,43 @@
 h	sig	zh	ctx
+4fdcbe04a6fb72b9	14.5x1	*是否变更项目？	p:ArbeitWin_SubPage_PrjChange/warningLbl
+560c575e0fd03fa5	4x1	全歼敌人	p:BattleTitleProduction/BattleTitleProductionRoot/FormidableEnemy/FormidableEnemyTxtNull/FormidableEnemyTxt
+ae9ef5d4e59d712f	9x1	派对效果发动	p:BattleUICtrl/front/Bg/UICutInCtrl/CombinationEffect/anim/1/Pos/Text
+1779718fce76826e	13x1	已达成完美	p:BattleUICtrl/front/Bg/UICutInCtrl/Perfect/anim/1/Pos/Text
+4d3418e632b71464	13x1	检测到意料之外的VICE反应	p:BattleUICtrl/front/Bg/UICutInCtrl/Premonition/Anim/Message/01/Text1
+70c7c2f1f7e40866	4x1	重新观测中	p:BattleUICtrl/front/Bg/UICutInCtrl/Premonition/Anim/Message/02/Text
+5db01fe8ae4757fd	6.5x1	AEGIS抽签EX券	p:Body/animRoot/baseNull/Text
 62c7afc1e77c83b9	13x1	2017年12月31日24时29分59秒	p:Body/animRoot/infoBaseNull/infoText
+f54d38d763042ed1	22x1	长按图标可查看详情	p:Body/animRoot/infoBaseNull/infoText2
+7088f407fef3b300	5.5x1	使用期限 :	p:Body/animRoot/infoBaseNull/title
+268a98af8d93f51f	7x1	等级啊啊啊	p:BodyImportant/Base/Text
+c53a58f6ef025bfc	5x1	预设	p:Body_Presets/InnerContent/SelectButton/button0/animRoot/lbl
+bae228b167942c4c	4x1	定制	p:Body_Presets/InnerContent/SelectButton/button1/animRoot/lbl
+3e8ecc72d5882744	1x1	V	p:BossStatusModeVersus/root/texts/posCloner/name
+36ae051f6df54611	9x1	技能栏解锁	p:Elem/animRoot/Actress/SlotOpenFx/Anim/pos2/Text
 8cc92ecc767351fe	3x2	EX\n语音	p:Elem/animRoot/ExVoice/Text
+26daeb2ff4fa7616	5x1	当前选择中	p:Elem/animRoot/SelFrame/text
+50ac960d4216d82c	4x1	新委托	p:Elem/animRoot/iconRoot/statusRoot/new/New/Test/text
+7403374195eabe60	3x1	出击中	p:Elem/bg/RoomStatusMask/InStage/Txt
+36942bdecb887e88	3x1	未解锁	p:Elem/bg/RoomStatusMask/UnopendQuest/Txt
+870bf46fb8ec944a	10x1	中立护盾	p:GachaViewCR_Assist_StartDash/Monitor/SkillPanel/animRoot/title/skl_name
+aeb9a2a8ce7d7eb0	3.5x1	*前往进化	p:LaboratorySubPageStrengthenRemodel/ToRemodelBtn/animroot/text
+eea77debc466f3ab	3.5x1	*前往强化	p:LaboratorySubPageStrengthenRemodel/ToStrengthenBtn/animroot/text
+463082711f821eda	6x1	*一键进化win	p:LaboratorySubPageStrengthenRemodel/testBtn (1)/animRoot/Text
+3f0ca919f871e059	6x1	狱火	p:LimitGauge/window/name
+f89d4519e0dc9b1b	2.5x1	进 化	p:LvUpResultWin/Root/RemodelBtn/animRoot/label
+706064cea7e6e3e9	2x1	重复	p:PadAndKeySetting/animRoot/duplicateError/labelRect/icon/label
 6d271f2eeb235cbe	7.5x2	吾妻 枫\n	p:Pages_Frame_HomeTop_MainPage/CamHUD/HeadTrackers/h2/name (2)
+272f8410787d460f	4x1	边框	p:PhotoStudioMissionSelectWindow/window/header/ThumbnailBG/textFrame
+24a559b837fdb695	6.5x1	*模型等级	p:PhotoStudioSubPageResult/info/Lv/charaLv/title
+6c2d0db220bacbf6	4.5x1	*变更背景	p:PhotoStudioSubPageTop/btns/changeBgBtn/animRoot/selAnimRoot/lbl
+9bb17bcb703131c8	4x1	特别任务	p:QuestSubPageEventChapList/title/Text (2)
 90e65f989f65fd00	8.5x1	距离刷新还有 14天	p:QuestSubPageFrontierMap/animRoot/UI/FrontierInfo/animRoot/MapInfo/WeeklyMapClearReward/Body/animRoot/Duration/Text
+da9b4adeaea3aca1	6x1	委托结果报告	p:QuestSubPageFrontierMap/animRoot/UI/FrontierInfo/animRoot/MarchInfo/Result/title/Text
 32c09e7f6774aaae	5.5x1	*剩余23小时	p:SocialElem/animRoot/Remain
+19b06cd42e7f7b5e	2x1	*牌型n	p:TaskHolderElem/animRoot/ComboView/Counter
+9721905cde31a72a	2.5x1	*失败	p:TaskHolderElem/animRoot/resultLbl_0
+51ad88044101f871	2.5x1	*成功	p:TaskHolderElem/animRoot/resultLbl_1
+6560d14d7cead813	3.5x1	*大成功	p:TaskHolderElem/animRoot/resultLbl_2
+60ec622bea7c138f	8x1	向右移动。	p:UIAttention/conditions/Pos/text/Pos/text
+315ca7d7bf06a15a	13x1	转向画面外敌人的方向	p:UITutorialCtrl/UITutorialTip/root/text/note
+3e90e1ca193dfc1e	11x1	切换锁定光标	p:UITutorialCtrl/UITutorialTip/root/text/title

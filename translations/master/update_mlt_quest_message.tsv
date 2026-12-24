@@ -71,7 +71,7 @@ c4952493feb9b13c	10.5x1	NORMAL 隐入暗夜之毒	m:update_mlt_quest_message:6c4
 62060a4b8b59c74d	9x1	VERY HARD 暴动宙域	m:update_mlt_quest_message:6d9a42ab
 d16e9ac2c838de79	8.5x1	V-HARD 炎照之巅	m:update_mlt_quest_message:6db2b291
 a26ffce1acdb3d05	7.5x1	周日 EXTRA HARD	m:update_mlt_quest_message:6e841757
-ebabcbfb5abc5249	12.5x1	头目+VW（突击刀刃）	m:update_mlt_quest_message:06f1de90
+ebabcbfb5abc5249	12.5x1	首领+VW（突击刀刃）	m:update_mlt_quest_message:06f1de90
 d824d4db9806d523	7.5x1	周六 EXTRA HARD	m:update_mlt_quest_message:6f467d60
 6c94264a70e29dae	4.5x1	HARD 冰炎	m:update_mlt_quest_message:6ff7c977
 bce0658bd2ba7fa5	18x1	VWζ（突击＋锤） Lv.40 R20	m:update_mlt_quest_message:7b8d0d1f
@@ -83,7 +83,7 @@ e12fce15cd6511c8	9.5x1	NORMAL 小心烫伤	m:update_mlt_quest_message:8c19fa0e
 2116161de9b458fe	14x1	猪笼草属性亚种 Lv.20 R20	m:update_mlt_quest_message:8cc7b730
 e6b67908322f4f32	7x1	随机头目战	m:update_mlt_quest_message:8d799f68
 066579aa8876ba8e	14x1	EX HARD 暴雪·浪潮	m:update_mlt_quest_message:8e6c0b70
-f174be9db9d5f0c9	12x1	J1联动用头目 Lv.20 R10	m:update_mlt_quest_message:8f013fc8
+f174be9db9d5f0c9	12x1	J1联动用首领 Lv.20 R10	m:update_mlt_quest_message:8f013fc8
 7e10a6fb34deaff3	9.5x1	NORMAL 飞舞于小行星	m:update_mlt_quest_message:8fb0899d
 842881e18e264384	13x1	要击目标：冰霜蝎之型	m:update_mlt_quest_message:09ad9002
 bc2c2c4c284b214b	18x1	VWα（突击＋刀刃） Lv.40 R20	m:update_mlt_quest_message:9b58e401
@@ -124,16 +124,16 @@ fccf51acf321b5fe	9x1	潘普拉 Lv.40 R20	m:update_mlt_quest_message:44aae0c1
 1211a3c93b6089d3	15x1	VWε（突击＋大剑） Lv.1 R1	m:update_mlt_quest_message:053c71a2
 65307c4999b01dd3	14x1	EX HARD 闪电·耀斑	m:update_mlt_quest_message:53fad2f5
 4db5071e074ce372	11x1	蝎之型特异型 Lv.1 R1	m:update_mlt_quest_message:54e02586
-960b6b77dd40c01a	9.5x1	头目+VW同步测试10	m:update_mlt_quest_message:68eddf47
+960b6b77dd40c01a	9.5x1	首领+VW同步测试10	m:update_mlt_quest_message:68eddf47
 9f0c17cd6f966aba	5x1	分支测试	m:update_mlt_quest_message:71f6ee06
 e570cc0c9324ff9f	11x1	要击目标：雷光海奎特	m:update_mlt_quest_message:75dd7698
 256c93b5e7272733	9x1	斧之型 Lv.1 R1	m:update_mlt_quest_message:78a0b25c
 e74f88f82e785940	10.5x1	EASY 小心狙击	m:update_mlt_quest_message:82a97b4a
 216312772557053b	5.5x1	周四 NORMAL	m:update_mlt_quest_message:82ccc822
 b891c349af5df7a0	11x1	VERY HARD 侵蚀的剧毒	m:update_mlt_quest_message:84f9e79e
-9e326c533fdeeb05	12x1	N1联动用头目 Lv.40 R20	m:update_mlt_quest_message:86b773e3
+9e326c533fdeeb05	12x1	N1联动用首领 Lv.40 R20	m:update_mlt_quest_message:86b773e3
 4a027a75fa553a7f	15x1	段落说明文（联合任务·常设）	m:update_mlt_quest_message:86b36833
-a53c55d01701e317	7.5x1	头目+VW加农炮	m:update_mlt_quest_message:86e3be6b
+a53c55d01701e317	7.5x1	首领+VW加农炮	m:update_mlt_quest_message:86e3be6b
 1fd2e596cb400ff8	15x1	要击目标：立科沙阿拉戈克特异型	m:update_mlt_quest_message:86eebda8
 b9dad893c02dc38d	10x1	要击目标：蔷薇之型	m:update_mlt_quest_message:88a4de42
 490434b66352d050	10x1	要击目标：猎鹰	m:update_mlt_quest_message:88f6a24f
@@ -158,13 +158,13 @@ d7592ac87dc407d2	10x1	方尖碑 Lv.40 R20	m:update_mlt_quest_message:536a59b2
 73483337328e26eb	10x1	刻耳柏洛斯 Lv.20 R10	m:update_mlt_quest_message:538de19f
 efa53df70c32a191	14x1	要击目标：火炎猎鹰	m:update_mlt_quest_message:566b8c8d
 63a42d68fa4f3801	11x1	EX HARD 灼白的天空	m:update_mlt_quest_message:598ee43b
-d757d0af5ecdaa4c	11x1	N1联动用头目 Lv.1 R1	m:update_mlt_quest_message:610f5ee4
+d757d0af5ecdaa4c	11x1	N1联动用首领 Lv.1 R1	m:update_mlt_quest_message:610f5ee4
 370815a228370f6c	18x1	这是联合任务·常设关卡的场景	m:update_mlt_quest_message:630c24e6
 fa570292b03f3618	7.5x1	周二 EXTRA HARD	m:update_mlt_quest_message:684fd5bc
 4cee3195feee9412	10x1	NIGHTMARE VS蝎之型	m:update_mlt_quest_message:685b9b67
 2ec131a31fd250d4	7.5x1	周三 EXTRA HARD	m:update_mlt_quest_message:698dbf8b
 18ffdf49744c27cb	16x1	VWε（突击＋大剑） Lv.20 R10	m:update_mlt_quest_message:723b4134
-b8bb7f94cf391ca0	15.5x1	普库拉欧 逻辑1（停滞） + 头目	m:update_mlt_quest_message:746bdde0
+b8bb7f94cf391ca0	15.5x1	普库拉欧 逻辑1（停滞） + 首领	m:update_mlt_quest_message:746bdde0
 c6dd5b157218aaad	7.5x1	HARD 洞窟怪光	m:update_mlt_quest_message:760e5ad7
 486271f47c78ea52	8.5x1	VW狙击_头目演示ON	m:update_mlt_quest_message:769b2a1f
 fe2053bbd0df6e36	5.5x1	周日 NORMAL	m:update_mlt_quest_message:808a767b
@@ -177,7 +177,7 @@ b297c287200de1e2	9.5x1	HARD 奔走宇宙的电击	m:update_mlt_quest_message:830
 08120da437b564d3	12x1	方尖碑特异型 Lv.1 R1	m:update_mlt_quest_message:886cfbd1
 c2e94b7405124ab9	12.5x1	NORMAL 潜伏小行星带的大蛇	m:update_mlt_quest_message:929f3a8e
 61848f9cc3462539	11x1	要击目标：孔雀之型	m:update_mlt_quest_message:931ab3f2
-4a1516373fb0f485	11x1	J1联动用头目 Lv.1 R1	m:update_mlt_quest_message:1165aa6b
+4a1516373fb0f485	11x1	J1联动用首领 Lv.1 R1	m:update_mlt_quest_message:1165aa6b
 6b7b601397340fd0	11.5x1	HARD 小行星带燃于破晓	m:update_mlt_quest_message:1652ef9c
 da7a736736dc43ca	10x1	猎鹰 Lv.20 R10	m:update_mlt_quest_message:2300ad3d
 38a13498f9ed95fe	13.5x1	狮鹫无合体 Lv.1 R10	m:update_mlt_quest_message:2353c8e9
@@ -203,7 +203,7 @@ b3a1d7bc06d8fd25	5.5x1	周二 NORMAL	m:update_mlt_quest_message:8641b490
 0aeaedc7d7eb0a7c	11.5x1	EASY 潜伏小行星带的大蛇	m:update_mlt_quest_message:8782b5e8
 2b944f0a7aea057e	5.5x1	周三 NORMAL	m:update_mlt_quest_message:8783dea7
 802b5ee3a63b7253	18x1	VWγ（突击＋护盾） Lv.40 R20	m:update_mlt_quest_message:15910cc8
-c50a33b5dd6d0b34	12x1	N1联动用头目 Lv.20 R10	m:update_mlt_quest_message:16086e72
+c50a33b5dd6d0b34	12x1	N1联动用首领 Lv.20 R10	m:update_mlt_quest_message:16086e72
 da7df80f2af8b013	12x1	EX HARD 徘徊外壁的恶魔	m:update_mlt_quest_message:17655aca
 a9c9dd69f689b4da	11x1	NIGHTMARE VS蛇神	m:update_mlt_quest_message:18316fe8
 a0cd9044779d7840	4.5x1	周六 HARD	m:update_mlt_quest_message:18414df6
@@ -221,7 +221,7 @@ a0cd9044779d7840	4.5x1	周六 HARD	m:update_mlt_quest_message:18414df6
 7473a0285faec143	8x1	EX HARD 黑暗天体	m:update_mlt_quest_message:84183dbe
 497c2a0a015ea545	5.5x1	V-HARD 阳炎	m:update_mlt_quest_message:90908a7e
 0330fc5fca7cf959	12.5x1	HARD 以高温锻造枪与刃	m:update_mlt_quest_message:92740d35
-3cf5c4d80c9f73a6	8.5x1	头目+VW（火箭炮）	m:update_mlt_quest_message:98954b33
+3cf5c4d80c9f73a6	8.5x1	首领+VW（火箭炮）	m:update_mlt_quest_message:98954b33
 b94507be5d803482	8x1	EX HARD 极大游星	m:update_mlt_quest_message:99378ead
 c8ddcf528e77372f	8x1	要击目标：凯布利	m:update_mlt_quest_message:122440a7
 8c7b192920996a98	17x1	章节说明文（联合任务·常设）	m:update_mlt_quest_message:157813bf
@@ -324,9 +324,9 @@ fcee4b5631389bbe	10x1	斧之型 Lv.20 R10	m:update_mlt_quest_message:e81fafcd
 2ca5aec4e97d5cd1	12x1	要击目标：火炎海奎特	m:update_mlt_quest_message:e353e9f8
 c7810afca61a0e0e	14x1	EX HARD 灾厄·风暴	m:update_mlt_quest_message:e3294cec
 9bc363f028cc8d57	8.5x1	EASY 飞舞于小行星	m:update_mlt_quest_message:e7804c32
-7074e0e4ac5a3f76	9.5x1	头目+VW散布者	m:update_mlt_quest_message:e624378e
+7074e0e4ac5a3f76	9.5x1	首领+VW散布者	m:update_mlt_quest_message:e624378e
 04ce36630a775ef0	14x1	要击目标：火炎斯特里克	m:update_mlt_quest_message:e906870e
-77d0c6db7ffb8cff	15.5x1	普库拉欧 逻辑0（活跃） + 头目	m:update_mlt_quest_message:ea0f4843
+77d0c6db7ffb8cff	15.5x1	普库拉欧 逻辑0（活跃） + 首领	m:update_mlt_quest_message:ea0f4843
 c2488258fab38c1b	10x1	协力验证用场景	m:update_mlt_quest_message:eb0f8ec1
 7f6e1fdee62f9e9b	8x1	海奎特 Lv.20 R20	m:update_mlt_quest_message:eb6dfacc
 9c3db6656acebcff	16x1	VWε（突击＋大剑） Lv.40 R20	m:update_mlt_quest_message:eb32108e
@@ -336,10 +336,10 @@ c2488258fab38c1b	10x1	协力验证用场景	m:update_mlt_quest_message:eb0f8ec1
 173a35eb54dc9791	9x1	随机头目测试	m:update_mlt_quest_message:ed5afaa2
 3899f93797bd1679	11x1	EX HARD 电斧冷枪的领域	m:update_mlt_quest_message:ee30be3b
 d82a1b325400b5e0	7.5x1	HARD 星际雷光	m:update_mlt_quest_message:ef070b6d
-99f448b4b6ef354f	9.5x1	头目+VW（护盾）	m:update_mlt_quest_message:ef927ba5
+99f448b4b6ef354f	9.5x1	首领+VW（护盾）	m:update_mlt_quest_message:ef927ba5
 5eecc2e761d3f553	10.5x1	NORMAL 守护行星轨道	m:update_mlt_quest_message:efec3cd6
 1a3a04566672607e	13x1	要击目标：火炎蝎之型	m:update_mlt_quest_message:f0b676a0
-e6fce65f29ae7e3b	9x1	头目+VW同步测试9	m:update_mlt_quest_message:f1e48efd
+e6fce65f29ae7e3b	9x1	首领+VW同步测试9	m:update_mlt_quest_message:f1e48efd
 1cb7f4c732420b9e	13.5x1	EASY VICE WORKER遭遇战	m:update_mlt_quest_message:f2c38fc5
 a3f47ad873358b22	13x1	VERY HARD 裂天穿地	m:update_mlt_quest_message:f3fed708
 09bc9673cfb4379d	11.5x1	V-HARD 统御冷酷之人	m:update_mlt_quest_message:f4bbe32b
@@ -353,7 +353,7 @@ d645814de7b0694a	17x1	NIGHTMARE VS VICE WORKER剑	m:update_mlt_quest_message:f15
 cefdb1410485dab5	9.5x1	NORMAL 侵蚀森林的毒蛾	m:update_mlt_quest_message:f228b87e
 7dfe5e1c87faad29	17x1	百岁兰属性亚种 Lv.40 R30	m:update_mlt_quest_message:f276cb8d
 6edef418d4f8f136	14x1	VWδ（狙击枪） Lv.40 R20	m:update_mlt_quest_message:f544e5d6
-37f7f1e7e7183d02	12x1	J1联动用头目 Lv.40 R20	m:update_mlt_quest_message:f8060f5e
+37f7f1e7e7183d02	12x1	J1联动用首领 Lv.40 R20	m:update_mlt_quest_message:f8060f5e
 deed003ac3202392	17x1	VWγ（突击＋护盾） Lv.1 R1	m:update_mlt_quest_message:f22921cf
 1889977d7f3ce1ea	5x1	周四协力	m:update_mlt_quest_message:f270195e
 aad3c13197070004	6x1	协力杂兵战	m:update_mlt_quest_message:fa7eaffe

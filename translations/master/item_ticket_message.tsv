@@ -11,14 +11,14 @@ f3d85041558e9140	8x3	收集后可用于\n特别选拔的券	m:item_ticket_messag
 2728aee9740fe73d	12x2	收集后可用于\nEX饰品抽卡的券	m:item_ticket_message:1c491a7a
 d1fdcad4223aa47d	3x1	金券	m:item_ticket_message:1db46455
 2dba9f6cbe414f22	17.5x5	可在5.5周年纪念 泳装服袋选拔 礼品\n中使用。\n※8/7（一）14:59后将按\n　饰品券×1\n　进行转换	m:item_ticket_message:1fb18341
-2aa6e6ccd4424a47	5x1	士兵A1券	m:item_ticket_message:2a6a9467
+2aa6e6ccd4424a47	5x1	兵卒A1券	m:item_ticket_message:2a6a9467
 62d7d31a18b623bc	7x1	复刻服装兑换券	m:item_ticket_message:2b90a451
 bbf23460058bb260	9x1	BU选拔点	m:item_ticket_message:2c7bd664
 9bf462d0e0a358d8	19x2	收集后可用于特别选拔的券。\n※将于2/2（二）14:59消失	m:item_ticket_message:2c3951bb
 3bd5d502ea7f6150	20x3	2020年「盛夏的ZUNTATA祭\n～来自睦海的紧急联络～」中获得的勋章。\n可在担担抽卡中使用。	m:item_ticket_message:2e5d5faf
 5f9bcf0b27a219da	7x5	2023年\n强袭魔女\n联动活动中\n获得的券	m:item_ticket_message:2fef7cd8
 57735e9b9414f432	9x3	可在复刻活动兑换所\n月光\n使用	m:item_ticket_message:3ca0e300
-4a79c36af84fd177	17.5x3	2018年「代理队长攻击手薰子！\n外传 Dreamy真理」中获得的券。\n可在Pompom抽卡中使用。	m:item_ticket_message:3ce8f041
+4a79c36af84fd177	17.5x3	2018年「代理队长攻击手薰子！\n外传 梦幻真理」中获得的券。\n可在Pompom抽卡中使用。	m:item_ticket_message:3ce8f041
 694c76c36c86955e	19x2	收集后可用于特别选拔的券。\n※11/24（周一）14:59消失	m:item_ticket_message:03ecd7e5
 3376c127a969fa3b	8x1	邀约券/Dolls	m:item_ticket_message:4ac5bf7f
 aa0a727435d84b8a	9x3	2025年5月\n可在黄金饰品抽卡中\n使用的券	m:item_ticket_message:4aec453e
@@ -38,10 +38,10 @@ eace5c112322d5e3	10x2	可在4周年纪念\n泳装兑换所使用	m:item_ticket_m
 ffaa73bcf04db4bc	8x5	2024年\nCode Geass\n反叛的鲁路修\n联动活动中\n获得的勋章	m:item_ticket_message:6f871ae2
 d3dbfe4dc872a74f	6.5x1	邀约券/GW	m:item_ticket_message:6faee0a3
 d3a84a5059b0313e	14x5	可在猎头自选选拔\n中使用。\n※12/28（六）14:59后将按\n　选拔点×3\n　进行转换	m:item_ticket_message:7ab2baa7
-cea80e0f5bd986eb	21x5	2025年9月复刻「大流士爆裂CS核心\n＋ 太东／世嘉 组合包×机甲爱丽丝\n联动」中获得的勋章。\n可用于大流士联动特设兑换所\n和活动抽卡。	m:item_ticket_message:7b6ae866
+cea80e0f5bd986eb	21x5	2025年9月复刻「DARIUSBURST CS CORE\n＋ 太东／世嘉 组合包×机甲爱丽丝\n联动」中获得的勋章。\n可用于大流士联动特设兑换所\n和活动抽卡。	m:item_ticket_message:7b6ae866
 387d8b53ff431d3a	9x3	可在复刻活动\n服装兑换所\n使用	m:item_ticket_message:7cc8853a
 0560447359301284	6.5x1	邀约券/39	m:item_ticket_message:7d1b4f4d
-0ba4257e0f67022d	10x3	2024年\n可在士兵A1头盔\n抽卡中使用的券	m:item_ticket_message:7d32b50c
+0ba4257e0f67022d	10x3	2024年\n可在兵卒A1头盔\n抽卡中使用的券	m:item_ticket_message:7d32b50c
 dca162c7ae822d53	9x2	可领取调查奖励的\n目录	m:item_ticket_message:07f2e66c
 31f0326d36f96867	19x2	收集后可用于特别选拔的券。\n※将于8/4（二）14:59消失	m:item_ticket_message:8c8e40b2
 8324ddf386e2accf	19x4	可在复刻活动兑换所 阳光\n使用。\n※2/12（三）14:59后将按礼节令×5\n　进行转换	m:item_ticket_message:9a6dcd94
@@ -72,7 +72,7 @@ fdc1c5a647a3f711	8x1	水滴券	m:item_ticket_message:87ab4006
 db134e0b303f3fbc	19x4	2019年「机甲爱丽丝 ×\n强袭魔女联动　想要归去的天空」中\n获得的券。可在活动抽卡中\n使用。	m:item_ticket_message:96e138ca
 8f6800ddf7b6f5f6	8x4	2025年5月\n可在竞速文鸟皮皮\n饰品抽卡中\n使用的勋章	m:item_ticket_message:128f5568
 a42c804eca8b89ce	9x1	饰品兑换券	m:item_ticket_message:212e7dd3
-d7d97bc2e081ca1f	10x5	2020年\n盛夏的ZUNTATA\n祭\n～睦海紧急联络～\n中获得的勋章	m:item_ticket_message:302c165e
+d7d97bc2e081ca1f	10x5	2020年\n盛夏的ZUNTATA祭\n～来自睦海的紧急联络～\n中获得的勋章	m:item_ticket_message:302c165e
 39d32c51babadeaf	21x5	2023年5月「强袭魔女\n×机甲爱丽丝联动活动」\n中获得的券。可在活动抽卡中使用。\n※6/19（一）14:59后将按金币×501\n　进行转换	m:item_ticket_message:319e3529
 0afd7d6f398f5ae9	10x1	猎头点	m:item_ticket_message:339bd23d
 ea7650ba9bd58684	2x1	服袋	m:item_ticket_message:421f68e9
@@ -81,7 +81,7 @@ a6c4914efd59f942	18x5	2026年11月\n可在当日风格　组合系列中\n使用
 f88b74b62f932bf2	17x4	2025年5月\n可在黄金饰品抽卡中使用的券。\n※6/2（一）14:59后将按金币×100\n　进行转换	m:item_ticket_message:549d0ccf
 74f470c116fb0662	10x4	2026年11月\n可在当日风格\n组合系列中\n使用的硬币	m:item_ticket_message:587b8827
 19bf742f85b71191	8x4	战女\n泳装服袋选拔\nvol.1＆2\n中可使用	m:item_ticket_message:0608d65a
-7b1d605653737aba	9.5x5	2025年9月复刻\n大流士爆裂\nCS核心＋太东\n／世嘉扩展包联动中\n获得的勋章	m:item_ticket_message:651ba197
+7b1d605653737aba	9.5x5	2025年9月复刻\nDARIUSBURST CS CORE\n＋太东\n／世嘉扩展包联动中\n获得的勋章	m:item_ticket_message:651ba197
 cce0739f687c2f3a	18.5x5	2026年11月\n可在复刻道具抽卡 活动剧情精选中\n使用的券。\n※12/14（一）14:59后将按金币×100\n　进行转换	m:item_ticket_message:0662a7ec
 f4ee417ba970a48e	10x4	2020年\n万圣节\n登录奖励中\n获得的糖果	m:item_ticket_message:684f0608
 d4cba8492e35e23c	15.5x4	可在4周年纪念 泳装兑换所\n使用。\n※2/8（二）14:59后将按新服袋×1\n　进行转换	m:item_ticket_message:700c6325
@@ -91,12 +91,12 @@ df641988a3e9cbdf	9x3	可在复刻活动兑换所\n阳光\n使用	m:item_ticket_m
 b21c4859ccd19be1	8x1	水晶币	m:item_ticket_message:984a4877
 3f83141f1eb8eeb8	9x5	2026年11月\n可在复刻道具抽卡\n活动剧情精选中\n使用的券	m:item_ticket_message:1813ee1d
 fa81e789d7491294	19x3	作为奖赏交给受托调查的Actress的\n目录。目录的内容因受托的Actress\n而异。	m:item_ticket_message:1983af9d
-23f7021fe0eabcc8	9x5	2018年\n代理队长攻击手\n薰子！外传\nDreamy真理中\n获得的券	m:item_ticket_message:2299b9b0
+23f7021fe0eabcc8	9x5	2018年\n代理队长攻击手薰子！\n外传\n梦幻真理中\n获得的券	m:item_ticket_message:2299b9b0
 9efa982a494e87bb	9x4	2026年5月\n哥特式魔法少女\n联动活动中\n获得的券	m:item_ticket_message:4070fe4b
 143a0cae985626ad	20x5	2024年12月复刻\n可在成子坂塑料模型部饰品抽卡中\n使用的勋章。\n※1/21（二）14:59后将按金币×100\n　进行转换	m:item_ticket_message:4628a321
 6b72adb2422809d1	6x1	泳装礼品券	m:item_ticket_message:5698ebdb
 2e179602159f5940	9x5	2024年12月复刻\n可在成子坂\n塑料模型部\n饰品抽卡中\n使用的勋章	m:item_ticket_message:5859ead0
-ea4dd30acfa79886	18x4	2024年6月\n可在士兵A1头盔抽卡中使用的券。\n※7/23（二）14:59后将按金币×100\n　进行转换	m:item_ticket_message:6343fcfd
+ea4dd30acfa79886	18x4	2024年6月\n可在兵卒A1头盔抽卡中使用的券。\n※7/23（二）14:59后将按金币×100\n　进行转换	m:item_ticket_message:6343fcfd
 777db9f9fab0b9cc	11.5x3	战女 泳装服袋选拔\nvol.1＆2\n中可使用。	m:item_ticket_message:18799fab
 f2c67a985674c3e5	6.5x1	邀约券/DB	m:item_ticket_message:25785f1b
 4f501c7ac2b4a259	10x2	可在支援笔记兑换所\n使用的券。	m:item_ticket_message:27920c14
@@ -148,7 +148,7 @@ aa69763392526db2	19x4	2025年万圣节中获得的糖果。\n可用于万圣节�
 46d0d8ee7bfed201	7.5x1	邀约券/EXGV	m:item_ticket_message:c5a72828
 84bc95198bed7f24	18.5x4	可在复刻活动服装兑换所\n使用。\n※2/7（一）14:59后将按礼节令×5\n　进行转换	m:item_ticket_message:c8b00440
 c6ec95aae8d17b95	12.5x5	可用于\n泳装服袋选拔 礼物。\n※2/12（周三）14:59后\n　饰品券×1\n　进行转换	m:item_ticket_message:c20eddc2
-8f1d80752d66f3e7	8x4	2024年\nSTEINS;GATE\n联动活动\n中获得的硬币	m:item_ticket_message:c58ed269
+8f1d80752d66f3e7	8x4	2024年\n命运石之门\n联动活动\n中获得的硬币	m:item_ticket_message:c58ed269
 a456204b91c34a9e	15.5x5	2024年2月\n可在节分 鬼角抽卡中\n使用的水晶\n※3/1（五）14:59后将按金币×1\n　进行转换	m:item_ticket_message:c94a3476
 41f082625ff0e2c4	13.5x3	可用于后援选拔的\n券。\n※5/11（周一）14:59消失	m:item_ticket_message:c8511ad8
 66c3719b9e853440	8.5x1	魔女抽卡券1	m:item_ticket_message:cd7dffbe
@@ -188,7 +188,7 @@ e743d77d83b89c99	7.5x1	★4角色必得券	m:item_ticket_message:ee248cbe
 ac7594a5f26bef7e	18x4	可在新任队长限定\n免费 ★4自选选拔\n新手版中使用。\n※将于5/20（一）14:59消失	m:item_ticket_message:f5d02df0
 253410f0ce51b786	6x1	眼镜抽奖券	m:item_ticket_message:f7f7a813
 25bb6f96ee17b8dc	8x3	2026年9月复刻\n大流士联动中\n获得的勋章	m:item_ticket_message:f8cc992e
-a3a6588c9ac6f29b	8x4	2021年\nSTEINS;GATE\n联动活动\n中获得的硬币	m:item_ticket_message:f8eefbd9
+a3a6588c9ac6f29b	8x4	2021年\n命运石之门\n联动活动\n中获得的硬币	m:item_ticket_message:f8eefbd9
 fb16a0395ec9d6aa	21x5	2021年7月「强袭魔女\n×机甲爱丽丝联动活动」\n中获得的券。可在活动抽卡中使用。\n※9/13（一）14:59后将按金币×501\n　进行转换	m:item_ticket_message:f42a1dc6
 e17982bb642d827d	8.5x1	邀约券/GRANDE	m:item_ticket_message:f279d81a
 f820cada0ea6bfd0	6x3	可在Actress\n精选\n中使用	m:item_ticket_message:f914cbef

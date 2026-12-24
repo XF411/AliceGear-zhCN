@@ -486,7 +486,7 @@ fa95653041b0250b	\\@ 14x4	    烦恼其２１\\n灭谛无明\\n因知识欠缺�
 e6f1192d42e3c6e2	\\@ 13x4	    我呢～当上Actress的理由～是为了\\n像小鸟一样～在天上飞哦～\\@\\n    	s:dialogue_event034:43
 d3e0208ccd975e70	\\@ 16x3	    烦恼其２０\\n灭谛慢\\n骄傲自大，看不起别人\\@\\n    	s:dialogue_event034:44
 3c2ba40ee1e00a86	\\@ 13x4	    烦恼其２２\\n灭谛疑\\n怀疑正确之事，无法信以为真\\@\\n    	s:dialogue_event034:46
-b604fb1d650c81b7	\\@ 15x4	    老头子，你身子不得劲咋的？\\n说多少遍才能记住啊，不是「阿雷克\\n塞斯」，惠理是「阿克雷斯特」嘛\\@\\n    	s:dialogue_event034:47
+b604fb1d650c81b7	\\@ 15x4	    老头子，你身子不得劲咋的？\\n说多少遍才能记住啊，不是「Alexes」，\\n惠理是「Acrest」嘛\\@\\n    	s:dialogue_event034:47
 9a319be04d729d92	\\@ 15x4	    烦恼其２３\\n灭谛邪见\\n不承认事物之间存在因果关系\\@\\n    	s:dialogue_event034:48
 1e90b3ecb4089ffe	\\@ 11x3	    UMA是存在的！真的真的，我听\\nActress体育报的记者说的，\\n超～真\\@\\n    	s:dialogue_event034:49
 051a72b7324d7c8a	\\@ 16x4	    烦恼其２４\\n灭谛见取见\\n对错误的看法或评价深信不疑\\@\\n    	s:dialogue_event034:50
@@ -676,7 +676,7 @@ d505012434f94255	\\@ 14x1	            出了件稀有的呢！\\@\\n        	s:d
 bb63939002168295	\\@ 5x1	        是乌帕～\\@\\n        	s:dialogue_gachabox902:2
 5f15ab04bff38e86	\\@ 15x2	    金、金属的，是金属乌帕！\\n这个超级稀有哦！\\@\\n    	s:dialogue_gachabox902:3
 77b5e31f54c9e9af	\\@ 11x2	    真不错～非常适合你哦～\\@\\n    	s:dialogue_gachabox902:4
-65cf83319c30e7a7	\\@ 14x4	    新闻时间到！东京星区AEGiS总部宣布，\\n已于２３日开始对VICE殖民地发动攻击\\@\\n    	s:dialogue_story004020:1
+65cf83319c30e7a7	\\@ 14x4	    新闻时间到！东京星区AEGiS本部宣布，\\n已于２３日开始对VICE殖民地发动攻击\\@\\n    	s:dialogue_story004020:1
 99939642fe6536e8	\\@ 15x4	    目标是在报丧女妖宙域发现的VICE大\\n规模殖民地，以AEGiS快速反应部队\\n为中心的Actress正在进攻\\@\\n    	s:dialogue_story004020:2
 b3597d22d232144f	\\@ 12x4	    东京星区对VICE殖民地发动总攻，\\n时隔约１００年，为史上第３次……\\@\\n    	s:dialogue_story004020:3
 09d9047009d1cad3	\\@ 12x3	    如果战斗长期化，我们的生活\\n说不定也会受到影响\\@\\n    	s:dialogue_story004020:4

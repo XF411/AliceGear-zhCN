@@ -2,7 +2,7 @@ h	sig	zh	ctx
 ba683f1fc561f420	\\@ 13x3	    啊，队长，你好……新套装，\\n那个，嗯，感觉不错……\\@\\n    	s:another_hitokoe_00801:0
 d21f1fffa508746d	\\@ 11x2	    虽然我不知道，自己能不能用好……\\@\\n    	s:another_hitokoe_00801:1
 bb52bbeca3b2ac04	\\@ 13x3	    以后，我也会，加油的！\\n所以，那个……请、请多关照\\@\\n    	s:another_hitokoe_00801:2
-c54897c60a36876f	\\@ 12x2	    \\n    这是桃歌酱的一句话测试哦☆\\@\\n    	s:another_hitokoe_00801:3
+c54897c60a36876f	\\@ 12x2	    \\n    这是桃歌酱的一言测试哦☆\\@\\n    	s:another_hitokoe_00801:3
 cf6cb307fe2d14a5	\\@ 13x1	    要好～好确认哦☆\\@\\n    	s:another_hitokoe_00801:4
 324433deb3d2eb31	\\@ 12x2	    新套装到了，我就试穿了一下\\@\\n    	s:another_hitokoe_01401:0
 dba7e671bcba7be0	\\@ 14x2	    果然，新世代的型号性能就是好啊\\@\\n    	s:another_hitokoe_01401:1
@@ -52,7 +52,7 @@ e84547de89a426c3	\\@ 10x3	    那么那么，下次的工作我\\n也会期待�
 7a0948a884843640	\\@ 15x3	    呵呵……用了好材料的套装，\\n果然就是不一样呢\\@\\n    	s:another_hitokoe_06401:0
 a8c28be2236c840f	\\@ 15x3	    而且还是试制品再利用，\\n对钱包和环境都很友好哦\\@\\n    	s:another_hitokoe_06401:1
 fd1fb726c42b7ebd	\\@ 13x4	    火虫的皮，究竟是蓑蛾的丝，\\n还是成虫的翅膀呢……琢磨这些也很有\\n趣\\@\\n    	s:another_hitokoe_06401:2
-18902ffc14fe3229	\\@ 11x3	    你看你看，这个～是Reach\\n家的特别套装哦～\\@\\n    	s:another_hitokoe_06601:0
+18902ffc14fe3229	\\@ 11x3	    你看你看，这个～是REACH\\n家的特别套装哦～\\@\\n    	s:another_hitokoe_06601:0
 ff83c78e3b9681a3	\\@ 12x4	    穿着特别舒服，而且呀，这可是大阪\\n星区出身的人才拿得到的呢～\\@\\n    	s:another_hitokoe_06601:1
 33ac6ae72e4ec854	\\@ 12x4	    我打算穿着它大显身手，\\n以后也请多多指教啦～！\\@\\n    	s:another_hitokoe_06601:2
 317d908b91370c50	\\@ 11x2	    新套装的感觉超级好哦♪\\@\\n    	s:another_hitokoe_06701:0
@@ -269,10 +269,10 @@ f93d86bf11c0f455	\\@ 14x1	参数有缺漏！\\@	s:define_staging:4
 5e9f955446d19444	\\@ 15x4	    参加调查会获得「豪麻」，\\n据说使用后能提升Actress的技能\\@\\n    	s:frontier_2:21
 74a6ba39ad738979	\\@ 12x3	    获得后，请试试Actress的技能强化\\@\\n    	s:frontier_2:22
 190addc2a161ca5c	\\@ 11x2	    那么，前往下一片宙域吧\\@\\n    	s:frontier_2:23
-07c91149118015e8	\\@ 15x2	    观测到了对指挥官有重大影响的特殊随从\\@\\n    	s:frontier_2:24
+07c91149118015e8	\\@ 15x2	    观测到了对指挥官有重大影响的特殊仆从\\@\\n    	s:frontier_2:24
 8cc09c2fee936619	\\@ 13x3	    将其击破，可对指挥官造\\n成特殊的弱化效果\\@\\n    	s:frontier_2:25
 c727e7a34e4616d1	\\@ 13x3	    似乎还能为没有属性的坚硬指\\n挥官，附加弱点属性\\@\\n    	s:frontier_2:26
-55a899213366eb9d	\\@ 12x4	    若其隐藏了踪影，可击破相\\n邻的随从，将其逼出\\@\\n    	s:frontier_2:27
+55a899213366eb9d	\\@ 12x4	    若其隐藏了踪影，可击破相\\n邻的仆从，将其逼出\\@\\n    	s:frontier_2:27
 7c278e4be4e61891	\\@ 11x3	    出现的指挥官，似乎正变得越来越强大\\@\\n    	s:frontier_2:32
 8ca07f095635c154	\\@ 11x2	指挥官似乎有时会呼叫增援\\@	s:frontier_2:38
 cf836c4713eb5b95	\\@ 13x3	另外，即使没有击破所有指挥官，\\n也可以前往下一片宙域\\@	s:frontier_2:39
@@ -318,7 +318,7 @@ ef1cdec15395334c	\\@ 15x3	    不只是调查目的地，如果攻略了\\n地�
 3b98f48ddbd459ce	\\@ 11x2	    辛苦了，这样调查任务就完成了\\@\\n    	s:frontier_scr0003:0
 1294d3bea98d1c20	\\@ 11x2	    要前往下一片调查宙域，\\n就按右上角的按钮\\@\\n    	s:frontier_scr0003:1
 826816c14819458a	21.5x1	棒球打击场：5周年纪念直播特别版	s:goout_amusement_minigame_0005_001:0
-09e6472591d9687b	5x1	远打司	s:goout_amusement_minigame_0008:3
+09e6472591d9687b	5x1	远打赛司	s:goout_amusement_minigame_0008:3
 f768f17a54b8573c	10x1	棒球打击场	s:goout_amusement_minigame_0010_001:0
 49cbfa1648d93446	4x1	七海海	s:goout_amusement_minigame_0014_003:0
 a4eef31eba056be9	6x1	带籽昆布	s:goout_amusement_minigame_0014_003:3

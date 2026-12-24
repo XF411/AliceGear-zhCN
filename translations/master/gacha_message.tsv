@@ -261,7 +261,7 @@ f6d832bcfe0e08a5	13x1	桑蒂·R 饰品自选	m:gacha_message:03f14fff
 a311bbde5bd52df3	24.5x3	「我是宫南 光～！请～多关照～！」\n「啊，对了！队长，去吃甜甜圈吧～！」\n「耶～！队长最棒了！」	m:gacha_message:3f61c84d
 18de1f766ddbda66	18.5x4	【早鸟】竞速泳装4件套组\n\n兼志谷星／二子玉舞／维吉尼亚·G\n法蒂玛·B	m:gacha_message:3f89bd4a
 697cfdf6f52104a2	{0} 12x1	{0}桃学1年级生 PickUp	m:gacha_message:3f2442bb
-2f83c53141a1d737	19.5x1	年末中野巨奖之梦 饰品自选	m:gacha_message:3f3322b9
+2f83c53141a1d737	19.5x1	年末中野巨奖梦 饰品自选	m:gacha_message:3f3322b9
 9e7117b3fbd119a4	16x1	我说不定又变强了	m:gacha_message:3f05979c
 b3b61d8f0c6b1067	{0} 5x1	{0}战斗教练	m:gacha_message:3f06204c
 faf58b6410c17023	30x1	传奇拉开序幕，胜利是送你的礼物。藤野弥生…a.k.a.王牌	m:gacha_message:3fa8add8
@@ -371,7 +371,7 @@ da7d3a6985c8658a	11x1	BD护士精选 vol.7	m:gacha_message:5d69a320
 fb15e7e851785f64	{0} 7x1	{0}PickUp	m:gacha_message:5d3965ee
 24960d783a96250a	{0} 6x1	特卖{0}%OFF	m:gacha_message:5dabcb13
 e5f78c0cf81aa621	27x1	可以吗～，我可是会变得更强哦？	m:gacha_message:5dce2354
-7d5c53fe23af10b0	{0} 10.5x1	{0}巴耶尔 PickUp	m:gacha_message:5def67b7
+7d5c53fe23af10b0	{0} 10.5x1	{0}巴力 PickUp	m:gacha_message:5def67b7
 20a62697416b43b3	{0} 18x1	{0}Another PickUp 新谷芹菜/磷光	m:gacha_message:5e533b62
 c31ccc1fce24bb8a	13.5x1	BU角色 初音未来【音符】	m:gacha_message:5e852e1c
 5cdc9a99a4cb387a	11.5x1	泳装服袋选拔 vol.12	m:gacha_message:5e2906da
@@ -542,7 +542,7 @@ d73c311a7db8d058	22x3	「呼……好，上了！」\n「我应该还能走得�
 2675a7d6860fc35c	11.5x2	仁纪藤 奏的服装\n4件套装	m:gacha_message:8b8b14b8
 d32e00d77e1c7c54	{0} 12x1	{0}Another 桑蒂/雄浑	m:gacha_message:8b8f69ff
 c937148c8f32a1dc	{0} 13x1	{0}战力增强 冷冻 妮娜＆司	m:gacha_message:8b596ba6
-a7688d1fa8b1385f	{0} 13x1	{0}年末中野巨奖之梦	m:gacha_message:8bb684aa
+a7688d1fa8b1385f	{0} 13x1	{0}年末中野巨奖梦	m:gacha_message:8bb684aa
 281e5566f7fa66c2	6.5x3	桑蒂·R的\n服装\n3件套装	m:gacha_message:8bb95633
 0264bd02ebab256e	14x1	AEGiS运动衫精选 vol.16	m:gacha_message:8bc9c592
 e2e6c3c29e54b9ed	{0} 11.5x1	{0}红莉栖＆铃羽 普通	m:gacha_message:8c0ace33
@@ -553,7 +553,7 @@ c7816186a242d0e3	8.5x1	[D]宫藤芳佳套组	m:gacha_message:8cbabbaf
 a0c2aea2c2908148	11.5x1	奏＆椎奈 饰品自选	m:gacha_message:08cfb07c
 db24e3c9e81df3fe	10x1	运动服精选 vol.9	m:gacha_message:8d0f7e15
 c615b91076bb37a5	12.5x2	源内 苍的新服装\n2件套装	m:gacha_message:8d4d95b4
-8c96ab380e93a4eb	{0} 4x1	{0}巴耶尔	m:gacha_message:08d8d07e
+8c96ab380e93a4eb	{0} 4x1	{0}巴力	m:gacha_message:08d8d07e
 92b0e95c8ce6c2f7	12.5x1	绀堂地卫理 饰品自选	m:gacha_message:8d38a736
 24876ea997c1960b	28.5x3	「妮可尔·弗朗西斯卡！法兰西岛人民的皇帝！」\n「世间的力量只有两种，剑与精神！」\n「要引领世界，就必须强大！」	m:gacha_message:8d45ca34
 926fa5043bdf050b	{0} 5x1	{0}马鞭草	m:gacha_message:8d049eab
@@ -1050,7 +1050,7 @@ a1731656effd93d8	13.5x1	AEGiS运动衫精选 vol.2	m:gacha_message:95bf30ca
 fb3a4be8b062cd3b	11x1	[F]寿武希子复刻服装套组	m:gacha_message:96fbfe90
 193527467029665f	37x1	我是特殊灾害对策机构EXCEEDS的队员，久濑 诗奈，请多多关照～	m:gacha_message:97a71977
 5eefc694a8aacf78	{0} 4x1	{0}鸟之会	m:gacha_message:97c9b2f9
-e5b40033bde8bd94	10.5x1	巴耶尔 饰品自选	m:gacha_message:97fcb00c
+e5b40033bde8bd94	10.5x1	巴力 饰品自选	m:gacha_message:97fcb00c
 c763c3d8079b51b1	17x1	可、可以……收下……吗……	m:gacha_message:98a08626
 21ddfa05372add47	28.5x1	你好～。新居目 安里，Actress也会好好努力	m:gacha_message:98f5c2cc
 56b2ffa563140783	14.5x1	复刻活动兑换所 暖心	m:gacha_message:99a52afd
@@ -1840,7 +1840,7 @@ f957ff31a9685c5a	{0} 9.5x1	{0}Stellar 相河爱花	m:gacha_message:adb785fa
 37f2176c90a6b44e	18.5x1	马鞭草 CP组长 免费★4必得选拔	m:gacha_message:add06291
 ec629817080a543b	7.5x1	彩球抽卡3	m:gacha_message:ade23fb4
 0328b52516b08729	{0} 9.5x1	{0}Another 加纯＆京	m:gacha_message:ae0bd92f
-e76108932fd0df4e	{0} 10.5x1	{0}远打 裕美＆桃歌	m:gacha_message:ae29bbd8
+e76108932fd0df4e	{0} 10.5x1	{0}远打赛 裕美＆桃歌	m:gacha_message:ae29bbd8
 a7c99bba4c1d724f	11.5x2	我龙 绘美的服装\n2件套装	m:gacha_message:ae42b113
 ec69095aa391a539	11x1	泳装服袋选拔 vol.4	m:gacha_message:ae5192ae
 65b3e29457e3c88a	13.5x1	女服务生精选 vol.16	m:gacha_message:aea29a4e
@@ -1900,7 +1900,7 @@ dacec97ccf885d3b	17x1	啊哈哈，谢谢你～	m:gacha_message:b13d288e
 916c6aec0ab5d48e	23x3	「喵哈哈，芭泽来啦」\n「其实就是机甲少女 Frame Arms Girl哒」\n「工作做完了～？要和芭泽玩吗～？」	m:gacha_message:b18e10d7
 91d96024122b9cc4	26x1	最近……我渐渐能分辨出VICE的气味了	m:gacha_message:b22cc7fe
 d851091a365d49a2	11x1	BD护士精选 vol.1	m:gacha_message:b40a0615
-30e32588260be6da	11.5x1	远打 饰品自选	m:gacha_message:b55ff33a
+30e32588260be6da	11.5x1	远打赛 饰品自选	m:gacha_message:b55ff33a
 443bcdfdc89441b8	12.5x1	新居目安里 饰品自选	m:gacha_message:b57e0167
 5db7dc02eead3eec	41x1	喵哈哈，芭泽来啦。其实就是机甲少女 Frame Arms Girl哒。多关照～。	m:gacha_message:b61d364a
 4270ba089d45157c	{0} 14x1	{0}肮脏天使	m:gacha_message:b064b71b
@@ -2182,7 +2182,7 @@ a981db2d965c5c35	14x1	我还会变得更强的	m:gacha_message:d8bdba9b
 72a1250604857676	21x3	「我是国枝 诗穗。请叫我诗穗」\n「无论发生什么，我都会跟随老师」\n「我最喜欢唱歌了」	m:gacha_message:d8ffd519
 a84fcddb56069e9b	13.5x1	女服务生精选 vol.17	m:gacha_message:d9a5aad8
 8b644854e0cb6c32	15.5x1	飞天猫 饰品抽卡	m:gacha_message:d9d3e865
-5afdb921c89b5ac7	{0} 15x1	{0}#武装认真双人 七海＆麻驱理	m:gacha_message:d09da887
+5afdb921c89b5ac7	{0} 15x1	{0}#Gear动真格双人 七海＆麻驱理	m:gacha_message:d09da887
 5d13281ebfd9d70b	21x1	这样是不是离坂本少校近一点了呢？	m:gacha_message:d10bf6b0
 ba9ea11613f079e5	{0} 17x1	{0}Another PickUp 吾妻枫/皆传	m:gacha_message:d14d8750
 3eca54aec7489e5f	16x1	战女 免费普通★4角色必得	m:gacha_message:d16f8660
@@ -2235,7 +2235,7 @@ ba581d0d5edc6746	10.5x2	天狐 天的服装\n2件套装	m:gacha_message:d9458185
 cf4e51e0828ab72b	19x3	「我叫SOL 猛禽哦」\n「今后要一直～在一起」\n「呐呐，Master今天要做什么？」	m:gacha_message:da0bd1e8
 74a303eb3e32fe76	11.5x1	椎奈＆奏 饰品自选	m:gacha_message:da84b447
 dafcefaf38d1ea41	{0} 13x1	{0}Another 春日丘萌/萌芽	m:gacha_message:da93d445
-426ebf41857b5959	{0} 12x1	{0}#武装认真 七海＆麻驱理	m:gacha_message:da0113f2
+426ebf41857b5959	{0} 12x1	{0}#Gear动真格 七海＆麻驱理	m:gacha_message:da0113f2
 924a6a2560e6a205	10.5x1	直美 饰品自选	m:gacha_message:da483a62
 a0efa1e432f6a11a	9x2	黄道兔女郎\n67件套装	m:gacha_message:da494e9d
 9e0974463e808761	11.5x1	BD护士精选 vol.10	m:gacha_message:da1607c2
@@ -2579,7 +2579,7 @@ b9760b9a25d82cf5	23x1	还没完呢，我煌上花音可没有什么极限！	m:g
 46d5b5a65f3b1217	28x3	「我是诺艾尔·弗朗西斯卡」\n「我会努力成为能支持姐姐的Actress」\n「大家都很温柔，真是太好了」	m:gacha_message:fa42faa2
 4a3e195991bda296	17.5x1	战女 for 机甲爱丽丝角色	m:gacha_message:fa82d72d
 6bff157ff0fad922	10x1	运动服精选 vol.8	m:gacha_message:fa084e83
-3422df7c3a8bbe24	{0} 5x1	{0}远打	m:gacha_message:fa906a54
+3422df7c3a8bbe24	{0} 5x1	{0}远打赛	m:gacha_message:fa906a54
 dcf41efafb24f5b2	16.5x1	7周年纪念 1件免费克拉商店	m:gacha_message:fa208307
 1e4e5c6743532a67	45x1	嘻嘻……嘻，呼……哇！嗯呵呵，我是薇丝珀·德弗罗上尉。请多关照	m:gacha_message:fabc1826
 ad6709dffed5070b	16x1	黄金24PickUp SEASON8	m:gacha_message:fac4bdeb

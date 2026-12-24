@@ -2109,7 +2109,7 @@ b6d3578ba7847929	16.5x4	燃烧属性的专用下身武装\n为抽取目标的贝
 96e928fd622ab5ca	20x5	2025年5月复刻 可获得雏鸟勋章的\n特别的贝壳。会消耗电力，\n再次使用需15分钟充电时间\n※6/16（周一）14:59之后解析时，\n　将变为金币×100	m:cube_message:69784839
 a2eda877f1cae4c5	16.5x3	能抽取出千惠的专用武装的贝壳\n解析会消耗大量电力，\n再次使用需300分钟充电时间	m:cube_message:71725867
 af3c733de411ff60	6.5x1	S武装贝壳/E	m:cube_message:73913820
-a626884d1b3d62a3	23.5x1	【30分】可获得Op.荷包花的MD的贝壳	m:cube_message:74068039
+a626884d1b3d62a3	23.5x1	【30分】可获得Op.蒲包花的MD的贝壳	m:cube_message:74068039
 c1e71677368f6b3e	19x5	【天狐天 专用】\n能抽取出射击·近战·上身·下身\n其中之一的特别的贝壳\n解析会消耗大量电力，\n再次使用需5分钟充电时间	m:cube_message:74276251
 6f807e69e83025c1	5x1	铅笔盒贝壳	m:cube_message:75396940
 7e952fbef686c6a4	6x1	测量贝壳SP	m:cube_message:76904826
@@ -2172,7 +2172,7 @@ d7be9bb137999e3e	20.5x1	【5分】能抽取出金币×100000的贝壳	m:cube_mes
 9246f800ca771085	22.5x1	【300分】似乎能抽取出天音的专用武装的贝壳	m:cube_message:a7e43ffe
 5578e40d2c8ef7ec	7x4	可获得出片勋章的\n特别豪华的\n贝壳	m:cube_message:a07fed71
 acc1e4c801ba4d49	25.5x1	【5分】必定能抽取出神宫寺真理武装的特别的贝壳	m:cube_message:a8d4238b
-e4a4147f7e566728	8.5x3	可获得Op.荷包花\n的MD的\n贝壳	m:cube_message:a8e6c55d
+e4a4147f7e566728	8.5x3	可获得Op.蒲包花\n的MD的\n贝壳	m:cube_message:a8e6c55d
 283f4dd29d7bf5d0	6x1	绫香生日限定贝壳	m:cube_message:a8ea3084
 3b99bfd15f1184bd	8x1	江户组子贝壳SP	m:cube_message:a8f5ed69
 1f5698138c69c800	23.5x1	【5分】必定能抽取出天狐天武装的特别的贝壳	m:cube_message:a8f6417c
@@ -2935,7 +2935,7 @@ d7831224bc4b76c1	17x3	能抽取出红莉栖的专用武装的贝壳\n解析会�
 a0de2ab96d4d2a46	25x1	【60分】可获得鱼儿勋章的特别豪华的贝壳	m:cube_message:da718111
 e8d0e3e66b89b9c2	7x1	S武装贝壳/司	m:cube_message:daace7b5
 a11e409f2a5f14c7	8x1	宣传贝壳SP	m:cube_message:dab95d1b
-9c2290aa5b80b628	9x1	Actress季贝壳SP	m:cube_message:dadcfa95
+9c2290aa5b80b628	9x1	Actress庆典贝壳SP	m:cube_message:dadcfa95
 c6146650aad1e5e3	10x1	素材贝壳Ba/F	m:cube_message:daedd6c9
 430344d86d8fcc9a	7x4	桑蒂的\n专用武装\n为抽取目标的\n贝壳	m:cube_message:db7a2b68
 1a73fe172211e979	17x3	能抽取出深沙希的专用武装的贝壳\n解析会消耗大量电力，\n再次使用需300分钟充电时间	m:cube_message:db7b90ec
@@ -2970,7 +2970,7 @@ adc77a6d2b18536f	25.5x1	【5分】可获得康乃馨勋章的特别的贝壳	m:c
 3192e3dff4ca4399	10x1	素材贝壳Ch/F	m:cube_message:dd8012d0
 bef4a5d734289635	8x3	可获得点棒的\n可从中获得，\n特别豪华的贝壳	m:cube_message:dd21967f
 8e787abfb7d47c6b	19x5	2026年8月复刻 可获得大量39勋章的\n特别的贝壳。会消耗电力，\n再次使用需60分钟充电时间\n※9/21（周一）14:59之后解析时，\n　将变为金币×100	m:cube_message:dd28701f
-d4e0b7f152fa59b7	8x1	Actress季贝壳	m:cube_message:ddb13e8c
+d4e0b7f152fa59b7	8x1	Actress庆典贝壳	m:cube_message:ddb13e8c
 5b97f7c61b73997c	20x5	2024年10月复刻 可获得小勋章的\n特别的贝壳。会消耗电力，\n再次使用需15分钟充电时间\n※11/25（周一）14:59之后解析时，\n　将变为金币×100	m:cube_message:ddbaec63
 e9db2dd0cfba34db	7x1	宣传贝壳	m:cube_message:ddd49902
 9ce24ecc69db12e3	16.5x3	能抽取出C.C.的专用武装的贝壳\n解析会消耗大量电力，\n再次使用需300分钟充电时间	m:cube_message:ddebe81a
@@ -3307,7 +3307,7 @@ ff618518f41f4904	24x1	【60分】可获得鲣鱼的特别的冷藏箱	m:cube_mes
 5993b55548507b64	24.5x1	【300分】似乎能抽取出燃烧属性的专用武装的贝壳	m:cube_message:f52d5773
 92278eb48632896f	5x4	直美的\n专用武装\n可从中抽取\n贝壳	m:cube_message:f053a6c2
 d1ddca37c06f2012	20.5x1	【300分】能抽取出宁里的专用武装的贝壳	m:cube_message:f60de134
-dd8ed207fa4a2040	16x4	可获得Op.荷包花的\n音乐碟的贝壳\n解析会消耗大量电力，\n再次使用需30分钟充电时间	m:cube_message:f64b7775
+dd8ed207fa4a2040	16x4	可获得Op.蒲包花的\n音乐碟的贝壳\n解析会消耗大量电力，\n再次使用需30分钟充电时间	m:cube_message:f64b7775
 1bb15e12b029ba26	10x3	阿德莱德的\n武装必定能抽取出的\n特别的贝壳	m:cube_message:f66a2ad2
 dc2b6e1072567908	17.5x1	【5分】可获得熊手的特别的贝壳	m:cube_message:f69fe19e
 54858ed8c131bafe	7x4	2025年11月复刻\n可获得舟券勋章的\n可从中获得\n特别的贝壳	m:cube_message:f071ab4b

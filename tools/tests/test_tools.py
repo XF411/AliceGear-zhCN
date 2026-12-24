@@ -18,7 +18,7 @@ import msgpack
 from agzh import batch, diff, extract, kite, lint, memory, pack
 from agzh.dotnet import Assembly
 from agzh.gamefiles import Game, decode_table
-from agzh.store import file_for, read_tsv, write_tsv
+from agzh.store import file_for, load_translations, read_tsv, write_tsv
 from agzh.tables import Table, crc32
 from agzh.text import JP, esc, scenario_body, sig, strip_ruby, unesc, width, wrap, xxh
 from Crypto.Cipher import AES
@@ -300,6 +300,12 @@ class Pipeline(unittest.TestCase):
             extract.remember_prefabs([{"h": "b", "ctx": "p:B/1"}, {"h": "b", "ctx": "p:B/2"}, {"h": "x", "ctx": "m:t:1"}])
             extract.remember_prefabs([{"h": "a", "ctx": "p:A"}])
             self.assertEqual(list(read_tsv(Path(d) / "prefab.tsv")), [{"h": "a", "ctx": "p:A"}, {"h": "b", "ctx": "p:B/1"}])
+
+    def test_same_name_as_special_file(self):
+        with tempfile.TemporaryDirectory() as d:
+            write_tsv(Path(d) / "prefab.tsv", ["h", "ctx"], [{"h": "a", "ctx": "p:A"}])
+            write_tsv(Path(d) / "ui/prefab.tsv", ["h", "sig", "zh", "ctx"], [{"h": "a", "sig": "1x1", "zh": "甲", "ctx": "p:A"}])
+            self.assertEqual([r["zh"] for r in load_translations(Path(d)).values()], ["甲"])
 
     def test_file_for(self):
         self.assertEqual(file_for("m:voice_gallery_actress_message_001_01:00000000", "voice"), "voice/001_01.tsv")

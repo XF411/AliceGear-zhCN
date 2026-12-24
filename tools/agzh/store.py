@@ -39,7 +39,7 @@ def load_translations(root=TRANS):
     """{h: 行}。行里多一个 file 字段；同一个 h 出现两次直接报错。"""
     out = {}
     for p in sorted(Path(root).rglob("*.tsv")):
-        if p.name in SPECIAL:
+        if p.name in SPECIAL and p.parent == Path(root):       # ui/prefab.tsv 是译文，和根目录的 prefab.tsv 同名
             continue
         for r in read_tsv(p):
             if r["h"] in out:

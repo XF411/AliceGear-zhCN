@@ -164,7 +164,7 @@ c9e08d7590907862	18.5x3	使用SP技能时，重力攻击力上升40%，\n获得�
 08a813b4c58ecfda	27.5x5	1.专用★4下身主动技能「串击机动」\n的使用次数增加1次，发动技能时，全体Actress的\n近战武器的伤害上升10% 持续20秒\n2.战斗开始时填充30%的SP\n「2」的效果每次出击只能发动1次	m:skill_message:0eb6496b
 073b22e872de0f11	9.5x1	连锁＆爆裂R	m:skill_message:00ebac23
 b73da9b92616c47f	14x1	（暂定）Chroma射击攻击力+100％	m:skill_message:0ec268eb
-9a8b55ed41550308	25x3	解放Doll隐藏的力量\n自炽天射出的一箭灭除魔物，招来更深的混沌\n可随时压缩剩余能量并一齐发射	m:skill_message:0ecb0f3b
+9a8b55ed41550308	25x3	解放人偶隐藏的力量\n自炽天射出的一箭灭除魔物，招来更深的混沌\n可随时压缩剩余能量并一齐发射	m:skill_message:0ecb0f3b
 866df93272023374	22.5x2	下身主动技能的近战攻击力上升20%，\n电击攻击力上升9%	m:skill_message:0ed8ccbd
 1e92ecf0c136b338	8x1	射击输出强化B/E2	m:skill_message:00ed444e
 202fec849a669494	25.5x4	专用★4上身主动技能「强子对撞机」\n及「爆裂加农炮」的使用次数增加1次，\n战斗开始时填充30%的SP\n各效果每次出击只能发动1次	m:skill_message:0ed726cd
@@ -297,7 +297,7 @@ ef20f3ba60033269	26x5	分离武装单元，使其作为飞鸠进行射击\n通�
 654efa9d9836f9ff	26x4	1.专用★4双枪·神器彼岸花·DUA系列蓄力射击时，\n生成可消除部分敌弹的单元 持续5秒\n2.每次移动到偶数区域时，填充15%的SP\n各效果满足条件时可再次发动	m:skill_message:1c5c35c2
 e928123aac1ede29	8.5x1	正面回避【步枪】1	m:skill_message:1c6b9f13
 ce0607c7c040ad9a	22.5x2	下身主动技能的近战攻击力上升15%，\n电击攻击力上升5%	m:skill_message:1c6d6353
-04e1e71f95d5391b	25x3	解放Doll隐藏的力量\n自炽天射出的一箭灭除魔物，引向未曾得见的常世\n可随时压缩剩余能量并一齐发射	m:skill_message:1c7ea0d5
+04e1e71f95d5391b	25x3	解放人偶隐藏的力量\n自炽天射出的一箭灭除魔物，引向未曾得见的常世\n可随时压缩剩余能量并一齐发射	m:skill_message:1c7ea0d5
 82604752f5956930	7x1	极限输出【雷电】	m:skill_message:1c8b98cb
 104cee7067967098	22x3	步枪的射程延长3m，燃烧攻击力和\n机体的速度性能上升 持续10秒\n以终结动作旋回并扫射炸裂弹	m:skill_message:1c8d2f8a
 e41970822268c5b2	9x1	弹速强化/步枪立射4	m:skill_message:1c9cec5f
@@ -807,7 +807,7 @@ b25aae0ee337559d	6.5x1	ADD爆破S2	m:skill_message:3ddb98a3
 76243882ac35768d	9x1	火焰气流	m:skill_message:3ddd96f2
 a6de54833a4084b8	8.5x1	无畏的斗志3	m:skill_message:3de0fd53
 e741d7dc3e910035	8x1	近战输出强化B/E1	m:skill_message:3de2cad9
-8d9379acca7fa4a5	27x6	召唤飞鸠集装箱的SP技能\n无意识且无慈悲地排除被认定为有害的目标\n攻击形态随发动SP时点击按住的时长而变化\n长按时的攻击仅在每次出击的首击附加放射恍惚，\n但代价是需要15秒的冷却时间，\n且第2次及以后的触发会变得不稳定	m:skill_message:3decaef0
+8d9379acca7fa4a5	27x6	召唤飞鸠容器的SP技能\n无意识且无慈悲地排除被认定为有害的目标\n攻击形态随发动SP时点击按住的时长而变化\n长按时的攻击仅在每次出击的首击附加放射恍惚，\n但代价是需要15秒的冷却时间，\n且第2次及以后的触发会变得不稳定	m:skill_message:3decaef0
 db1d66ffa8edd715	26.5x3	连续射出具斩击性质的远距离攻击\n每次发动SP最多可使用2次\n随Actress上限解放，使用次数最多增至3次	m:skill_message:3df722f8
 57502e540a702711	14x2	使异常状态「焦热」无效化\n此效果不可叠加	m:skill_message:3dfbc285
 324a19bed328d624	9.5x1	连锁＆爆裂S	m:skill_message:3e1f91d2
@@ -2078,7 +2078,7 @@ df5a6cf3a8e186b6	22x3	在高速旋回移动中突击，进行扫荡射击\n旋�
 2de3067032124d75	26.5x3	1.每次移动到奇数区域时，填充50%的SP槽\n2.装备单手剑且HP在80%以上时，\n减少受到的伤害 各效果满足条件时可再次发动	m:skill_message:09c58f89
 39f85eb2836affb3	23.5x3	每次移动到奇数区域时，填充40%的SP槽，\n每次移动到偶数区域时，全体Actress的HP恢复20%\n各效果满足条件时可再次发动	m:skill_message:9c265f01
 295d3110be75a46d	7x1	燃筒机巧·火燕	m:skill_message:9c2358cb
-fc2c5975b26893a0	24x2	解放Doll隐藏的力量\n无慈悲的眼瞳不带感情地射穿世间一切	m:skill_message:9c8461e1
+fc2c5975b26893a0	24x2	解放人偶隐藏的力量\n无慈悲的眼瞳不带感情地射穿世间一切	m:skill_message:9c8461e1
 f3069c3ce460fac2	6x1	A弹幕UP2	m:skill_message:9c43237d
 54f1a1d187eb5eac	10x1	死亡之墙	m:skill_message:9c63255d
 d40d59ebc5c95c6a	8.5x1	露营餐S	m:skill_message:9c773329
@@ -2131,7 +2131,7 @@ bdc02cb429809107	25.5x1	同时发射2门高输出重力激光和多重光束	m:s
 457262eef9786106	26x3	专用★4上身主动技能「小天使」的\n使用次数增加1次，战斗开始时填充20%的SP\n各效果每次出击只能发动1次	m:skill_message:09d15048
 9cbe410cce3e3517	26.5x5	1.专用★4上身主动技能「巨人之战」的\n使用次数增加1次，伤害上升12%\n2.使用该主动技能时，全体Actress的HP\n每秒恢复2%，使15m范围内的敌弹追踪性能无效化\n持续5秒	m:skill_message:9d036320
 815579403d5d9e19	26x3	上身主动技能「机怪【木枯矢车】」的\n使用次数增加1次，战斗开始时填充25%的SP\n各效果每次出击只能发动1次	m:skill_message:9d383274
-ea88a566f3e2a187	26.5x3	展开搭载的攻击型飞鸠\n持续7秒 每次发动SP最多可使用1次\n随Actress上限解放，使用次数最多增至2次	m:skill_message:09da7eaa
+ea88a566f3e2a187	26.5x3	展开搭载的进攻飞鸠\n持续7秒 每次发动SP最多可使用1次\n随Actress上限解放，使用次数最多增至2次	m:skill_message:09da7eaa
 b90a484103e3a77d	7x1	即刻强化：冷冻	m:skill_message:9daf57e6
 2092176198f70c85	7.5x1	煤袋UP2	m:skill_message:09db3800
 b2da20eebd59d0fe	‰ ‰ 27x5	1.下身主动技能「‰猩红力量」的\n使用次数增加1次，「‰猩红绽放」增加4次，\n伤害上升12%\n2.战斗开始时填充30%的SP\n各效果每次出击只能发动1次	m:skill_message:9dbf83d7
@@ -2752,7 +2752,7 @@ a633bf67974fcdb5	9.5x1	超速导弹Hα	m:skill_message:49facc63
 1175c7e7e3724efe	23x2	同时发射贯穿型光束与多重射击\n射出后5秒内，使用者的速度性能上升	m:skill_message:50a04c21
 610051e599897749	7x1	固有魔法：怪力'	m:skill_message:50a9de13
 cc39ded9da68ac2e	6x1	慈心的同调E2	m:skill_message:50a25736
-fb3320ec79f00806	26.5x4	展开攻击型飞鸠，并以加特林扫射\n加特林的扫射附加重力耐性下降效果\n每次发动SP最多可使用1次\n随Actress上限解放，使用次数最多增至2次	m:skill_message:50a89376
+fb3320ec79f00806	26.5x4	展开进攻飞鸠，并以加特林扫射\n加特林的扫射附加重力耐性下降效果\n每次发动SP最多可使用1次\n随Actress上限解放，使用次数最多增至2次	m:skill_message:50a89376
 5c0f4bbd197c7986	10x1	大家一起！	m:skill_message:50b2a94c
 63160a18189445cc	6.5x1	防御下降耐性2	m:skill_message:50b13d05
 2578634000db9c72	26.5x3	身体大幅左右摇摆，借离心力打出浑身一拳\n每次发动SP最多可使用2次\n随Actress上限解放，使用次数最多增至3次	m:skill_message:50b78deb
@@ -3090,7 +3090,7 @@ e2b90fafa325e38a	18.5x2	步枪的弹速特大幅加快\n蓄力射击时有效 �
 21962b74456b8c18	8.5x1	打击定制强化3	m:skill_message:73bc6333
 2d1ae6026c61aada	9x1	色彩【虹】	m:skill_message:73c44c99
 a7c56ef8fd134354	6x1	极恶非道	m:skill_message:73d5433d
-761b3f511c8315c3	4.5x1	防炎重锤3	m:skill_message:73dd5908
+761b3f511c8315c3	4.5x1	防炎重槌3	m:skill_message:73dd5908
 628c7fcdcd921b12	9.5x1	火焰回旋R	m:skill_message:73dd6887
 eae21baf003a5f3a	18.5x2	双枪的弹速特大幅加快\n蓄力射击时有效 此效果不可叠加	m:skill_message:73df6c86
 b9f43b97f1145c62	25.5x3	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在40%以下时，近战攻击力上升15%\nHP恢复后效果消失 各效果满足条件时可再次发动	m:skill_message:73e4343f
@@ -3624,7 +3624,7 @@ e290de085d0f1fa1	6x1	讽刺画	m:skill_message:363e7215
 7c3fd8593094ec4c	23x3	以绽放·大丁草的斩击攻击\n产生巨大光柱\n并追加强化垫步性能的效果 持续8秒	m:skill_message:364de137
 029f7bc7ef5c502e	25x2	战斗中，移动到偶数区域时，电击攻击力上升8%\n持续20秒 此效果不与同系统效果叠加	m:skill_message:365dcafc
 8df55fc9bfb3f484	25x2	优秀猎人的一击以慈悲祈祷射穿猎物的SP技能\n超越自己的感情与自我，其心将至于空	m:skill_message:366f4b4a
-1642e2f798d189c7	24x2	解放Doll隐藏的力量\n少女妖艳的微笑击碎世间一切	m:skill_message:368da96a
+1642e2f798d189c7	24x2	解放人偶隐藏的力量\n少女妖艳的微笑击碎世间一切	m:skill_message:368da96a
 d557955816799ba5	5.5x1	刚性强化T/1	m:skill_message:368ebbee
 4274bd88133274d1	8.5x1	节操术【波罗蜜】3	m:skill_message:369afccc
 478daa5f4f7de260	26.5x5	1.专用★4上身主动技能「巨人之战」的\n使用次数增加1次\n2.使用该主动技能时，全体Actress的HP\n每秒恢复1.6%，使10m范围内的敌弹追踪性能无效化\n持续5秒	m:skill_message:370aabab
@@ -5248,7 +5248,7 @@ b47eacbfb0f32c5d	26.5x4	每个区域开始时，双枪的站立射击与向前�
 c98363bb964c730e	26x4	战斗开始时，填充50%的SP槽\n区域2开始时，填充自身以外成员20%的SP槽，\n全体Actress获得伤害耐性 持续30秒\n各效果每次出击只能发动1次	m:skill_message:23259121
 688d2f7bfbf4bcd6	8x1	刚性冷却强化B/F1	m:skill_message:23334418
 6653cf90cfd293cd	6.5x1	魅惑的微风1	m:skill_message:23960423
-df0bc115f1f1640f	24x2	解放Doll隐藏的力量\n无慈悲的眼瞳不带感情地斩碎世间一切	m:skill_message:24380684
+df0bc115f1f1640f	24x2	解放人偶隐藏的力量\n无慈悲的眼瞳不带感情地斩碎世间一切	m:skill_message:24380684
 3d74153cbc341f48	26.5x5	1.专用★4上身主动技能「融冰奔舞」\n的使用次数增加1次\n2.该主动技能生效期间，射击攻击力上升10%\n3.战斗开始时填充20%的SP\n「2」的效果满足条件时可再次发动	m:skill_message:24709225
 cc9abbec8042f851	9x1	最大HP中幅上升	m:skill_message:24840596
 efee1b737939f6a5	22x4	每个区域开始时，步枪的站立射击与向前射击\n射程延长3m，后坐力减少40%，使自身\n12m范围内的敌弹追踪性能无效化，持续25秒\n此效果满足条件时可再次发动	m:skill_message:25268591
@@ -5439,7 +5439,7 @@ e90d3299d6cef88e	8x1	腕爪	m:skill_message:a4ab1e62
 86953e2bf25753d5	6x1	V阴极UP2	m:skill_message:a4b20d77
 e66076e9e03b3931	10x1	狂风之镰	m:skill_message:a4b23c7a
 a6bb6d20a569644a	27.5x3	专用★4下身主动技能「串击机动」的\n使用次数增加1次，战斗开始时填充20%的SP\n各效果每次出击只能发动1次	m:skill_message:a4bf81e0
-1b136765346b0b21	25x3	解放Doll隐藏的力量\n自炽天射出的一箭灭除魔物，开辟新的现世\n可随时压缩剩余能量并一齐释放	m:skill_message:a4c2c7b0
+1b136765346b0b21	25x3	解放人偶隐藏的力量\n自炽天射出的一箭灭除魔物，开辟新的现世\n可随时压缩剩余能量并一齐释放	m:skill_message:a4c2c7b0
 6a135007c9c26f6f	21x1	装备双枪时，射击攻击力上升30%	m:skill_message:a4c96255
 9cc765c355205412	25.5x4	专用★4上身主动技能「强子对撞机」\n及「爆裂加农炮」的使用次数增加1次，\n战斗开始时填充20%的SP\n各效果每次出击只能发动1次	m:skill_message:a4deee46
 65fdf61959a00e60	26x4	1.专用★4双枪·神器彼岸花·DUA系列蓄力射击时，\n生成可消除部分敌弹的单元 持续5秒\n2.每次移动到偶数区域时，填充20%的SP\n各效果满足条件时可再次发动	m:skill_message:a4e052a7
@@ -6665,7 +6665,7 @@ d517e78afab80845	5.5x1	防御强化T/4	m:skill_message:c78a6d44
 b570101cce7a1087	5.5x1	苍流连斩UP3	m:skill_message:c82fb169
 d7f30fa58f71db4b	10x1	猛冲	m:skill_message:c83f3f40
 89e76508d9ac781a	5x1	B蓟花UP3	m:skill_message:c83f24db
-543fc8e2f2a96fac	30x2	演奏内置精神感应效果器的声响武装的SP技能\n直接传达演奏者的感情，为听众掀起全新体验	m:skill_message:c84e6ac7
+543fc8e2f2a96fac	30x2	演奏内置精神感应效果器的音响武装的SP技能\n直接传达演奏者的感情，为听众掀起全新体验	m:skill_message:c84e6ac7
 0efcf0147fd4d73c	8.5x1	派对兔3	m:skill_message:c84eeed0
 ab6532033e7a7f2b	24x3	装备狙击枪且SP槽达到100%时，3秒内\n不会被任何攻击命中，速度性能上升\n此效果满足条件时可再次发动	m:skill_message:c85ddefc
 d88274dbc4eb3f11	23x2	发射双联装高输出冷冻光束的SP技能\n一边接近，一边照射堪比反舰炮的能量	m:skill_message:c86c0830
@@ -6851,7 +6851,7 @@ a3eb75eb48edda90	7.5x1	挑战者【气息】2	m:skill_message:cb94fcc4
 35940f9bd9d2b244	9x1	双手大剑HV	m:skill_message:cb445f4d
 1957d1df163836a5	8.5x1	打击定制强化2	m:skill_message:cb000456
 8d1062ff55e0ebd7	25.5x4	1.每次移动到奇数区域时，填充50%的SP槽，\n但会受到最大HP5%的伤害\n2.特定大型VICE登场时，冷冻攻击力上升\n持续20秒 各效果满足条件时可再次发动	m:skill_message:cb520c97
-d1c4c56e4732704f	4.5x1	防炎重锤2	m:skill_message:cb613e6d
+d1c4c56e4732704f	4.5x1	防炎重槌2	m:skill_message:cb613e6d
 a7f2d19c15f2e028	7x1	双枪射手	m:skill_message:cb628dc7
 05defe773b9bc308	5.5x1	C输出辅助H3	m:skill_message:cb5397cb
 fc28993c22e839ce	26x5	专用★4锤·傀锤索玛及傀锤索玛改系列的\n站立攻击第3段命中时，SP获得量增加，\n闪避时的推进器消耗减少40%，受到的伤害减少20%，\n使后仰、击飞、麻痹、昏厥无效化\n持续20秒，再次发动需要75秒冷却时间	m:skill_message:cb18760d
@@ -7110,7 +7110,7 @@ d4e0618ee4d1289f	28x2	同场地内的Actress的重力耐性上升，并微量恢
 ccd6aca86adaf569	27x3	召唤可连结合体的两把光学军刀的SP技能\n以出类拔萃的体能打出不间断的斩击，斩碎敌人\n可随时压缩剩余能量并一齐释放	m:skill_message:d9ca883a
 fdf31b759868d5e4	7x1	拒绝的勇气	m:skill_message:d9ce1a3f
 401569014c538c78	20.5x2	延长前后垫步与左右闪避的距离，\n减少使用时的推进器消耗量 持续30秒	m:skill_message:d9d60e58
-2864d58acc902711	4.5x1	防炎重锤1	m:skill_message:d9d49183
+2864d58acc902711	4.5x1	防炎重槌1	m:skill_message:d9d49183
 29d7be1ed2b13843	6.5x1	角兔的苏醒1	m:skill_message:d09f9994
 09850aa81bb26eb4	9x1	光微子加农炮	m:skill_message:d9fee941
 8ce2753ea76fea02	9x1	猛攻打桩	m:skill_message:d10b7b3b
@@ -8003,7 +8003,7 @@ e675a34566efc619	27x3	专用★4下身主动技能「露营餐S」\n发动时，
 de1f294b9e76f687	11x1	射击攻击力大幅上升	m:skill_message:edf2c03c
 b02e34f1b18c55ad	16.5x1	上身武装的最大HP上升10%	m:skill_message:edf20d52
 1f3d43faf1efa04e	8.5x1	长枪·普拉纳3	m:skill_message:edfa369b
-ee6a3861eef7abea	4.5x1	防炎重锤4	m:skill_message:ee0a61b1
+ee6a3861eef7abea	4.5x1	防炎重槌4	m:skill_message:ee0a61b1
 33ab3c97c6171a10	9x1	双锤HP	m:skill_message:ee0d6266
 10e9dfa9d7f11eb1	24.5x4	1.装备步枪且SP槽达到100%时，\n射击攻击力上升15%，速度性能上升20%，持续15秒\n2.奇数区域开始时SP获得量增加，持续10秒\n各效果满足条件时可再次发动	m:skill_message:ee1ba349
 f98decf70cc91403	9x1	双手大剑AZ	m:skill_message:ee2f0091
@@ -8416,7 +8416,7 @@ d48229b2f44bd2cc	28.5x5	1.专用★4下身主动技能「侧影力」的\n使用
 2531d8d49112f198	23.5x2	站立射击的伤害上升15%，射程延长7m\n适用于使用实弹的火箭炮	m:skill_message:f638763c
 51230c7384b94001	26.5x3	专用★4上身主动技能「强子炮：速射」的\n使用次数增加2次，战斗开始时填充30%的SP\n各效果每次出击只能发动1次	m:skill_message:f736507d
 1f62940151e76f13	7x1	东山再起的意志F3	m:skill_message:f762017d
-4599bbd4ddeb92e2	28x3	召唤三味线形态的声响武装与增幅单元的SP技能\n演奏者的感情化作无尽冲动，从三弦编织出轰鸣\n可随时压缩剩余能量并一齐发射	m:skill_message:f765088f
+4599bbd4ddeb92e2	28x3	召唤三味线形态的音响武装与增幅单元的SP技能\n演奏者的感情化作无尽冲动，从三弦编织出轰鸣\n可随时压缩剩余能量并一齐发射	m:skill_message:f765088f
 096b1ebc2402fdff	26.5x4	专用★4步枪·水武装系列蓄力射击时，\n生成可消除部分敌弹的单元，持续1.5秒\n速度性能上升30%，受到的伤害减少15%，\n使后仰、击飞、麻痹、昏厥无效化 持续5秒	m:skill_message:f789222e
 ea5f513d06dc8154	25x3	每个区域开始时，火箭炮的站立射击与向前射击\n射程延长3m，后坐力减少40%，速度性能上升\n持续25秒，满足条件时可再次发动	m:skill_message:f854673e
 6d9d69d3337013f5	28x2	召唤装备于火箭炮的高蓄力单元的SP技能\n踏上遥远路途的心意击碎阻挡在前的恶意	m:skill_message:f858861f
@@ -8613,7 +8613,7 @@ bf6e68bd2c4736c2	4.5x1	火场怪力1	m:skill_message:ff79e518
 ccdd93292abd1fa5	26x4	装备单手剑格挡成功时，发动追加斩击攻击，\nSP获得量增加，使后仰、击飞、麻痹、昏厥\n无效化，受到的伤害减少15%\n持续10秒 再次发动需要12秒冷却时间	m:skill_message:ff186f63
 f1022c2205d32e2b	9.5x1	超速导弹Fβ	m:skill_message:ff261b87
 3ee8f0abdc136eb4	11x1	基础防御力中幅上升	m:skill_message:ff479f76
-0dda8bd37fc9946d	26x2	召唤引力子发射器的SP技能\n照射高维汇聚的光束，射穿一切敌人	m:skill_message:ff909af5
+0dda8bd37fc9946d	26x2	召唤引力子发射器的SP技能\n照射高次元汇聚的光束，射穿一切敌人	m:skill_message:ff909af5
 ba7d18cf9bed3d33	9.5x1	光子加速器R	m:skill_message:ff64674f
 46ac943a4d290716	9x1	射程强化/狙击立射4	m:skill_message:ffaa776c
 2b8213589b60750d	28x2	召唤装有电磁式钢桩射出机构的步枪的SP技能\n远距离炮击后，以近距离射出的钢桩贯穿目标	m:skill_message:ffb2f802

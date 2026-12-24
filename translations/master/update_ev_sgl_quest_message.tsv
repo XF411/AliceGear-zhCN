@@ -8,7 +8,7 @@ c622c8630adfa285	12.5x1	挑战VTR：第4条　D部分	m:update_ev_sgl_quest_mess
 1aaadd1c086c3eb9	10.5x1	素材任务：第2件	m:update_ev_sgl_quest_message:000b8ef1
 da2234fff8f0004a	13x1	上坡下坡不如成子坂	m:update_ev_sgl_quest_message:0b24a72c
 8c2e440b6f21ac3e	15.5x1	竹取棒球部 ～守候选手们～	m:update_ev_sgl_quest_message:0b44eb64
-dc8f39c2df33f6c5	15x1	代理队长攻击者薰子 SEASON2	m:update_ev_sgl_quest_message:0b77b946
+dc8f39c2df33f6c5	15x1	代理队长攻击手薰子 SEASON2	m:update_ev_sgl_quest_message:0b77b946
 d58360434b0b86f9	15x1	原声集vol.6 发售纪念	m:update_ev_sgl_quest_message:0b83d9e8
 2a7fc36a2abe50bb	13x1	九死一生的绝境方有活路	m:update_ev_sgl_quest_message:0b93d4ad
 a820c9419a6f6e86	11x1	挑战任务：燃烧篇	m:update_ev_sgl_quest_message:0bba624d
@@ -61,7 +61,7 @@ ef2e8837136919b2	9x1	所谓Actress……	m:update_ev_sgl_quest_message:1b4ea7d7
 e32a1a1a00ff1dea	2x1	思索	m:update_ev_sgl_quest_message:1b8f60a5
 ef780e9a74684553	21.5x1	战斗女子联动 神树祭篇 ～后夜祭 祝10周年！～	m:update_ev_sgl_quest_message:1b044c96
 ace3fb907a355290	5x1	收集调味料	m:update_ev_sgl_quest_message:1b53c09d
-8185efae8ae3d639	10.5x1	雪花绚烂 冰上表演	m:update_ev_sgl_quest_message:1b262e61
+8185efae8ae3d639	10.5x1	雪华绚烂冰上表演	m:update_ev_sgl_quest_message:1b262e61
 6804d155ef373a5c	8x1	前往云上温泉世界	m:update_ev_sgl_quest_message:01b699f4
 22e5d0dabce86101	10x1	紧急指令：蛇出洞穴	m:update_ev_sgl_quest_message:01b4207e
 717c12eee6022e9b	8x1	试验飞行：诗奈	m:update_ev_sgl_quest_message:1b9315dc
@@ -69,7 +69,7 @@ a803de6ac4865a4e	13x1	紧急指令：深处逼近的凶鸟	m:update_ev_sgl_quest
 23a0d182900151ae	10x1	直到永远永远	m:update_ev_sgl_quest_message:1b422471
 bc5e3d1413ffe8c1	10.5x1	马蹄蟹之型：第1节课	m:update_ev_sgl_quest_message:1ba823e0
 ef477146002e4a44	2x1	实验	m:update_ev_sgl_quest_message:1bc76091
-291979afd0321289	15x1	代理队长攻击者薰子 SEASON1	m:update_ev_sgl_quest_message:1c1a5225
+291979afd0321289	15x1	代理队长攻击手薰子 SEASON1	m:update_ev_sgl_quest_message:1c1a5225
 28e3c3047bfe6ad9	12x1	没想到还挺有意思的嘛！	m:update_ev_sgl_quest_message:1c2fe068
 c0827e4b15dff2ba	9x1	OST vol.5 预约纪念	m:update_ev_sgl_quest_message:1c3dbc28
 25a4289c496abb68	6x1	收集调味料EX	m:update_ev_sgl_quest_message:1c3e0484
@@ -422,7 +422,7 @@ d2a26c2fabde4173	6x1	与绫香约会	m:update_ev_sgl_quest_message:6fe5ef19
 1b2349b3ee3a121e	16x1	怜【节制】体验任务	m:update_ev_sgl_quest_message:6ffae6e5
 ca7a41b6eb755411	12x1	紧急指令：讨伐斧之型	m:update_ev_sgl_quest_message:6ffe666e
 4508e158d6deeb67	11.5x1	挑战任务：C队	m:update_ev_sgl_quest_message:7a8dd266
-0223cdbac403af97	18x1	stg006「太空碎片地带」（10～11）头目战	m:update_ev_sgl_quest_message:7a028a4c
+0223cdbac403af97	18x1	stg006「太空碎片地带」（10～11）首领战	m:update_ev_sgl_quest_message:7a028a4c
 04acc0a251398a14	8x1	问答：【艺术】	m:update_ev_sgl_quest_message:7a916a30
 aa915856deca5cb0	5x1	收集零件	m:update_ev_sgl_quest_message:7a8755e1
 2a6c5ae032a1c167	16x1	伊户仓 音绪【现场】第1话试看	m:update_ev_sgl_quest_message:7aa53716
@@ -669,7 +669,7 @@ fe5da87b19824688	8x1	人之梦，不可穿	m:update_ev_sgl_quest_message:22cc41a
 ac52925df3738cf8	14x1	畅想吧，宇宙的浪漫	m:update_ev_sgl_quest_message:25f93632
 5d9e88f3c9e372a7	13.5x1	妮可尔·F　角色剧情	m:update_ev_sgl_quest_message:25fa5b04
 4a4322765404745a	14.5x1	体验任务:Another薰子篇	m:update_ev_sgl_quest_message:26abe7f2
-a795ec5d3e60059e	18.5x1	† 漆黑的塔罗天使 † 阿尔迦娜奈	m:update_ev_sgl_quest_message:26b2677f
+a795ec5d3e60059e	18.5x1	† 漆黑的塔罗天使 † 阿卡奈奈	m:update_ev_sgl_quest_message:26b2677f
 83af9ac449c0d479	2x1	协力	m:update_ev_sgl_quest_message:26c86491
 e20821fdae15b9b3	12.5x1	没完没了的特别任务：第2项	m:update_ev_sgl_quest_message:27aefeeb
 c8f5f9d8a279865f	16.5x1	调校验证试验:Another星篇	m:update_ev_sgl_quest_message:27cae9c0
@@ -719,7 +719,7 @@ fc9e02f6b69fd466	16x1	深沙希【次世代】体验任务	m:update_ev_sgl_quest
 3fb236457b649753	10x1	新学期开始了!?	m:update_ev_sgl_quest_message:38c4abb7
 cce0f45c4fd50726	8x1	山野家的……	m:update_ev_sgl_quest_message:38cdfc3d
 0abdd32ccedd50d4	13x1	挑战任务：花腔篇	m:update_ev_sgl_quest_message:38e9a490
-c82378fb8ad7d5e2	10x1	杏奈的来试★一试	m:update_ev_sgl_quest_message:39eb3cf8
+c82378fb8ad7d5e2	10x1	杏奈的放手★一试	m:update_ev_sgl_quest_message:39eb3cf8
 e885aaf0492bb633	8.5x1	收集饭团 EASY	m:update_ev_sgl_quest_message:39fbb240
 12aafae1a46a90b8	8.5x1	年初特卖：第4项	m:update_ev_sgl_quest_message:40b8a3fa
 d1cfe9fd00b2935a	15.5x1	感质获取任务：Another小结篇	m:update_ev_sgl_quest_message:40bf25bd
@@ -837,7 +837,7 @@ a72f7007b264769b	12x1	弹祸轮孔球大山猫　一之戒	m:update_ev_sgl_quest
 e45b85d193360204	14x1	三张牌阵指引少女们	m:update_ev_sgl_quest_message:72bebe3b
 38e5591852e6ae4f	13x1	帝国中野Forever	m:update_ev_sgl_quest_message:72f3e03e
 546466864f57a4f6	10x1	在海滩摸摸花音	m:update_ev_sgl_quest_message:72f61588
-6b80ca2c70d48479	8.5x1	Quiz 在蓝月之夜	m:update_ev_sgl_quest_message:72ffd65d
+6b80ca2c70d48479	8.5x1	Quiz 蓝月之夜	m:update_ev_sgl_quest_message:72ffd65d
 0e9dcd939fc5f2a3	11.5x1	训练第2天　前半	m:update_ev_sgl_quest_message:73a2e431
 fce25cad4a295d7e	10.5x1	寻找埋藏金：第1件	m:update_ev_sgl_quest_message:73a8b806
 a914c419eabd35df	15.5x1	体验任务：Factor未罗篇	m:update_ev_sgl_quest_message:73d4ae16
@@ -930,7 +930,7 @@ be013d5b4536000c	4.5x1	8月8日　1	m:update_ev_sgl_quest_message:96b4a207
 2677341f8e5f5703	8x1	软糯章鱼烧	m:update_ev_sgl_quest_message:96ea8b7d
 88b8a7c11f63801b	12.5x1	挑战VTR：第3条　D部分	m:update_ev_sgl_quest_message:96ece49a
 3c44b004aef1322a	8x1	我来教你	m:update_ev_sgl_quest_message:97a1a2fd
-612b85cf50a68aff	9x1	江户川度假	m:update_ev_sgl_quest_message:97da8714
+612b85cf50a68aff	9x1	江户川假期	m:update_ev_sgl_quest_message:97da8714
 881a9bf0975b4649	15x1	原声集vol.5 预约纪念	m:update_ev_sgl_quest_message:98bc1a1b
 629dc21ee7cefbee	9x1	紧急指令：播撒花种	m:update_ev_sgl_quest_message:98bd71c4
 e3e4d9ca692c7a81	10x1	鱼战游戏：第二投	m:update_ev_sgl_quest_message:98e77008
@@ -1134,7 +1134,7 @@ d14332af9abb148f	7x1	平常打工	m:update_ev_sgl_quest_message:904b929f
 2430c1a9d1453ce7	11x1	体验任务：重力篇	m:update_ev_sgl_quest_message:928c7c1a
 455b949953ddd0bc	10x1	叱咤激励支撑友人	m:update_ev_sgl_quest_message:929a8517
 6cb4aa8b243cb6d8	16x1	神乐坂Geek Out　收集点数任务	m:update_ev_sgl_quest_message:930c9301
-e83f90687a93c7fc	18x1	stg006「太空碎片地带」（06～07）头目战	m:update_ev_sgl_quest_message:940ceb60
+e83f90687a93c7fc	18x1	stg006「太空碎片地带」（06～07）首领战	m:update_ev_sgl_quest_message:940ceb60
 bf53100dfa0ad8bb	7x1	轻松打工	m:update_ev_sgl_quest_message:0942c325
 a50978c77e5bdbaf	13.5x1	体验任务：Another唯篇	m:update_ev_sgl_quest_message:945c32cb
 1bdc0dafaccbead3	11x1	染上你的颜色	m:update_ev_sgl_quest_message:949ede0a
@@ -1157,7 +1157,7 @@ c8cc5ca836f1f1d2	4x1	世界转移	m:update_ev_sgl_quest_message:1034b405
 19e8813d9a209477	22.5x1	浮立 娜裘娅 羁绊剧情 「试镜」	m:update_ev_sgl_quest_message:1118c13e
 6f1bf0558001ecbc	12.5x1	比良坂 夜露　羁绊剧情	m:update_ev_sgl_quest_message:1198f7e3
 e023f5e4049d916b	15x1	奏【教皇】体验任务	m:update_ev_sgl_quest_message:1206c9c1
-d21ba65fc0281001	14x1	由芽美亲Actress（暂定）日记	m:update_ev_sgl_quest_message:1224ab36
+d21ba65fc0281001	14x1	由芽美Actress（暂定）日记	m:update_ev_sgl_quest_message:1224ab36
 f000399bcaf607f2	9x1	感谢大家	m:update_ev_sgl_quest_message:1372c78f
 a986a3e1e148b0cb	10x1	轰雷，被星探相中	m:update_ev_sgl_quest_message:1384cac2
 3c1221c59a8c26bf	13x1	美幸【幸魂】体验任务	m:update_ev_sgl_quest_message:1462d199
@@ -1186,7 +1186,7 @@ c91f1e6e13600bf0	13.5x1	体验任务：Stellar司篇	m:update_ev_sgl_quest_messa
 ec5b97b56128068d	16x1	挑战任务：Stellar地卫理篇	m:update_ev_sgl_quest_message:2897a337
 9b286219f3128f9b	8x1	狼人与妖狐共舞	m:update_ev_sgl_quest_message:2902f829
 767ba6c91acb7de1	6x1	驱除VICE	m:update_ev_sgl_quest_message:3130d5fb
-b90e789893eb989b	10.5x1	Quiz 伴随群星流转	m:update_ev_sgl_quest_message:3297b067
+b90e789893eb989b	10.5x1	Quiz 随星流转	m:update_ev_sgl_quest_message:3297b067
 6bc56321fb4b5ca8	12x1	永恒的马鞭草：HARD	m:update_ev_sgl_quest_message:3330f32b
 912023024ae88c47	13x1	奈奈【星咏】体验任务	m:update_ev_sgl_quest_message:3407c891
 572cfaefc6468515	15x1	爱花【次世代】体验任务	m:update_ev_sgl_quest_message:3425aa66
@@ -1250,7 +1250,7 @@ b76e3ad2c1c187a7	16.5x1	第1届插画大赛获奖者公布	m:update_ev_sgl_quest
 9bd918f2b1a57fab	15.5x1	体验任务：Stellar地卫理篇	m:update_ev_sgl_quest_message:7985e463
 39cf634daf4e988d	9x1	成子坂值班：美纱希	m:update_ev_sgl_quest_message:8111fedf
 ad99a39194926541	9x1	飞天猫	m:update_ev_sgl_quest_message:8235f3a7
-1ddf4f18b68571de	8.5x1	春季乳乳祭开演!	m:update_ev_sgl_quest_message:08353eec
+1ddf4f18b68571de	8.5x1	春季牛奶祭开演!	m:update_ev_sgl_quest_message:08353eec
 2ac2b575c44faf32	10x1	挑战任务：天篇	m:update_ev_sgl_quest_message:8477e5c1
 86c79510e2d8a6fe	9x1	魔鹫来袭	m:update_ev_sgl_quest_message:8526b1d2
 9fa079f43c939d5f	10.5x1	跨年大扫除：第4处	m:update_ev_sgl_quest_message:8676f4e0
@@ -1278,7 +1278,7 @@ b8c7b885992c5eed	17x1	stg006「太空碎片地带」（10）杂兵战	m:update_e
 20f3f02adc821b89	6x1	RAYSTORM	m:update_ev_sgl_quest_message:15017e0f
 558f8acba051ece6	7.5x1	特别任务：第2项	m:update_ev_sgl_quest_message:15989c69
 0b6cc93979169e3e	13x1	错拨电话的混乱	m:update_ev_sgl_quest_message:16087b91
-1f9e46ca59e407a6	20.5x1	Let's ∞　～来试试！ 强健体魄～	m:update_ev_sgl_quest_message:16142ee7
+1f9e46ca59e407a6	20.5x1	Let's∞ ～来试试吧！锻炼身体～	m:update_ev_sgl_quest_message:16142ee7
 70df529835f6c88a	15.5x1	体验任务：Another诺艾尔篇	m:update_ev_sgl_quest_message:16276a07
 9ae37b746a50505d	15x1	弥生【现场】体验任务	m:update_ev_sgl_quest_message:20007d7e
 5b95c842efdf0bbf	12x1	我可要冲进去了！　4649	m:update_ev_sgl_quest_message:21560b4b
@@ -1322,7 +1322,7 @@ dbabbb4d4b23edc9	12.5x1	Comic Market105纪念	m:update_ev_sgl_quest_message:6566
 c10c4855856aab72	9x1	状态『高昂』	m:update_ev_sgl_quest_message:069603e8
 416885982619ece5	10x1	收集动力单元EX	m:update_ev_sgl_quest_message:70350f33
 8f186a772134f97e	16.5x1	东京星区 少女嘉年华	m:update_ev_sgl_quest_message:70398c63
-857aa1c4e669e809	17x1	酉之市　哟哟咿　哟哟咿　御徒町	m:update_ev_sgl_quest_message:71438a88
+857aa1c4e669e809	17x1	酉市 哟哟咿哟哟咿 御徒町	m:update_ev_sgl_quest_message:71438a88
 81e71979d6704358	9x1	重访SMALL WORLDS	m:update_ev_sgl_quest_message:76021c91
 c1d7d367849849ef	5x1	8月12日　2	m:update_ev_sgl_quest_message:76614b19
 fce39a70df96c161	9x1	感谢一切	m:update_ev_sgl_quest_message:77716d38
@@ -1440,7 +1440,7 @@ c16c00d6c6adb8fe	12.5x1	激斗！AEGiS女子部　后篇	m:update_ev_sgl_quest_m
 4ed92f9bc0965b28	6x1	惊人的巧合？	m:update_ev_sgl_quest_message:37903692
 ac7e2d810fdc000e	11.5x1	劈瓦小游戏　初级1	m:update_ev_sgl_quest_message:39901259
 2f30b2b3257a148f	14x1	毕竟谁有过这种经历？	m:update_ev_sgl_quest_message:40970604
-b593e16fd88d30d4	20.5x1	难攻不落！ 风云肌肉·城堡公园	m:update_ev_sgl_quest_message:41556650
+b593e16fd88d30d4	20.5x1	固若金汤！风云肌肉·城堡公园	m:update_ev_sgl_quest_message:41556650
 c252c4ed2cc91f1b	14.5x1	调校验证试验:Another枫篇	m:update_ev_sgl_quest_message:42074300
 e90b181b1d6ca1e8	12x1	屋岛重工·武装工厂参观	m:update_ev_sgl_quest_message:44794273
 3abbccdc0168835f	11x1	情人节任务EX	m:update_ev_sgl_quest_message:45619264
@@ -1565,7 +1565,7 @@ b3787837ec5adc0d	10x1	宣传拍摄 3	m:update_ev_sgl_quest_message:a311733f
 9dfa030b03bebf12	7x1	实证试验：第6次	m:update_ev_sgl_quest_message:a646446f
 eb1bef4116828672	8.5x1	4关　悠都　NORMAL	m:update_ev_sgl_quest_message:a1368544
 237005f110db9c31	7x1	运用试验:第2次	m:update_ev_sgl_quest_message:a3889159
-a6c116630ba9185f	14.5x1	我编织的故事 -成真的调色记录-	m:update_ev_sgl_quest_message:a4169000
+a6c116630ba9185f	14.5x1	我编织的故事 -圆梦调色记录-	m:update_ev_sgl_quest_message:a4169000
 4fe81a569db44ace	15x1	猛禽野兽模式体验	m:update_ev_sgl_quest_message:a4169119
 044825b06984a407	10x1	最终运用试验：电击篇	m:update_ev_sgl_quest_message:a4533382
 0980a91a9a238cef	9.5x1	周回用战斗 NORMAL	m:update_ev_sgl_quest_message:a6494895
@@ -1892,7 +1892,7 @@ c93bc5024dc1cc79	13x1	最终舞台　V-HARD	m:update_ev_sgl_quest_message:ce05d5
 c1bbae6a57739b2b	10.5x1	挑战任务：第3项	m:update_ev_sgl_quest_message:ce22b839
 ee2f39991a6e9ba3	11.5x1	战力增强体验 冷冻	m:update_ev_sgl_quest_message:ce37f107
 c118a0f1b449ac89	10x1	VICE扫除：千春	m:update_ev_sgl_quest_message:ce59b9cb
-68a88dc7b3ee9f10	10x1	消灭与永恒的忘川	m:update_ev_sgl_quest_message:ce488a0d
+68a88dc7b3ee9f10	10x1	消灭与永恒的勒忒	m:update_ev_sgl_quest_message:ce488a0d
 df32d22c59011633	13x1	千惠【流转】体验任务	m:update_ev_sgl_quest_message:ce1593f0
 fc11494a9c777e7d	10x1	体验任务：乡湾	m:update_ev_sgl_quest_message:ce97680e
 4c24bd15e724a1f3	13x1	爱花【仁爱】体验任务	m:update_ev_sgl_quest_message:cec391a9
@@ -1915,7 +1915,7 @@ bce12b3e76a7a2e4	7.5x1	5关　天音　HARD	m:update_ev_sgl_quest_message:d1bff6
 be7ab44c79711414	7x1	暑期考试:第7题	m:update_ev_sgl_quest_message:d2a6b738
 906c069f0698dcb3	9x1	续·运用试验:第2次	m:update_ev_sgl_quest_message:d2df3d1b
 c041b39b2fff0b14	9x1	盟华与杏奈的幕后	m:update_ev_sgl_quest_message:d3bf78da
-a60644f3b58dc8dc	15x1	枢纽·头奖	m:update_ev_sgl_quest_message:d3c6a111
+a60644f3b58dc8dc	15x1	交汇点·头奖	m:update_ev_sgl_quest_message:d3c6a111
 0564013f9cff63a5	5x1	错身而过	m:update_ev_sgl_quest_message:d3d3fd99
 cc5ceaec629f8a40	12.5x1	桑妮亚·L　羁绊剧情	m:update_ev_sgl_quest_message:d3e4c3e6
 b688995f815e8766	11.5x1	挑战任务：燃烧篇1	m:update_ev_sgl_quest_message:d3e51a35
@@ -2075,7 +2075,7 @@ e0a489e1f38b3ba7	5x1	8月8日　2	m:update_ev_sgl_quest_message:e1b39291
 5456092e3de66f42	14x1	第63届乡湾育英高中体育祭	m:update_ev_sgl_quest_message:e1c015ae
 e942ddf91a161b28	12.5x1	挑战VTR：第3条　E部分	m:update_ev_sgl_quest_message:e1ebd40c
 1a845c5e763685dc	8.5x1	体验授课：第1节课	m:update_ev_sgl_quest_message:e2b0f95f
-f62ed59fbfb0a13b	18x1	桑蒂·拉娜的大型VICE战斗教练	m:update_ev_sgl_quest_message:e2befb4f
+f62ed59fbfb0a13b	18x1	桑蒂·拉娜的大型VICE战斗训练	m:update_ev_sgl_quest_message:e2befb4f
 455e023282629249	16x1	体验任务：Factor夜露篇	m:update_ev_sgl_quest_message:e2ceebc8
 00230d4741e5ca25	11x1	挑战任务：重力篇	m:update_ev_sgl_quest_message:e2d9c778
 9f9a4f4654b12bef	8.5x1	课外活动：第2项	m:update_ev_sgl_quest_message:e3b26787
@@ -2083,7 +2083,7 @@ f62ed59fbfb0a13b	18x1	桑蒂·拉娜的大型VICE战斗教练	m:update_ev_sgl_qu
 5e06971ad1010c53	16x1	可怕的歌手，睦海酱！	m:update_ev_sgl_quest_message:e4a3a831
 722fd8330b48fe6b	9x1	紧急指令：穿越光线	m:update_ev_sgl_quest_message:e4ac28e6
 1005a23bab11fac4	</color> </color> <color=#FFD800> <color=#FFD800> ¤ ¤ 17x1	<color=#FFD800>¤</color>危险<color=#FFD800>¤</color>：花腔·伪音篇	m:update_ev_sgl_quest_message:e4b118c6
-aaff6919324d94f8	13x1	杏奈的综艺★任务	m:update_ev_sgl_quest_message:e4ce537a
+aaff6919324d94f8	13x1	杏奈的综艺★大冒险	m:update_ev_sgl_quest_message:e4ce537a
 3236297babbbcf69	13x1	10周年纪念特别课程：美纱希	m:update_ev_sgl_quest_message:e4dc541f
 7d1c7292dfe620cb	8.5x1	东京GG作战：第9项	m:update_ev_sgl_quest_message:e4e947c5
 2b08f59b4ac76144	14.5x1	体验任务：Stellar杏奈篇	m:update_ev_sgl_quest_message:e4f61305
@@ -2118,7 +2118,7 @@ b8bfc607a19a3c85	6x1	宛如磁石	m:update_ev_sgl_quest_message:e27f0a07
 9ba7172939e0a5d7	8x1	鲣节小队结成	m:update_ev_sgl_quest_message:e28c9309
 049eaef1f47585ed	14.5x1	神宫寺 真理　角色剧情	m:update_ev_sgl_quest_message:e028d4f2
 b79232278a0a73f2	8x1	特别任务：第10项	m:update_ev_sgl_quest_message:e28dcc04
-473e5a8622c06d28	18x1	stg006「太空碎片地带」（08～09）头目战	m:update_ev_sgl_quest_message:e30bdbf6
+473e5a8622c06d28	18x1	stg006「太空碎片地带」（08～09）首领战	m:update_ev_sgl_quest_message:e30bdbf6
 2cea1e3de5c06e62	7x1	CS-X武装再试验	m:update_ev_sgl_quest_message:e40fb581
 fb81f075f6aa5c77	14.5x1	桑妮亚·L　角色剧情	m:update_ev_sgl_quest_message:e43a33d4
 2d2cb931043a6f50	11.5x1	乐华 明瑠　羁绊剧情	m:update_ev_sgl_quest_message:e47ef63a
@@ -2129,7 +2129,7 @@ b517b64b957b70a3	9.5x1	重力蝎之型 EX	m:update_ev_sgl_quest_message:e50b3fa6
 794606615770375b	8x1	嘉宾：二子玉舞	m:update_ev_sgl_quest_message:e83f5673
 1f0b7ff4ee34e5c5	11x1	挑战任务：芹菜篇	m:update_ev_sgl_quest_message:e86de161
 a980a8d3292b4d76	12x1	收集稳定性改装件	m:update_ev_sgl_quest_message:e93c5e89
-9ee453ef0e5d2b47	11x1	她换上XX之后？	m:update_ev_sgl_quest_message:e96e944b
+9ee453ef0e5d2b47	11x1	她若换上XX的话？	m:update_ev_sgl_quest_message:e96e944b
 ccac13b1b7d68b5c	6.5x1	斧之型 EX	m:update_ev_sgl_quest_message:e266fbbf
 ef28e45c1d2e52cc	5x1	文鸟竞速	m:update_ev_sgl_quest_message:e501add3
 6ad32794a723874b	15.5x1	体验任务：Another葵篇	m:update_ev_sgl_quest_message:e509e10c
@@ -2224,7 +2224,7 @@ fb366a85040f3393	9x1	紧急指令：强行突破	m:update_ev_sgl_quest_message:f
 87d277359782c802	14x1	情人节就是战争！	m:update_ev_sgl_quest_message:f3f82dec
 ef64015a65e34cee	6x1	布置	m:update_ev_sgl_quest_message:f4aa2bc8
 ec46838bd394cc31	12x1	紧急指令：确保安全地带	m:update_ev_sgl_quest_message:f4b01dba
-7fbf98ff17550d95	18x1	stg006「太空碎片地带」（04～05）头目战	m:update_ev_sgl_quest_message:f4cb6285
+7fbf98ff17550d95	18x1	stg006「太空碎片地带」（04～05）首领战	m:update_ev_sgl_quest_message:f4cb6285
 776f856b69ef01c7	7.5x1	挑战任务2	m:update_ev_sgl_quest_message:f4d73c42
 61f48dc342e570b7	6x1	C101纪念任务	m:update_ev_sgl_quest_message:f4db01b3
 387c935a696f11a1	11.5x1	训练第7天　后半	m:update_ev_sgl_quest_message:f4dd40d3
@@ -2236,7 +2236,7 @@ a5e825cdffd14e78	6.5x1	其名为DOLLS	m:update_ev_sgl_quest_message:f6b0532a
 fe4932086d5839dd	10x1	那么，第一题！	m:update_ev_sgl_quest_message:f6f94981
 7fdf88639ea5cdbd	14x1	UNKNOWN体验任务：第2项	m:update_ev_sgl_quest_message:f07a43c9
 8ec9a571c6814422	6.5x1	问答：第1天	m:update_ev_sgl_quest_message:f7a96a01
-475ecd37ff181939	10x1	怀抱马鞭草	m:update_ev_sgl_quest_message:f7d7f826
+475ecd37ff181939	10x1	拥抱马鞭草	m:update_ev_sgl_quest_message:f7d7f826
 f0afd20f90ea3bf8	12x1	名产！令人在意的那孩子的	m:update_ev_sgl_quest_message:f7e7b687
 6f10c77ab0a3e0d8	4x1	搜索炸弹	m:update_ev_sgl_quest_message:f7ff31cc
 4d9174744e01a330	4.5x1	8月8日　8	m:update_ev_sgl_quest_message:f8a8a3d0
@@ -2314,11 +2314,11 @@ da1f8997e4285fe8	8x1	收集原料巧克力EX	m:update_ev_sgl_quest_message:f2306
 accca6151fed8acc	7.5x1	CS 预约开始纪念	m:update_ev_sgl_quest_message:fa381e30
 876712b8fe26d8da	13x1	乙莉【仰望】体验任务	m:update_ev_sgl_quest_message:fa555de0
 56678647f42e092b	7x1	问答：第15题	m:update_ev_sgl_quest_message:fa830acb
-4a67d8a6a70733e3	20x1	初次的ABO 　～工作的双胞胎～	m:update_ev_sgl_quest_message:fa835fb9
+4a67d8a6a70733e3	20x1	第一次的ABO ～工作的双胞胎～	m:update_ev_sgl_quest_message:fa835fb9
 bb08f4fbc1e9effb	11x1	体验任务：丽塔篇	m:update_ev_sgl_quest_message:fa7520c6
 0380942f01bf4551	14.5x1	格物 粉丝感谢祭：嘉宾	m:update_ev_sgl_quest_message:fa375807
 5431abe816202aa2	12.5x1	自由体验任务:No.3	m:update_ev_sgl_quest_message:fa409233
-2f9ca74bb4119da2	21x1	西新宿爱情故事　～离别突如其来～	m:update_ev_sgl_quest_message:faa13d4e
+2f9ca74bb4119da2	21x1	西新宿爱情故事 ～离别总是突然～	m:update_ev_sgl_quest_message:faa13d4e
 d221631bff388e11	8x1	截稿前的负重装载	m:update_ev_sgl_quest_message:fab26967
 30d69c09bce354cf	6x1	想尝尝看	m:update_ev_sgl_quest_message:fae76ff7
 2fbdbb095c25afda	4.5x1	东京防卫1	m:update_ev_sgl_quest_message:fb1c7644

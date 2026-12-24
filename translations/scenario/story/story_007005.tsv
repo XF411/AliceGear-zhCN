@@ -418,7 +418,7 @@ b3262026a8bff4b5	\\@ 9x3	    明智的选择。VICE正在改变战略\\@\\n    	
 142377fcef6829fe	\\@ 4x2	    ……好了，这下麻烦了\\@\\n    	s:story_007005007N:28
 6f4f7349ff8831a8	\\@ 6x3	    救援对象已经撤离，那就是任务完成\\@\\n    	s:story_007005007N:29
 cbb800a82a6a901b	\\@ 7x2	    本来应该立刻撤退的——\\@\\n    	s:story_007005007N:30
-5dc1a4ff1d536010	\\@ 17x5	    Dusk, Griffin.\\nI've got some\\nhousecleaning to do.\\n（黄昏，我是狮鹫。\\n<blank>（</blank>有点小杂事要处理）\\@\\n    	s:story_007005007N:34
+5dc1a4ff1d536010	\\@ 17x5	    Dusk, Griffin.\\nI've got some\\nhousecleaning to do.\\n（Dusk，我是狮鹫。\\n<blank>（</blank>有点小杂事要处理）\\@\\n    	s:story_007005007N:34
 a746d70b072d9a24	\\@ 15x4	    RTB is not an option.\\nGood call.\\n（我这边还回不去。\\n<blank>（</blank>被你料中了呢）\\@\\n    	s:story_007005007N:36
 623eb7c9acccd88b	\\@ 13x6	    Scrub the original route\\nand proceed as planned.\\nOut here.\\n（原路线可以放弃，\\n<blank>（</blank>你们按预定行动。\\n<blank>（</blank>完毕）\\@\\n    	s:story_007005007N:38
 519acf0a6cfced53	\\@ 13x3	    响应Outland请求而来的东京星区\\n派遣部队，是友军，对吧\\@\\n    	s:story_007005007N:40

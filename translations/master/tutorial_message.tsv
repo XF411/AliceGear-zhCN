@@ -113,7 +113,7 @@ ae7bef7094215629	14x3	很快就能煮好，\n好像还能节省时间，\n很适
 d7986bb51c73ae07	14x2	就算你擅自决定，\n玛丽也有自己的安排吧	m:tutorial_message:0f07833f
 0e0a25c4e67845d4	6x2	β队\n祝你们好运！	m:tutorial_message:0f14906f
 3f33357de4c38651	9x2	诶～不会动吗？\n真没意思！	m:tutorial_message:0f37669f
-8b729f0f2b67c44e	11x3	谐律者RR\n『请给个好笑容』\n奏响吧，那振翅之音——	m:tutorial_message:0fa883ec
+8b729f0f2b67c44e	11x3	谐律者RR\n『请给我个好笑容』\n奏响吧，那振翅之音——	m:tutorial_message:0fa883ec
 9682c84b6e9224f6	13x2	今后也请您\n多多关照	m:tutorial_message:0fac6c7f
 9419d957de96ae5f	9x4	【芭菲】\n这个洞窟\n稀有掉落好多，\n真香呢～	m:tutorial_message:0fb74e24
 a7e76467c74eca62	8x3	嵩也～\n刚才你口袋里\n掉了个东西	m:tutorial_message:0fbafa53
@@ -304,7 +304,7 @@ f218775e6d98d521	12x3	这样一来，\n自己真正想做的事，\n就会自然
 287fc71d60d66c69	12x1	但愿能平安收场……	m:tutorial_message:2c8ec043
 f4bfab199a495e97	14x3	队长，Happy New Year！\n今年的中野娱乐和Work\n两边都是全速运转哦！	m:tutorial_message:2c588c96
 636b14294b7e886f	14x2	最初用的是小麦，\n到中世纪才换成了大米	m:tutorial_message:2c3097c2
-626fc82f67272aea	14x4	对了，说到过年，队长\n你喝过津轻的菜汤没？\n那玩意儿，老好喝了。\n啊……还是不行啊……	m:tutorial_message:2c4872ce
+626fc82f67272aea	14x4	对了，说到过年，队长\n你喝过杂菜汤没？\n那玩意儿，老好喝了。\n啊……还是不行啊……	m:tutorial_message:2c4872ce
 34fc24537f585c2c	10x2	今年也请多关照\n你好像很不容易呢	m:tutorial_message:2c605246
 6aca2d07283812bc	11x2	太厉害了～\n回去跟老公炫耀	m:tutorial_message:2c897636
 a85862601a01c9cc	13x2	这座美丽的岛，\n就由我们来守护！	m:tutorial_message:2ca71e08
@@ -560,7 +560,7 @@ dbe072caac988d3e	15x2	我们硬是邀请了她，\n会不会惹她不高兴了�
 ae2f02edd2308cbe	11x3	啊……\n责任感\n忘在房间里了	m:tutorial_message:4e893dac
 f6e9501d88fc6c72	7x2	嗯呵呵，\n真期待～	m:tutorial_message:4e046032
 cdd24dc7a0a2ab0d	6x2	哦、哦\n是吗……	m:tutorial_message:04e59500
-fa9379e9ff7289fc	9x4	【传说】\n虽然也有\n可以降低头目等级\n的道具啦	m:tutorial_message:4e94782f
+fa9379e9ff7289fc	9x4	【传说】\n虽然也有\n可以降低首领等级\n的道具啦	m:tutorial_message:4e94782f
 efc0ee6df0fdc59f	9x2	熬过严酷的环境后，\n至高无上的一杯啊～	m:tutorial_message:4e577583
 99e4b9ca0516fc32	15x3	就像前代的千惠大人和\n曾祖母大人那样，我和\n千惠大人并列，实在感动呢～	m:tutorial_message:4e921148
 341c1f358c1e379f	11x1	小玉一言3-34	m:tutorial_message:04ea531f
@@ -572,7 +572,7 @@ e3753ac2d3a0fb14	16x4	下次想和地卫理、奏奏\n３个人一起拍呢，\n
 9280908c579ce15c	10x4	带去的角色\n会提升等级，\n出发前要好好\n做准备哦	m:tutorial_message:4f3a2429
 4fe161bd0c7a0a58	7x2	【所以嘞】\n没问题吧？	m:tutorial_message:4f3d9b31
 099fc4266fe35093	9x4	虽然现在才说，\n直美，\n你知道今天\n责任重大吧？	m:tutorial_message:4f4b579b
-3af9a01aac4b0b77	12x3	谐律者RR\n『管辖外的咖啡店』\n奏响吧，那振翅之音——	m:tutorial_message:04f4c4d1
+3af9a01aac4b0b77	12x3	谐律者RR\n『管辖外的咖啡馆』\n奏响吧，那振翅之音——	m:tutorial_message:04f4c4d1
 87e77f33c367a854	13x3	嗯……这样\n应该能撑住吧……\n啊……这里也透了……	m:tutorial_message:4f8d562a
 213c520e9e0754d1	12x2	真是的，队长！\n有错字啊，错字！	m:tutorial_message:4f036ece
 55f02ebd822be7fa	8x2	诶，等等，等一下\n突然在说什么啊!?	m:tutorial_message:4f47d363
@@ -584,7 +584,7 @@ d2e9c45292d35bd3	12x2	当务之急，\n是歼灭贝尔萨……	m:tutorial_messa
 5f945c87fc48c65e	16x4	Happy New Year！\n新年派传单，我是演出的使者\n我是灵魂的补给者\n粉碎常识的毁灭者	m:tutorial_message:4f4973d3
 5b45d4cf04cbb478	11x3	【克莉丝】\n咦？\n星，你在爬哪儿呢？	m:tutorial_message:4f5763d5
 8cae2e6d65181fc9	13x3	我发煎茶问问看\n……啊，当然队长也会\n陪我去的吧？	m:tutorial_message:04f7432d
-23e9f02d5bc7ace2	8x4	【斯雷】\n这附近的头目\n强得\n也太离谱了吧～	m:tutorial_message:4f561218
+23e9f02d5bc7ace2	8x4	【斯雷】\n这附近的首领\n强得\n也太离谱了吧～	m:tutorial_message:4f561218
 7c939ab2ee9fae17	14x4	呵呵，是奏姐姐大人参加的\n「竞赛」的录像……\n是的……嗯，下次\n一起看吧！	m:tutorial_message:4fcda0b9
 22520e1a651941cb	13x4	肯定会有哪位队长\n为了慰劳这样的学生，\n准备了贴心的\n礼物之类的吧～	m:tutorial_message:4fd3afcb
 abe004aff72073fd	7x3	AEGiS快速反应部队\n在敌方进路上展开，\n进行迎击	m:tutorial_message:4fd5b493
@@ -665,7 +665,7 @@ fe3157964fe0e7eb	14x4	【国王大人】\n打倒暗黑蜘蛛，\n为世界带来
 67d9df58ade74d85	11x1	小玉一言2-47	m:tutorial_message:6a1ef307
 eea6d7e16b71f8dd	14x2	把本部的房间都翻遍了，\n可这里什么都没有……	m:tutorial_message:6a3b24a3
 67d4c1716b67cfb1	12x3	等等等等～！\n新买的武装，\n是不是还原样放着呀～？	m:tutorial_message:6a3c0ee8
-33ee169069819c9b	9x4	【美里江】\n头目虽然很强，\n但多亏了大家，\n总算打倒了	m:tutorial_message:6a3d4dc4
+33ee169069819c9b	9x4	【美里江】\n首领虽然很强，\n但多亏了大家，\n总算打倒了	m:tutorial_message:6a3d4dc4
 44331610afff7161	7x4	【喵】\n这前面\n似乎有宝物的\n气息呢	m:tutorial_message:6a6f29b8
 e17d87c8d56487d2	12x4	一有非做不可的事，\n稍微轻松一点的\n其他工作，就会\n进展神速呢	m:tutorial_message:6a7f990e
 6ece286c47151cb0	10x4	原来如此\n可以感受到发酵食品\n如奇迹般偶然的\n相似性	m:tutorial_message:6a12fc6b
@@ -814,7 +814,7 @@ a40fe8db975dd927	14.5x4	Connect吧，翼!!\n战斗吧，飞翼!!\n「我要飞�
 cfbc68d222c8c23a	16x3	没有不费力气就能传达的心意……\n我一直觉得，非说出口不可\n……致尚未谋面的你	m:tutorial_message:7c98a9c0
 c605d78768bad0b9	15x2	你抓得到我吗喵！\n开玩笑的……呵呵	m:tutorial_message:07c759f2
 a2565daea51085bd	12x1	与其说直球，不如说是火球呢	m:tutorial_message:7c944f97
-3f597197bf0acc7e	15x3	这里是AJTF 1.05\n变更航线，转移轨道\n前往人工宇宙岛宙岛工业团地	m:tutorial_message:7c863813
+3f597197bf0acc7e	15x3	这里是AJTF 1.05\n变更航线，转移轨道\n前往人工宇宙岛宙岛工业园区	m:tutorial_message:7c863813
 4a39e78a30eb4038	11x3	好，就在这里吃，\n证明一下\n味道也是最棒的！	m:tutorial_message:007cb24f
 4b484a0e97f2f449	12x2	来，我帮你\n涂防晒霜	m:tutorial_message:07cc033c
 8df5081c008273eb	14x3	刚才那些格物Cos的孩子，\n通透感闪闪发亮，\n拍得超级棒～！	m:tutorial_message:7cc69334
@@ -1018,7 +1018,7 @@ b75783f74c8a2d71	7x2	未罗酱！\n星！	m:tutorial_message:9a4b5193
 68c5d15cbd65f079	10x4	【镇民】\n这座教堂的\n神父大人是位\n了不起的人哦	m:tutorial_message:9a54f953
 a53f4aa118a3f1e9	15x2	快快变大吧～\n♪德·克·萨·斯·卷♪	m:tutorial_message:9a398a7d
 a7c6228e8f6e7b11	12x4	先找到粒樱，\n之后我们再来\n尽情畅谈\n「孤岛推理」吧♪	m:tutorial_message:9a482e34
-406ae256df1f2d92	11x3	至少意识也好……\n飞去\nDouble Ano茂木吧！	m:tutorial_message:9a2640eb
+406ae256df1f2d92	11x3	至少意识也好……\n飞去\n双环茂木吧！	m:tutorial_message:9a2640eb
 0626e7ee1f68a42a	6x2	真好呀～\n好想画～！	m:tutorial_message:9a4879fd
 e2451931aa576363	13x4	我跟这没什么缘分，\n在家乡\n也不是什么\n流行的活动……	m:tutorial_message:9aa2222a
 af172d7e908c11ed	15x4	据说是荷兰海军上将\n雅各布·罗赫芬，在复活节的\n星期日发现的，\n由此而得名——	m:tutorial_message:9aa3198f
@@ -1289,7 +1289,7 @@ fa7bf5abd493af1e	10x2	那、那个，队长……\n不嫌弃的话，请收下�
 ceee7d8e34f33799	12.5x3	鸡蛋、海苔、佃煮、筋子、\n梅干、浅渍、明太子、\n时雨煮、味噌汤etc……	m:tutorial_message:28bdeb70
 541c2eca9be05abd	12x4	呃……队长……\n今年也……请多关照？\n要是能这样……嘛\n那个……就太好了	m:tutorial_message:28be3b45
 e187baabe631a721	12x4	新年\n快乐哦～☆\n今年也请多多支持\n桃歌酱哦☆	m:tutorial_message:28d5f024
-2946062934c5e20c	14x4	自称来自世界背面、\n彼侧的伪音。\n无法用阴差阳错带过的\n绝望诞生秘话究竟是……	m:tutorial_message:28d677d8
+2946062934c5e20c	14x4	自称来自世界背面、\n彼端的伪音。\n无法用阴差阳错带过的\n绝望诞生秘话究竟是……	m:tutorial_message:28d677d8
 9deddc8012a06a2a	11x2	原来如此……\n让人长见识了	m:tutorial_message:28ec1551
 ff22bbfc23c633cb	12x4	【大米讲座　第６课】\n电饭锅煮饭诀窍１，\n大米的分量\n要量准确哦～	m:tutorial_message:28eefec1
 9cc8b3c2b507fe59	11x2	说学生会\n打算把怜挖走	m:tutorial_message:29a29db0
@@ -1523,7 +1523,7 @@ ed75fb9255dd5944	10x1	不，不用了……	m:tutorial_message:61f0dbf6
 3d77d791de2c2ec3	13x2	哦～是吗\n和我家差不多嘛	m:tutorial_message:62cbfd8c
 dc685028a85bc215	9x3	炸鸡之类的\n是不是先预订\n比较好呢	m:tutorial_message:062d9ffb
 fbe7e3e518cbd51b	11x4	话说，要是Actress的\n体重和三围\n也能精确地登上去，\n那可就帮大忙了～	m:tutorial_message:62e3b7f0
-315f171b0dddd09a	10x4	【文文】\n不会吧？\n头目打倒一次之后\n还会复活吗？	m:tutorial_message:62e5de97
+315f171b0dddd09a	10x4	【文文】\n不会吧？\n首领打倒一次之后\n还会复活吗？	m:tutorial_message:62e5de97
 53f7a4ec6a1cfec2	9x4	总之\n先去洗个澡～\n然后学习UI\n学到天亮吧～	m:tutorial_message:62e40185
 4bb5b30cb733f9bd	11x3	走路应该是最快的……\n可要撑住啊，\n企业展位的库存！	m:tutorial_message:63b7acbd
 c721b92f134b5898	12x2	嗯？\n两个人一起感冒了……？	m:tutorial_message:63cfe050
@@ -1673,13 +1673,13 @@ b2d84675cb8cd1d7	10x3	这里真是\n个好地方，\n下次我还会参加	m:tut
 542df156b14e5c73	9x3	今天我正和阿迪一起\n在元旦的日本\n散步呢	m:tutorial_message:85be5b12
 fb1c4179aa197dac	8x4	【拉特】\n来来来，\n拍纪念照啦～\n排好排好	m:tutorial_message:85c9da47
 a31a73eff2667f4b	9x3	嗯？\n哎呀，珠子……\n咦？　……「忠」？	m:tutorial_message:85c46e30
-2aea2999c678ccfa	13x3	哎呀！\n快看！\n是「七人的十一人」的本子！	m:tutorial_message:85c973f9
+2aea2999c678ccfa	13x3	哎呀！\n快看！\n是「七人的Eleven」的本子！	m:tutorial_message:85c973f9
 1decb1b6c0398862	12x2	吉尼，能帮我\n取一下东西吗？	m:tutorial_message:85cec857
 45bd0826fb3338c9	15x4	玩莉莉安娜过家家时，\n不知为何我总演莉莉安公主，\n姐姐则每次\n都演马吉娜女王……	m:tutorial_message:85d77be3
 3b644c775fa4fa67	14x2	要是能给大家\n留下愉快的回忆就好了	m:tutorial_message:85e00a27
 74fc5e0d4aa14a09	9x4	有服装店……\n那边是日本人偶的\n店铺吗？\n还是第一次见到呢	m:tutorial_message:85ec7506
 a1c7fba8c20462b2	9x3	队长，\n难道说\n你是来找我们的？	m:tutorial_message:85ed4ea3
-b4bf096a170f8443	14x4	【大米讲座　第２１课】\n尼泊尔星区的家常菜是\n豆汤饭（咖喱套餐），\n所以，大米不可或缺！	m:tutorial_message:85ee9e96
+b4bf096a170f8443	14x4	【大米讲座　第２１课】\n尼泊尔星区的家常菜是达尔巴特\n（咖喱套餐），\n所以，大米不可或缺！	m:tutorial_message:85ee9e96
 7839df39dbf63339	16x4	新年快乐～\n曾祖母大人给了我\n压岁钱～\n千惠大人的那份也有哦～	m:tutorial_message:85ee439a
 fe2a5a7cfc8a2192	15x3	夜露酱也习惯得差不多了，\n是不是该考虑\n新的武装了呢？	m:tutorial_message:85f171ce
 293afa8ab32a44da	12x3	听说探索区域的某处，\n有能强化武装的\n插件哦～	m:tutorial_message:85fb4220
@@ -1970,7 +1970,7 @@ fd6fea72f48309b8	10x4	【文文】\n这个游戏，到底\n什么时候才能\n�
 bd95f94e62837d14	12x2	你知道吗？\n有位叫四谷裕美的天使	m:tutorial_message:486d4d20
 63d8d5e3cc8d2ac6	12x4	是\n是封三的跨页广告吧，\n看过了哦，\n真是了不起的成子坂之爱！	m:tutorial_message:489cb768
 24626f9c9cd8cb50	11x2	阿玛尔忒娅的各位\n跟得上吗	m:tutorial_message:489d7e7a
-3337816a360a6df7	7x2	偶像照\n也可以啊……	m:tutorial_message:490dc8ee
+3337816a360a6df7	7x2	明星照\n也可以啊……	m:tutorial_message:490dc8ee
 38ff74a135fa9484	10x4	呵呵，\n队长知道\n铜长尾雉和绿雉\n的区别吗？	m:tutorial_message:491cf33b
 b773b3945393c76b	13x2	没问题\n力量不足，补上就好	m:tutorial_message:491e7678
 d6cf756189dbf504	10x4	队长，\n新年快乐，\n今年也请\n多多关照	m:tutorial_message:494b7891
@@ -1989,7 +1989,7 @@ e40167157814b2ac	7x3	喂～嵩也～\n大家\n都要走啦～	m:tutorial_message
 34424957f5370c21	13x2	那个人来了……\n可是现在，那个人的存在……	m:tutorial_message:525c5bd8
 edfac8b6a31eca66	13x3	阿玛女中居然３回战就败了～\n夺冠热门\n又少了一个啊～	m:tutorial_message:0527ff37
 6abf340c440b3091	12x4	【大米讲座　第８７课】\n嗯嗯，\n正是忙碌的现代女性，\n才更要推荐「日本酒」～！	m:tutorial_message:532d73a0
-d91a9df7044427fa	12x3	谐律者RR\n『猪排咖离的芬芳』\n奏响吧，那振翅之音——	m:tutorial_message:0536aee6
+d91a9df7044427fa	12x3	谐律者RR\n『凯旋猪排咖喱的香气』\n奏响吧，那振翅之音——	m:tutorial_message:0536aee6
 5d3b6a12aaf73aa5	15x3	来，要比任何部队\n都更快到达目标地点哦～！\n各位，请跟我来！	m:tutorial_message:538d21dc
 ca2864c546d54247	12x2	仔细读完报告，\n着手准备武装吧	m:tutorial_message:539e31ef
 95181659d067de0d	11x3	也有些地区\n会在新历和旧历\n分别举办新年活动呢	m:tutorial_message:542fecf0
@@ -2203,7 +2203,7 @@ f638e51c9e7cf890	8x2	可是……\n嘛，是挺漂亮的	m:tutorial_message:1109
 cc058de0c7b0cc5a	9x1	可爱的拍档？	m:tutorial_message:1219dca4
 460a3b4e440bc9a4	9x3	呵呵\n我真想……\n听你细细道来呢	m:tutorial_message:1253f2fe
 2444c981a3a4d7a4	10x3	为此，\n只能尽量\n多出击了呢	m:tutorial_message:1265cd47
-23fe48d544d14fd8	7x2	HakobEats\n是什么？	m:tutorial_message:1361f5cc
+23fe48d544d14fd8	7x2	快送Eats\n是什么？	m:tutorial_message:1361f5cc
 3fcea1ef11c3b4bd	11x2	哼～\n我不就错过了嘛	m:tutorial_message:1388a322
 10801033d0fddf64	7x4	糟糕\n要赶不上\n集合时间了\n……哇!?	m:tutorial_message:1415acd9
 0639a04d8313a11b	14x3	东京星区也很少\n积这么多雪呢\n不过我在卡塞尔看惯了	m:tutorial_message:1417e8db
@@ -2424,7 +2424,7 @@ fc2b6abe5592827d	12x2	哈……哈啊!?\n怎么可能啊！	m:tutorial_message:9
 d7ad7b74c9f22ea3	14x3	不知怎的，\n总觉得和那家伙有些相像……\n呵呵	m:tutorial_message:10995ee1
 15aa681f887b21d9	15x4	有人在网上向餐饮店订了\n饭菜和饮料，就由我这样的\n配送员取餐，再送过去的\n外卖服务	m:tutorial_message:11274b95
 fe472185c7b7b9df	15x3	装进带封口的塑料袋\n或者塑料瓶里，\n再放进蔬菜室是最好的哦	m:tutorial_message:11704afa
-3d38ecf994d737a0	11x3	上个月号刊登的\n1/4礼服衣架，\n正在店里展出～	m:tutorial_message:11761a26
+3d38ecf994d737a0	11x3	上个月号刊登的\n1/4防具挂架，\n正在店里展出～	m:tutorial_message:11761a26
 9ffc427973199198	9x2	每天忙个不停，\n会累坏的哦	m:tutorial_message:12147fe6
 5dc4ca08c5120b2c	12x3	这个的话，\n葵和惠理\n一定会高兴的吧！	m:tutorial_message:12350e40
 a6aa43a98639a70f	11x4	本来我也\n很想\n陪您的，\n可外景还没拍完	m:tutorial_message:14390ca3
@@ -2685,7 +2685,7 @@ c400700561f17ec7	13x3	好极了！好极了！\n所长一边喊，\n一边就拜
 747b7dfc91db6c1b	9x3	唉……笨蛋啊……\n什么～义理啊\n唉……	m:tutorial_message:2702467b
 03e8174ac6110541	4x1	要疯了	m:tutorial_message:2721570c
 2a66c9104a73a941	15x2	呵呵，那么，\n稍后来点热酒如何呢～	m:tutorial_message:2744645b
-8234fa87c0bbd52d	11x3	特别是大阿尔卡那，\n作为美术品和收藏品\n也很受欢迎呢	m:tutorial_message:02834270
+8234fa87c0bbd52d	11x3	特别是大阿卡纳，\n作为美术品和收藏品\n也很受欢迎呢	m:tutorial_message:02834270
 d8a5da027e441418	14.5x3	是略带苦味的成熟巧克力，\n因为我想你应该\n会收到很多甜的……	m:tutorial_message:03250466
 92093165ee2867a5	5x1	这个给你	m:tutorial_message:3263230e
 df287e11bf886fa4	13x4	啊，发现队长～！\n新年\n快乐！\n新年刚开始就这么忙呀～	m:tutorial_message:3342787e
@@ -3084,7 +3084,7 @@ fff357c6d8bf7286	9x3	以前这点事\n根本不算什么，\n真是岁月不饶�
 380b97bb0c2ebdf8	11x3	北海道星区……\n在日系星区群中\n也格外大型	m:tutorial_message:ad94cdcd
 b695f1c10265fc0c	10x3	那些戴面具的收拾完了，\n接下来才是\n我真正的「战斗」	m:tutorial_message:ad96de06
 1cee900e0b23b321	15x2	我明明一直以来\n都受爱奈帮助……	m:tutorial_message:ad4545f3
-ad605867a828285d	14x4	【文文】\n既然叫地狱之门，\n果然有很强的头目\n在把守呢	m:tutorial_message:ad6615fc
+ad605867a828285d	14x4	【文文】\n既然叫地狱之门，\n果然有很强的首领\n在把守呢	m:tutorial_message:ad6615fc
 9ddd8a9d531aedd8	13x4	锵锵～！\n芦原高中史上最大级的\n自主制作电影，\n顺利剪辑完成啦～！	m:tutorial_message:ad6889e5
 13a7731417e0a585	9x4	大家是不知道\n文嘉的本性，\n才能说得\n这么轻松！	m:tutorial_message:ad9689cf
 1dbd0bc2ad0ccca9	14x3	【大米讲座　第４６课】\n在此\n插播一条新闻快讯！	m:tutorial_message:ad12449c
@@ -3222,7 +3222,7 @@ bd17e5e2559e7ee1	11x3	哪有哪有，桑蒂蒂！\n超帅气的好吧\n真的心
 0ebee13dac072d5e	13x4	呀啊!?\n等等，直美，\n别把手伸进我口袋里\n好痒啊——	m:tutorial_message:b20b6041
 4996093e4c119a1c	15x4	我呀～现在要去森林里～\n和鸟之会的各位～\n聊聊新年的抱负～\n队长也一起去吗～？	m:tutorial_message:b22ce76d
 561de97e0f633f08	11x3	说什么呢，\n不看水花Gear\n哪有心思工作啊！	m:tutorial_message:b24aa3dd
-d64cae423213bec3	11x3	谐律者RR\n『戒指不给我』\n奏响吧，那振翅之音——	m:tutorial_message:b25bf20c
+d64cae423213bec3	11x3	谐律者RR\n『不肯给我戒指』\n奏响吧，那振翅之音——	m:tutorial_message:b25bf20c
 675c13a0e9e4eb2e	12x3	淘米的时候，\n请轻轻地\n立起手指来淘～	m:tutorial_message:b025c54c
 6aaf4b7fe85d7930	8x3	你在跟谁说话呢？\n你们才是，\n可别落后了啊	m:tutorial_message:b26e57c1
 4ee5afd9f4c8f069	10x3	嗯，\n有带着家人的，\n也有小孩子……	m:tutorial_message:b34be567
@@ -3268,7 +3268,7 @@ ab788a96e3a174e0	14x4	新、新年\n快乐！\n我、我也和法蒂玛\n一样�
 219332e04320c933	11x3	文嘉～\n去年的熊手\n放在哪儿了？	m:tutorial_message:b780bbf5
 2a1904ed254024ae	6x2	诶？\n有吗!?	m:tutorial_message:b893c09b
 d1842ffada30054e	‰ 13x3	啊，那消耗品！\n只买消耗品也行，要不要？\n来，光固化补土‰	m:tutorial_message:b902bf1d
-86b1313b1bc6c1ef	9x1	哦，舜，早啊	m:tutorial_message:b915cc8e
+86b1313b1bc6c1ef	9x1	哦，小舜，早啊	m:tutorial_message:b915cc8e
 1454f31380705186	7x2	哦，怎么了\n一个个都凑齐了	m:tutorial_message:b916e4e0
 9123344f78465a9c	7x2	噗嘻……\n诶，受不了……	m:tutorial_message:b921ae6a
 90433f3b9c905d55	9x3	诶……!?\n您说得没错……\n可是，确认过了哦？	m:tutorial_message:b951aaac
@@ -3741,7 +3741,7 @@ a83def2f48311dde	11x3	吾妻老师，\n今天百忙之中\n非常感谢您	m:tut
 d019b6646215f03a	14x3	待会儿要去事务所的话，\n我去泡点茶……啊，\n还是冰淇淋比较好呢	m:tutorial_message:d37b75b0
 279849dc488bb0b2	11x2	可以尽情\n上线了呢……！	m:tutorial_message:d37c6316
 7f86172a69ee58d7	3x1	好的～	m:tutorial_message:d41f949c
-87e83b9853c79479	14x4	【喵】\n头目的名字\n就不能再\n起得像样一点吗……	m:tutorial_message:d44ae84a
+87e83b9853c79479	14x4	【喵】\n首领的名字\n就不能再\n起得像样一点吗……	m:tutorial_message:d44ae84a
 f37572fe0ccf849d	15x2	这也是多亏您\n让我登记到成子坂	m:tutorial_message:d44c812d
 d04742e07c8bdf87	9x3	果然\n这个气味，\n我还是受不了……	m:tutorial_message:d44c6602
 084adbe20b44f8ee	12x2	知道原作的话，\n应该能玩得挺开心吧	m:tutorial_message:d46cd576
@@ -3762,7 +3762,7 @@ a2edd220dc9394ad	12x2	杏奈之后要去电视台吧？\n一起走到半路吧	m
 26b7ffb346eb8c96	11x3	不要用１人队伍，\n不用３人队伍的话\n会吃亏，要注意！	m:tutorial_message:d78ce8ee
 f717f9f81bd16a2c	14x2	自从看了曾祖母大人那时的\n名鉴，我就一直很向往呢～	m:tutorial_message:d79b40f2
 d9440ec2176d1e15	12x4	【明日翔】\n咦～？\n我和大家\n走散了呢～	m:tutorial_message:d79c5858
-82230b3c36851f74	10x4	【传说】\n不过难得一玩，\n还是希望大家第一次\n能和强力头目打打看～	m:tutorial_message:d79d2995
+82230b3c36851f74	10x4	【传说】\n不过难得一玩，\n还是希望大家第一次\n能和强力首领打打看～	m:tutorial_message:d79d2995
 f3b3c026f9319b73	12x2	你觉得她会\n接受我们吗？	m:tutorial_message:d88ed6a4
 114a38addf69056a	16x4	快乐的时光总是转眼即逝呢，\n还有这个～虽然也有想问问\n合作方合不合适的意思，\n不过是我想送你的，可以吧？	m:tutorial_message:d90a32c3
 fae8dadc7fba03ed	11x2	就是这种老套路\n才好看嘛～！	m:tutorial_message:d90e66c3
@@ -3772,7 +3772,7 @@ a2375f2e869844cc	13x3	这次的『Actress名鉴』\n写的是成子坂制作所�
 59b3fdb2ad0a9ae4	7x3	可是\n我不能\n就这样认输……	m:tutorial_message:d95ce1c6
 a089fdc7a6507395	12x4	【镇民】\n居然打倒了专务魔王，\n不愧是\n传说中的勇者呢	m:tutorial_message:d095f084
 645b62e6013b01b6	14x4	要是实在\n撑不下去了，\n就用用附近的\n辅助机关吧！	m:tutorial_message:d99fb956
-680486a58589354a	9x4	【文文】\n诶？隐藏头目？\n那是什么啊……\n我可没听说啊	m:tutorial_message:d105fecf
+680486a58589354a	9x4	【文文】\n诶？隐藏首领？\n那是什么啊……\n我可没听说啊	m:tutorial_message:d105fecf
 b7bdb5f4b2ee7a25	7x3	啊哈哈\n怯懦的自尊心\n与尊大的～……吗	m:tutorial_message:d0113c9a
 5c1bd71822604d78	10.5x2	观光和AEGiS特别研修\n都是另外安排的嘛	m:tutorial_message:d178c865
 394a8b922ab9212c	12x1	地卫理，你心情很好呢	m:tutorial_message:d210fbae
@@ -4240,7 +4240,7 @@ a88066a2554b2824	15x3	嗯，我有位亲戚，\n对吃的非常讲究……\n能
 0793ed8832a89e29	12x2	她们是在用自己的方式\n照顾我……？	m:tutorial_message:f93be07b
 f7ea0224c615ffae	10x1	湾岸和奥多摩方向	m:tutorial_message:f95a76c6
 f425fd3cd9964101	12x4	啊？\n有意见吗？\n有电视转播呢，\n这点事是当然的好吧	m:tutorial_message:f97a824e
-7ae1fb093bbe2892	13x4	【薄盐】\nOK～\n右手肘大哥差不多\n也该到了吧～	m:tutorial_message:f121b796
+7ae1fb093bbe2892	13x4	【薄盐】\nOK～\n右手肘老兄差不多\n也该到了吧～	m:tutorial_message:f121b796
 ab8b2864300ed81b	8x3	【芭菲】\n赶紧去公会\n投奔她吧！	m:tutorial_message:f172a227
 509b741e5bf9071d	12x4	呀，队长\n听说『Actress名鉴』\n也会刊登我呢\n谢谢你	m:tutorial_message:f174cb40
 a6a6db2de3932914	9x2	哈啊～\n总觉得啊～，真是的	m:tutorial_message:f226c573
