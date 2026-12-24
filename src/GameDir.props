@@ -1,0 +1,36 @@
+<Project>
+  <!-- 编译只引用 BepInEx、Harmony 和 UnityEngine，全部来自使用者自己的游戏目录，仓库里不带。
+       游戏目录：-p:GameDir=... 或环境变量 ALICEGEAR_DIR；都没给就从 DMM GAME PLAYER 的安装记录里找。 -->
+  <PropertyGroup>
+    <GameDir Condition="'$(GameDir)' == ''">$(ALICEGEAR_DIR)</GameDir>
+    <DmmConfig>$(APPDATA)\dmmgameplayer5\dmmgame.cnf</DmmConfig>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(GameDir)' == '' And Exists('$(DmmConfig)')">
+    <DmmText>$([System.IO.File]::ReadAllText('$(DmmConfig)'))</DmmText>
+    <DmmPattern>(?s)^.*"productId":"alicegearaegisexe".*?"path":"(.*?)".*$</DmmPattern>
+    <GameDir Condition="$([System.Text.RegularExpressions.Regex]::IsMatch($(DmmText), $(DmmPattern)))">$([System.Text.RegularExpressions.Regex]::Replace($(DmmText), $(DmmPattern), '$1').Replace('\\', '\'))</GameDir>
+  </PropertyGroup>
+  <PropertyGroup>
+    <Managed>$(GameDir)\alice_main_Data\Managed</Managed>
+    <BepInExCore>$(GameDir)\BepInEx\core</BepInExCore>
+    <CopyGameDlls Condition="'$(CopyGameDlls)' == ''">false</CopyGameDlls>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="$(BepInExCore)\BepInEx.dll" />
+    <Reference Include="$(BepInExCore)\0Harmony.dll" />
+    <Reference Include="$(Managed)\UnityEngine.dll" />
+    <Reference Include="$(Managed)\UnityEngine.CoreModule.dll" />
+    <Reference Include="$(Managed)\UnityEngine.TextRenderingModule.dll" />
+    <Reference Include="$(Managed)\UnityEngine.UI.dll" />
+    <Reference Include="$(Managed)\UnityEngine.UIModule.dll" />
+    <Reference Update="@(Reference)" Private="$(CopyGameDlls)" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="$(MSBuildThisFileDirectory)../tools/agzh/literals.txt" LogicalName="literals.txt" Link="literals.txt" />
+  </ItemGroup>
+  <Target Name="CheckGameDir" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(Managed)\UnityEngine.CoreModule.dll')" Text="找不到游戏目录（当前值：$(GameDir)）。请用 -p:GameDir=游戏目录 或环境变量 ALICEGEAR_DIR 指定。" />
+    <Error Condition="!Exists('$(BepInExCore)\BepInEx.dll')" Text="游戏目录里没有 BepInEx：$(GameDir)。先按 README 安装 BepInEx 5。" />
+  </Target>
+</Project>

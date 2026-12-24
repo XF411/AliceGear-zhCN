@@ -1,0 +1,3 @@
+# 工具按 LF 读写，换成 CRLF 会读错最后一列
+* text=auto eol=lf
+*.pack binary

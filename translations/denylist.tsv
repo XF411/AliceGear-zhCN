@@ -1,0 +1,18 @@
+ctx	note
+m:gem_shop_message:8ff23283	GEM_SHOP_MSG_DMM_POINT_CHARGE_URL 网址
+m:webview_message:4f224c52	WEBVIEW_MSG_COOKIE 网页通信
+m:webview_message:5d5650f0	WEBVIEW_MSG_JUMP_GACHA 网页通信
+m:webview_message:45dc1b42	WEBVIEW_MSG_JUMP_GACHA_ID 网页通信
+m:webview_message:175dd707	WEBVIEW_MSG_JUMP_UPDATE_QUEST 网页通信
+m:webview_message:d51ffe39	WEBVIEW_MSG_JUMP_OPTION_MENU 网页通信
+m:webview_message:a3e9fb41	WEBVIEW_MSG_LINK_MAIL 网页通信
+m:webview_message:bd44627f	WEBVIEW_MSG_LINK_BROWSER 网页通信
+m:webview_message:7d705a4e	WEBVIEW_MSG_OPEN_ENTER_INVITE 网页通信
+m:webview_message:7c133886	WEBVIEW_MSG_OPEN_SUBSCRIPTION 网页通信
+m:webview_message:9b4693f2	WEBVIEW_MSG_OPEN_FAQ 网页通信
+m:mission_message:04cd4789	MSN_MSG_SOCIAL_INVITE_ALICE_URL 网址
+m:mission_message:f20fd37f	MSN_MSG_SOCIAL_INVITE_TWITTER_URL 网址
+m:page_lab_message:1bf01b1e	P_LAB_MSG_STAR 代码只取第一个字符
+m:page_armament_message:89636eb1	P_ARMATOP_MSG_SCENALIST_MISSIONID_SPLITTER 拆任务编号用
+m:page_armament_message:c1fb764f	P_ARMATOP_MSG_SCENALIST_MISSIONID_FORMAT 拼任务编号用
+m:detail_window_message:70c206ae	DETAILWIN_MSG_ACTRESS_BIRTHDAY_SPLITTER 拆生日用

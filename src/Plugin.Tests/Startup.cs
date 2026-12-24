@@ -1,0 +1,60 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Runtime.Serialization;
+using BepInEx;
+using BepInEx.Configuration;
+using BepInEx.Logging;
+using HarmonyLib;
+using static AliceGearZhCN.Tests.Program;
+
+namespace AliceGearZhCN.Tests
+{
+    /// <summary>照 BepInEx 的样子把插件启动一遍：配置、日志、有没有包各种情况。要先载入 Assembly-CSharp。</summary>
+    internal static class Startup
+    {
+        public static void Run(string fixtures)
+        {
+            var root = Path.Combine(Path.GetTempPath(), "agzh-test-" + Guid.NewGuid().ToString("N"));
+            var dir = Path.Combine(root, "BepInEx/plugins/AliceGearZhCN");
+            Directory.CreateDirectory(dir);
+            var setPaths = AccessTools.Method(typeof(Paths), "SetExecutablePath");
+            var args = new object[setPaths.GetParameters().Length];
+            args[0] = Path.Combine(root, "alice_main.exe");
+            setPaths.Invoke(null, args);
+
+            var log = Start(root, dir);
+            Check("没有包时只写一行日志：" + string.Join("｜", log), log.Count == 1 && log[0].Contains("什么也不做"));
+            Check("配置文件是中文的", File.ReadAllText(Path.Combine(root, "t.cfg")).Contains("翻译文字 = true"));
+            Check("没开诊断就不建目录", !Directory.Exists(Path.Combine(root, "BepInEx/AliceGearZhCN")));
+
+            File.Copy(Path.Combine(fixtures, "broken.pack"), Path.Combine(dir, "zh.pack"));
+            log = Start(root, dir);
+            Check("包坏了只报错，不影响游戏：" + string.Join("｜", log), log.Count == 1 && log[0].StartsWith("Error 汉化没有启动"));
+
+            File.Copy(Path.Combine(fixtures, "zh.pack"), Path.Combine(dir, "zh.pack"), true);
+            File.Copy(Path.Combine(fixtures, "zhfont.pack"), Path.Combine(dir, "zhfont.pack"));
+            File.WriteAllText(Path.Combine(root, "t.cfg"), File.ReadAllText(Path.Combine(root, "t.cfg")).Replace("记录没翻到的文字 = false", "记录没翻到的文字 = true"));
+            log = Start(root, dir);
+            Check("正常启动：" + string.Join("｜", log), log.Any(l => l.Contains("译文 510 条")) && log.Any(l => l.Contains("挂点自检：消息表 16/16")) && !log.Any(l => l.StartsWith("Error")));
+            Check("打开诊断后有记录文件", File.Exists(Path.Combine(root, "BepInEx/AliceGearZhCN/missing.tsv")));
+            CloseDiagnostics(root);
+        }
+
+        static List<string> Start(string root, string dir)
+        {
+            var lines = new List<string>();
+            var logger = new ManualLogSource("AliceGearZhCN");
+            logger.LogEvent += (_, e) => lines.Add(e.Level + " " + e.Data);
+            var info = (PluginInfo)Activator.CreateInstance(typeof(PluginInfo), true);
+            AccessTools.Property(typeof(PluginInfo), "Location").SetValue(info, Path.Combine(dir, "AliceGearZhCN.dll"), null);
+            // 不经过引擎造一个插件对象，填上 BepInEx 会给的三样东西
+            var plugin = FormatterServices.GetUninitializedObject(typeof(Plugin));
+            void Set(string name, object value) => AccessTools.Field(typeof(BaseUnityPlugin), $"<{name}>k__BackingField").SetValue(plugin, value);
+            Set("Info", info); Set("Logger", logger); Set("Config", new ConfigFile(Path.Combine(root, "t.cfg"), true));
+            AccessTools.Method(typeof(Plugin), "Awake").Invoke(plugin, null);
+            return lines;
+        }
+    }
+}

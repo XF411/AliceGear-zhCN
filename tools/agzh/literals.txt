@@ -1,0 +1,29 @@
+# 允许替换日文字面量的方法，每行一个 类型::方法（嵌套类用 +，连同方法里的匿名函数）。
+# 提取工具读它，插件编译时也嵌入它。只收会显示到界面上的；逻辑用的字符串（口型键、禁则表等）不能加进来。
+
+# 私信日期、拍照保存框、打工项目
+Common.FollowWin.PrivateMessageElemInfo::getDateString
+Common.FollowWin.PrivateMessageElemInfo::getDayOfWeekString
+Common.FileExporter::export_Phase0
+Common.Arbeit.Window.SubPages.PrjList.Holder.Elem::refreshRemainLbl
+
+# 以 * 开头的占位文字，不确定正式版里会不会出现
+Common.Arbeit.Window.SubPages.TaskList.CtrlStateDescLbl::setup
+Common.Arbeit.Window.SubPages.TaskList.TaskHolder.ComboView.Counter::update
+Common.Arbeit.Window.SubPages.TaskList.Main::setup
+Common.Arbeit.Window.SubPages.ResultTask.Main::setup
+Common.Arbeit.Window.SubPages.ResultMid.Main::setup
+Common.Arbeit.Window.SubPages.ResultComp.Main::setup
+Common.DetailWin.Arbeit.Project.Body::setup
+Common.BattleWindow.BattleContinueWindow::toContinue
+Common.RewardWin.Body::createForBUCeil
+Pages.Frame.ArmamentTop.SubPages.ArmamentList.ArmaBlock::setup
+Pages.Frame.Config.SubPageRoot::showTopMenu
+Pages.Frame.Config.SubPages.Help.Main+StaticParameters::get_Title
+Pages.Frame.GachaTop.SubPages.GachaView.CategoryRoot.CostumeSetFree::show
+Pages.Frame.GachaTop.SubPages.GachaView.CategoryRoot.CostumeHolder.Set.EDtlRootSimple::resetBack
+Scenario.MiniGame.Volleyball.Body::playServe
+Scenario.MiniGame.Volleyball.Body::playReceve
+Scenario.MiniGame.Volleyball.Body::playToss
+Scenario.MiniGame.Volleyball.Body::playAttack
+Scenario.MiniGame.Volleyball.Body::playBlock
