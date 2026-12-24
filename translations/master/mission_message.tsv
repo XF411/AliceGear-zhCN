@@ -1,0 +1,114 @@
+h	sig	zh	ctx
+85b0d0a3ef24102e	{0} 13.5x1	达到玩家Rank.{0}	m:mission_message:0b223608
+0b93cb2b8b238adb	{0} 9x1	进行{0}次调校	m:mission_message:0d1f1e73
+09cb13a33f7c409b	{0} 4x1	剩余{0}天	m:mission_message:0d150e37
+5721f6d3df9087db	{0} 14x1	在武装拍卖所购买商品{0}次	m:mission_message:0dd37440
+30fe9ca42087882c	10x2	高级新手引导任务\n全达成奖励	m:mission_message:0ebd1920
+875fc126bb41e798	{0} 10x1	进行{0}次武装合成	m:mission_message:2cf32096
+1babf44b4c6e7b2b	7x1	输入邀请码	m:mission_message:3c9ae8a7
+278d2728afa22a8d	22x4	选拔点·金币·能量·Pay点\n任意一项的持有数将达到上限\n超出上限的部分会自动丢弃\n是否领取奖励？	m:mission_message:3d420e15
+7520bfbbee8048ab	{0} 23x1	在商店（武装兑换所）兑换{0}次专用武装	m:mission_message:4ac196c7
+ca94aea130ed2760	{0} 21x1	累计首次通关角色剧情{0}次	m:mission_message:4d181377
+e9ebdc2bbaeaf669	11x2	解锁主线跃进篇2章 60\n百科文嘉的懊恼	m:mission_message:4ee6ef3e
+b3d8277f07f9e19c	{0} 16x1	进行{0}次角色界限突破	m:mission_message:5af74525
+fc420c2c24d58749	28x1	将任意武装（专用武装等）的等级强化至40以上	m:mission_message:5bce5a28
+ed683102e7feade0	{0:D10} {1} 46.5x9	#机甲爱丽丝 完成教程后使用邀请码，即可GET相当于10连抽卡的选拔点！\n\n▼邀请码\n{0:D10}\n\n在Android/iOS/PC(DMM GAMES)上游玩！\n{1}\n\n要玩#机甲爱丽丝就趁现在	m:mission_message:6af32e03
+4ad318aff1ccb988	10x1	游玩熟练训练	m:mission_message:6bfbf283
+cbfd97ee4961a766	6x1	奖励已领取	m:mission_message:6c483543
+53a441ccd3ddf535	15x1	高级任务已解锁	m:mission_message:6eeb6124
+e34539592579650f	11x2	解锁主线跃进篇3章 70\n讨伐任务:第3件	m:mission_message:8a2a9efb
+744da59a9efe550c	{0} 17x1	协力通关次数达到{0}次	m:mission_message:8b3d405d
+4edbb0c7eb09ab0d	{0} 19x1	获得的粉丝数合计达到{0}人	m:mission_message:9a654286
+ba957d2920100865	22x3	金币或能量的持有数将达到上限\n超出上限的部分会自动丢弃\n是否领取奖励？	m:mission_message:9dd3672b
+4ba890c1316058c0	14x1	输入的邀请码无效	m:mission_message:9e76d8f5
+40215effdbccd2b7	19x1	在梳妆台画面更换角色	m:mission_message:9e79a9a4
+93671fe2b7763bcc	{0} 14x1	雇用{0}名以上Actress	m:mission_message:0011da5c
+45deb8c14fadd4b1	9x1	变更SP技能	m:mission_message:31b91731
+91ca686988f30db8	{0} 5x1	剩余{0}小时	m:mission_message:032ab2ea
+7346148e25c12700	{0} 13x1	通关{0}个宙域的调查任务	m:mission_message:34c55d66
+7f9f7fcb37d798d7	{0} 17x1	使用调查目录委托调查{0}次	m:mission_message:34c122a9
+6178039c3d7499dd	11.5x2	解锁主线跃进篇1章 52\n花香，风起	m:mission_message:39e1dfa8
+f1de75670671bd3f	{0} 22x1	将任意武装（专用武装等）进化{0}次	m:mission_message:41f9196d
+0b8da964c358eaa9	{0} 18x1	累计获得的能量达到{0}	m:mission_message:47f711b4
+a0f6df08b1401f91	{0} 4x1	剩余{0}分钟	m:mission_message:49ce3a77
+125462cfc700a517	14x1	已领取分页内的奖励	m:mission_message:57a975f0
+1d916618623b62b2	{0} 13x1	持有{0}个饰品	m:mission_message:61ecfaee
+129178eed098572c	5x1	通关奖励	m:mission_message:076f9a0a
+e2eafc87c558c24d	2x1	高级	m:mission_message:81c2fd9e
+f082c635295cbe1a	{0} {1} {2} 24x1	【每日】装备{2}类{1}，通关任务{0}次	m:mission_message:81c14400
+92ee4374827e9f05	{0} 24x1	邀请码使用者的玩家Lv合计达到{0}	m:mission_message:97da0c60
+70bbf32ab4f96416	7x1	一键领取各分页	m:mission_message:116b3096
+963f39383de40c47	15x2	持有数将达到上限，\n有无法领取的道具	m:mission_message:116d7730
+b6b36adae2a4eae8	13x1	推进主线任务后解锁	m:mission_message:0157abf3
+65228d31be4fd71d	3x1	挑战中	m:mission_message:172b9f12
+660c142059391a08	{0} 24.5x1	持有{0}名达到最高等级的★2角色	m:mission_message:277e1682
+7676e92fd6c5fe66	{0} 13x1	持有{0}件服装	m:mission_message:307cebf5
+ce1d9fe8b07f1d44	4x1	领取奖励	m:mission_message:335f7c9a
+18a5d0ce91c3a899	16x1	无法使用自己的邀请码	m:mission_message:388d8416
+32c697b531efd5f0	13.5x2	解锁主线黎明篇1章 9\n探测VICE！	m:mission_message:403d670c
+3b723621919ff483	3x1	已达成	m:mission_message:427b7c3e
+fa4e73ae2099bf99	{0} 18x1	回收次数突破{0}次	m:mission_message:450f2f1c
+4df872d2d31304f6	{0} 20x1	调查任务的完全回避次数累计达到{0}次	m:mission_message:563fe654
+7c7879f071569769	18x1	目前没有可达成的任务	m:mission_message:633cd47a
+00f6fff07a4ee4b8	9x1	点击领取	m:mission_message:685d647e
+2e57378b814b6733	15x2	邀请码输入完成\n邀请特典已发送至收件箱	m:mission_message:697ed87b
+b4996f8016b24464	{0} 23x1	持有{0}名达到最高等级的角色	m:mission_message:733d5865
+706a8aa84d04f365	7x1	※10位半角数字	m:mission_message:0770de45
+fc9e9465e716636d	8x1	功能尚未解锁	m:mission_message:869cefdf
+7c536e1ca9fab242	21x1	领取初级全达成奖励后解锁	m:mission_message:948bd972
+bc95691971de683c	{0} 16x1	在调查任务中达成{0}次完全回避	m:mission_message:971fb1d7
+551d41468eee3127	11x2	解锁主线跃进篇3章 74\n继承丛云之人	m:mission_message:1323cf41
+9dcccab5b3837e06	22x1	使用服装兑换券获得漫步服装	m:mission_message:2681f542
+f0057b3f24c897ae	10x1	使用解析电池	m:mission_message:3246e8fc
+f77c847f65fe0254	19x1	将使用上述玩家的邀请码	m:mission_message:3641d416
+0326c03d967550ab	11x2	解锁主线黎明篇3章 33\n决定性证据	m:mission_message:4750a315
+3e5fa89d1bb61bbc	{0} 25x1	邀请码使用者的累计登录合计达到{0}天	m:mission_message:5656b515
+d392ea64f0b67d80	8x1	使用收件箱	m:mission_message:6053d528
+fea3e149849edda5	4x1	限时	m:mission_message:7660f6bb
+28139acec78ae24b	9x1	可更换任务	m:mission_message:030034a5
+cd56550d126eeec0	{0} 26x1	【每日】进行{0}次协力战斗（不论胜负）	m:mission_message:30934e97
+711242da9a27d2cb	{0} 17x1	【每日】将武装强化{0}级	m:mission_message:87442d12
+1d7d92f0466470e2	7x1	任务详情	m:mission_message:88052c83
+84b8eb1245176017	10x2	初级新手引导任务\n全达成奖励	m:mission_message:116099a1
+af76770862ac2d2c	18.5x1	将★4角色的LV升至最高（80）	m:mission_message:148677c3
+91136599a5ca2fc9	{0} {1} 27x1	{0}名以上邀请码使用者累计登录达到{1}天	m:mission_message:331778fc
+796021c232c56d45	22x1	新手引导任务已移至[菜单]	m:mission_message:428683a7
+aef395c8185f9656	11x2	解锁主线黎明篇2章 27\n某个疑点	m:mission_message:30579383
+748dd327d319b080	{0} 24.5x1	持有{0}名达到最高等级的★3角色	m:mission_message:50792614
+d5579ffd5268e0b1	{0} 15x1	任务通关次数达到{0}次	m:mission_message:94377214
+04357c539ad48a3e	{0} 19x1	累计首次通关羁绊剧情{0}次	m:mission_message:a04d1777
+7aa5299ff165d009	{0} 13x1	玩家LV达到{0}	m:mission_message:a7f00fa9
+1752a8435269da2e	12.5x2	解锁主线跃进篇1章 45\n这就是如今的成子坂	m:mission_message:a95ec239
+2e07238e40a67d38	7x1	领取奖励	m:mission_message:a6485493
+84c28f6119de593f	{0} 19x1	获得{0}个达到最高等级的武装	m:mission_message:abeb6604
+242c827f01ebc7f1	{0} 12.5x1	达到玩家Lv.{0}	m:mission_message:adbce1d5
+22b012d4dd30401b	11.5x2	解锁主线黎明篇2章 19\n成子坂的秘密兵器	m:mission_message:ae330620
+3c86a04daf19dc38	{0} 24.5x1	持有{0}名达到最高等级的★1角色	m:mission_message:be774738
+54ab745b7d5750f5	{0} 21x1	挑战{0}次协力任务（不论胜负）	m:mission_message:c3c15dc0
+483174b6512beafa	15x1	没有可领取的奖励	m:mission_message:c4e30bdf
+1460126a57aff015	18x1	目前没有已达成的任务	m:mission_message:c5ea10e8
+a99a6bad0c24fd05	{0} 19x1	通关任意每周限定任务{0}次	m:mission_message:c9d7ccf6
+e92e772264888da2	12x1	选拔Actress	m:mission_message:c65c124f
+34d6aaaad508db6d	10x1	进行账号绑定	m:mission_message:c95c7e5c
+2bae69ddfb6a1c39	2x1	初级	m:mission_message:cc41b389
+cc63833f34cc7258	{0} 24.5x1	持有{0}名达到最高等级的★4角色	m:mission_message:ce1db3b7
+d5e8ed28621a2425	5x1	加载中	m:mission_message:d8db47ba
+3375808b95a17887	{0} {1} 26x1	{0}名以上邀请码使用者达到玩家Lv{1}	m:mission_message:d924ff94
+5eeaed595f517825	12.5x2	解锁主线黎明篇2章 14\n对手的新型装备	m:mission_message:d93436b6
+175c4fcb7d7bb45e	{0} {1} 23x1	【生日限定】编入{1}，通关任务{0}次	m:mission_message:d234296d
+662182ac057ab2d9	5x1	邀请码	m:mission_message:d4803731
+509a299a665302cf	11x2	解锁主线黎明篇3章 40\n逆转的世界	m:mission_message:de59f2af
+c71b2acec24dcf9e	2x1	邀请	m:mission_message:df9ed331
+980fa0880432cc20	19x1	今天的日常任务已结束	m:mission_message:e8d95e2d
+7130b43ed055a026	4x1	时间到	m:mission_message:e9aa0e47
+b469ab6bffe9c659	{0} {1} 16x1	编入{1}，通关任务{0}次	m:mission_message:e787d334
+4c01f29c2dcf8e58	{0} 19x1	累计获得的金币达到{0}	m:mission_message:eaa90ca1
+a2614872e96ce3a7	{0} 18x1	要击任务的通关次数达到{0}次	m:mission_message:ec16fc5b
+2354b6d54431272a	{0} 17x1	【每日】解析{0}个贝壳	m:mission_message:ed3bdb9c
+01015ded02ece85c	8x1	奖励已领取	m:mission_message:eda71e87
+baff5a39a188ce42	{0} 10x1	进行{0}次武装进化	m:mission_message:f8d846ac
+305c256c51bda7f7	{0} 18x1	邀请码使用者合计达到{0}人	m:mission_message:f27dc3e4
+363653f29df7c9f7	{0} 16x1	累计登录天数达到{0}天	m:mission_message:f58bf271
+812e04771495a434	5x1	社交	m:mission_message:f98bb1a7
+81ef1c11cef83334	14x1	使用饰品抽卡	m:mission_message:f9821b6d
+cfd8be65890f4536	13.5x2	解锁主线跃进篇2章 64\n归来的Actress	m:mission_message:fd2dae6d

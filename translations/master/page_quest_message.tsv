@@ -1,2 +1,311 @@
 h	sig	zh	ctx
+3a912338b4b9d21f	11x1	所需数量不足	m:page_quest_message:0a271c46
+9e04c0e3f428dd55	9.5x1	来自AEGiS的特别奖励	m:page_quest_message:0b95cb9a
+8230531253bd9f7c	6x1	有调查奖励	m:page_quest_message:0c1aa2ae
+7668d5741de6125b	16x2	贝壳持有数已达上限，\n战斗中无法获得贝壳	m:page_quest_message:0efb89d3
+1dbf959bd8144bf3	6x1	指挥官模式	m:page_quest_message:0f7ddb1f
+8bf4f50fd10f2824	4x1	未游玩	m:page_quest_message:1a836d27
+197ed71c3fcc2c3c	{0:00} {1:00} {2} {3} 14.5x1	举办期间：至{3}月{2}日{1:00}:{0:00}	m:page_quest_message:1a66786a
+82ad3e5700ba5c9f	2x1	弱点	m:page_quest_message:1b85c638
+a757ca478ae83c70	4x1	互关搜索	m:page_quest_message:1b846100
+32ddf8784c327681	6x1	达成奖励一览	m:page_quest_message:1ba5f318
+60a99d2689eefaf3	8x1	全达成奖励	m:page_quest_message:1c3cfafc
+d9abc75a038609a6	4x1	累积奖励	m:page_quest_message:1dd8adb8
+f83002907678b894	4x1	出击次数	m:page_quest_message:01e0f350
+b85b99f1b4d33b25	{0} {1} {2} {3:00} 9.5x1	{0}/{1} {2}:{3:00}开始举办	m:page_quest_message:01e98670
+adee2f01ef871d81	8x1	活动参加奖励	m:page_quest_message:1f99dfb6
+9349426f02489d09	3x1	达成度	m:page_quest_message:2bbd1444
+84acd31129f62fe9	3x1	选择Lv	m:page_quest_message:2c8a51e8
+09c5413037d282aa	15x1	未找到活动	m:page_quest_message:2caec1f1
+27317bdd513cf5ad	8x1	活动已结束	m:page_quest_message:02e8c223
+6072fcbd81342ec3	5x1	选择深度	m:page_quest_message:0003a325
+632e15202db55bb6	13x1	专用队伍无法编队	m:page_quest_message:3a27298d
+38c2a17e9f1b7d5c	4x1	敌人	m:page_quest_message:3ab4be9d
+8f34ad3468755b34	6x1	宙域调查奖励	m:page_quest_message:3c799a98
+52c80098f413cd87	4x1	进入条件	m:page_quest_message:3d5907db
+c44d71ddfa756af6	6x1	选择调查任务	m:page_quest_message:3d908210
+f2ac8d33c2222fb9	6x1	所需企划预算	m:page_quest_message:3db758c9
+bdcac5321a429bac	{0} {1} {2} {3:00} 12.5x1	{0}/{1} {2}:{3:00}解锁	m:page_quest_message:3ddd3100
+73343e45b9f11173	10x1	是否关注？	m:page_quest_message:3e75b24c
+e4a2a7e7d1dcfb1f	9x1	跳过剧情	m:page_quest_message:03f118fe
+74802948cc007ccc	4x1	宙域信息	m:page_quest_message:3f8851b2
+b9338877616f090c	12x1	情绪已达最大值	m:page_quest_message:4bf794e7
+2c1479b96a46462c	6x1	生效中的增益	m:page_quest_message:004c76c2
+9d7ede212f7d035f	7x1	已调查格	m:page_quest_message:4c214885
+556b265f364506bc	</color> </color> <color=#8bdce8> <color=#e6c300> 31x11	六角格数：11\n―――――――\n【敌人Lv】\n　50～80\n【主要敌人弱点属性信息】\n　<color=#8bdce8>冷冻</color>：约60％\n　<color=#e6c300>电击</color>：约40％\n【主要大型VICE信息】\n　潘普拉系、凯布利系、巨龟系、百岁兰系、花园系、\n　VW锤矛系、猪笼草系、海奎特系、猎鹰系、\n　蟹之型系、狮鹫系、九头蛇系	m:page_quest_message:4fa5ec9c
+c414ace6b0f4e74f	{0} 21x4	若您正在使用跳过剧情，\n内容可能含有剧透，敬请注意\n\n是否阅读{0}故事介绍？	m:page_quest_message:5a3a514b
+f92ae2c5facea688	23x1	通关任务后可使用指挥官模式	m:page_quest_message:5ae50e73
+9b7dcb06f4e50ad4	{0} 5x1	距刷新{0}	m:page_quest_message:5bbade49
+a163584a9d52ad10	</color> <color=#e61836ff> {0} 14x3	是否支付{0}金币\n委托调查六角格？\n<color=#e61836ff>※无法获得调查奖励</color>	m:page_quest_message:5cddd7f5
+996468685987bab1	16x1	请等待至活动开始日	m:page_quest_message:5d825259
+ec8c678e6320d489	14x1	已经可以变更调查宙域	m:page_quest_message:5db0f936
+d0e7e36267660017	8x1	累计获得点数	m:page_quest_message:5dd3119e
+89be75a10b34e287	3.5x1	仅1轮	m:page_quest_message:5e79b62a
+fec8bd0c92f748de	11x1	举办期间：已结束	m:page_quest_message:5e329420
+86d6e348274d3dd1	4x1	连续播出	m:page_quest_message:5f4222d7
+36e063499f88fecd	17x1	请选择参加的成员	m:page_quest_message:06bc558f
+c90397ddc862c146	11.5x1	派遣部队编队（最多5人）	m:page_quest_message:6c2a902f
+057c278ae0675610	4x1	开始	m:page_quest_message:6ca0516c
+5003fa35bf15752b	7x1	当前企划预算	m:page_quest_message:07a4a111
+bc4e9ed89729fe9e	2x1	恢复	m:page_quest_message:7a5c7ea1
+9b4320f14a39f0c3	6x1	角色设置中	m:page_quest_message:7bf8b0e2
+f28221690e5b8aac	</color> </color> <color=#8bdce8> <color=#ba73ffff> 30x11	六角格数：12\n―――――――\n【敌人Lv】\n　50～80\n【主要敌人弱点属性信息】\n　<color=#ba73ffff>重力</color>：约60％\n　<color=#8bdce8>冷冻</color>：约40％\n【主要大型VICE信息】\n　蛇神系、蛾之型系、蝎之型系、海奎特系、方尖碑系、\n　潘普拉系、斧之型系、猪笼草系、百岁兰系、\n　蟹之型系、蔷薇之型系、花园系、狮鹫系	m:page_quest_message:7e4df601
+ef9322d1e5d46750	6x1	当前队伍	m:page_quest_message:7e9b1580
+f9c4bfbb5bba5ec9	4x1	一键调查	m:page_quest_message:7e69f59a
+2888983357f384a5	5x1	结算中	m:page_quest_message:7ebc0de2
+156763c2853a70c4	{0} 9x1	已让{0}退出房间	m:page_quest_message:8a5d737a
+97e8d1c5b4874bc0	{0} 15x4	通关可选择的最深深度后，\n将解锁更高的深度\n\n※当前最深深度：Depth.{0}	m:page_quest_message:8a3470ce
+8cc4afdcb9277c14	</color> </color> <color=#8bdce8> <color=#ba73ffff> 22x10	六角格数：15\n―――――――\n【敌人Lv】\n50～80\n【主要敌人弱点属性信息】\n<color=#8bdce8>冷冻</color>：约60％　<color=#ba73ffff>重力</color>：约40％\n【主要首领信息】\n蛇神系、蛾之型系、斧之型系、\n蝎之型系、方尖碑系、猎鹰系、凯布利系、\n九头蛇系、蟹之型系、阿拉戈克系	m:page_quest_message:8a654078
+f23f142858250731	5x1	救援请求中	m:page_quest_message:8ce1557f
+5b2082382c89112e	5x1	累计播放量	m:page_quest_message:8d030953
+a00320b4f9907c7b	9.5x1	-AEGiS联合指定任务-	m:page_quest_message:8d91815f
+997475f48244ea3a	11x1	无法升级	m:page_quest_message:8e10ea61
+6ffe02f3d429de33	9x1	将停止出击。	m:page_quest_message:8eaca560
+88b406dc842123b2	10x1	开场剧情	m:page_quest_message:8eb73217
+eb594a8c04054705	{0} 14.5x1	领取{0}的专用贝壳	m:page_quest_message:8fa45ba1
+cc881560527268b7	7x1	无任务	m:page_quest_message:09aa5399
+d7f16bc1359493bf	12.5x1	出击成员最多3人	m:page_quest_message:9acbe132
+fc2e1e52ec5445be	11x1	已退出房间	m:page_quest_message:9c216fd5
+fd147c73709dc9c4	4x1	增益设置	m:page_quest_message:9d34a190
+dab7bcaa1f64a0ff	2x1	发言	m:page_quest_message:9d522b81
+12339aba8b474c27	3x1	钥匙详情	m:page_quest_message:9dd272f1
+a490b1e6333dc48f	4x1	更换任务	m:page_quest_message:9e4b5f3f
+0dc5a6c9707e005c	18x1	调查目的地后即可前往下一个宙域	m:page_quest_message:9e4c7404
+fd8c04b0f44cd77a	10x1	已解散房间	m:page_quest_message:9f45e431
+15684b22016aaf5d	13x1	此六角格无法委托	m:page_quest_message:9f516b42
+ec2b4305137f14e3	10x1	自己创建房间	m:page_quest_message:10c29c44
+2113f6dd2fe2bc1e	12x1	没有已选择的任务	m:page_quest_message:013b6921
+c6123dc9e47d7fd0	</color> </color> <color=#ba73ffff> <color=#ff4500> 27x11	六角格数：11\n―――――――\n【敌人Lv】\n　30～60\n【主要敌人弱点属性信息】\n　<color=#ff4500>燃烧</color>：约60％\n　<color=#ba73ffff>重力</color>：约40％\n【主要大型VICE信息】\n　VW重型系、斧之型系、猎鹰系、花园系、\n　斯特里克系、巨龟系、阿拉戈克系、海奎特系、\n　胡蜂之型系、蔷薇之型系、蛾之型系	m:page_quest_message:16c438a6
+27ae40842293ae80	10x1	会场升级奖励	m:page_quest_message:18ee78d0
+575e4c6bb6f51791	20x1	此六角格无法以指挥官模式出击	m:page_quest_message:019d1bc5
+ca38002166e3847f	{0} 13x2	{0}的\n一键调查已可使用	m:page_quest_message:23e8f398
+9ec1e6e913e61c48	15x1	随活动进度解锁	m:page_quest_message:29b5a390
+79f032cc8a046bd5	{0} 3.5x1	{0} 解锁	m:page_quest_message:30a6f403
+30acf342ae997728	9x1	已反映意见	m:page_quest_message:30fc3111
+49c43495c774535b	7x1	是否出击？	m:page_quest_message:35b0943f
+0bd551648d27b8d4	6x1	救援请求留言	m:page_quest_message:38cc84b8
+ff59e783dab7508f	7x1	意见采纳记录	m:page_quest_message:39a0b11f
+0fd38c00e54f180e	12x1	房主没有操作	m:page_quest_message:041bd899
+f6741487772b9823	7.5x1	追加 剧情	m:page_quest_message:42b9c0f8
+ebd3d64b4c985269	15x1	金币已达持有上限	m:page_quest_message:42b898b7
+6b3815e7f81cff4b	4x1	所需经费	m:page_quest_message:47a335e6
+587cd3a07e25355d	19x1	此任务无法使用指挥官模式	m:page_quest_message:53ef2901
+a8e8bfc00a8808be	{0} {1} 13x2	{0}和{1}的\n一键调查已可使用	m:page_quest_message:54efc30e
+2b8f7b92e53d8439	2x1	委托	m:page_quest_message:55ce7814
+a2a2fce268eff952	4x1	随机	m:page_quest_message:60e0b4d0
+f312c35b7d6b21ea	13x1	将返回上一页	m:page_quest_message:60efd12f
+63356b1827d1ab32	</color> <color=#e61836ff> 18x5	任务中无法变更参加成员\n确定以这些成员参加吗？\n<color=#e61836ff>※参加成员在任务中的\n属性值、装备武装、SP技能等\n将保持当前状态</color>	m:page_quest_message:63c9b163
+363d16bba0f96d8e	6x1	详情·规则	m:page_quest_message:66a4e7f6
+9a37520892d6d331	6x1	距下次奖励	m:page_quest_message:67a31e97
+82b3b2c26e960e9e	11x1	指挥官等级设置	m:page_quest_message:67d43c65
+11d2ad85e814bc76	6x1	达成完全回避	m:page_quest_message:71b5ddca
+3895d659eba6df2b	4x1	全部取消	m:page_quest_message:72e85c13
+9822e471b6fcb095	</color> </color> <color=#e6c300> <color=#ff4500> 32x11	六角格数：12\n―――――――\n【敌人Lv】\n　25～60\n【主要敌人弱点属性信息】\n　<color=#e6c300>电击</color>：约60％\n　<color=#ff4500>燃烧</color>：约40％\n【主要大型VICE信息】\n　斧之型系、方尖碑系、蝎之型系、海奎特系、蟹之型系、\n　凯布利系、阿拉戈克系、潘普拉系、猪笼草系、百岁兰系、\n　蛇神、蛾之型系、蔷薇之型系、猎鹰系、孔雀之型	m:page_quest_message:78e6112c
+4e8bbe53cf02a00a	18x1	是否播放开场剧情？	m:page_quest_message:80cc6af4
+4b2f943b37153749	19x1	能量持有数达到上限时停止	m:page_quest_message:80f271fe
+1a3b89effcba05d6	22x6	将全部未调查格通关并获得各项奖励\n\n是否执行一键调查？\n\n因超出持有上限，以下\n金币和能量将被丢弃	m:page_quest_message:82d966e1
+fc9cf1ecde963223	6x1	关注数：	m:page_quest_message:82df9cf0
+043c0a64b85ea911	</color> <color=#e61836ff> {0} 13x3	是否消耗克拉×{0}\n变更调查宙域？\n<color=#e61836ff>※无法返回当前宙域</color>	m:page_quest_message:85bfb3d7
+a47b3d8fc4c04f41	8x1	HP已达最大值	m:page_quest_message:92b57994
+f3f4d1674fdc5373	16x1	任务的举办期间已结束	m:page_quest_message:92c2076f
+4616e318560b83f5	10x1	指挥官增益设置	m:page_quest_message:94d19892
+84a6a921c992182e	7x1	历史最高播放量	m:page_quest_message:97c12a7a
+f9e401ece81bacfa	6x1	已采纳	m:page_quest_message:98e616d4
+91258729905cd3c3	10x1	店铺升级奖励	m:page_quest_message:100f3479
+29986ca98149f567	</color> </color> <color=#8bdce8> <color=#e6c300> 27x11	六角格数：11\n―――――――\n【敌人Lv】\n　30～60\n【主要敌人弱点属性信息】\n　<color=#e6c300>电击</color>：约60％\n　<color=#8bdce8>冷冻</color>：约40％\n【主要大型VICE信息】\n　凯布利系、猎鹰系、巨龟系、蛇神系、\n　海奎特系、蟹之型系、方尖碑系、蝎之型系、\n　阿拉戈克系、VW锤矛系、潘普拉系、斯特里克系	m:page_quest_message:105de5db
+6b88315b5c80e6e9	2x1	编队	m:page_quest_message:155ac0cc
+02db6517cd8ecfbc	4x1	企划会议	m:page_quest_message:188a84f5
+02e46673c030a369	</color> </color> <color=#ba73ffff> <color=#fb677eff> 19x7	六角格数：15\n难度 : EASY\n―――――――\n【主要敌人弱点属性信息】\n<color=#fb677eff>燃烧</color>：约60％　<color=#ba73ffff>重力</color>：约40％\n【主要首领信息】\n斧之型系、蝎之型系、刻耳柏洛斯系	m:page_quest_message:0212c53d
+4f69a860ffffdd27	{0} 10x1	距下次奖励 {0} 宙域	m:page_quest_message:0228a36d
+c39d0c1ff5c12605	3x1	设置中	m:page_quest_message:228cb935
+7374231a2cf57ff1	3x1	距下次	m:page_quest_message:283f59fd
+8d761d87ac6b91ca	11x1	请等待活动开始	m:page_quest_message:285d36a1
+bb832aa89149a923	14x2	已解锁「黎明篇」\n已解锁「武装整备室」	m:page_quest_message:300c3957
+7bb6c9ec3298d4e3	21x2	是否消耗「调查目录」或「金币」\n委托调查六角格？	m:page_quest_message:367e8b4a
+1bc1a7f26d7291b9	{0} 12x2	将强制{0}退出房间\n确定吗？	m:page_quest_message:396ec1da
+1a8364f091ab689b	8x1	玩家等级	m:page_quest_message:0405ca38
+58fe17461aff8f92	19x5	已解锁「跃进篇」\n已解锁「武装拍卖所」\n已解锁「武装调校」\n已解锁「调查任务」\n已解锁「社交任务」	m:page_quest_message:470b09c1
+aced6dc390946315	13x1	战术计划书不足	m:page_quest_message:485ffa66
+1201906e3e544e0e	20x1	房主没有响应，已断开连接	m:page_quest_message:509a2d7c
+5785d3afe68a5bb4	5x1	仅ID搜索	m:page_quest_message:509a33d0
+6fa589212991e51c	22x3	将全部未调查格通关并获得各项奖励\n\n是否执行一键调查？	m:page_quest_message:511e72c3
+951e9c8f5c33f57e	19x1	是否消耗企划预算采纳意见？	m:page_quest_message:535d5a92
+9bf5d0b45cc9e36e	4x1	已调查	m:page_quest_message:539c238a
+501a059ca9a6bb25	4x1	战斗中	m:page_quest_message:589a529c
+c8b302dc317aeca2	14x1	能量已达持有上限	m:page_quest_message:666beb5b
+1e33717e778689ad	1x1	秒	m:page_quest_message:722ced5d
+e7e9bfec311e698c	17x1	通关最初的调查地图后可选择	m:page_quest_message:771b9b04
+5db6f41c254ca6c3	13x1	没有可调查的六角格	m:page_quest_message:792c5437
+bd1a851f4d921c98	11x2	有未读剧情\n是否播放？	m:page_quest_message:804aa27a
+2e81606083dd4522	7x1	持有战术计划书	m:page_quest_message:817e9c98
+e49107ca6cf6fd23	4x1	已采纳	m:page_quest_message:862d49f8
+8bf28ed180303c3e	14x2	武装持有数超出上限，\n无法出击	m:page_quest_message:898f9a33
 2d00147ef3130425	6x1	※最多20字	m:page_quest_message:907eccba
+7f9aa9aedf640730	5x1	创建房间	m:page_quest_message:977cd59b
+12708c21b92f986d	6x1	变更调查宙域	m:page_quest_message:980d6e50
+a4f849328e74b586	6x1	预计所需时间	m:page_quest_message:1633cc05
+37d42e5f421860fe	13x1	未满足使用条件	m:page_quest_message:1866b725
+ce711e150e61bbaf	8x1	救援请求招募倾向	m:page_quest_message:1928c627
+2a7950f9f926050f	{0} 5.5x1	{0} 解锁条件	m:page_quest_message:2354c7e0
+1e4a34841da4f9b4	18x1	有角色超出负载上限	m:page_quest_message:2623ac97
+be839afc69b8f3c8	4x1	跳过对话	m:page_quest_message:3405a4fb
+95414b55af7f8fbe	14x1	贝壳已达持有上限	m:page_quest_message:3790c4fd
+fad4d2884c54585a	</color> <color=#e61836ff> 18x6	是否放弃任务？\n<color=#e61836ff>※放弃后\n无法获得达成奖励\n放弃后，按下【MAP RESET】按钮\n可重置地图进度，\n再次进行挑战</color>	m:page_quest_message:4037ff89
+83ebda6aad863a6d	28x1	因票券有效期已过，将停止观战模式。	m:page_quest_message:6349da7a
+be76d03cc035f311	13x1	SP技能次数已达最大值	m:page_quest_message:7591cf01
+5087e2f8f3f7a768	18x1	使用后援角色的技能	m:page_quest_message:7723a6fe
+08adfb3ffbf4404d	{0} 4.5x2	·播放{0}\n	m:page_quest_message:8563cc38
+e20d232de5bb12a0	19x1	贝壳持有数达到上限时停止	m:page_quest_message:8610f8c1
+aa2e3e9ff3b96a0b	7x1	无法选择	m:page_quest_message:8691ae78
+0e4b6a1699c02c58	7x1	输入房间ID	m:page_quest_message:9957fa8a
+879a9160c50addf9	16x1	可在地图画面进行编队	m:page_quest_message:11486e36
+429bf8f843b9077b	5x1	选择周回数	m:page_quest_message:18186e7a
+2364f4be1c098e62	</color> </color> <color=#8bdce8> <color=#ba73ffff> 22x10	六角格数：15\n―――――――\n【敌人Lv】\n30～60\n【主要敌人弱点属性信息】\n<color=#8bdce8>冷冻</color>：约60％　<color=#ba73ffff>重力</color>：约40％\n【主要首领信息】\n蛇神系、蛾之型系、斧之型系、\n蝎之型系、方尖碑系、猎鹰系、凯布利系、\n潘普拉系、蟹之型系、阿拉戈克系	m:page_quest_message:20533ff8
+14cfa4e502f57859	{0} {1} {2:00} {3:00} 11x1	{0}/{1} {2:00}:{3:00} 可获得	m:page_quest_message:22513ffc
+da21b188ee8aae2c	21x1	因维护，已退出房间	m:page_quest_message:25866e96
+f1fe3420920aefe3	{0} 10x1	采纳时通关{0}格	m:page_quest_message:31448ffc
+32e0b322f91bb1d7	</color> </color> <color=#8bdce8> <color=#ba73ffff> 30x11	六角格数：11\n―――――――\n【敌人Lv】\n　50～80\n【主要敌人弱点属性信息】\n　<color=#ba73ffff>重力</color>：约60％\n　<color=#8bdce8>冷冻</color>：约40％\n【主要大型VICE信息】\n　蛾之型系、蝎之型系、猎鹰系、海奎特系、蔷薇之型系、\n　斯特里克系、蟹之型系、潘普拉系、独眼巨人系、\n　方尖碑系、阿拉戈克系、胡蜂之型系、刻耳柏洛斯系	m:page_quest_message:34697fd8
+88b96e77a6548a7d	4x1	采纳	m:page_quest_message:35404ba8
+9dd2fb1c3f93215e	3x1	ID搜索	m:page_quest_message:35735dae
+3c2b20c0eb6643cf	20x2	能量持有数已达上限，\n新获得的部分将自动丢弃	m:page_quest_message:57068f06
+81ae2fe8aee513f9	4x1	调查委托	m:page_quest_message:80418a76
+e824bf889ab60037	16.5x1	请选择1名以上成员	m:page_quest_message:94192a84
+0e0bde077ba044f8	2x1	中止	m:page_quest_message:99643f1d
+1ef732541b584d26	12x1	已与房间断开连接	m:page_quest_message:0202133f
+043036d94b3c5c39	15.5x1	无法选择HP为0的成员	m:page_quest_message:385372cf
+1698b5ac7e40bdc1	4x1	企划预算	m:page_quest_message:516739ee
+87b741527e11ae2f	4x1	店铺奖励	m:page_quest_message:624023f5
+a0cd8b77a5b8effc	10x1	目标点数达成奖励	m:page_quest_message:689562f9
+ef4100c01c9f418d	20x2	金币持有数已达上限，\n新获得的部分将自动丢弃	m:page_quest_message:835736ab
+4b3cdb58a212d001	10.5x2	所有店铺达到Lv.10后\n解锁	m:page_quest_message:966247cd
+35f3293d03060f45	8x1	房间成员一览	m:page_quest_message:1037560e
+e7e186ba3d11202b	20x4	调查补给格后，\nHP、武装技能、SP技能次数恢复40％，\n状态上升\n确定吗？	m:page_quest_message:7816776e
+10791f970369118a	19x2	此六角格\n无法使用指挥官模式·调查委托	m:page_quest_message:9677650f
+ed58365f6e44aa46	15x1	请等待至活动开始	m:page_quest_message:9800912a
+fd914bf62376f02c	20x1	因出现问题，已退出房间	m:page_quest_message:33944821
+7ccc2fac917095d6	</color> </color> <color=#8bdce8> <color=#ba73ffff> 30x11	六角格数：11\n―――――――\n【敌人Lv】\n　30～60\n【主要敌人弱点属性信息】\n　<color=#ba73ffff>重力</color>：约60％\n　<color=#8bdce8>冷冻</color>：约40％\n【主要大型VICE信息】\n　蛾之型系、蝎之型系、猎鹰系、海奎特系、蔷薇之型系、\n　斯特里克系、蟹之型系、潘普拉系、独眼巨人系、\n　方尖碑系、阿拉戈克系、胡蜂之型系、刻耳柏洛斯系	m:page_quest_message:38321020
+35dd29b02e0c0770	{0} {1} 6x1	获得{1}个{0}	m:page_quest_message:48083909
+8a2251f3619806d1	4x1	未通关	m:page_quest_message:50253484
+b3ed172f32b1ac82	10x1	已自动编队	m:page_quest_message:53825993
+9b0f221701d746df	10x2	推进主线后\n解锁	m:page_quest_message:64025825
+03e8d7618caef7de	20x1	金币持有数达到上限时停止	m:page_quest_message:66323835
+e2d1ba883b48ebc4	5x1	差不多	m:page_quest_message:90985740
+132f68b44e94887e	9x1	推荐匹配	m:page_quest_message:a0aa8e4e
+2ffc87ef5841d519	8x1	调查所需的钥匙	m:page_quest_message:a0bc5630
+efe258308b49b862	6x1	选择中的任务	m:page_quest_message:a0ffaa4d
+655064e99d628c4e	4x1	前往整备室	m:page_quest_message:a1c599e8
+3e224618aa8c8d90	</color> </color> <color=#ba73ffff> <color=#ff4500> 27x11	六角格数：11\n―――――――\n【敌人Lv】\n　50～80\n【主要敌人弱点属性信息】\n　<color=#ff4500>燃烧</color>：约60％\n　<color=#ba73ffff>重力</color>：约40％\n【主要大型VICE信息】\n　VW重型系、斧之型系、猎鹰系、花园系、\n　斯特里克系、巨龟系、阿拉戈克系、海奎特系、\n　胡蜂之型系、蔷薇之型系、蛾之型系	m:page_quest_message:a3f66ef1
+270738f6e2ce94cd	</color> </color> <color=#8bdce8> <color=#e6c300> 27x11	六角格数：11\n―――――――\n【敌人Lv】\n　50～80\n【主要敌人弱点属性信息】\n　<color=#e6c300>电击</color>：约60％\n　<color=#8bdce8>冷冻</color>：约40％\n【主要大型VICE信息】\n　凯布利系、猎鹰系、巨龟系、蛇神系、\n　海奎特系、蟹之型系、方尖碑系、蝎之型系、\n　阿拉戈克系、VW锤矛系、潘普拉系、斯特里克系	m:page_quest_message:a4e8accd
+3725d4389ef3736c	{0} 11x3	要挑战此难度，\n{0}\n必须先通关	m:page_quest_message:a6bcdc05
+5c73ce118d3f056c	4x1	自动编队	m:page_quest_message:a7c76ffe
+5333e0600d68ef71	6x1	获得企划预算	m:page_quest_message:a7cf9fb2
+c97bf1ceb6d9ed24	4x1	采纳次数	m:page_quest_message:a7cfb88f
+514da45ede3f462a	14x1	房主已解散房间	m:page_quest_message:a9a8e9dc
+42efafaf8f128315	15x1	隐藏的六角格已解锁	m:page_quest_message:a9b1f46b
+29816688a67b9679	{0} 8x1	已解锁{0}	m:page_quest_message:a31f09fc
+bc45ab2e1f92c749	9x1	为你提供支援的	m:page_quest_message:a77ce3f6
+0d287441b402eebe	12x1	VERYHARD已解锁	m:page_quest_message:a80a973c
+dfdee58fc07b8223	</color> </color> <color=#e6c300> <color=#ff4500> 27x11	六角格数：12\n―――――――\n【敌人Lv】\n　50～80\n【主要敌人弱点属性信息】\n　<color=#ff4500>燃烧</color>：约65％\n　<color=#e6c300>电击</color>：约35％\n【主要大型VICE信息】\n　凯布利系、蝎之型系、蟹之型系、斧之型系、\n　海奎特系、潘普拉系、猪笼草系、独眼巨人系、\n　VW锤矛、斯特里克系、阿拉戈克系、花园系	m:page_quest_message:a527cf3e
+b0b5c0cf6f0ca3b1	2x1	增益	m:page_quest_message:a5466df9
+747de76bad4aea23	3x1	确认中	m:page_quest_message:a37685b1
+5abeeb4fe8fc3bb9	4x1	开始调查	m:page_quest_message:a137574d
+da25597158753925	3x1	限制中	m:page_quest_message:a0400773
+3aff5a9c0c1d1c0c	20x2	插件持有数已达上限，\n新获得的插件将自动丢弃	m:page_quest_message:aa39bfee
+7e00aec5e78627c1	2x1	断开	m:page_quest_message:ab2af57c
+e75d7bc160f1b435	11x1	请选择任务	m:page_quest_message:ab28f4b3
+3b3afb04c1d5b007	{0} {1} {2:00} {3:00} 9x2	·{0}/{1} {2:00}:{3:00} 以后\n	m:page_quest_message:abf02648
+3bf3d7d6cb6ceb7c	7x1	房间条件设置	m:page_quest_message:ac5aeec7
+8c50cdf4681d610b	4x1	可使用	m:page_quest_message:aeec39d7
+67719b0a760cce8c	13x1	周围的六角格产生增益效果	m:page_quest_message:afdeeccf
+714d2fd4bc4cd340	4x1	达成状况	m:page_quest_message:b1c4403a
+f83f515a8ecc73a1	20x2	金币或能量的持有数已达上限，\n新获得的部分将自动丢弃	m:page_quest_message:b1dfc67b
+8fe7081d869e6737	5x1	游玩倾向	m:page_quest_message:b2c9ae75
+7a29addb76deb1d0	10x1	选择指挥官等级	m:page_quest_message:b3d2b9c4
+5587573737b74871	14.5x1	出击成员至少需要1人	m:page_quest_message:b3d3d1ca
+d0d385198d1ea063	7x1	当前已选择	m:page_quest_message:b27f2fc1
+eb5707e235341597	</color> <color=#e61836ff> {0} 13x3	是否支付{0}金币\n变更调查宙域？\n<color=#e61836ff>※无法返回当前宙域</color>	m:page_quest_message:b83c0e92
+23c722476634bb0f	</color> <color=#e61836ff> 21x3	是否通关目标格？\n<color=#e61836ff>※未通关的六角格\n在再次挑战前将无法游玩</color>	m:page_quest_message:b5514a3a
+99864f1c04df9b0c	8x1	可升级	m:page_quest_message:b927840f
+5bbbd0eb549ce602	{0} 5x2	·{0}pt以上\n	m:page_quest_message:b928847f
+fe848512d4b56e83	11x1	同意境界作战要项	m:page_quest_message:b4077632
+391dd6e504c77688	5x1	六角格奖励	m:page_quest_message:ba495860
+dc5182a19c484172	6x1	目标格	m:page_quest_message:baecf01a
+7fa6319ecf21e0da	5x1	更换任务中	m:page_quest_message:bc0f169f
+f48f00a18c0ec1c4	4x1	增益详情	m:page_quest_message:bcfd6d2e
+9d14c5ad7726840f	5x1	采纳意见	m:page_quest_message:bffe945b
+360356fdf4adc436	12x1	「调查目录」不足	m:page_quest_message:c1c483f5
+894eec518dffc437	{0} {1} {2} {3:00} 13.5x1	{0}/{1} {2}:{3:00}解锁	m:page_quest_message:c5c577e1
+564a7a7823cd59af	14x1	SP技能槽已达最大值	m:page_quest_message:c6a7de78
+1773dcedcebceb89	5x1	任务选择数	m:page_quest_message:c7c9623e
+aa2a8e51c63dd9d2	21x2	专用队伍中登场的角色\n能力可能与选拔获得时不同	m:page_quest_message:c7d46656
+ff776b22f9c436a7	11x1	生效中的指挥官增益	m:page_quest_message:c8ecdc6c
+ba2168cd771ff220	4x1	采纳记录	m:page_quest_message:c19bfae5
+72e4d242641ae816	3x1	建造中	m:page_quest_message:c64c7820
+61b6c19ca763fb21	{0} 8.5x1	领取{0}	m:page_quest_message:c91ff529
+f8eee130bf7e1c2e	17x1	主动技能次数已达最大值	m:page_quest_message:c186f526
+f4587f4ffd9d73db	14x1	要领取哪种贝壳？	m:page_quest_message:c783ee01
+d512bb961f430bcb	</color> </color> <color=#8bdce8> <color=#e6c300> 31x11	六角格数：11\n―――――――\n【敌人Lv】\n　30～60\n【主要敌人弱点属性信息】\n　<color=#8bdce8>冷冻</color>：约60％\n　<color=#e6c300>电击</color>：约40％\n【主要大型VICE信息】\n　潘普拉系、凯布利系、巨龟系、百岁兰系、花园系、\n　VW锤矛系、猪笼草系、海奎特系、猎鹰系、\n　蟹之型系、狮鹫系、九头蛇系	m:page_quest_message:c5212313
+3019e3cabed264a4	9x1	没有可请求的对象	m:page_quest_message:c8945558
+34e6de514c5e995a	8x1	没有记录	m:page_quest_message:ca40f5d1
+ceeaa0f1c7e00d82	4x1	无人担任	m:page_quest_message:ca88362e
+33cb30694ef38259	{0} 19x12	跳过各类任务，\n即可游玩下一篇\n\n跳过的各类任务将视为未通关，\n跳过后再游玩，\n仍可获得各类通关奖励\n\n此外，随主线进度解锁的\n部分功能的教程\n可能会被跳过\n\n是否跳过{0}？	m:page_quest_message:ce6da74c
+9ffd4856d9caff45	2x1	搜索	m:page_quest_message:ce08e0d8
+2b2279a0bda202c2	6x1	贝壳解析中	m:page_quest_message:ceb10ba7
+ba87decf6d4e8d09	12x1	是否退出房间？	m:page_quest_message:ced65a4e
+da7cef0949b0b441	13x1	此宙域无法变更	m:page_quest_message:cfadc358
+76bab3f0ecdddd45	{0} {1} 14x2	是否使用{1}个「{0}」\n委托调查六角格？	m:page_quest_message:cfb8bd8e
+1067edebaced3a7a	8x1	VICE击破奖励	m:page_quest_message:d1d13e96
+e538232bdb683b03	5.5x1	派遣任务β2	m:page_quest_message:d7e86f2b
+268fea6439eff033	11x1	举办期间已结束	m:page_quest_message:d13a5651
+f346ab26699c45d8	</color> </color> <color=#e61836ff> <color=#e61836ff> 20x3	是否变更调查宙域？\n<color=#e61836ff>※无法获得未调查格的调查奖励</color>\n<color=#e61836ff>※无法返回当前宙域</color>	m:page_quest_message:d33b5e3c
+f67199c859499bb8	12x1	无法查看此信息	m:page_quest_message:d46f0638
+ef6de222efdf0453	8x1	没有企划	m:page_quest_message:d68e186a
+2eb29f8f48016dd0	15x1	同系统的效果已生效	m:page_quest_message:d73d109f
+6d5635d68d934007	12x1	已取消编队	m:page_quest_message:d79dea80
+a006594e50fe8920	12x1	已解锁「阴谋篇」	m:page_quest_message:d96f9c62
+6ea76a27504016b3	7x1	首次通关奖励	m:page_quest_message:d098e123
+5ff8dd876e6ade50	5x1	补给格	m:page_quest_message:d62722ca
+48c8cc4bc822067c	5x1	是否周回	m:page_quest_message:d270098a
+392cb0ab4c8f7267	22x1	任务出击后可使用指挥官模式	m:page_quest_message:da17bda9
+5430992efe2db2d8	20x1	查看地图模式下无法开始调查	m:page_quest_message:dad37464
+50a483c0a2ec2255	14x1	「调查目录」不足	m:page_quest_message:dc00134e
+215623241adb6e2b	6x1	将发动的增益	m:page_quest_message:dd8a4552
+28b819bfa0758421	</color> </color> <color=#ba73ffff> <color=#ff4500> 28x11	六角格数：11\n―――――――\n【敌人Lv】\n　30～60\n【主要敌人弱点属性信息】\n　<color=#ba73ffff>重力</color>：约60％\n　<color=#ff4500>燃烧</color>：约40％\n【主要大型VICE信息】\n　蛾之型系、潘普拉系、花园系、方尖碑系、\n　猎鹰系、蝎之型系、斯特里克系、百岁兰系、\n　蟹之型系、猪笼草系、孔雀之型系、独角仙之型系	m:page_quest_message:de06e334
+d1c0e16f7eaf41ac	10x1	企划预算不足	m:page_quest_message:df975e66
+8cef7865aebf7cc2	6x1	仅互关搜索	m:page_quest_message:e1e05b3f
+fd8752efc4a2f8ff	{0} 2x1	{0}章	m:page_quest_message:e2c1a34c
+ecd7b3d0d5cd9102	</color> </color> <color=#e6c300> <color=#ff4500> 32x11	六角格数：12\n―――――――\n【敌人Lv】\n　50～85\n【主要敌人弱点属性信息】\n　<color=#e6c300>电击</color>：约60％\n　<color=#ff4500>燃烧</color>：约40％\n【主要大型VICE信息】\n　斧之型系、方尖碑系、蝎之型系、海奎特系、蟹之型系、\n　凯布利系、阿拉戈克系、潘普拉系、猪笼草系、百岁兰系、\n　蛇神、蛾之型系、蔷薇之型系、猎鹰系、孔雀之型	m:page_quest_message:e5dcb417
+980a9a7937722a52	11x1	强制退出房间失败	m:page_quest_message:e9f98e8b
+32fbc8c3ed3b1f42	7x1	六角格调查奖励	m:page_quest_message:e037b712
+a0f4da0594c51b32	27x1	支付「克拉」或「金币」变更调查宙域	m:page_quest_message:e58d1cb6
+8eff23a79f1e9fc9	5x1	查看地图	m:page_quest_message:e445d6b4
+c536843ec7ed88bd	</color> <color=#e61836ff> 19x5	是否重置地图进度？\n<color=#e61836ff>※重置后可以\n再次挑战任务\n六角格的解锁状况、达成奖励的\n获得状况不会重置</color>	m:page_quest_message:e869d8ce
+5f20fb12597d0a83	10x1	每周调查奖励	m:page_quest_message:e8580f51
+40fbdd7cec8cae7f	15x1	指挥官格产生增益效果	m:page_quest_message:e24669e2
+3ae5d5f2a669437f	5x2	故事\n介绍	m:page_quest_message:ea5f2998
+ba02f8a861c2f292	5.5x1	敌人最高Lv.	m:page_quest_message:ec50ebb3
+e95e403dd5bbb7a0	4x1	变更条件	m:page_quest_message:ef5cfd99
+3b0ef61cd993ba0b	7x1	选择贴图中	m:page_quest_message:ef498d46
+7e84c005a9d7887e	10x1	钥匙不足	m:page_quest_message:efbfee3c
+5ed75e902b82b1e4	</color> </color> <color=#ba73ffff> <color=#ff4500> 28x11	六角格数：11\n―――――――\n【敌人Lv】\n　50～80\n【主要敌人弱点属性信息】\n　<color=#ba73ffff>重力</color>：约60％\n　<color=#ff4500>燃烧</color>：约40％\n【主要大型VICE信息】\n　蛾之型系、潘普拉系、花园系、方尖碑系、\n　猎鹰系、蝎之型系、斯特里克系、百岁兰系、\n　蟹之型系、猪笼草系、孔雀之型系、独角仙之型系	m:page_quest_message:f3c915ac
+8de0eff2cb9ed275	11x1	是否解散房间？	m:page_quest_message:f5ace187
+495399772a8fda68	5x1	低于自己	m:page_quest_message:f9d9d8eb
+f5c937612f49922b	5x1	队伍详情	m:page_quest_message:f9d4939c
+24290585d3c2a8ae	6x1	无调查奖励	m:page_quest_message:f28bbad6
+a01f74e2f54ad5bf	2x1	推荐	m:page_quest_message:f34ccffa
+fec299caa6d73414	6x1	明年春季公开	m:page_quest_message:f36a5a1d
+e061bca54a10cb18	18x1	武装持有数已达上限，无法出击	m:page_quest_message:f311ce53
+082a57f1d6c7e526	24x1	通关六角格后可使用指挥官模式	m:page_quest_message:f26338c3
+abd228f10a5de673	{0} 2x1	{0}个	m:page_quest_message:f78428b1
+b227f0dba5e74185	13x1	请选择成员	m:page_quest_message:f3460994
+09d9b398382ac248	10x1	设置房间的区域	m:page_quest_message:f6004971
+9780fc7fb868fad6	3x1	生效中	m:page_quest_message:f7463475
+e9358c42f0485da4	</color> </color> <color=#e6c300> <color=#ff4500> 27x11	六角格数：12\n―――――――\n【敌人Lv】\n　30～60\n【主要敌人弱点属性信息】\n　<color=#ff4500>燃烧</color>：约65％\n　<color=#e6c300>电击</color>：约35％\n【主要大型VICE信息】\n　凯布利系、蝎之型系、蟹之型系、斧之型系、\n　海奎特系、潘普拉系、猪笼草系、独眼巨人系、\n　VW锤矛、斯特里克系、阿拉戈克系、花园系	m:page_quest_message:fb776688
+e2f9db7a14a0c20e	14x1	「克拉」不足	m:page_quest_message:fc7fc325
+712855738486a2dc	</color> </color> <color=#8bdce8> <color=#ba73ffff> 30x11	六角格数：12\n―――――――\n【敌人Lv】\n　30～60\n【主要敌人弱点属性信息】\n　<color=#ba73ffff>重力</color>：约60％\n　<color=#8bdce8>冷冻</color>：约40％\n【主要大型VICE信息】\n　蛇神系、蛾之型系、蝎之型系、海奎特系、方尖碑系、\n　潘普拉系、斧之型系、猪笼草系、百岁兰系、\n　蟹之型系、蔷薇之型系、花园系、狮鹫系	m:page_quest_message:fcac1fd6
+969b38ee1618eca2	14x1	「金币」不足	m:page_quest_message:fcc77517
+859d6f6fca2340cf	15x1	有人未完成准备	m:page_quest_message:fdc6fcd3
+0c2fac3cf4cc07f9	10x1	关卡目标奖励	m:page_quest_message:fe64f8c6
+89799aa4cc33f20f	13x1	关卡目标全达成奖励	m:page_quest_message:ffa6cce4
+d71da92de25f1801	7x1	寻找房间	m:page_quest_message:ffd2a2e7
+bc261c1d4d6660a6	7x1	派遣宙域信息	m:page_quest_message:ffe4bbaa

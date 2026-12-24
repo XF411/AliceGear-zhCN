@@ -2,6 +2,7 @@ h	sig	zh	ctx
 1334177c05f55f04	2x1	茄子	m:quiz_entertainment_message:0a0b0a20
 26379a95535b7b04	5x1	佐藤江梨子	m:quiz_entertainment_message:0a16b3ad
 b22482c7a52c7002	4x1	调布书房	m:quiz_entertainment_message:0a47c692
+682e6c9195c525cd	2.5x1	第3次	m:quiz_entertainment_message:0a091ce1
 175a9eaf4783daba	7x1	红·蓝·白·绿	m:quiz_entertainment_message:0a94ee83
 330788f1c98240c3	6x1	奈良鹿丸	m:quiz_entertainment_message:0a8399fd
 9e920bb86881e649	23.5x1	森贝儿家族首次发售是在哪一年？	m:quiz_entertainment_message:0a389906
@@ -78,10 +79,12 @@ ccd610d7eccf362c	4x1	Maxis	m:quiz_entertainment_message:0fc95869
 f80b5a6469fb4d15	11.5x1	波洛利·斯普拉什3世	m:quiz_entertainment_message:01a41d49
 23be67115e942a1c	4x1	隼人队员	m:quiz_entertainment_message:1a755f5b
 dbd1d6edc61510a8	41.5x1	游戏《宝可梦》最初系列的标题使用了哪种颜色组合？	m:quiz_entertainment_message:1aa0fd96
+aa460f4c7d9445f7	6x1	2006年3月2日	m:quiz_entertainment_message:01acc57b
 7b3ba408ec035205	3x1	源太太	m:quiz_entertainment_message:1aeabbf8
 e259495b967b2211	4x1	北乃绮	m:quiz_entertainment_message:1b3e2f77
 390cdd840ac8b1ac	4x1	宫崎美穗	m:quiz_entertainment_message:1b9f951b
 d9a3a3971d8735ca	30.5x1	被改编成电视剧和电影的《鬼太郎之妻》，原作是什么媒介？	m:quiz_entertainment_message:1b33e29e
+4310d6073f374f56	3.5x1	30000年	m:quiz_entertainment_message:1b507d40
 80b7d1f2112e4eed	39x1	发行月刊少女漫画杂志《Ribon》的是下列哪家出版社？	m:quiz_entertainment_message:1b6297a1
 917ea460f2da21d1	4x1	佐波优子	m:quiz_entertainment_message:1b21803b
 bd2525819046e30a	29x1	下列哪位搞笑艺人是Oriental Radio的成员？	m:quiz_entertainment_message:1b960625
@@ -92,16 +95,19 @@ bd2525819046e30a	29x1	下列哪位搞笑艺人是Oriental Radio的成员？	m:qu
 ceb9587abee7e431	3x1	神户尊	m:quiz_entertainment_message:1c53eb6e
 827adc9c27b43c0b	4x1	昭和31年	m:quiz_entertainment_message:1c3250ba
 c0f97f03a8b40a99	3x1	坂本九	m:quiz_entertainment_message:1cb45343
+a1fdfe2fa61e4d4c	6x1	2212年3月9日	m:quiz_entertainment_message:1cc6313f
 c174423cfc9917d1	6x1	壁橱里	m:quiz_entertainment_message:01cf986f
 d3fb3b4b170834c1	37x1	漫画《小松君》中的角色“井矢见”，原型人物是谁？	m:quiz_entertainment_message:1cfbc23c
 77696854679e475f	5x1	Amuse	m:quiz_entertainment_message:1d86f627
 a3a9fc8717354d32	6x1	岩手县盛冈市	m:quiz_entertainment_message:1d189b42
 a8ddcf4098c57bea	8x1	狸猫型机器人	m:quiz_entertainment_message:1d877fe1
 32f6f68f9abbacbb	9x1	松本人志和藤本美贵	m:quiz_entertainment_message:1d5457f0
+72d3d67e0a579a6f	6x1	2112年9月3日	m:quiz_entertainment_message:1d6510dd
 fb1eb14a917896bd	4x1	栗田贯一	m:quiz_entertainment_message:1dbd7ff9
 96acffc84a6772ac	4x1	海底摸月	m:quiz_entertainment_message:1dc5d376
 5d506df094ebaef2	27.5x1	下列哪个是《勇者斗恶龙8》中出现的城镇或城堡？	m:quiz_entertainment_message:1dc2206d
 f9d0dbc75c165a28	23.5x1	漫画《掌中之星》的作者是下列哪一位？	m:quiz_entertainment_message:1dcd398f
+eb638f553ea1480f	6.5x1	1989年4月21日	m:quiz_entertainment_message:1df5ed9c
 69a200783d9cffea	20.5x1	下列哪个是室井滋主演的电视剧？	m:quiz_entertainment_message:1df82075
 fd103df911d7d910	43.5x1	新闻主播「田丸美寿寿」过去是哪家电视台的台内主播？	m:quiz_entertainment_message:1e0bb177
 5f5000540d91b62f	3x1	馆太太	m:quiz_entertainment_message:1e1f6bc5
@@ -125,15 +131,18 @@ f72349b7d00c2499	47.5x1	演员兼艺人山城新伍主持的问答节目《新�
 0222f483e5b90c63	26.5x1	伊集院光还是落语家时，属于哪一门？	m:quiz_entertainment_message:1f7f1652
 2e32cc919ef48f93	5x1	林家Konpei	m:quiz_entertainment_message:1f47c241
 a3ec438f9396a4f5	11x1	雷顿教授与魔神之笛	m:quiz_entertainment_message:1f268994
+eb3b7203229b88dd	2x1	30年	m:quiz_entertainment_message:1fa5ad7d
 9ca0abfd3864c53a	3x1	茂多子	m:quiz_entertainment_message:1fd361d7
 14415d03dd5fc7e0	4x1	相泽礼子	m:quiz_entertainment_message:1fd45006
 a693f4d011093916	3x1	榉树	m:quiz_entertainment_message:1ffbc1a0
 92d24190ac6e1f5a	5x1	金布利	m:quiz_entertainment_message:2a1c64da
 8af417a8d47eb3fb	37.5x1	歌手“中森明菜”是在哪一年发行出道单曲的？	m:quiz_entertainment_message:2a40dc0c
 27376f6cc8c97e8f	4x1	生方惠一	m:quiz_entertainment_message:2a61ef45
+5cc522b27e80103a	4x1	10月10日	m:quiz_entertainment_message:2a183a0d
 2ec2d9dc1046df7b	13x1	游戏厅嘉年华	m:quiz_entertainment_message:2a611f44
 3d312b2dbde18680	6.5x1	来吃寿司吧！	m:quiz_entertainment_message:2a894e8a
 9dabc2e164ac14ca	4x1	灰椋鸟	m:quiz_entertainment_message:2a1943ca
+2a636d2c5374d6dd	3x1	4月1日	m:quiz_entertainment_message:02a29409
 5e84654e246fa486	7.5x1	体操男孩！Fly high	m:quiz_entertainment_message:2a78081f
 3174d37884666de2	5x1	井泽广美	m:quiz_entertainment_message:2a643854
 45beb9485a637193	12x1	大雄书桌的抽屉里	m:quiz_entertainment_message:2afbdcf7
@@ -170,6 +179,7 @@ ab07fde431b4d1ec	2.5x1	第5集	m:quiz_entertainment_message:2d0cdb5d
 ff15d7667caa82d5	13.5x1	塞尔达传说 姆吉拉的假面	m:quiz_entertainment_message:2d1e8b33
 f735ac90df239335	4x1	空间	m:quiz_entertainment_message:2d02bb78
 1b2e6c9e4511a04f	39.5x1	《火影忍者》中，口头禅是“真麻烦～”、智商超过200的人物叫什么？（截至2010年9月）	m:quiz_entertainment_message:2d2d1815
+c1f187255cb2b4e5	3.5x1	9月10日	m:quiz_entertainment_message:02d4a8a2
 da54462c5fa6ed61	2.5x1	315日元	m:quiz_entertainment_message:2d9c261c
 2f4e1778c3b9171e	3x1	桂纱绫	m:quiz_entertainment_message:2d75fe14
 38a1ad6ca854d05d	28.5x1	Wii游戏《NHK红白问答合战》中没有收录的节目是哪个？	m:quiz_entertainment_message:2d4974d0
@@ -181,6 +191,7 @@ bb9fa06f349b3dfc	4x1	索克斯	m:quiz_entertainment_message:2e866f16
 881b8592fea23a2b	5x1	下平沙也加	m:quiz_entertainment_message:2e943f78
 224dbfba46f849c4	11.5x1	波洛利·卡吉利亚奇3世	m:quiz_entertainment_message:2e6589ec
 3b14bacb8b0ed110	21.5x1	主演TBS系电视剧《Friends》的艺人是谁？	m:quiz_entertainment_message:2e39313a
+41b297ebb844904f	6.5x1	1966年5月15日	m:quiz_entertainment_message:2e911868
 d8592b506179b956	5x1	消防员的故事	m:quiz_entertainment_message:2ebc6f0e
 f6b7900a63e39522	34.5x1	1988年发售的游戏《勇者斗恶龙III》的副标题是什么？	m:quiz_entertainment_message:2ecda0be
 17c01b7b0ae4e9f2	5x1	崔克斯	m:quiz_entertainment_message:2eec93f7
@@ -194,6 +205,7 @@ dd653a616793018d	8x1	月刊Afternoon	m:quiz_entertainment_message:2f572c88
 0231b894b2d03877	5x1	冰封的夏天	m:quiz_entertainment_message:3a56a19d
 b155db58c018acae	4x1	冈野史佳	m:quiz_entertainment_message:3a63b867
 4f6f4320a4a56cd1	4x1	田中敦子	m:quiz_entertainment_message:3a92fef2
+d3c0a183fef65e06	6.5x1	2007年2月28日	m:quiz_entertainment_message:3a602760
 3527aca355ab66ca	4x1	芝加哥市	m:quiz_entertainment_message:3ab54767
 f63388f7f502d558	33.5x1	大家熟悉的经典猫型机器人“哆啦A梦”的出生日期是哪天？	m:quiz_entertainment_message:3acb9135
 86601d41d5251e92	4.5x1	V高达	m:quiz_entertainment_message:3ade3240
@@ -201,6 +213,7 @@ a7adb1cd8e7aca76	32x1	下列4人中，曾是漂流者成员的艺人是谁？	m:
 1ce0411f90b60779	2x1	钱	m:quiz_entertainment_message:3b4c548f
 ccc3a322c31c0bb2	3x1	拉薇	m:quiz_entertainment_message:3b4ca48e
 94145b686869c1cd	27.5x1	下列哪个是《勇者斗恶龙6》中出现的城镇或城堡？	m:quiz_entertainment_message:3b6d97c7
+89be8290c2947c3b	3x1	1954年	m:quiz_entertainment_message:3b94cbaa
 d6ac62245fe74d17	4x1	托尼谷	m:quiz_entertainment_message:3b5543d4
 3c78a11c4561f873	12x1	触摸！瓦力欧制造	m:quiz_entertainment_message:3ba1d250
 641a979efc50c283	9.5x1	哆啦A梦的身高是多少？	m:quiz_entertainment_message:03bbccd7
@@ -214,8 +227,10 @@ b4a926885a2b838c	4x1	中田敦彦	m:quiz_entertainment_message:3c3887cd
 8e09f4236bb33f49	33x1	万代发售的「URBAN MATERIAL CHOGOKIN 魔神Z」的价格是多少？	m:quiz_entertainment_message:3c7716b2
 6d57d4711a83ff9c	6x1	多弗朗明哥	m:quiz_entertainment_message:3c219096
 21da28d5a99420f8	3x1	水木	m:quiz_entertainment_message:3cd50112
+c76c7f0613da0ce0	7x1	1947年11月20日	m:quiz_entertainment_message:3d9e813f
 9e9e45a018c7bcc4	8x1	港区立十番中学	m:quiz_entertainment_message:3d49f7f9
 e5c79e402facd6e9	9x1	Sony Magazines	m:quiz_entertainment_message:3d190b00
+d6926ab7516b2311	6x1	2006年6月1日	m:quiz_entertainment_message:3d01659c
 e097920f07a0d84d	6x1	「そのとおり」东	m:quiz_entertainment_message:3d876665
 f994720fe2e373c6	39x1	漫画《海贼王》问答。主角蒙奇·D·路飞最爱吃什么？	m:quiz_entertainment_message:3da6552c
 7887747ee2a6f0ad	7x1	绝·天狼拔刀牙	m:quiz_entertainment_message:3dd79a9c
@@ -226,14 +241,17 @@ c90e2e9108d1f65d	2x1	蔬菜	m:quiz_entertainment_message:3de30aa0
 d72c53a54b71c33a	6x1	尼布尔海姆	m:quiz_entertainment_message:3e1a5551
 a8472765f385806d	31x1	Hudson参与开发的游戏系列是下列4个中的哪一个？	m:quiz_entertainment_message:3e3eb109
 94731c7e98173eb2	34.5x1	声优兼歌手「水树奈奈」以水树奈奈名义发行的出道单曲是什么？	m:quiz_entertainment_message:3e5addcc
+bbdcbf6d948adee9	3x1	1987年	m:quiz_entertainment_message:3e7e3994
 c6b7af683f7fde04	46x1	富士电视台系列播出的动画版《浪客剑心 -明治剑客浪漫谭-》，第一集的副标题是什么？	m:quiz_entertainment_message:3e46ed87
 966474c769b7281d	24x1	《哆啦A梦》的声优是下列哪位？（截至2010年7月）	m:quiz_entertainment_message:3e55c42e
 63ca350c49ec6128	5x1	风车村	m:quiz_entertainment_message:3e85b1f2
+7f7c6f92b9a17ff7	6.5x1	2005年2月28日	m:quiz_entertainment_message:3e95f75d
 6c9f46edf1ccdd6f	5x1	Anarchy	m:quiz_entertainment_message:3e757ea1
 16d464573a6050fe	18x1	艺人须藤理彩的出身地是哪里？	m:quiz_entertainment_message:3e944c50
 dc8ed5c16c486557	5x1	传说中的教师	m:quiz_entertainment_message:3e06651a
 cf8a6ab6a18c1fa4	35x1	漫画《魔法老师》的主人公涅吉·斯普林菲尔德的出生地是哪里？	m:quiz_entertainment_message:3e228142
 92c33079c46f93f6	29x1	漫画《魔法少年贾修》中登场的贾修的双胞胎哥哥叫什么？	m:quiz_entertainment_message:3eb27c03
+979fd7a6e8759ebd	3x1	1951年	m:quiz_entertainment_message:03ed4af3
 32d42d4e675a8069	7x1	无家可归的哈克	m:quiz_entertainment_message:3ee1dd37
 bad4a2ef9b71f148	2.5x1	120秒	m:quiz_entertainment_message:03f8db4d
 1bb40597856b7efd	31.5x1	因模仿福山雅治而走红的艺人「Mitchi」的出生地是哪里？	m:quiz_entertainment_message:3f98b7fb
@@ -266,10 +284,13 @@ dabd45e1684537d1	24x1	大桥强志老师在《Morning》上连载的作品叫什
 6e0c2c97a7fb4fd8	3x1	高野君	m:quiz_entertainment_message:4bf401d7
 057ca7c319c73466	5.5x1	茂手 茂手夫	m:quiz_entertainment_message:4c4b6419
 9b13382ea202a9d1	22.5x1	下列哪个不是任天堂花札的品牌？	m:quiz_entertainment_message:4c6aa751
+956c538bda97fbb9	6.5x1	1986年1月23日	m:quiz_entertainment_message:4c527342
 ec03dca0a090c8a7	3x1	放出系	m:quiz_entertainment_message:04cd3b9f
+47cdcc309b22704a	6.5x1	2005年11月3日	m:quiz_entertainment_message:4cdb9958
 f60abcaf44ac1fda	57x1	电影《哆啦A梦 大雄的宇宙开拓史》中，大雄家里与宇宙飞船连接起来的是下列哪个地方？	m:quiz_entertainment_message:4cfa5a10
 02cd28f259baa87d	4x1	金井克子	m:quiz_entertainment_message:4d95ce64
 76826d40c0e002ba	27x1	曾担任《世界一目了然！电视特搜部》主持人的艺人是？	m:quiz_entertainment_message:04d608ce
+0b130cae1947292e	3x1	1959年	m:quiz_entertainment_message:4d890e2e
 cc7502172d6197f7	4x1	乌尔比达	m:quiz_entertainment_message:4db277f1
 046c8ab356470183	3x1	莱昂	m:quiz_entertainment_message:4dc5329d
 061b83a18598fa53	12.5x1	关西杰尼斯8属于哪家事务所？	m:quiz_entertainment_message:4dcca1a3
@@ -309,6 +330,7 @@ b3b44bfd0c950bdf	6x1	井泽雄介	m:quiz_entertainment_message:05a5acf1
 ae44c104e824f81e	13x1	威尔逊·城山律师事务所	m:quiz_entertainment_message:5a6aa01e
 3cb27e52fc0c06e3	5x1	高畑百合子	m:quiz_entertainment_message:05a07be0
 24b28781e10011f8	4x1	撒沙婆婆	m:quiz_entertainment_message:5a19bba5
+d9c0937bbb0eead0	6.5x1	1972年5月15日	m:quiz_entertainment_message:05a55cf0
 89e0ce4ac40c0a2c	3x1	青大将	m:quiz_entertainment_message:5a058bee
 cec632c88eb3c723	4x1	便利店	m:quiz_entertainment_message:5a72ce82
 b299fa5f8cc48c36	6x1	青椒战士	m:quiz_entertainment_message:5a040228
@@ -335,6 +357,7 @@ fec2013e4d6a5791	52.5x1	美国电视剧《神探阿蒙》中，主人公「阿�
 91be7fef9480bb47	6x1	雀跃先生	m:quiz_entertainment_message:5ca162f5
 47eec376c0863d51	6x1	竹蜻蜓	m:quiz_entertainment_message:5ca445e5
 b9f67971764c7a9d	4x1	梅宫辰夫	m:quiz_entertainment_message:5caa25c0
+2ed6f915c5f027dd	4x1	11月11日	m:quiz_entertainment_message:5cb875ae
 9825b61500d89aae	11x1	火之国（木叶隐村）	m:quiz_entertainment_message:5cbd52be
 8469b16e8fa55d96	5x1	黑木明纱	m:quiz_entertainment_message:5cc50e30
 5f300bbe8b19037d	8x1	宝可梦对战家	m:quiz_entertainment_message:5cce4905
@@ -367,6 +390,7 @@ fda73d2cd9d55ac6	8x1	杰尼斯事务所	m:quiz_entertainment_message:6a62204b
 42580f9c913f7e2d	7x1	Best Friend	m:quiz_entertainment_message:6a536766
 caf9ca53cc734427	44.5x1	日本电视台《笑点》中身穿水蓝色和服、自称美男子并以此姿态示人的落语家是？（截至2010年12月）	m:quiz_entertainment_message:6aca0919
 ffddde5facf6767a	4x1	筱山纪信	m:quiz_entertainment_message:6ad13a48
+05e892fcdc2f2a3c	3x1	1957年	m:quiz_entertainment_message:6ae423b2
 488b479edd7eb2bc	40.5x1	漫画《龙珠》中，克林光头时期额头上的戒疤有几个？	m:quiz_entertainment_message:6aff10e3
 0bb577b858d12230	24x1	下列哪位搞笑艺人是“Asian”的成员？	m:quiz_entertainment_message:6b3d7ad4
 1da1edb4f294dfe5	5x1	若山富三郎	m:quiz_entertainment_message:6b4dcca3
@@ -520,6 +544,7 @@ cb2fa0d8cde2a75c	33.5x1	下列「奥特曼系列」作品中，由艺人长野�
 8046977e76082ab1	44x1	2004年日本电视台系列电视剧《爱情一本！》以什么运动为题材？	m:quiz_entertainment_message:8c8557d3
 ce24c50990477412	4x1	增田英彦	m:quiz_entertainment_message:8c018021
 889cca913211dd17	10x1	每周四晚上7:00～	m:quiz_entertainment_message:8c292056
+f9bb45eddfb90a97	4x1	10月31日	m:quiz_entertainment_message:8cb8a4d0
 dbfaa5ee261f52cf	14.5x1	下列哪项不是大雄的特长？	m:quiz_entertainment_message:8ce13b16
 555b70c78c9d37b0	4x1	足利义持	m:quiz_entertainment_message:8d10c207
 c3ffd58d1c4eb5fe	11x1	超级马力欧世界	m:quiz_entertainment_message:8d76b803
@@ -533,6 +558,7 @@ ee68760336e17cd0	10x1	戴德·沃海战	m:quiz_entertainment_message:08dcc0fe
 1161e29257102900	9x1	不怕生	m:quiz_entertainment_message:8ddfda5d
 c8d0840bcce0164f	5x1	苹果公主	m:quiz_entertainment_message:8deb4a61
 72bea39db1e65bbd	3x1	高宫望	m:quiz_entertainment_message:8df77a2a
+309a96f04847d52c	6.5x1	1981年9月13日	m:quiz_entertainment_message:8dfc3d1f
 38fde89b86d062e6	6x1	任侠公主蕾拉	m:quiz_entertainment_message:8e00b5ff
 f5d8895827eb48f9	23x1	下列哪位搞笑艺人属于组合「我家」（我が家）？	m:quiz_entertainment_message:8e1e51bf
 ceb9dcf82ead1510	8x1	蛋白霜的心情	m:quiz_entertainment_message:8e3f92f7
@@ -582,6 +608,7 @@ ec616b2f73a38cd9	43.5x1	漫画《通灵王》中，主人公为参加通灵人�
 5ced5781e9bee34c	6x1	太空侵略者	m:quiz_entertainment_message:9cacfd4b
 a7b1f6787847a5c9	45.5x1	朝日电视台《相棒》中，饰演杉下右京前妻、小料理店老板娘「宫部环」的女演员是下列哪位？	m:quiz_entertainment_message:9cb7ce1a
 7ba5710089437369	31x1	《嘻嘻噗》（にこにこぷん）中出现的「波洛利」的全名是什么？	m:quiz_entertainment_message:09cb0804
+6b25555933f2cd8e	7x1	2005年11月11日	m:quiz_entertainment_message:9cd4a1c5
 cceb93874982124a	11x1	Game Boy首款RPG是？	m:quiz_entertainment_message:9ce9a2c7
 087a5877aa972485	4x1	路易吉	m:quiz_entertainment_message:9d0afbb9
 d8f9cfa53df7f65b	7x1	Galaxian	m:quiz_entertainment_message:9d30fba1
@@ -626,9 +653,11 @@ a0672798e7f81a86	17x1	艺人“大泉洋”的出生地是哪里？	m:quiz_enter
 17f7cb3e9829ac5a	7.5x1	交给龙马吧！	m:quiz_entertainment_message:11c7f1bf
 805907e7ecfb796b	3x1	科雷尔	m:quiz_entertainment_message:11dbc1f4
 d9815bdb6b121689	4x1	原田夏希	m:quiz_entertainment_message:11f36183
+e7b965921981b08f	6.5x1	2006年6月11日	m:quiz_entertainment_message:12c0f139
 ce64e1c807f3551d	3x1	蓝·黄	m:quiz_entertainment_message:12cfe8db
 71bb67b7ad453cb7	4x1	比比鸟	m:quiz_entertainment_message:012d0752
 75d37d2a17583326	25.5x1	下列哪部不是漫画家“藤田和日郎”的作品？	m:quiz_entertainment_message:12e1c270
+89b1e335a30284ef	6x1	1977年7月7日	m:quiz_entertainment_message:013a702c
 044c55123ac33830	21.5x1	雷顿教授系列第一部游戏叫什么？	m:quiz_entertainment_message:13bc4ce4
 64a676e443f94496	42.5x1	电视剧《难波金融道》系列中，主角“灰原达之”任职的消费金融公司叫什么？	m:quiz_entertainment_message:13c4106a
 b354ce5c028b4dda	29.5x1	搞笑组合三明治人憧憬的搞笑组合是？	m:quiz_entertainment_message:13d82021
@@ -644,12 +673,14 @@ f0eeb88b25eb5178	32x1	动画《海螺小姐》中登场的鲣男是小学几年�
 a7d01c78ff4eb915	6x1	大阪城大厅	m:quiz_entertainment_message:14e21bdb
 d0e95d45aaddeebd	5x1	帕丽斯刚田	m:quiz_entertainment_message:14ec7bfe
 ff5e6512854d685e	6x1	别册花与梦	m:quiz_entertainment_message:14fe2b90
+27468a9de8043ff2	6.5x1	2008年2月28日	m:quiz_entertainment_message:15a1b3c5
 89dfd53c9a90ef42	5x1	拉布村	m:quiz_entertainment_message:15b1f56a
 b59376dfa2c6667c	32.5x1	任天堂的家用游戏机“超级任天堂”是哪一年发售的？	m:quiz_entertainment_message:15b91f93
 c055fda0b8962941	2x1	第23号	m:quiz_entertainment_message:15c959e5
 2a6fb8cc8b91cb6b	12.5x1	初代鲁邦三世的声优是谁？	m:quiz_entertainment_message:15d26ab4
 f84b1bee44bd0173	7x1	忙个不停的哈克	m:quiz_entertainment_message:15d599af
 db95caa7c9e0583f	12.5x1	哆啦A梦是什么型机器人？	m:quiz_entertainment_message:15e86aac
+a9a36fdd4c07adca	7x1	1950年11月20日	m:quiz_entertainment_message:16aac5a7
 e88fa3edb910e37d	4x1	珍妮	m:quiz_entertainment_message:16c0c947
 4c0fe4dcb48d43e2	3x1	绿川光	m:quiz_entertainment_message:16ce5963
 2f5527f664d74a57	21.5x1	《攻壳机动队》中，政府御用的义体厂商是哪家？	m:quiz_entertainment_message:016d8fcf
@@ -690,16 +721,20 @@ d45dd0ac76de8fa1	2x1	眼科	m:quiz_entertainment_message:24ccabdd
 3672ad67a0f9c26b	3x1	果冻	m:quiz_entertainment_message:24f6abc5
 7a96ea77dfdf4922	7x1	海葵	m:quiz_entertainment_message:24f83be1
 8506275b7611a2df	4.5x1	二阶堂 望	m:quiz_entertainment_message:25c05076
+aae2c7363c05467f	2.5x1	第1次	m:quiz_entertainment_message:25c88844
 c1fd605d790c8c33	12x1	吉冈圣惠（生物股长）	m:quiz_entertainment_message:25d72708
 2c3f7802d603c381	6x1	伊丽莎白	m:quiz_entertainment_message:25e80000
 1edfdd1f9458067d	7x1	被引导的人们	m:quiz_entertainment_message:26a2b5f3
 e3b20d9737d3f156	5x1	芋洗坂系长	m:quiz_entertainment_message:26a245f2
 337af39040dfcad8	5x1	JOYFUL	m:quiz_entertainment_message:26ac25d7
+b5eb59e4265dce90	6.5x1	2005年10月1日	m:quiz_entertainment_message:26bb52a9
 128595f6c2d55f31	3.5x1	TBS系列	m:quiz_entertainment_message:26e160a3
 0a60293a605cc424	38.5x1	1958年乡村摇滚热潮达到顶峰时，日本剧场举办的乡村摇滚演出叫什么？	m:quiz_entertainment_message:26fbda34
 0f6417a6416f5235	4x1	加藤知子	m:quiz_entertainment_message:27faec76
+a0314af742dc5df8	3x1	1889年	m:quiz_entertainment_message:28d90e6b
 645114dd17e067e6	30.5x1	前写真偶像“井上和香”首次出演的电视剧是哪部？	m:quiz_entertainment_message:028d3764
 6b5e120e8e091a2c	34x1	下列杰尼斯艺人中，谁是“关西杰尼斯8”的成员？	m:quiz_entertainment_message:29a064a7
+4ccb91f98f2d98c9	3x1	9月9日	m:quiz_entertainment_message:29e0ec3a
 89d6330f643c2979	1.5x1	第3集	m:quiz_entertainment_message:29ebab0f
 aef9d6246c545837	2.5x1	第1集	m:quiz_entertainment_message:29f90b60
 cb816a036728caac	7x1	面板乐园	m:quiz_entertainment_message:030a02df
@@ -707,6 +742,7 @@ c2ebf85ad150afab	5x1	蘑菇空	m:quiz_entertainment_message:30b2c6d8
 68da3a255b6d3906	30.5x1	漫画《海贼王》问答。下列谁不是七武海？	m:quiz_entertainment_message:30bb55e6
 16168125b86f083c	7x1	当红美发师	m:quiz_entertainment_message:31b0ad57
 1d2cf3bbbf63d119	4x1	法政大学	m:quiz_entertainment_message:31c661fd
+00b4824b6bbc104f	6.5x1	1975年10月1日	m:quiz_entertainment_message:32a48478
 f44f0499d060dea6	6.5x1	The Chance!	m:quiz_entertainment_message:32ce7899
 b5e307d03fa105b2	5x1	嘉数由美	m:quiz_entertainment_message:32cf015e
 b94385498fb96bd6	39x1	担任TBS系列节目《比较比较者》（くらべるくらべらー）总主持的是？	m:quiz_entertainment_message:32e1dbf4
@@ -722,6 +758,7 @@ a4484b835a5cfaef	3x1	原知宏	m:quiz_entertainment_message:35addca5
 5d5f210dd58e6d7e	5x1	早田队员	m:quiz_entertainment_message:35b4cbfe
 45dfebb4c4ccd383	24.5x1	第52任宫崎县知事东国原英夫当艺人时的艺名是？	m:quiz_entertainment_message:35e87328
 c07facec5f12b5c3	21.5x1	漫画《天蓝色海岸》的作者是下列哪位？	m:quiz_entertainment_message:35f44363
+0062eff25e5e9c8c	6.5x1	1989年4月24日	m:quiz_entertainment_message:36c1a904
 aef025b26c339aa4	6x1	切莉修	m:quiz_entertainment_message:36dd694e
 0ebd30fe7134f788	45x1	由名人演唱《昂首向前走》和《仰望夜空的星星》的广告是哪家企业的？	m:quiz_entertainment_message:36e06a4c
 a151a36d5630ddec	4x1	国士无双	m:quiz_entertainment_message:36f197ee
@@ -825,12 +862,14 @@ e8a2dd89736c7c37	4x1	阿弥陀丸	m:quiz_entertainment_message:65c8d84d
 1a8f2d1f642872e7	11x1	法语，时间之神	m:quiz_entertainment_message:65db01e5
 a04dde9b0e98dfb5	47.5x1	2008年富士电视台系列电视剧《名媛与穷太郎》中，饰演主角之一“美田园爱丽丝”的女演员是谁？	m:quiz_entertainment_message:65e6f2e6
 a42dfe9c8aab2e89	5x1	木下康太郎	m:quiz_entertainment_message:66a4adec
+b19656b79744c445	3x1	1949年	m:quiz_entertainment_message:66bd4ab6
 e8757d7a54278682	4x1	水户洋平	m:quiz_entertainment_message:66c0c129
 bed631b76c8574f3	5x1	樱桃公主	m:quiz_entertainment_message:66dcf162
 d5ca573e962b7855	12x1	和谁都能亲近起来	m:quiz_entertainment_message:66e8615e
 b9225cc5cd0cb1f2	5x1	涩谷公会堂	m:quiz_entertainment_message:66f45115
 a1376a7a94f352a4	27x1	搞笑艺人“长友光弘”属于哪个组合？	m:quiz_entertainment_message:67a04cbf
 fdab6316f8da2a0e	45x1	《相棒》第1季最终集的嫌疑人、被称为「阁下」的纯正精英「北条晴臣」由哪位演员饰演？	m:quiz_entertainment_message:67d709d3
+07ae1df0562e1af6	6.5x1	2005年9月13日	m:quiz_entertainment_message:67efddc0
 073764571b5ebb0b	6x1	Pintomime	m:quiz_entertainment_message:68a29deb
 4c5e07752e4b5eb2	5.5x1	奈良 吉乃	m:quiz_entertainment_message:68be5da1
 d01a4c44b12e9d6d	8x1	社团法人乐语协会	m:quiz_entertainment_message:68d5d887
@@ -870,6 +909,7 @@ eb5f95e7232212a5	4x1	福元英惠	m:quiz_entertainment_message:76fdb103
 85e167f121f99b87	33x1	下列哪个是宝可梦剧场版第1部的标题？	m:quiz_entertainment_message:77b4e525
 eee96140217ea8e5	35.5x1	《龙珠》中，集齐几种龙珠就能召唤神龙？	m:quiz_entertainment_message:77ccb9ab
 c45be2168c3d1ba5	8x1	《恋文日和》的作者是？	m:quiz_entertainment_message:77d089e0
+4ef01335998ea820	7x1	2007年11月11日	m:quiz_entertainment_message:77e31ac6
 ef071e7d7d0996d0	9x1	泰罗奥特曼	m:quiz_entertainment_message:77e74411
 25d0789b22e565d6	4x1	斋藤桃子	m:quiz_entertainment_message:78b63471
 6abbf5ee096016da	27.5x1	下列哪个不是全国高中生问答锦标赛的宣传语？	m:quiz_entertainment_message:79a1fc8b
@@ -883,6 +923,7 @@ f8d8f42ff909a24e	34.5x1	2007年的电视剧《暴走妈妈》中，饰演主角�
 e15fcf1b2eeae8b0	4x1	吉田荣作	m:quiz_entertainment_message:80f8da8f
 bb9c033e38e7d164	5.5x1	笑福亭 鹤瓶	m:quiz_entertainment_message:80fd0d9e
 daf20125f1166a70	26x1	上户彩的单曲《カンショウ》，写成汉字时正确的是哪个？	m:quiz_entertainment_message:80ffd995
+8347789f936b808f	3x1	1956年	m:quiz_entertainment_message:81d398b1
 9b99cc5d7d92883c	4x1	加纳典明	m:quiz_entertainment_message:81e6814b
 217e121e10b8a83f	24.5x1	漫画《雨雪综合医院》的作者是下列哪位？	m:quiz_entertainment_message:82b967cc
 d09973e570112104	2x1	仙豆	m:quiz_entertainment_message:82d0c6e0
@@ -905,6 +946,7 @@ fe108ccb7f54bada	17.5x1	艺人「新垣结衣」出生于哪个县？	m:quiz_ent
 e1ef9998b67f3fd0	8x1	中尾彬、池波志乃	m:quiz_entertainment_message:87e3d23c
 c3ac5fdd6fb1a4e3	9x1	キスマイフットツー	m:quiz_entertainment_message:87f4a542
 dd6f0c990c07a825	7x1	漩涡玖辛娜	m:quiz_entertainment_message:87f18252
+1c29bf6628a19bab	6.5x1	1986年1月25日	m:quiz_entertainment_message:88a45ce4
 091e34e162fb5aa9	41.5x1	《新世纪福音战士》中，让插入栓战斗服贴合身体的按钮在哪里？	m:quiz_entertainment_message:88c9a31f
 c52f6b33b6993f2f	3x1	山田优	m:quiz_entertainment_message:88cea005
 a25998e9b244e42b	3x1	4000球	m:quiz_entertainment_message:88d2604f
@@ -945,7 +987,9 @@ f8c0de3d0c41bd09	2x1	赤羽	m:quiz_entertainment_message:95a39591
 e45be0ccc78e0fbc	30x1	饰演NHK晨间剧《纯情闪耀》主人公的女演员是谁？	m:quiz_entertainment_message:96c70ac9
 d5864e0a0ec1186d	47x1	右京的前妻宫部环经营的小料理店「花之里」，在《相棒》前季（Pre Season）时叫什么店名？	m:quiz_entertainment_message:96db3a82
 2c089aa346cb892b	4x1	好朋友	m:quiz_entertainment_message:96e3ee91
+ed9f769924d1f651	6x1	2009年9月6日	m:quiz_entertainment_message:96e6c981
 09f7f77d6f5d6845	8x1	吞食花	m:quiz_entertainment_message:96ffdeda
+fff41cad1a18dfa0	6.5x1	2005年11月4日	m:quiz_entertainment_message:097ac60c
 d8e4090da92e8d96	44.5x1	原写真偶像「井上和香」是在哪一年当选日视Genic的？	m:quiz_entertainment_message:97af9da7
 1db2fd3504ffdd3d	24.5x1	美国电视剧《神探可伦坡》的主演叫彼得·什么？	m:quiz_entertainment_message:97d8d8cb
 997676800cdf2c42	4x1	节丸裕一	m:quiz_entertainment_message:97f9eb82
@@ -966,6 +1010,7 @@ bb210d219918f4e1	2.5x1	第104号	m:quiz_entertainment_message:113c89d8
 0fd502d8ccab312f	24.5x1	变身为奥特曼的科学特搜队队员是谁？	m:quiz_entertainment_message:121a4a16
 3553942419f3f113	4x1	小野大辅	m:quiz_entertainment_message:123b895e
 729328867c8f206e	1x1	焰	m:quiz_entertainment_message:123eae4e
+6f655930f8e19648	7x1	1948年11月20日	m:quiz_entertainment_message:125f159a
 bb54aeb8e2cbd44c	31.5x1	2005年的电视剧《龙樱》中，饰演登场人物「矢岛勇介」的是？	m:quiz_entertainment_message:127e26d3
 471175e815aa5838	3x1	矢岛学	m:quiz_entertainment_message:130e1deb
 19935cf85f1f4155	46.5x1	niconico生放送节目《Nicoradi》的主持人山田久志，还主持下列哪个广播节目？	m:quiz_entertainment_message:144e6c5e
@@ -989,6 +1034,7 @@ e4ac6132646fbe95	9x1	口袋皮卡丘	m:quiz_entertainment_message:184bbd8c
 9f33dde7d15789e2	40.5x1	《NARUTO -火影忍者-》的登场人物「旗木卡卡西」是几岁成为上忍的？（截至2010年9月）	m:quiz_entertainment_message:202c2894
 69b199f0485bc0d1	4x1	大学医院	m:quiz_entertainment_message:206ca009
 7ea8bf963bbb3fd5	4x1	朋友	m:quiz_entertainment_message:211dd03d
+e17f77d8a369a6ad	2.5x1	第5次	m:quiz_entertainment_message:213d5879
 485343cba0e1824b	5.5x1	THE世界遗产	m:quiz_entertainment_message:224ba584
 c13969e8937e744d	36x1	电视剧《鬼太郎之妻》中出现的调布租书店叫什么名字？	m:quiz_entertainment_message:0228d3df
 8ad097e8cfa5cd30	3.5x1	10000粒	m:quiz_entertainment_message:234d90dc
@@ -1048,8 +1094,10 @@ d3debddecafb537c	4x1	饺子	m:quiz_entertainment_message:466bac32
 215872ed2d8c5c55	18x1	艺人「堀北真希」的出生地是哪里？	m:quiz_entertainment_message:468a9ec3
 f744bf03a6062f6c	44.5x1	去了巴西、和小夫用录音带互相传话的朋友是谁？	m:quiz_entertainment_message:476ec4a7
 761a7787325afce9	4x1	釜Pro	m:quiz_entertainment_message:479d5639
+728a31a7bc8d88f2	6.5x1	2005年9月19日	m:quiz_entertainment_message:482e4965
 de3017a47fed2d61	10x1	史克威尔艾尼克斯	m:quiz_entertainment_message:488a2418
 6a841f2704702c31	18x1	艺人「近藤真彦」的出生地是哪里？	m:quiz_entertainment_message:489f876d
+2eb1b0395b947465	6.5x1	1980年5月13日	m:quiz_entertainment_message:490a12b9
 b7f21b0097699e12	4x1	桃花公主	m:quiz_entertainment_message:491d65c7
 8aa9dbc0afbddc9a	33.5x1	以漫画《好人。》《最终兵器彼女》等闻名的漫画家是谁？	m:quiz_entertainment_message:495ded5a
 57e1cf71c655315e	2x1	63万	m:quiz_entertainment_message:500d13b3
@@ -1070,6 +1118,7 @@ dab92d76e24d5466	4x1	矢部太郎	m:quiz_entertainment_message:539b67b2
 a64a7498c0727eca	20x1	漫画《仁医》的出版社是下列哪家？	m:quiz_entertainment_message:574f74c7
 10f827fc99f5023c	5x1	筑波樱	m:quiz_entertainment_message:576b909f
 3a2eb0d18c65c919	5x1	小静	m:quiz_entertainment_message:576eb78f
+665ce371163197e8	3x1	3月2日	m:quiz_entertainment_message:584da593
 1157e2e56952ebad	4x1	清水俊辅	m:quiz_entertainment_message:592ffc0e
 502acb60d89133c3	40.5x1	女演员“北乃绮”是在哪一年获得Miss Magazine大奖的？	m:quiz_entertainment_message:602a308b
 dd499aff8e76323d	3x1	白神屋	m:quiz_entertainment_message:603f93fe
@@ -1079,6 +1128,7 @@ e1467395487f4370	3x1	刀幻里	m:quiz_entertainment_message:613d0870
 0d331734e7b62ed7	9x1	丹特·卡佛	m:quiz_entertainment_message:622c064f
 c30642a33bc2fb39	34.5x1	西山优里子的漫画《No Huddle》以什么运动为题材？	m:quiz_entertainment_message:626c8ed2
 e407bc5a558d14fe	33.5x1	日本全国同时开始销售日本产呼啦圈是在公元哪一年？	m:quiz_entertainment_message:628b36ff
+7b453c872103c103	4x1	10月22日	m:quiz_entertainment_message:637acfee
 aa41b1ad5d267a0a	47.5x1	宝可梦系列中登场的「卡拉卡拉」，头上戴着已故的谁的头骨？	m:quiz_entertainment_message:637c4532
 3729f8d9581d0135	5x1	田端甲子男	m:quiz_entertainment_message:638f27ad
 05e870a510e6fffe	5x1	菲多	m:quiz_entertainment_message:639d77c3
@@ -1124,6 +1174,7 @@ d1e7b5c672dab794	6x1	京都的阵雨	m:quiz_entertainment_message:762f10d4
 77c8beb7852b021f	8x1	啪啦啪啦啪	m:quiz_entertainment_message:772c029c
 a9aadf7f8a90f5ec	3x1	鸟	m:quiz_entertainment_message:773fdb34
 8cc2b9a33045d663	5x1	深夜超特急	m:quiz_entertainment_message:776eae0b
+4fd078c9868d74a1	3x1	2月6日	m:quiz_entertainment_message:778c3136
 d2807d2e39dd7f09	4x1	青岛秀作	m:quiz_entertainment_message:0789ee49
 638347cf1c753171	9x1	究极武器	m:quiz_entertainment_message:790c02c8
 3b9c1adbaa8cf6ef	4.5x1	8号	m:quiz_entertainment_message:0795de02
@@ -1151,6 +1202,7 @@ cfa079920b63c000	6x1	Tripeace	m:quiz_entertainment_message:869fad2b
 a0697dcac7c57667	37.5x1	演唱动画《奇幻魔法Melody》片头曲《Otomelody》的是谁？	m:quiz_entertainment_message:872bc97c
 b34ae0c7d0b456c8	35x1	下列哪家电视台播出过《黄金筋肉（Golden Muscle）》？	m:quiz_entertainment_message:874fa5b9
 0f659af230ca2b80	2.5x1	300粒	m:quiz_entertainment_message:0879d444
+d7e9d16dd6f51048	4x1	10月15日	m:quiz_entertainment_message:884d74ed
 ff9afb41d90a4fb2	28x1	下列哪个是“富士电视台”播出的电视节目？	m:quiz_entertainment_message:890bc928
 0af2924ac0fae2f0	13x1	凡事坚持到底不放弃	m:quiz_entertainment_message:892a0a60
 56bc3a91286d8d24	4x1	PenPen	m:quiz_entertainment_message:892f2d70
@@ -1191,11 +1243,13 @@ c8582bd9c59a1ba9	5x1	冰封的夜晚	m:quiz_entertainment_message:1162e505
 0b53f06d29e12142	5x1	池袋	m:quiz_entertainment_message:1393ef89
 175f8a641ed94733	4x1	银玉	m:quiz_entertainment_message:01422ca2
 63b522182d7fa07c	4x1	井泽五郎	m:quiz_entertainment_message:01507ccc
+7b458fc9070a96e6	6.5x1	1968年5月15日	m:quiz_entertainment_message:01508ccd
 8bf50d69fe1a6633	31x1	制作热门游戏《浪漫沙加3》的公司是哪家？	m:quiz_entertainment_message:1513e2ca
 b2a59a3229a34e4d	11x1	西部嘉年华	m:quiz_entertainment_message:01555bdc
 07cf0a3d698f5d6f	5x1	青木沙耶加	m:quiz_entertainment_message:1620b0ba
 31e016f545929d41	7x1	满身伤痕的天使	m:quiz_entertainment_message:1629e14e
 f7f02b5a1b521b4c	38x1	网络游戏《冒险岛》中最新的世界是哪个？（截至2011年6月）	m:quiz_entertainment_message:1794d4ed
+9e3ecdbdb927f962	6x1	2212年9月3日	m:quiz_entertainment_message:1833e102
 91f31a7a54095eab	20.5x1	胖虎的妹妹胖妹的笔名是什么？	m:quiz_entertainment_message:1876be8e
 178478d132058d78	6x1	熊型机器人	m:quiz_entertainment_message:1972afdc
 cfc16a06ed7bf4cb	8x1	动视	m:quiz_entertainment_message:2008cccc
@@ -1255,6 +1309,7 @@ d91b929afd864bf1	24.5x1	漫画《露与所罗门》的作者是下列哪一位�
 18ae24585cf63c6a	34.5x1	任天堂DS游戏《雷顿教授》系列中，雷顿教授的声优是谁？	m:quiz_entertainment_message:6214d25c
 cafefc8d0c91267a	13.5x1	《鬼太郎之妻》的作者叫什么名字？	m:quiz_entertainment_message:6270be99
 0dcdda013a24876a	2.5x1	第9集	m:quiz_entertainment_message:06389fc5
+c456a84845211c73	6.5x1	1986年1月24日	m:quiz_entertainment_message:6393e7e7
 7ff8c2cf64d871e0	16x1	科乐美数码娱乐	m:quiz_entertainment_message:6541c256
 6aa4fb14b28bbda7	1.5x1	5个	m:quiz_entertainment_message:6665d593
 48ea7b01ac662076	21.5x1	电视剧《初体验》中，主角水野美纪在哪里工作？	m:quiz_entertainment_message:6747f492
@@ -1268,12 +1323,14 @@ e3a9bb0149187c4c	32x1	哪部《勇者斗恶龙》中有城镇或城堡「波尔�
 249c163d5c14145d	7x1	Sunplaza中野	m:quiz_entertainment_message:07045a84
 7b92f33cdf422aa6	30.5x1	怀旧动画《甜蜜小天使》中，从变身恢复原样时的咒语是什么？	m:quiz_entertainment_message:7060f5cc
 1420a61cc725a83e	6x1	最珍贵的回忆	m:quiz_entertainment_message:7128d82d
+27f2db6c3d5f2203	3x1	1929年	m:quiz_entertainment_message:07189ace
 d7f5586b8d2c5070	6x1	酥脆先生	m:quiz_entertainment_message:7360f650
 9128428398641ce0	3x1	红人	m:quiz_entertainment_message:7550bcdd
 b59362852ec6ff4b	33.5x1	任天堂GameCube游戏《皮克敏》的主人公叫什么名字？	m:quiz_entertainment_message:7612e3d7
 23dfdfa3a9f2e610	5x1	野狼村	m:quiz_entertainment_message:7633d09e
 ff2dcfe6b93337b8	3x1	钱形舞	m:quiz_entertainment_message:7704a2eb
 fca6e8df583b0bad	6x1	Grenadier	m:quiz_entertainment_message:7835e099
+bb35bd4971c47863	6x1	2009年9月5日	m:quiz_entertainment_message:7924a2bf
 511e71cfd17bbf55	21.5x1	漫画《极乐同盟》的作者是下列哪一位？	m:quiz_entertainment_message:7988d53a
 b5412d7390df7d4f	16x1	上沼惠美子的聊天烹饪	m:quiz_entertainment_message:8164dc65
 ed6fd38542f1dadf	2.5x1	少女A	m:quiz_entertainment_message:8178ec2e
@@ -1382,6 +1439,7 @@ d5380c0758a2f6f3	19x1	艺人“安倍夏美”的出生地是哪里？	m:quiz_en
 24d598a854c1477b	8x1	伊甸的战士们	m:quiz_entertainment_message:225765ce
 37efff6df06a7de8	7x1	世界的Nabeatsu	m:quiz_entertainment_message:225795cf
 1bfe89c07c996f13	45.5x1	宝可梦「波波」进化后会变成什么宝可梦？	m:quiz_entertainment_message:268386ba
+742b2400da36d79d	2.5x1	300年	m:quiz_entertainment_message:306439d8
 44edcc8b77b4543b	5x1	春风亭升太	m:quiz_entertainment_message:308656e4
 efc62f9543258efb	9x1	坏心眼Love Devil	m:quiz_entertainment_message:333612b6
 f14ef13dedbc44ac	3.5x1	100万日元	m:quiz_entertainment_message:341803ff
@@ -1398,7 +1456,9 @@ a2e4356807dda4aa	24.5x1	漫画《脑浆噗噜！》连载于哪本杂志？	m:qu
 16e6cc3ecb8852ee	4x1	绯村剑心	m:quiz_entertainment_message:579018f9
 bfc47ec230109bb4	7x1	穿透环	m:quiz_entertainment_message:585195d8
 0522d350729ffa0a	7x1	恋人们的午后	m:quiz_entertainment_message:586505e4
+fa81b76431b1d3ba	3.5x1	9月19日	m:quiz_entertainment_message:0621789f
 457e78241f71e598	29.5x1	漫画《火影忍者》的角色中，下列哪位是特别上忍？	m:quiz_entertainment_message:642498d1
+69e63256e0120ba9	6.5x1	1986年1月26日	m:quiz_entertainment_message:676637da
 1b43982c4e0bd174	42.5x1	在《周刊少年Jump》上自1997年开始连载以来人气极高的尾田荣一郎的漫画叫什么？	m:quiz_entertainment_message:687826c4
 dda2ab399f305b1d	4x1	藤井恒久	m:quiz_entertainment_message:708599ea
 4e2f38a1e3ea79e7	5x1	新右京	m:quiz_entertainment_message:758394cc
@@ -1415,9 +1475,11 @@ e42fd685d1a3d302	3x1	卡普	m:quiz_entertainment_message:852828a9
 63c9ada69c93872d	8x1	磁碟机系统	m:quiz_entertainment_message:897496bc
 34eea47361873c55	6x1	塞尔达传说	m:quiz_entertainment_message:907367b7
 6d5264a705a683a6	3x1	新木场	m:quiz_entertainment_message:915645ac
+f8373a82d08246cf	6x1	2009年9月4日	m:quiz_entertainment_message:921319bc
 2f40a09fb8e97c98	6x1	乔治浅仓	m:quiz_entertainment_message:948827ae
 9a96d75a8f1ea82b	18x1	艺人「半田健人」的出生地是哪里？	m:quiz_entertainment_message:970560fe
 158fcb8bbc20f580	34.5x1	五十岚三喜夫的漫画《暖暖日记》（ぼのぼの）的主人公是下列哪种动物？	m:quiz_entertainment_message:971950b5
+9f0b43af7a73c755	7x1	2008年11月11日	m:quiz_entertainment_message:982171f8
 ca4d909c0175e153	7x1	吉姆·戴维斯	m:quiz_entertainment_message:982456e8
 0f32b9eca161f63a	9x1	宝可梦训练家	m:quiz_entertainment_message:983866a3
 e2e2cf26339372c8	30.5x1	「AKB剧场」位于秋叶原，那么「SKE剧场」位于哪里？	m:quiz_entertainment_message:993950e1
@@ -1464,6 +1526,7 @@ fa9fdf37e3172bf9	2x1	风车	m:quiz_entertainment_message:10781017
 2c7e1a51b497cab5	31x1	漫画《JOJO的奇妙冒险》曾连载于哪本漫画杂志？	m:quiz_entertainment_message:12621698
 465d1443c247f6e4	7x1	木下部长与我	m:quiz_entertainment_message:15322182
 af50ae7173bb7447	5x1	冰封的我	m:quiz_entertainment_message:15973538
+fe43b8433b058575	6.5x1	2007年1月18日	m:quiz_entertainment_message:16352104
 5265c88c053ad7f3	7x1	魔法镜	m:quiz_entertainment_message:17249323
 a19cb762d226aae8	4x1	成濑理沙	m:quiz_entertainment_message:18331103
 3fe7a6f44d55bd40	38.5x1	1990年「JAL STORY 夏离宫」宣传活动广告中使用的米米CLUB的歌曲是？	m:quiz_entertainment_message:20233176
@@ -1474,9 +1537,12 @@ d9b9bbfa452cd89d	9x1	宝可梦诊所	m:quiz_entertainment_message:20698719
 665deb0ac47ba16a	5x1	小径书房	m:quiz_entertainment_message:25865237
 834a1a6cf65e6119	7x1	漩涡玖辛奈	m:quiz_entertainment_message:29216444
 db0267825e8d5e04	9.5x1	0只（不能带）	m:quiz_entertainment_message:31205016
+70109f2f42ba1e14	6.5x1	1989年4月22日	m:quiz_entertainment_message:32347939
 aa3e5a6bc487c3f3	5x1	涩谷昴	m:quiz_entertainment_message:33848173
 7916aac03d763db3	44x1	偶像流行组合“Wink”的成员是铃木早智子和谁？（截至2010年5月）	m:quiz_entertainment_message:34362954
 f0df75adca6c17ec	33.5x1	在宝可梦系列中，哪部作品里皮卡丘无法进化成雷丘？	m:quiz_entertainment_message:34524591
+50b8b42956d22bfd	6x1	2200年9月5日	m:quiz_entertainment_message:36515445
+bfe9626d60226c59	6x1	2008年9月3日	m:quiz_entertainment_message:36653478
 f43eca76c7434d16	19.5x1	女演员「松隆子」的出生地是哪里？	m:quiz_entertainment_message:39380037
 64da314e9420306e	40x1	担任日本电视台系列节目《铁腕！DASH！！》主持的是？（截至2011年4月）	m:quiz_entertainment_message:39537510
 1ac2df9e613700b7	34.5x1	漫画《海贼王》问答。下列路飞的招式中，哪个招式名是错误的？	m:quiz_entertainment_message:43557507
@@ -1544,6 +1610,7 @@ cf42c17d8faeeb8d	40.5x1	杰尼斯事务所旗下偶像团体「Kis-My-Ft2」的�
 8e9a8684baf1295a	23x1	以下哪一位是《最终幻想8》的主人公？	m:quiz_entertainment_message:a5c1dbee
 e0a2321c75a01497	8x1	怀兹沃德森林	m:quiz_entertainment_message:a5dc50a8
 0380353974603fce	4x1	周刊文春	m:quiz_entertainment_message:a6c619a2
+5f78b8d3db545e76	6.5x1	1981年9月15日	m:quiz_entertainment_message:a6c87987
 99f3d78edb589eb6	5x1	美里自己	m:quiz_entertainment_message:a6eeb9d5
 73ea6f895d31134f	3x1	奥莉耶	m:quiz_entertainment_message:a6f2899e
 10c59faa1920b7a9	30x1	角色「贾米」首次登场于哪部《勇者斗恶龙》？	m:quiz_entertainment_message:a7bb2db9
@@ -1557,6 +1624,8 @@ f31c58484807ef67	2x1	圣豆	m:quiz_entertainment_message:a9e48278
 7ba20cf31ffe8a59	5x1	阿里阿罕	m:quiz_entertainment_message:a15f4c3f
 f0917f04de528f0f	10x1	在哪里都能睡着	m:quiz_entertainment_message:a21e4ef8
 b016b85d63389816	36x1	2004年播出的大河剧《新选组！》中，小田切让饰演的角色是哪个？	m:quiz_entertainment_message:a23aaaa0
+a4f3361211e8c50f	6.5x1	1983年9月10日	m:quiz_entertainment_message:a23da9ba
+5c6717d1eb717066	3x1	1939年	m:quiz_entertainment_message:a24b6510
 3a59bdea44bfc117	7x1	London Hearts	m:quiz_entertainment_message:a50bd66f
 e1c9b6fe68632922	28x1	下列哪个电视节目曾在「日本电视台」播出？	m:quiz_entertainment_message:a52f3237
 a3733ad07c798acb	9x1	快讯！！通往甲子园之路	m:quiz_entertainment_message:a55efd87
@@ -1567,6 +1636,7 @@ a3733ad07c798acb	9x1	快讯！！通往甲子园之路	m:quiz_entertainment_mess
 7fcc796388bf98c6	43.5x1	2009年播出的电视节目《NHK特辑 金钱资本主义》的配乐由谁担任？	m:quiz_entertainment_message:a72bd0f8
 b19f50f1962d5ebf	30x1	下列哪部作品从未在《周刊少年Jump》上连载过？	m:quiz_entertainment_message:a74fbc3d
 0c1173e7ee837a35	46.5x1	在「虽已完结但想看续篇的漫画排行榜」（2011,2,18～3,1 COBS ONLINE会员调查）中排第一的漫画是？	m:quiz_entertainment_message:a75c9594
+b2b77068e474839e	4x1	10月11日	m:quiz_entertainment_message:a78ce048
 1738a8b5502feb17	24x1	AKB48中昵称为「Tomochin」（ともちん）的成员是谁？	m:quiz_entertainment_message:a84a6e73
 cbb737fcfb376c45	5x1	未知安江	m:quiz_entertainment_message:a86bad3b
 002867a4c9e17fed	4x1	中冢智实	m:quiz_entertainment_message:a0257b3e
@@ -1751,6 +1821,7 @@ a6aa86d210b22dd5	5x1	壁虎丸	m:quiz_entertainment_message:b13230ed
 ad06ee36208dcf1d	39.5x1	动画《三千里寻母记》的主人公马可原本住在意大利的哪座城市？	m:quiz_entertainment_message:b440256a
 69d0ece22c409d7b	38.5x1	《新世纪福音战士》中，碇源堂在1999年的打架中伤到了哪里？	m:quiz_entertainment_message:b925792e
 5584552360a5e89b	52.5x1	卡普空的网络游戏《怪物猎人》中，成功烤出「烤熟肉」时会响起什么语音？	m:quiz_entertainment_message:b0933505
+1e7ea4a9cf00bcba	7x1	2006年11月11日	m:quiz_entertainment_message:b3153560
 f184111af67ae2f3	10x1	矢田亚希子和山下智久	m:quiz_entertainment_message:b7927720
 847526f029d2c8d9	4x1	蕾蒂斯	m:quiz_entertainment_message:b8283988
 1845caf00f991b5b	31.5x1	《植木的法则》的女主角“森爱”拥有什么能力？	m:quiz_entertainment_message:b9394965
@@ -1788,6 +1859,7 @@ de75db50b81d5b6d	5x1	微笑回礼	m:quiz_entertainment_message:bd1c1c85
 d3cf304bd9c1b370	6x1	摇奖机	m:quiz_entertainment_message:bd95069e
 0d8d0b8f489da77d	35.5x1	花札游戏“Oicho-Kabu”的数字叫法中，「ブタ」（猪）表示哪个数？	m:quiz_entertainment_message:bdb435d7
 f5a23cdcac6c168e	8x1	折断花	m:quiz_entertainment_message:bdcb9a42
+bb27681ac16f841b	6x1	2009年9月3日	m:quiz_entertainment_message:bdd28d19
 8b0dc2f7f8299262	2.5x1	第2部	m:quiz_entertainment_message:bdf16a5b
 69ae7d97d050155d	14.5x1	电视剧《没有钱》的主演是谁？	m:quiz_entertainment_message:bdf66941
 de95b23e7d528aee	31x1	畅销漫画《乌龙派出所》的作者是谁？	m:quiz_entertainment_message:be2cd1f2
@@ -1838,7 +1910,9 @@ d19ffde4b63e547d	4x1	藤方真由	m:quiz_entertainment_message:c5a8334f
 5ea77d1c1bcb293b	5x1	布拉甲	m:quiz_entertainment_message:c5b1d415
 fb6e883f7386d039	38.5x1	2003年的电视剧《白色巨塔》是在哪家电视台系列播出的？	m:quiz_entertainment_message:c5b9ceed
 eddaebf8e535a58e	4x1	阿源	m:quiz_entertainment_message:c5b40304
+6b982b613d85b0de	6.5x1	1966年7月17日	m:quiz_entertainment_message:c5cc5f8a
 532f952fc1a54897	40.5x1	偶像二人组“Pink Lady”是哪一年组建的？	m:quiz_entertainment_message:c5ce8b81
+79a0821ef73f84a7	3.5x1	1月27日	m:quiz_entertainment_message:c5da5133
 903f61a5db573ae2	6x1	十姊妹	m:quiz_entertainment_message:c5db28f4
 1a73de833634d78e	29.5x1	漫画《足球骑士》是以什么运动为题材的漫画？	m:quiz_entertainment_message:c5e8bbd2
 fdeb22132815168f	4x1	男斗呼组	m:quiz_entertainment_message:c5ef48c9
@@ -1855,6 +1929,7 @@ c4926c6e7a3eea7a	37x1	动画《面包超人》中，蜜瓜包妹妹和花卷妹�
 581910972767eb42	3x1	表亲	m:quiz_entertainment_message:c09aae55
 320a1246222f2028	40x1	下列哪个节目不是由古馆伊知郎担任主持的（临时主持除外）？（截至2010年4月）	m:quiz_entertainment_message:c09dad4f
 ea253b63ad27b8ff	9.5x1	好想告诉你 2ND SEASON	m:quiz_entertainment_message:c9f48d5a
+4bcd88241cc56087	3.5x1	4月30日	m:quiz_entertainment_message:c12f810e
 0b0f4603b9ae5b88	2.5x1	105日元	m:quiz_entertainment_message:c25e4d22
 5e72f0db7aa52b74	5x1	公元2312年	m:quiz_entertainment_message:c30cda54
 70a61d8f7da346fa	46.5x1	韩国电视剧《善德女王》中，「善德F4」是庾信、阏川、毗昙和另外哪一位？	m:quiz_entertainment_message:c35b25b7
@@ -1865,6 +1940,7 @@ ffdeb3b2fcd61ac9	43.5x1	2004年的电视剧《最后的圣诞节》中，演员�
 580ef2de5e4cd30c	2x1	好友	m:quiz_entertainment_message:c46f7e68
 bdcc6b26f3168458	4x1	欧吉隆	m:quiz_entertainment_message:c47d2e06
 7d1ab20b7a5eb5e4	2.5x1	500日元	m:quiz_entertainment_message:c49da7fa
+487ba3689b322595	6.5x1	2006年12月2日	m:quiz_entertainment_message:c55aeadd
 bfedd058a9a323dd	18x1	艺人“高田延彦”的出生地是哪里？	m:quiz_entertainment_message:c58cd717
 949407d8e716a4b8	25.5x1	动画《宝可梦》的主角小智出生于哪里？	m:quiz_entertainment_message:c64a5fef
 e60401f5ec87111b	4x1	浅越Goe	m:quiz_entertainment_message:c66ebbb7
@@ -2009,6 +2085,7 @@ f94b901064790fbe	19.5x1	下列哪部是2010年7月开播的「月9」电视剧�
 b46e351e947aa58e	4x1	和果子店	m:quiz_entertainment_message:d7ecda34
 1f5d361b11e97ecd	4x1	三浦信辅	m:quiz_entertainment_message:d8a5c4c8
 aaf977562b5c86ab	37x1	《怪物猎人 携带版 3rd》中，「随从」的最高等级是多少？	m:quiz_entertainment_message:d8ee0b60
+fcbc999960f80c8d	6x1	2007年9月3日	m:quiz_entertainment_message:d9a75f46
 b6a8a321130c1d00	9x1	滨田雅功和藤本美贵	m:quiz_entertainment_message:d9a27856
 7e821830ac430ee9	25x1	下列谁不属于杰尼斯事务所？	m:quiz_entertainment_message:d9d8f0d3
 59a2b16a76109055	43.5x1	美国电视电影《神探可伦坡》的主人公「可伦坡」在哪座城市的警局工作？	m:quiz_entertainment_message:d9ede929
@@ -2049,6 +2126,8 @@ ca275c7d817fdf6e	5x1	奥黛丽	m:quiz_entertainment_message:d716db94
 58b85241b455183a	4x1	田村贤治	m:quiz_entertainment_message:d0757fa8
 1ae7226f2cb76e95	5x1	秋叶原	m:quiz_entertainment_message:d765c02f
 73e731910ed9b9a7	13.5x1	咕噜噜★莉艾露变身！	m:quiz_entertainment_message:d801a9b5
+fbea537bcdd1c0d4	6.5x1	1989年4月23日	m:quiz_entertainment_message:d903c23a
+900e03032baedde1	6.5x1	2006年2月28日	m:quiz_entertainment_message:d1579c63
 8ad8860757af736b	10x1	费城	m:quiz_entertainment_message:d5772c59
 a679371998ce25f7	2.5x1	250人	m:quiz_entertainment_message:d6561c8c
 cdb72f905fe8b7f2	6x1	草莓	m:quiz_entertainment_message:d7048bfa
@@ -2056,6 +2135,7 @@ cdb72f905fe8b7f2	6x1	草莓	m:quiz_entertainment_message:d7048bfa
 11c9360740922187	4x1	田中玲奈	m:quiz_entertainment_message:d7224ba8
 451a425d857ae72d	4x1	小野武彦	m:quiz_entertainment_message:d8427ce5
 2468ecdf0f1e7f81	21x1	高达系列中，「死神高达」登场的作品是？	m:quiz_entertainment_message:d9869c0e
+d737ee676c7095f9	6.5x1	2011年7月24日	m:quiz_entertainment_message:d9933f7b
 035314ffa69eb17f	4x1	水君	m:quiz_entertainment_message:d011136d
 4c2a85ed72c2a82d	45x1	大型玩具连锁店「玩具反斗城」在美国有多少家门店？（截至2010年9月）	m:quiz_entertainment_message:d22802a1
 3b45b61740e4fea0	27.5x1	《龙珠》中举办天下第一武道会的岛叫什么？	m:quiz_entertainment_message:d23432ea
@@ -2100,6 +2180,7 @@ f5b7881bf6441842	11x1	极上!!超受欢迎委员长	m:quiz_entertainment_message
 e5856201e785166a	9x1	正中靶心	m:quiz_entertainment_message:dd0c13a7
 db08612eb441bd7b	40.5x1	音乐人细野晴臣在组建「Happy End」之前所在的乐队叫什么？	m:quiz_entertainment_message:dd2dd0ef
 655dba2b64415d7c	6x1	天野博之	m:quiz_entertainment_message:dd7ba6ca
+634174f4f387acc3	6x1	2010年9月3日	m:quiz_entertainment_message:dd528f7b
 24f1064815435923	36x1	香里奈是日本的时装模特、演员，她的本名是什么？（截至2011年4月）	m:quiz_entertainment_message:dd558c61
 ad3d6d6f2c2b93b1	11x1	大金刚系列	m:quiz_entertainment_message:dd661f47
 b333b316ef1793be	8x1	红发香克斯	m:quiz_entertainment_message:dd0934b7
@@ -2221,6 +2302,7 @@ ff13981dc13fb228	28x1	主持关西电视台节目《惊吓Q》的演员是谁？
 d8ce406524725517	4x1	南条秀治	m:quiz_entertainment_message:e7360bb7
 06906e328e80edde	4x1	史莱姆	m:quiz_entertainment_message:e0008463
 c87adfb7c87b20e9	10x1	德福雷斯特·凯利	m:quiz_entertainment_message:e9878f65
+209bc46fe7e44d29	3x1	5月5日	m:quiz_entertainment_message:e9952f0a
 e3e87bdeda49259b	5x1	哥特拉坦	m:quiz_entertainment_message:e22771ef
 3ce1b6c799ff834d	40.5x1	动画《佛兰德斯的狗》中登场的帕特拉修，原本是哪种店里养的狗？	m:quiz_entertainment_message:e0025068
 c6726402f9fa1895	7x1	红·白·绿·蓝	m:quiz_entertainment_message:e55685bd
@@ -2234,9 +2316,12 @@ ca7717c51c267fd4	43.5x1	东京12频道播出的问答节目《棒球问答一发
 17db0a60fbcacc8d	4x1	国仲凉子	m:quiz_entertainment_message:e3986046
 173acd0f052212f5	36.5x1	卡普空推出的游戏中，被宝冢歌剧团改编成音乐剧的是哪个？	m:quiz_entertainment_message:e7559469
 59d99cb30162eda9	28.5x1	日本电视台系列的校园剧《新·热中时代宣言》的主演是谁？	m:quiz_entertainment_message:e8767674
+73b020ffd0a537c2	6.5x1	1955年5月15日	m:quiz_entertainment_message:ea0dcb2f
 f7e5a78cc0a28c38	5x1	看得见的人	m:quiz_entertainment_message:ea4a40a8
+fe5d140fdb338d8e	6.5x1	2006年11月2日	m:quiz_entertainment_message:ea9b7e78
 6c6dbf9354436252	2.5x1	1年级	m:quiz_entertainment_message:ea60f61e
 6e4dfdbf981a6870	11.5x1	波洛利·德帕拉什3世	m:quiz_entertainment_message:ea93a64a
+98ce34bc44466239	6.5x1	1970年5月15日	m:quiz_entertainment_message:ea6737ce
 471581c34fdfb9bf	2x1	布拉	m:quiz_entertainment_message:ea7040b0
 54581ef75c851817	27.5x1	下列谁曾当选日本小姐冠军？	m:quiz_entertainment_message:ea7294bb
 d782a95f249f90e5	4x1	阿岩	m:quiz_entertainment_message:ea7597a1
@@ -2264,6 +2349,7 @@ c7573bad1bdfebb6	4.5x1	7号	m:quiz_entertainment_message:eca26501
 056961834364d2e0	1.5x1	第2集	m:quiz_entertainment_message:ed1d84a9
 e0c8ec785d07afd3	5x1	石川小百合	m:quiz_entertainment_message:ed5fd83f
 68d75b85ca0df1ea	21.5x1	富士电视台主播生野阳子的出生地是？	m:quiz_entertainment_message:ed7b3c67
+85662b18b8b825a0	3.5x1	9月29日	m:quiz_entertainment_message:ed16c39c
 1efcd142e8685a37	7x1	08年举办的第八届	m:quiz_entertainment_message:ed43e874
 dfaff586ad2e2d33	3x1	代代木	m:quiz_entertainment_message:ed0463f3
 62b1d5edba698751	3x1	小宏	m:quiz_entertainment_message:ed600f36
@@ -2273,6 +2359,7 @@ c4f311458dd0462b	6x1	漩涡千代	m:quiz_entertainment_message:edd74be2
 c8f68800899aa6da	4x1	书架后面	m:quiz_entertainment_message:ee0df351
 4caa50201b57bd7b	31.5x1	漫才组合「矢野·兵动」是在下列哪一年成立的？	m:quiz_entertainment_message:ee3e6077
 82f69b098535502e	27x1	在日本电视台播出的深夜动画是？（截至2011年6月）	m:quiz_entertainment_message:ee5a0cb2
+8b08699a297b65f8	6x1	2006年4月2日	m:quiz_entertainment_message:ee6eae45
 a0eda5066bb990ed	4x1	井泽盛夫	m:quiz_entertainment_message:ee9217f2
 c428e93e062fa5a6	2.5x1	2年级	m:quiz_entertainment_message:ee952623
 215d6cdbe77c85a6	17x1	漫画《4次元》的作者是下列哪位？	m:quiz_entertainment_message:eea184d4
@@ -2281,7 +2368,9 @@ f01df6fffcb22108	46x1	动画《机动战士V高达》的机动战士中，装备
 aed5dfa76bf4b114	33.5x1	动画《南家三姐妹》的南家与《校园迷糊大王》的冢本家有什么共同点？	m:quiz_entertainment_message:eed9d85a
 daf8b28ad09332f4	43.5x1	搞笑组合“Summers”的大竹一树和三村胜和出生于下列哪个都道府县？	m:quiz_entertainment_message:eee3d842
 bbb03a856d7bf1f8	2x1	莉莎	m:quiz_entertainment_message:eeea4b7c
+9f32b57bfce4766e	3.5x1	7月12日	m:quiz_entertainment_message:eeee15ab
 c8259346c13f96cf	3x1	明克	m:quiz_entertainment_message:eef67b37
+6b8e467e0ad629cb	6x1	1988年8月8日	m:quiz_entertainment_message:eef81b12
 9c12028b88811c02	37.5x1	漫画《攻壳机动队》的主人公「草薙素子」所属的「攻壳机动队（攻机）」是哪个？	m:quiz_entertainment_message:ef1bb26d
 ac1ebd40e0f8ee94	4x1	神崎一郎	m:quiz_entertainment_message:ef64edf9
 3154842a122ac910	4x1	松冈卓弥	m:quiz_entertainment_message:ef507dc5
@@ -2335,6 +2424,7 @@ c4dd94d0e4e39cc9	4x1	青山刚昌	m:quiz_entertainment_message:f7f524ea
 f7fddd1a03386de2	25.5x1	原写真偶像佐藤江梨子的出生地是哪里？	m:quiz_entertainment_message:f9b39c70
 34d5704fbdcb7a6c	35.5x1	把奥特手镯交给杰克奥特曼的是哪两位奥特曼？	m:quiz_entertainment_message:f9c4d91c
 3759920b2b5067da	4x1	公国金融	m:quiz_entertainment_message:f09cbe24
+7e194d40524d6389	6.5x1	2006年6月23日	m:quiz_entertainment_message:f9f74a3a
 ea7af7ce98d13b96	9x1	松下（Panasonic）	m:quiz_entertainment_message:f9f633fd
 20f53a74ee5dbbd0	3x1	红·蓝	m:quiz_entertainment_message:f9f853d8
 96a8f05e71afe3f5	45x1	截至2010年5月，偶像团体「早安少女组。」的成员中出生最早的是谁？	m:quiz_entertainment_message:f26a47b3
@@ -2371,8 +2461,10 @@ aec4e7ac784665a6	4x1	昭和51年	m:quiz_entertainment_message:f705ebb9
 d6bd67a64b3504ff	8x1	真的吗！？TV	m:quiz_entertainment_message:f910f217
 83b369e09756c7ca	7x1	烈·幻梦拔刀牙	m:quiz_entertainment_message:f921b53a
 cb8d09e87c88f328	4x1	洼冢洋介	m:quiz_entertainment_message:f938a261
+d0224779118b2c19	7x1	1949年11月20日	m:quiz_entertainment_message:f968ae99
 a0bb918f551a861f	35x1	《宿命传说2》中，杀害前作主角斯坦·艾尔伦的是谁？	m:quiz_entertainment_message:f1151bbb
 a08047cd50a4ab8c	9x1	松本人志和矢口真里	m:quiz_entertainment_message:f2963cce
+5d4dddec4fb523b4	6x1	2112年3月9日	m:quiz_entertainment_message:f3045a01
 cc62b3f54b828951	31.5x1	下列搞笑艺人中，没有当过电影导演的是谁？	m:quiz_entertainment_message:f4600d26
 bdba1d08fab51b36	4x1	谷川史子	m:quiz_entertainment_message:f6452ca1
 72264f9159745c1a	4x1	白金	m:quiz_entertainment_message:f6577ccf
@@ -2381,6 +2473,7 @@ bdba1d08fab51b36	4x1	谷川史子	m:quiz_entertainment_message:f6452ca1
 aff22ca7b6622357	40.5x1	在「最难忘的游戏机排行榜」（goo排行榜2010年10月调查）中排第8位的是哪个？	m:quiz_entertainment_message:f42251b0
 79b8482eb479a039	21.5x1	「关8」成员锦户的名字是？	m:quiz_entertainment_message:f048952f
 56937a34ba45a535	32x1	《勇者斗恶龙5 天空的新娘》中，主人公母亲的名字是什么？	m:quiz_entertainment_message:f171777e
+718640562b68babf	3x1	3000年	m:quiz_entertainment_message:f492167e
 d3e02587355ddcbc	35.5x1	《怪物猎人 携带版 3rd》获得了日本游戏大奖2010的哪个奖项？	m:quiz_entertainment_message:f600832c
 44929b15c875a519	11.5x1	问答 问了100个人	m:quiz_entertainment_message:f638573f
 5608a9dc54f6b19c	5.5x1	团子3兄弟	m:quiz_entertainment_message:f1559326

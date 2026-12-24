@@ -1,4 +1,5 @@
 h	sig	zh	ctx
+bf9df74753cb794b	4x1	目标达成	l:AreaManager::setup
 d1afad732e7aa705	3x1	未开始	l:Common.Arbeit.Window.SubPages.PrjList.Holder.Elem::refreshRemainLbl
 2a5c086095fee3dc	{0} 4x1	*成功 {0}	l:Common.Arbeit.Window.SubPages.ResultComp.Main::setup
 3ed8325182a0bf5a	{0} 9x1	*总分数 {0}	l:Common.Arbeit.Window.SubPages.ResultComp.Main::setup
@@ -36,6 +37,10 @@ b4d9e4b8766c26ad	12.5x1	*预定显示成就一览	l:Pages.Frame.Config.SubPageRo
 edd62cb6a9141dab	2.5x1	*返回	l:Pages.Frame.GachaTop.SubPages.GachaView.CategoryRoot.CostumeHolder.Set.EDtlRootSimple::resetBack
 4a79122617962618	12.5x2	*须先兑换１件，\n才能成套购买	l:Pages.Frame.GachaTop.SubPages.GachaView.CategoryRoot.CostumeSetFree::show
 9f1977c54aca96f8	8.5x1	*已经有了吧	l:Pages.Frame.GachaTop.SubPages.GachaView.CategoryRoot.CostumeSetFree::show
+27b2b792cf837890	7x1	难度【HARD】	l:Pages.Frame.QuestTop.SubPages.FrontierMap.InfoUI.MarchInfo::setDifficultyLabel
+3f6fb69c10822c9a	7x1	难度【NORMAL】	l:Pages.Frame.QuestTop.SubPages.FrontierMap.InfoUI.MarchInfo::setDifficultyLabel
+90c7111c12a36f28	8x1	难度【NORMAL】	l:Pages.Frame.QuestTop.SubPages.FrontierMap.InfoUI.MarchInfo::setDifficultyLabel
+c1e41dabd7829752	6x1	难度【HARD】	l:Pages.Frame.QuestTop.SubPages.FrontierMap.InfoUI.MarchInfo::setDifficultyLabel
 a17ab13f3aef7794	3.5x1	*攻击！	l:Scenario.MiniGame.Volleyball.Body::playAttack
 eaea395ecacca3ac	5.5x1	*拦网！	l:Scenario.MiniGame.Volleyball.Body::playBlock
 90b3c282c150c451	7.5x1	*来接球吧	l:Scenario.MiniGame.Volleyball.Body::playReceve

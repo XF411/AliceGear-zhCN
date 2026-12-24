@@ -1,0 +1,9 @@
+h	sig	zh	ctx
+94d62cebe69a5f1f	6x1	兑换道具	m:item_window_message:0a287f4f
+1d1e3b3663cd762a	15x1	没有符合条件的道具	m:item_window_message:3d166794
+0763fab1626bec41	5x1	饰品	m:item_window_message:3e8432c7
+4d05de8ca091dc57	10x1	没有道具	m:item_window_message:3f0f329c
+2caf49fa726d6fd6	4x1	获取途径	m:item_window_message:331a68c6
+2cbda4700657cc38	9x1	插件详情	m:item_window_message:13924ecc
+771d10390cb5667a	{0} 5x1	持有数：{0}	m:item_window_message:a17007da
+90b8504a0e3de823	6x1	购买道具	m:item_window_message:c08fd057

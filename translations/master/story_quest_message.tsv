@@ -1,0 +1,995 @@
+h	sig	zh	ctx
+ec8da8b3b87536bd	10x1	训练关卡	m:story_quest_message:0a8e71ac
+6fa248a4991b0da5	14x1	如蜂飞舞，如虎撕裂	m:story_quest_message:0a58e306
+0327b08c3a619a7d	14.5x1	No.54 普通杂兵：标准1	m:story_quest_message:0a824ebb
+bb5ce53eb26f2673	4x1	VW（其他）	m:story_quest_message:0b0eb6a9
+e14b6f5108de72c6	9x1	岩石机关测试	m:story_quest_message:0b2f901f
+fadab54b0f01d3b0	3x1	赤字!?	m:story_quest_message:0b23eec6
+4918ae7328d11eea	7x1	迎来大团圆？	m:story_quest_message:0b98d675
+46111fdebc9eb29f	13.5x1	马蹄蟹之型属性亚种 出现	m:story_quest_message:0b7689db
+8e1bda88f48759fc	10x1	胡蜂之型属性亚种	m:story_quest_message:0bb5d8db
+a72ff2de201a7914	7x1	各种斯特里克	m:story_quest_message:0bcdfce6
+14f05bf07d8f3f30	26x1	stg021「小行星（90度）」确认关卡（04～07）	m:story_quest_message:0bff3913
+ac53b166269405d6	8x1	独眼巨人击破	m:story_quest_message:0c0f33af
+ccd8cd5704d6d710	8x1	打倒！丛云工业	m:story_quest_message:0c4e2adf
+c69aca6761fafe40	10x1	敌人逃往地图外	m:story_quest_message:0c425406
+183f7ed098dbd43f	7x1	VW火箭炮出现	m:story_quest_message:0cbe9531
+c57c0359819fd911	6x1	花园击破	m:story_quest_message:0cee2814
+50da316bd5ba72ed	20x1	stg032「海上赤城」确认关卡　阴天　雨	m:story_quest_message:0dd1235b
+f1af80d947c2f89c	7.5x1	联动5以外警告	m:story_quest_message:0de3b5b5
+9fef5e1ce39292d2	13x1	No.58 普通杂兵：收尾梅提弗拉	m:story_quest_message:0def8aa2
+4b831560e4d1b8b7	4x1	下集预告	m:story_quest_message:0e3b138c
+38293e6edcf2fce6	6x1	鼯鼠之型属性	m:story_quest_message:0e24c750
+baa5ec9d218e76b7	6x1	章鱼（暂定）击破	m:story_quest_message:000f8a42
+e1aca90568efe946	20x1	stg043「流动的燃素」确认关卡	m:story_quest_message:0f5475f2
+88dbacca52de10f6	19x1	048　崩坏大楼（太空碎片）　确认关卡2	m:story_quest_message:0fb3cddf
+794c782d743bd6e6	14x1	046_01　熔岩行星确认关卡	m:story_quest_message:1a6ba628
+f39c0ff3b079836c	15x1	成子坂制作所第一次武装强化计划	m:story_quest_message:1a25ec32
+fb38587c4c789e39	17x1	百岁兰·不明机（普通逃亡）	m:story_quest_message:1a66f6b4
+47c1f1a036b8cc7f	13x1	扫雷（六边形）	m:story_quest_message:1a230cc6
+56cd049a5497ab51	7.5x1	180确认关卡	m:story_quest_message:1a2992eb
+1df95c83d0685bdc	10x1	潘普拉属性亚种击破	m:story_quest_message:1a3090b9
+791efc320624f960	6x1	扩散的战祸	m:story_quest_message:1b5ee1f2
+ceaf867b3d0abf6f	7.5x1	燃烧特攻：100％	m:story_quest_message:1b844c4f
+f95286e367ef8c29	21x1	stg019「行星上空（90度旋转）」确认关卡	m:story_quest_message:1b524479
+74f951efbf209567	12x1	2段结构-实弹耐性（冷冻）	m:story_quest_message:1bc92be6
+6178baac06e0d103	21x1	stg016「宇宙港（有宇宙船）」确认关卡	m:story_quest_message:1c3f8060
+bdeebbe121a2d5ad	11x1	寄居蟹之型属性亚种出现演示	m:story_quest_message:1c8f68b9
+7b38144e84836f1b	7x1	各种方尖碑	m:story_quest_message:1c11931e
+631d1e5a46c92c54	6x1	各种蝎之型	m:story_quest_message:1cce0fda
+5660e5d3dfd98ce1	9x1	胡蜂之型特异型	m:story_quest_message:1ccecc98
+6feb19582bcb19bf	7.5x1	讨伐任务:第18项	m:story_quest_message:1cdbfb75
+d8d3a2389de19240	7.5x1	电击特攻：100％	m:story_quest_message:1ce98856
+41cf725a8eff511a	8.5x1	[SW]PV拍摄用-云海	m:story_quest_message:1d097bd3
+82ea8096971bb00c	15x1	180确认关卡3_重力统一＆TAB	m:story_quest_message:1d4456f2
+4e06f1fe70b91a48	19x1	049_02　崩坏大楼（沙漠夜晚　确认关卡	m:story_quest_message:1d066231
+1ec796d1fa530d20	24x1	stg043「流动的燃素」确认关卡　有敌人	m:story_quest_message:1de1da1c
+0f3ad422c76cf688	6x1	成子坂的丑闻	m:story_quest_message:1e4d82ac
+569ae19ef8cd9da8	8x1	化作盾牌而陨落	m:story_quest_message:1e966ee6
+4954679135f24e8a	10.5x1	胡蜂之型 出现演示	m:story_quest_message:1e7456e8
+a0f6fbcdd2429ac3	9x1	马蹄蟹之型击破	m:story_quest_message:1eba9c41
+fb52620cedac1627	9x1	追击！超空间战斗	m:story_quest_message:1f8088f1
+96b3ccca083c2af8	10x1	测试关卡_No.06	m:story_quest_message:2a9aa6c0
+92de74c0fb7b6c66	18x1	VICE WORKERε（突击＋大剑）	m:story_quest_message:2a9c07fa
+c44a1205c1c573ed	17.5x1	小游戏　赛艇　剧情2	m:story_quest_message:2a889c17
+476518090a628aac	7x1	猪笼草击破	m:story_quest_message:2a8108b5
+3aedaac3e9fab583	17.5x1	stg013_07「市区上空」确认关卡	m:story_quest_message:2aa2ae03
+b0679a712417b75b	4x1	VW（大剑）	m:story_quest_message:02b8fa82
+f98b7a1fb96accad	6x1	分支敌人测试	m:story_quest_message:2b86defa
+d00fe303a7bc8be0	13x1	大型VW（火箭炮＋钉头锤）	m:story_quest_message:2b377864
+7500b7eb0302b491	15.5x1	射击测试_狙击枪　Lv70	m:story_quest_message:2ceb1ae3
+e577511e43157715	8.5x1	个人测试用（N）	m:story_quest_message:2ddcda42
+a37cc7a000b9ec15	9x1	杂兵登场测试	m:story_quest_message:2df762d9
+08e4421558ab5827	8x1	成子坂的秘密武器	m:story_quest_message:2dfb1c00
+f802df2d247e08d7	13x1	篇章说明文（任务·常驻）	m:story_quest_message:2e3ace7d
+70e92b20a56b6ede	6x1	确信与重新调查	m:story_quest_message:2e48b11a
+fe1a6b2a6f767da9	4x1	移动限制	m:story_quest_message:02ecf9d6
+5e5fdfcc101beba9	7x1	各自的心思	m:story_quest_message:2ef389a9
+f66c45af15e8cfa5	7x1	设好的局	m:story_quest_message:2ef91784
+44024198d94c2d11	22.5x1	杂兵+VICE WORKERγ（突击＋护盾）	m:story_quest_message:2fe91167
+c9d012aa16356516	15x1	stg032「海上赤城」确认关卡	m:story_quest_message:3a0fd369
+2b45973114db37b1	7.5x1	杂兵+刻耳柏洛斯	m:story_quest_message:3a317a90
+b830600487a0ec5d	3x1	节点	m:story_quest_message:3aebd72d
+0f6b901fc1b1460c	13x1	千刃击破演示	m:story_quest_message:3b4f19f0
+2ddc69d183c1f90c	10x1	测试关卡_No.01	m:story_quest_message:3b9ca434
+a4509e3b6aceb805	12x1	争端！圣阿玛尔忒娅女子学院	m:story_quest_message:003b77f4
+9265396d5a84151d	7x1	蛇神击破	m:story_quest_message:3bd1c39d
+2556f910e468351a	11x1	关卡确认用（有敌人）	m:story_quest_message:3c6b7e28
+a0f3802b926135f8	9x1	像米饭一样洁白	m:story_quest_message:3c462647
+35820d272f8c7fda	6x1	新的任务	m:story_quest_message:3cfd1ef4
+0ef1ad2782c8beb2	6.5x1	杂兵+蝎之型	m:story_quest_message:3d5cbe89
+93accc055ff4ec08	14x1	stg028「敌方基地」确认关卡	m:story_quest_message:3d621770
+75f14476cb0e1d0e	5x1	英式欢迎	m:story_quest_message:3d861334
+bf064a04e1f77e0e	9x1	特殊关卡确认用	m:story_quest_message:3df91575
+146416cacc872608	2x1	盘算	m:story_quest_message:3e35be2e
+8f0b55eec6c1d0a0	4.5x1	敌人一览1	m:story_quest_message:3f42cd37
+c96a21c84aa7598c	13x1	stg027「雪山」确认关卡	m:story_quest_message:4a6527e6
+70fe6fc79b3506f7	9x1	政治风险	m:story_quest_message:4a8123a2
+a320de4f7cfdc7e6	4x1	PV拍摄用	m:story_quest_message:4b6c4ebe
+19064a8814a78dd2	7x1	新队伍结成！	m:story_quest_message:4bf0b04f
+ec00540bd47372c8	12.5x1	出发!!成子坂的最终兵器！	m:story_quest_message:4bfa2e62
+3c670a04e984cc93	7x1	蛇神出现	m:story_quest_message:4cd6f30b
+b7626ea2068a431e	13x1	stg031「云海」确认关卡	m:story_quest_message:4d08e3ff
+5400ceb0753373aa	9.5x1	杂兵+剧毒蛾之型	m:story_quest_message:4d364a06
+909392349cc13861	4x1	巨兽追击	m:story_quest_message:4dece7bb
+b60b5423921a9777	7.5x1	讨伐任务:第21项	m:story_quest_message:4e2a1012
+07f8544917d45174	5x1	战争的正义	m:story_quest_message:4e5f4aa1
+44fc9eb34d5460f7	7x1	inv功能测试3	m:story_quest_message:4e85e71c
+b46b4000003b4239	15x1	stg015「工厂地带」确认关卡	m:story_quest_message:4ece6b07
+421ea2ac38e23384	8x1	经过一段时间后分裂	m:story_quest_message:4f2839b8
+8398d37aec46b865	10x1	仅问答（旧规格）	m:story_quest_message:4f651499
+5ffa321e9798e3e9	8.5x1	D-VICE击破演示	m:story_quest_message:4fd7f07f
+ee0cc41b52e64d4b	9x1	维尔萨斯逃亡演示	m:story_quest_message:5a4eca47
+cf8c548bbd57464c	10x1	个人测试用（那须）	m:story_quest_message:5adbead4
+db9a2e3f45b17e74	17x1	杂兵从３个方向聚集登场测试	m:story_quest_message:5af0524f
+bc183159981342d6	5x1	业绩大好！	m:story_quest_message:5afc2c96
+c6d15cfc54d35c71	13.5x1	胡蜂之型特异型 击破演示	m:story_quest_message:5afdbbf3
+2c329bb6243dc2df	15.5x1	射击测试_狙击枪　Lv20	m:story_quest_message:5bec2a75
+9a5ea81c563734df	11.5x1	J1-铜蛇出现演示	m:story_quest_message:5c1bb9b4
+3cc135a5d9642d72	7x1	机关测试	m:story_quest_message:5c81ee6c
+c46a507324bb4c51	17.5x1	小游戏　赛艇　剧情3	m:story_quest_message:5d8fac81
+fa76876495e407c5	20x1	VICE WORKERζ（突击＋锤）	m:story_quest_message:5d9b376c
+6d968fc1d7ea7d7d	10x1	测试关卡_No.07	m:story_quest_message:5d9d9656
+97fee62d030ae13f	9x1	对手的新型武装	m:story_quest_message:5d91e88f
+48dd43da69a70069	5x1	理想的武装	m:story_quest_message:005d0237
+dcc3f9ca3577dc93	17.5x1	stg013_06「市区上空」确认关卡	m:story_quest_message:5da59e95
+9f187cc675977f3d	8x1	个人测试用（）	m:story_quest_message:5db62ecd
+4ff585b52c5f0dfa	9x1	剧毒蛾之型出现	m:story_quest_message:5e635ce5
+3e8b4915f24d0bb9	6x1	VICE来袭	m:story_quest_message:5e224595
+e444b95afdafd1e4	9.5x1	杂兵+小蛇神	m:story_quest_message:5f83e5e8
+4e339ba5c2d60b37	15x1	stg031「云海」确认关卡　傍晚	m:story_quest_message:5fbd4c11
+6e4ea162e90257a7	9x1	蝎之型特异型出现	m:story_quest_message:6a0e01cd
+83d875f4a6b702f3	8.5x1	[SW]PV拍摄用-海面	m:story_quest_message:6a0e4b45
+765e52d62078e135	8x1	花香飘，风乍起	m:story_quest_message:6a4f18bd
+605db19c9873dcb9	19x1	050_01　新市区上空　阴天　确认关卡	m:story_quest_message:6a0152a7
+c56f5693b452ab99	14.5x1	180确认关卡4 步枪弱点	m:story_quest_message:6a436664
+a52cb9ddd7d26d76	16x1	stg042「C2」确认关卡　有敌人	m:story_quest_message:6ae6ea8a
+9d5ab62efb934658	17x1	stg007「小行星」确认关卡	m:story_quest_message:6b38b0f6
+09c5180fb533d9c6	9x1	维尔萨斯再临	m:story_quest_message:6b34157d
+63e4a388bbf7edf5	12x1	2段结构-实弹耐性（电击）	m:story_quest_message:6ba3df69
+ee77607e695f251c	7.5x1	讨伐任务:第19项	m:story_quest_message:6bdccbe3
+e9d4068d4c4d7c22	7x1	重力特攻：50％	m:story_quest_message:6beeb8c0
+97f2359850b2033b	10x1	没有Actress的天空	m:story_quest_message:6c59d164
+0419b6781c0aa8f7	7x1	冷冻特攻：50％	m:story_quest_message:6c837cd9
+892acb7913219c4a	21.5x1	stg020「行星上空（180度旋转）」确认关卡	m:story_quest_message:6c5574ef
+57d505e8117ae92c	11x1	艾尔菲拉50　库里欧斯50	m:story_quest_message:6d2ea27d
+e43f7b9af37d5c9d	19x1	047_01　崩坏大楼（行星）　确认关卡	m:story_quest_message:6d6c96be
+af0cc03c0a184c6b	7x1	百科文嘉的懊恼	m:story_quest_message:6d22dca4
+b01c4d478c819052	8x1	扫雷	m:story_quest_message:6d243c50
+ac8f1ba7fa3022c2	14.5x1	[SW]PV拍摄用-云海（预设）	m:story_quest_message:6d638f5c
+a13e6086f74a8e8a	13x1	孔雀之型特异型出现演示	m:story_quest_message:6e42e2f1
+ce6a1a2036e48580	2.5x1	对象S	m:story_quest_message:06e48d30
+7c8e884cf65c741e	11x1	猛追！贵族山丘战	m:story_quest_message:6e277623
+f9aa96a55df0764a	5x1	各种凯布利	m:story_quest_message:6f2adc75
+6b0399e8a28cdb63	13.5x1	HP恢复100％发动（无上限）	m:story_quest_message:6f7db66a
+337fd478215fc70b	10.5x1	stg030_95_樱吹雪MAX量	m:story_quest_message:6f93fc17
+1ffd38314ca59590	6x1	各种章鱼（暂定）	m:story_quest_message:6fac912f
+977f4e8d15b7b228	5x1	能力的代价	m:story_quest_message:6fea7c7e
+45c76ca5514a39a3	7x1	永无止境的入侵	m:story_quest_message:7a321789
+da3424411ea339be	6x1	各种潘普拉	m:story_quest_message:7aa0ce47
+ccfa7f770f9bbb29	16.5x1	No.57 普通杂兵：仅杂兵关卡2	m:story_quest_message:7ae8ba34
+b813369745df9bca	6x1	有绝对警告	m:story_quest_message:7ae48523
+2f3bbf53c4400608	6x1	神啊，求求你	m:story_quest_message:7b491a49
+22e0be96914fe06d	8x1	独眼巨人出现	m:story_quest_message:7b080339
+019c8fdbd6d21625	7x1	VW火箭炮击破	m:story_quest_message:7bb9a5a7
+14640bb2c015541a	9x1	Actress的工作	m:story_quest_message:7c24de50
+39626bbfb52ea8b8	10x1	敌人图标确认	m:story_quest_message:7c28a089
+ea7b9b1f26a40f31	13.5x1	马蹄蟹之型属性亚种 击破	m:story_quest_message:7c71b94d
+49d6f5a455124fe4	10x1	VW（突击刀刃）	m:story_quest_message:7c09863f
+64935afff59875d3	26.5x1	stg022「小行星（180度）」确认关卡（04～07）	m:story_quest_message:7cf80985
+bdafe2efcfab439b	8x1	跨越逝去的生命	m:story_quest_message:7d5fd390
+35de4903539514e2	9x1	斯特里克击破演示	m:story_quest_message:7d7c8c1a
+d734ee40bd2ff427	11x1	狮鹫（暂定）出现演示	m:story_quest_message:07d8d9f3
+0e185d5a890bd972	14x1	通用Actress测试关卡	m:story_quest_message:7d89413a
+b6a533f6b3b18dfa	14.5x1	时间恢复100％发动（无上限）	m:story_quest_message:7dc81984
+00f77bd6e6ce9633	15.5x1	胜利条件：露伊卡４９个/全灭亦可	m:story_quest_message:7e36d337
+0de0cd62bdb6d455	5x1	最强的群体	m:story_quest_message:7e51e703
+cd68ff75781b595f	17x1	stg034「沙漠大楼远景」确认关卡	m:story_quest_message:7e087ace
+1c3251f278fd62c7	12x1	潜伏于黑暗的另一张脸	m:story_quest_message:7eec7e8a
+89bff16d34543173	9x1	stg030「海上」反转	m:story_quest_message:7f3e817d
+f0ebe1b4f43773cf	10x1	从今往后，一直……	m:story_quest_message:7f97734a
+0e15938caedbc323	25x3	面对VICE殖民地的威胁，成子坂制作所组建了\nActress事业者联合会，激战之末终于消灭敌人。\n平静之中，被隐藏的过去即将苏醒。	m:story_quest_message:7f529738
+285b5d3e7f402d5c	17.5x1	047　崩坏大楼（行星）　确认关卡	m:story_quest_message:7fd93950
+3336d3515564ed59	22x1	公司内部验证用，预设角色确认关卡	m:story_quest_message:7fdcdaf0
+163067e2216ef83a	7x1	讨伐任务:第5项	m:story_quest_message:8a1ea5e7
+49c53d36d7a6aa76	10x1	Flappy有终点	m:story_quest_message:8a9c1157
+57dc8a06fefb95ee	8x1	潘普拉属性亚种	m:story_quest_message:8a87a93d
+b3f54465e1e6c225	13x1	No.65 普通杂兵：收尾奇尔奴斯	m:story_quest_message:8a902e40
+305fcaa42fdfe1e4	15x1	来访！圣阿玛尔忒娅女子学院学生会	m:story_quest_message:8a906f8e
+4cd107dd3d3efee7	7.5x1	电击特攻：-50％	m:story_quest_message:8b3b51de
+397ff32608099650	11x1	立科沙阿拉戈克属性亚种	m:story_quest_message:8b958abe
+0cf018a5e28eede8	13x1	敌人测试篇　属性特攻	m:story_quest_message:8b16487f
+2c4dad9afb729041	14x1	边境-general关卡	m:story_quest_message:8c7b8c66
+a45cdac354b7b3c0	7.5x1	讨伐任务:第17项	m:story_quest_message:8c64e6e4
+8971469535c7c5e5	7x1	通讯员测试	m:story_quest_message:8c25111f
+646a377028c84ea0	6x1	不为人知的神	m:story_quest_message:8cc1f0db
+65dad97db6fd0486	4x1	操纵印象	m:story_quest_message:8d4c0d09
+b6c7c7b78dc7173e	6x1	花园出现	m:story_quest_message:8d7a1c2d
+b411fab1add20f8c	7x1	讨伐任务:第1项	m:story_quest_message:8d7361fe
+ee47703fd3773d7e	4x1	人事调动	m:story_quest_message:8d587364
+f853baba54735725	15x1	052_01　海底洞窟　确认关卡	m:story_quest_message:8db97fa0
+dfa17b2e3aa6aff2	12.5x1	046　熔岩行星确认关卡	m:story_quest_message:08de09c6
+bd72742e51435669	11x1	导弹游戏（战斗）	m:story_quest_message:8df1d54e
+59199f06ea5dd220	10x1	实况转播Actress！	m:story_quest_message:8dfdab97
+527497fff88d3e3e	14.5x1	武装配色变更测试/山野薰子	m:story_quest_message:8e69c0cf
+6665c59d98f393b0	3x1	再次接触	m:story_quest_message:8e297377
+abaebfadb5abcf0b	6x1	崩坏之物	m:story_quest_message:8eb6b037
+de49d8ae36a7ca91	13x1	My Sweet Actress	m:story_quest_message:8effa013
+ae5cef572d6e6442	5x1	真实的告白	m:story_quest_message:8f3f9560
+a720b1f67a4e6c28	17.5x1	stg030_87_夜间都市降雨量1.0+降雨量1.0	m:story_quest_message:8f461509
+b17b717eab919c17	17.5x1	058　卡门线木　确认关卡	m:story_quest_message:8fa1ad24
+1f427a40302b3907	5x1	各种海奎特	m:story_quest_message:9a0de02e
+cee5d7e6dd8fbff7	16x1	054_01　新宇宙洞窟　确认关卡	m:story_quest_message:9a79c6d3
+e646e40dac2c0b93	12x1	东京星区关系网	m:story_quest_message:9b6edbc0
+878a3aebf908bc97	10x1	激战!?裕美与弥生	m:story_quest_message:9b27cbe4
+0f197143002bf568	6x1	被制造的英雄	m:story_quest_message:9b33b589
+8ca902e36598a02a	9x1	VW（狙击枪）击破	m:story_quest_message:9b66d294
+c68a5229a8d2f90d	26.5x1	stg020「行星上空（180度旋转）」确认关卡（04～07）	m:story_quest_message:9b402482
+c73ddbd84528fe05	10x1	猎鹰特异型击破	m:story_quest_message:9baac62d
+9922d1352e2862a0	6x1	VW（锤）	m:story_quest_message:9bb1ab38
+344f87f77277386d	4x1	Q1测试	m:story_quest_message:9be5a86c
+be73ebaedf4c1418	21x1	stg006「太空碎片地带」确认关卡（08～11）	m:story_quest_message:9c2de09b
+41bd698e932b1d5c	8x1	一路追到成子坂	m:story_quest_message:9c4a0ffd
+37f51fbce9e167f6	8x1	化作无敌之盾	m:story_quest_message:9c5e7190
+50d680d4302ea27f	5x1	近距离迎击	m:story_quest_message:9c886c75
+de195ef0cc9f2ddd	5x1	凯布利出现	m:story_quest_message:9c077654
+58f7eeffd6568104	9x1	蔷薇之型出现演示	m:story_quest_message:9cd9d6e9
+a5f49d55a5b81a7e	6x1	各种九头蛇	m:story_quest_message:9cdc6f21
+a9644e8f20a9700d	7.5x1	讨伐任务:第13项	m:story_quest_message:9d715a4a
+f31dbcb9692adc3e	19x1	058_01　卡门线木　确认关卡	m:story_quest_message:9d1402ca
+eca4c2cacbe80b55	6x1	寄居蟹（暂定）	m:story_quest_message:9d188318
+0bc53633093b8b57	5.5x1	N1-BOSS（暂定）	m:story_quest_message:9df96ab4
+52d5ac8e57fdfd19	4x1	王女来访	m:story_quest_message:9e745f35
+71d0425df3744d0f	9x1	卡艾鲁拉女王击破	m:story_quest_message:09e46595
+01dc2306ca441f5a	8x1	穿行冥府神殿	m:story_quest_message:09eb4e1c
+e31dce23a0cd763d	13.5x1	052　海底洞窟　确认关卡	m:story_quest_message:9f0cd04e
+e5efe3d2d24003fd	5x1	援军到来	m:story_quest_message:9feddc8a
+71cee89f082205f0	4x1	凤凰雏鸟	m:story_quest_message:9ff9a2e7
+dab1fe4c410475a1	7x1	水面下的交涉	m:story_quest_message:0010ca96
+6d4a49b76d25727f	5x1	新的威胁	m:story_quest_message:10d22594
+9c7954521432b97f	18.5x1	055　虫洞（长）　确认关卡	m:story_quest_message:11c53887
+88f1c047c0805702	7x1	追溯	m:story_quest_message:12a56578
+e555746e27bc3585	11x1	马蹄蟹之型·不明机	m:story_quest_message:12aa655d
+f7ea6b77bdf4ca6b	9x1	人迹罕至处自有路	m:story_quest_message:12e8add9
+e3400c657f8bb728	19x1	stg023「外壁（90度旋转）」确认关卡	m:story_quest_message:12e40852
+72e37a9238472579	7x1	讨伐任务:第8项	m:story_quest_message:13b8b283
+b36888272a357b6a	7x1	杜拉罕击破	m:story_quest_message:14bd72c1
+71768874b23e4644	13x1	No.68 普通杂兵：收尾库里欧斯	m:story_quest_message:14f4bbe3
+7b1036efb5687b30	12x1	风纪委员长的突击检查	m:story_quest_message:14f4fa2d
+9ceff4f6e7203bcf	9x1	帕尔萨的集市	m:story_quest_message:15c8a161
+eeb2f2e3133ef1ff	14.5x1	059　住宅区上空　确认关卡	m:story_quest_message:16a8fc9e
+1036da016b248349	11x1	预定在正式发布时删除	m:story_quest_message:016da64d
+92c4ac3faca23fc4	9x1	突然，变异之物	m:story_quest_message:17bfe18d
+b0ca6049c52a13f8	5x1	双胞胎的秘密	m:story_quest_message:17e28fc4
+7da437bd46331c10	6x1	联系的余韵	m:story_quest_message:18ed4ce8
+8da4f3f634237e85	12.5x1	stg030_84_夜间都市降雨量0.7	m:story_quest_message:018ffdc0
+5d10994c790df883	10x1	不请自来的Actress	m:story_quest_message:019d3744
+6d7b33f0d7f51f2b	4x1	第一大股东	m:story_quest_message:20fed2ff
+4fa3c4093ce4f945	10x1	方尖碑特异型出现	m:story_quest_message:21ccb1c2
+7ffddde4434425ec	12x1	镰鼬之型属性亚种出现演示	m:story_quest_message:21d7dd3c
+851459d47cb7c7cc	11x1	帝国中野株式会社	m:story_quest_message:022e9a5e
+69db2e74f5a23fae	2x1	归来	m:story_quest_message:023ae433
+5ead84695295c3b4	12.5x1	马蹄蟹之型特异型 击破	m:story_quest_message:23b3457c
+76800764cdbfc712	8x1	VW（锤）击破	m:story_quest_message:23dab5f1
+fb98acc761ea85e7	11x1	舰船（多艘·普通演出）	m:story_quest_message:24dcaadf
+dd9a87d3eb441e22	6x1	没有资格！	m:story_quest_message:24f66898
+0f45e83e652dcb2d	12x1	角色3人 不带支援	m:story_quest_message:25ec5f5e
+b52f7edb7b4092db	10x1	测试关卡_No.20	m:story_quest_message:26cee676
+83d8afb4d1c99422	17x1	stg032「海上赤城」确认关卡　傍晚	m:story_quest_message:28ba7c87
+daab2918febc3a5b	23x1	stg039「星区船团气体」确认关卡　有敌人	m:story_quest_message:31a14dc6
+df62e138c4b92975	9x1	猫之家	m:story_quest_message:31f8d00b
+68bc53d19ecd4eae	10x1	寄居蟹（暂定）击破演示	m:story_quest_message:32a4f627
+3b24d86515e2106c	10x1	个人测试用（青山）	m:story_quest_message:33aa2f1a
+fd1662c47d8407a8	16x1	stg030「海上」确认关卡　四万	m:story_quest_message:33b99f42
+481e114b9cb6f609	8x1	镰鼬之型属性亚种	m:story_quest_message:33cef9fb
+114e9892100368d9	14x1	战舰出击测试（舰船·两艘）	m:story_quest_message:34ea1722
+94e10bfe5a708b8a	11x1	小游戏　劫持者	m:story_quest_message:34fe694f
+6a286666c416291a	12x1	镰鼬之型属性亚种击破演示	m:story_quest_message:35b45fcf
+d2fb44f4659c963a	5x1	防卫审议会	m:story_quest_message:35e41401
+0f76ca04b399e4a6	10x1	青蛙忍者，再临	m:story_quest_message:35f06a6c
+16d6255e2894cd44	21x1	stg035「星区船团」确认关卡　有敌人	m:story_quest_message:36cc89df
+2a0ef0d14630e2a9	14x1	主要为皮娜利亚/特异型 皮娜利亚	m:story_quest_message:36f22026
+bfcf027aa7a37206	11x1	海星之型击破演示	m:story_quest_message:37aebba6
+92e94f147e210c42	7x1	关卡单元测试	m:story_quest_message:37c5e087
+76c0447b1bd13297	12x1	VW（霰弹枪＋炸弹）	m:story_quest_message:37e35c19
+6e227d21aca06619	16x1	stg013「市区上空」确认关卡	m:story_quest_message:39c95b91
+5c6854b57d685e1a	6x1	巨大BOSS击破	m:story_quest_message:40c2d011
+5bbce128a5d994ce	11x1	马蹄蟹之型属性亚种	m:story_quest_message:40e46c8f
+0c1551df07bcca33	16x1	059_01　住宅区上空　确认关卡	m:story_quest_message:041d5370
+d60f30d12cb3a531	15x1	各种水母之型（旧：水母）	m:story_quest_message:41dcf4f3
+539cee06e6e596e6	14x1	主要为库里欧斯/特异型 库里欧斯	m:story_quest_message:41f510b0
+19ce4954f0506e7a	7x1	成子坂谍报战线	m:story_quest_message:42f75afa
+a5c0236983f27dd9	10.5x1	千刃_02	m:story_quest_message:43acf259
+b89012f71d8b5300	14x1	战舰出击测试（舰船·一艘）	m:story_quest_message:43ed27b4
+9f825a5a8e2d1701	11x1	小游戏　飞行员	m:story_quest_message:43f959d9
+c635a8934f6cdafc	10x1	个人测试用（黑泽）	m:story_quest_message:44ad1f8c
+4b54d5fc42586eb2	11x1	斧之型属性亚种出现	m:story_quest_message:45c97bcc
+9318e736200f916d	24x1	stg038「星区船团战斗光」确认关卡　有敌人	m:story_quest_message:46a67d50
+b18a766f616cc3a2	9x1	斧之型属性亚种	m:story_quest_message:46c0c9e2
+7247fbf15f37c642	7x1	所需的支援	m:story_quest_message:46ffe09d
+26bec445d4f6db78	9x1	各种立科沙阿拉戈克	m:story_quest_message:49e8fb9b
+27e61ea515f53612	10x1	测试关卡_No.08	m:story_quest_message:50f5b37e
+7cff0f21461ab760	12x1	角色2人 不带支援	m:story_quest_message:52eb6fc8
+51c8f3967fbe49ef	13x1	舰船（一艘·舰船出击演出）	m:story_quest_message:53db9a49
+a4d40d788725349c	6x1	没有你的店	m:story_quest_message:53f1580e
+b852f29199653ecd	11.5x1	蝎之型防御型_var_普通	m:story_quest_message:54b65e50
+338ac3a7c57fb093	8x1	VW（锤）出现	m:story_quest_message:54dd8567
+6898343f9fe42d30	17x1	百岁兰·不明机逃亡演示x2	m:story_quest_message:55b93b0e
+57fff60624cb592d	4x1	紧急事态	m:story_quest_message:57f9e269
+0c6f4e47c45257f4	10x1	方尖碑特异型击破	m:story_quest_message:58ef249a
+253bb685c8616df1	5x1	真理，探究	m:story_quest_message:59fe2712
+5b85f528fc405395	8x1	姐妹姐妹	m:story_quest_message:60e5bf52
+996b594ffaed52e5	10x1	鼯鼠之型属性出现演示	m:story_quest_message:60ee4d62
+726527e5b40442ce	10x1	给成子坂找赞助商	m:story_quest_message:60f1c13f
+9bb0092a45c6c8a3	15x1	059　住宅区上空　确认关卡2	m:story_quest_message:61afcc08
+30ff561b57d59c76	7x1	学生会长的祝福	m:story_quest_message:63f3cabb
+24b1e617f8af3395	13x1	No.67 普通杂兵：收尾梅提弗拉	m:story_quest_message:63f38b75
+adf7793b21ab4e0e	11x1	射击（战斗）	m:story_quest_message:63ffb462
+2e2f4f16989aefd9	7x1	讨伐任务:第9项	m:story_quest_message:64bf8215
+93277a390f4db051	4x1	拉斯克尔	m:story_quest_message:65a255ee
+d99407a5a12103df	19.5x1	stg024「外壁（180度旋转）」确认关卡	m:story_quest_message:65e338c4
+084b212a43db0fa4	17.5x1	056　虫洞（短　确认关卡	m:story_quest_message:66c20811
+a94fbb74b0e762dd	6x1	静止的时空	m:story_quest_message:67d51502
+457088a48e43b918	9x1	马蹄蟹之型出现	m:story_quest_message:69bdacd7
+ded195510c2dd460	10x1	通往目标之路	m:story_quest_message:71f7c3cb
+3687b93194ff22fb	10x1	鼯鼠之型属性击破演示	m:story_quest_message:071f23aa
+afa564906e12ae62	7x1	各种猎鹰	m:story_quest_message:75bfca14
+172ead8e3388d2f8	7x1	横向扩散的攻击	m:story_quest_message:75ebc940
+aef43b01096402b4	5x1	讨伐侵略	m:story_quest_message:75ff79ac
+dc47837868a8b259	9x1	共情链接	m:story_quest_message:077d0e8f
+b7f2d4fb91dc8643	7.5x1	D6-BOSS逃走演示	m:story_quest_message:077dcc85
+4896188741536c02	17.5x1	050　新市区上空　阴天　确认关卡	m:story_quest_message:78b4fd49
+71e12c090d797080	15x1	各种独角仙之型（旧：独角仙）	m:story_quest_message:78d7856c
+9c1ede5ffe4a3a03	4x1	经营合并	m:story_quest_message:78fab753
+a2f060155752ea0f	3.5x1	C验证用	m:story_quest_message:80de436a
+6f83024df5f88b91	9x1	各种马蹄蟹之型	m:story_quest_message:82aa9a79
+e64e248f0d177df8	8x1	无限接近洁白……	m:story_quest_message:84fa4122
+6b6ee1b2943a97d4	10.5x1	千刃_01	m:story_quest_message:85a62f80
+7b9f09ee09e9bd33	12x1	2段结构-实弹耐性（燃烧）	m:story_quest_message:85adbe45
+2186d8d1e267458a	7x1	电击特攻：50％	m:story_quest_message:85e0d9ec
+951fbb33a0857a63	14.5x1	054　新宇宙洞窟　确认关卡	m:story_quest_message:88cc693d
+c8e232782c1dfb32	7x1	猎鹰击破	m:story_quest_message:89d37d7a
+46e68aa2b0f80347	7x1	决死的机动防御	m:story_quest_message:89db742e
+4aca18e5f6eb589c	4x1	黑暗的背面	m:story_quest_message:90e21fa6
+62f56b65c180f759	15x1	stg033「沙漠」确认关卡　夜晚	m:story_quest_message:090f4a58
+6105b6445c37f3ff	13x1	奖励物品验证用	m:story_quest_message:91d2bbdc
+28c4a97d3739b291	14x1	stg013「花瓣纷飞」确认关卡	m:story_quest_message:91d7587c
+8f942db39f79fa69	7x1	VW盾之型击破	m:story_quest_message:92da0092
+b46462c69350f2eb	13x1	剧毒蛾之型属性亚种击破	m:story_quest_message:094b63cc
+0b17a58336d1dc4c	19x1	No.59 普通杂兵：开头易击收尾库里欧斯	m:story_quest_message:94e6db18
+535e32dc863a145b	9x1	测试侵入关卡	m:story_quest_message:94eae40f
+648a9e68d4a38b6e	10x1	＜未实装＞VW（大型）	m:story_quest_message:95b7c48b
+2622d43fb1b483e2	16.5x1	049　崩坏大楼（沙漠　确认关卡	m:story_quest_message:96ba9c65
+140fe2dce418b149	9x1	这就是如今的成子坂	m:story_quest_message:96f4d67f
+1bbfd800b7c7fd6b	15x1	2段结构-能量耐性（冷冻）	m:story_quest_message:097c8408
+fa5ea0095e3bd157	11x1	猎鹰属性亚种出现	m:story_quest_message:97e12e59
+f8657f1b53db29a3	13x1	有支援者（好友）	m:story_quest_message:100d556c
+83eedeb4ff6f9ea5	4x1	特例措施	m:story_quest_message:108f4bdd
+96a1d3050d5e8e06	9x1	各种卡艾鲁拉女王	m:story_quest_message:0108f5ff
+ac6fdaa5b013000e	14x1	粉色装扮的Actress	m:story_quest_message:109b35b0
+f28ead4b30501283	14x1	边境-timeatk关卡	m:story_quest_message:121f19c5
+01c7e36556120da9	9x1	独角仙之型属性亚种	m:story_quest_message:130b7443
+4d9e6d5fe946c17f	12.5x1	马蹄蟹之型特异型 出现	m:story_quest_message:135dcf3a
+f59a399360be0eb8	7x1	讨伐任务:第2项	m:story_quest_message:147a3044
+895f4173eca546fd	7.5x1	讨伐任务:第14项	m:story_quest_message:156db75e
+cdefd4de1890498d	17.5x1	stg030_86_夜间都市降雨量1.0+降雨量0.7	m:story_quest_message:164f44b3
+1325e0a1f8bd80c8	10x1	寄居蟹（暂定）出现演示	m:story_quest_message:187ab884
+48820e96b6dd4432	6x1	亲爱的成子坂	m:story_quest_message:192d799b
+00dae30781442533	15.5x1	065　舰船（多艘）　确认关卡	m:story_quest_message:223a6e1a
+ea3f51c924eb14db	8x1	2段结构-实弹耐性	m:story_quest_message:230dcc5d
+8522f0d19973e9db	9x1	立科沙阿拉戈克出现	m:story_quest_message:232ce36d
+c82e2ee05e9b7e9e	4x1	踌躇逡巡	m:story_quest_message:234d7fe5
+65ad8a8ff87680dd	6x1	BOSS测试篇	m:story_quest_message:238fe02d
+00ff417efd9ac77d	11x1	找不到的管理营养师	m:story_quest_message:239bac81
+87f485d42a1ecabc	4x1	某个疑惑	m:story_quest_message:244d502b
+ecf47eed65cba189	9x1	个人测试用（谢）	m:story_quest_message:246a9669
+34376bfc00ed4933	13x1	孔雀之型特异型击破演示	m:story_quest_message:278ebdab
+ca65ab2929f3aac9	16x1	stg006「太空碎片地带」确认关卡	m:story_quest_message:307f17ba
+d24c4e1e960caf32	4x1	双头之盾	m:story_quest_message:312e036f
+9056061874ad2af3	9x1	被藏起的整备记录簿	m:story_quest_message:313a7d02
+e0d8facb5e6b93eb	6x1	VW（大剑）击破	m:story_quest_message:316f1a1f
+b1f08629040ddd43	14x1	主要为梅提弗拉/特异型 梅提弗拉	m:story_quest_message:319fe43f
+3f89f6cd2efe2516	5x1	因果的车轮	m:story_quest_message:320d1576
+8bf8d3a8b2c5ed39	9x1	能战斗24小时吗？	m:story_quest_message:322c08eb
+3099d21c2136eedb	5x1	梦的终结	m:story_quest_message:324b7d11
+3c755faa4c967d95	11x1	海星之型出现演示	m:story_quest_message:328f29a9
+23b5dc24db48d0fe	6x1	inv确认用_sa	m:story_quest_message:329defbb
+b9036a197a89b26c	9x1	巨大BOSS　内部BOSS	m:story_quest_message:0334e710
+b0eb770307de0e10	14x1	中野黄金冲刺!!·后篇	m:story_quest_message:347d97be
+746144d566a13545	12.5x1	边境：杂兵区域3	m:story_quest_message:354db22b
+04e27be54f2cdd20	5x1	和平的代价	m:story_quest_message:360ad752
+7372bf180c9e9c41	13x1	海星之型属性出现演示	m:story_quest_message:367af994
+fd9be569b7d1d9e7	3x1	觉醒篇	m:story_quest_message:367bffa2
+f2a05b0ff69b3e50	13x1	与玩家正对时攻击	m:story_quest_message:382f092e
+7e8a5e50d03e7f96	7.5x1	讨伐任务:第20项	m:story_quest_message:392d2084
+a417a461d9c1fede	3x1	激动篇	m:story_quest_message:417ccf34
+172a902429335d63	12.5x1	边境：杂兵区域2	m:story_quest_message:424a82bd
+5d4160eb5e3bee33	7x1	遭遇	m:story_quest_message:437aa728
+5ca48c3055154cb2	10x1	追寻逝去的时光	m:story_quest_message:450a25e0
+6263ac806c2542e7	8x1	鼯鼠之型击破演示	m:story_quest_message:453a24d7
+ab8f458f820be498	5x1	流派的职责	m:story_quest_message:454c4d87
+2b630c20f660bb58	5x1	重逢与辞退	m:story_quest_message:458ee08e
+63d42293a2b4ceb3	8x1	宇佐元杏奈，退演	m:story_quest_message:459a9ee3
+497c74dc602ef13c	6x1	inv确认用_na	m:story_quest_message:459adf2d
+7e11cdc6dbcfb08e	14x1	No.62 普通杂兵：收尾塔奇＆奇尔	m:story_quest_message:0459c689
+ffae46c36edd023b	7x1	整备士与设计者	m:story_quest_message:463d4d94
+526b478db8a6b5b8	21x1	stg025「宇宙洞窟（90度旋转）」确认关卡	m:story_quest_message:0524b121
+54388f777a6577a9	16x1	百岁兰·不明机击破演示	m:story_quest_message:0533ac7f
+ededf38da45ef9d4	10x1	个人测试用（直井）	m:story_quest_message:536da6ff
+2ba642504367bc2e	5x1	群星的危难	m:story_quest_message:544a4f73
+9114211ecb580d0a	6x1	业务整改劝告	m:story_quest_message:549c9c17
+1821ad78ba22c2ef	7x1	方尖碑出现	m:story_quest_message:550aeffc
+9d7ecdf628cba5c6	15.5x1	064　舰船（普通）　确认关卡	m:story_quest_message:553d5e8c
+af7bf44532575d56	8x1	特命签约审计请求	m:story_quest_message:572f310d
+ba376a06a75a8d2c	6x1	预告篇（暂定）	m:story_quest_message:573b4f60
+9d79b13040acacca	6x1	潘普拉出现	m:story_quest_message:579c23d4
+3638d13a124c2a29	8x1	星区外壁调查	m:story_quest_message:594f818c
+4e9d804807b942a2	7.5x1	讨伐任务:第15项	m:story_quest_message:626a87c8
+73e10a317d922eb7	7x1	讨伐任务:第3项	m:story_quest_message:637d00d2
+bfbdbbef785474d6	8x1	鼯鼠之型出现演示	m:story_quest_message:641b9d5f
+3c0b06f45bc9234f	5x1	清白的证明	m:story_quest_message:642fa83c
+d2c8bf75d0a0a0fd	4x1	争端开始	m:story_quest_message:649e0ea2
+8eb7c0152149a831	11x1	No.63 普通杂兵：收尾塔奇	m:story_quest_message:649e4f6c
+328e98d9d4f23f96	10.5x1	有支援者（NPC）	m:story_quest_message:670a65fa
+b7109b5dd84a3feb	7x1	最优先击破目标	m:story_quest_message:674ad642
+c70960ebf161c711	7x1	桃色飓风	m:story_quest_message:679c0526
+70f8fc538b24b4b9	7x1	各种斧之型	m:story_quest_message:0706d12e
+cc37f53d4093d0bc	9x1	战火之门开启时	m:story_quest_message:707a3e19
+5e21d69ba5267515	16x1	059_02　住宅区上空　确认关卡	m:story_quest_message:731a63e6
+69439f3e8ab359b4	13x1	No.61 普通杂兵：收尾皮娜利亚	m:story_quest_message:735ef61f
+bbf7ea5a68421ef1	7.5x1	讨伐任务:第11项	m:story_quest_message:737f3b66
+766ceb742045ae1f	10x1	测试关卡_No.19	m:story_quest_message:743f0d11
+374ff90b8ab7f189	20x1	stg010「行星上空」确认关卡（04～07）	m:story_quest_message:754e45ae
+f063daf99f722b66	8x1	月遇丛云，花逢风	m:story_quest_message:0756b3ed
+c076bb7ba1caad8a	13x1	海星之型属性击破演示	m:story_quest_message:758bbcdb
+046e264588a6fdc2	14x1	杂兵登场动作测试	m:story_quest_message:759eeca2
+4b6fcdb501bc754b	5x1	反击开始！	m:story_quest_message:769a07d2
+32d6b6ddaa591c07	11x1	激斗！新宿地区防卫战	m:story_quest_message:773c4762
+d9e55328b40f70fe	25x3	人类曾因未知之敌VICE的攻击而濒临灭亡，\n凭借唯一的对抗手段Alice Gear与Actress\n脱离了危机，度过了一段短暂的平静时光。	m:story_quest_message:783f5321
+c58a60a617e54f31	16x1	VICE WORKERδ（狙击枪）	m:story_quest_message:786dec9d
+05304bbc4047e470	21.5x1	stg022「小行星（180度）」确认关卡	m:story_quest_message:825b15c3
+4227ccc5b0e16f97	7x1	燃烧特攻：50％	m:story_quest_message:828d1df5
+a1a7934224170cb4	10x1	归来的Actress	m:story_quest_message:832cbd88
+121c063ceac3d0e6	6x1	蝎之型击破	m:story_quest_message:836da4f8
+b894e4ac40402918	16.5x1	[SW]PV拍摄用-海上赤城（预设）	m:story_quest_message:836dee70
+ea80e17acd40a72e	8.5x1	D-VICE出现演示	m:story_quest_message:837bb79e
+5c4d8b652dc140dd	9.5x1	stg040「O多摩」反转	m:story_quest_message:0839b1eb
+a39424dfd0818119	18x1	049_01　崩坏大楼（沙漠　确认关卡	m:story_quest_message:840f338b
+666b5961661cd056	12.5x1	180确认关卡2_电击统一	m:story_quest_message:844d0748
+e6e88b720bdae5e4	6x1	夺回天空	m:story_quest_message:853a7451
+f7b9df052ae61b87	25x3	企业抗争的最后，成子坂制作所守住了头把交椅。\n而在其背后，未知的危机正逼近东京星区。\n面对日益增大的VICE威胁，是否有对抗的手段？	m:story_quest_message:0855a7ae
+2c491002fc96572c	10.5x1	stg030_93_树叶MAX量	m:story_quest_message:882bd110
+bdc9d9f82e799ecc	8x1	来自渊源的呼唤	m:story_quest_message:899f5b24
+4e0c0b839e15ca93	2x1	恸哭	m:story_quest_message:905f862f
+8e84d8c6662d4346	8x1	水母属性种（暂定）	m:story_quest_message:910f6120
+cee75dc73a88e320	25x3	击退大规模入侵后，东京星区重获和平。\n人类与VICE的决战之地，转向千夜星区。\n在过去交错的战火沙漠中，希望之光能否诞生？	m:story_quest_message:915cf614
+206b76cae77db0c6	15.5x1	胜利条件：塔奇布里10个/全灭亦可	m:story_quest_message:0931e3a1
+6bab2183b15ee4e4	12x1	水母属性种（暂定）击破演示	m:story_quest_message:935df6ec
+1c26caaa3f72cec7	16x1	No.55 普通杂兵：仅杂兵关卡	m:story_quest_message:938b1f01
+7874f37d100cdc9c	6x1	演艺工作	m:story_quest_message:943c76a5
+1a2f07d70f85c3a4	12x1	实装眩晕的库里欧斯特异型	m:story_quest_message:954b05bc
+c46ec4214aada958	6x1	相连的心	m:story_quest_message:0956d795
+0334795c53769e14	25x1	stg045「超巨大BOSS专用突击区域」确认关卡	m:story_quest_message:965d2448
+dbb8837bad681427	5x1	海奎特击破	m:story_quest_message:974b647b
+a8d818f8515b0531	8x1	送葬人	m:story_quest_message:978fdbbf
+e5a0f4513afc4a07	13x1	蔷薇之型属性亚种出现演示	m:story_quest_message:982c06d4
+34a861f9ac0ca150	15.5x1	胜利条件：皮娜利亚33个/全灭亦可	m:story_quest_message:998efe30
+a3df4d14c52519bd	5x1	海奎特出现	m:story_quest_message:1075fd5b
+8498e5611b9802c3	7x1	讨伐任务:第6项	m:story_quest_message:1317f45d
+58ba04caa788bb2f	6x1	内部功能验证	m:story_quest_message:1572dddc
+6f2db14fe5ea0814	8x1	各种胡蜂之型	m:story_quest_message:1673e1bc
+1c594cfb7209b6b3	10.5x1	stg030_96_纸屑纷飞MAX量	m:story_quest_message:1894cc81
+ca5cdcee0d4ddd0d	19x1	stg039「星区船团气体」确认关卡	m:story_quest_message:2314e228
+67f7e62199585ba9	6x1	无法逃脱之物	m:story_quest_message:2420bbfc
+d9146ce5760c4e08	13x1	剧毒蛾之型属性亚种出现	m:story_quest_message:2595ce87
+c6d6671a4941edee	6x1	黑暗的遗子	m:story_quest_message:02678a7a
+090390d335a8036c	17x1	百岁兰·不明机（世界逃亡）	m:story_quest_message:2706df04
+4ea6a10e2bdd667e	4x1	礼节性拜访	m:story_quest_message:2745c582
+ff7bb78fa70c9cb2	13x1	来自莫斯科的Actress	m:story_quest_message:2751bbef
+8efc37fe21398d4c	6x1	成子坂十字路口	m:story_quest_message:2994d39d
+1ca832faf227ee8a	9x1	反叛与解放的圆舞曲	m:story_quest_message:3289d018
+46bc4331aff3b1f0	10x1	测试关卡_No.18	m:story_quest_message:03383d87
+557ea3ead9fa7120	11x1	战舰出击测试（外壁）	m:story_quest_message:3387d33b
+0007d8f708d96fa7	12x1	小游戏　防御	m:story_quest_message:3393ad56
+5b4fe202d2253aa8	9x1	水母（暂定）出现演示	m:story_quest_message:3481c7c5
+f190ecbdbb7aa095	8x1	大博弈	m:story_quest_message:3560d16f
+7a024c0232a5af28	7x1	新队伍结成☆	m:story_quest_message:3643c776
+07cfd13721550137	13x1	于是……无人留下	m:story_quest_message:3657b91b
+3d4d8cdcff25fc8d	6x1	相克的命运	m:story_quest_message:3783f205
+bea32371adace25d	8.5x1	inv敌人测试	m:story_quest_message:3982d78a
+57c0d2c7b25a93cb	14x1	stg002「宇宙港」确认关卡	m:story_quest_message:4015e335
+cbddd217488b4ca8	16x1	贵族山丘控股	m:story_quest_message:4144f7e0
+7c38ca0530661007	5x1	期待的新人	m:story_quest_message:4246fc64
+2006079988a61a1b	7x1	增强的战力	m:story_quest_message:4267e1f9
+d8c3d100b65f862d	12x1	战舰出击测试（住宅区）	m:story_quest_message:4480e3ad
+43d530791ddb5ce5	14x1	主要为塔拉库萨/特异型 塔拉库萨	m:story_quest_message:4698d4a9
+47d95a8124aceba2	7.5x1	讨伐任务:第10项	m:story_quest_message:04780bf0
+17a8aba23c6dfc73	8.5x1	点移动后消失1	m:story_quest_message:4845fda1
+e572a177add95824	5.5x1	VW重型-01	m:story_quest_message:04945e66
+073722d187f4a0e7	8x1	成子坂赢不了	m:story_quest_message:5042f514
+8890f9ef33dc1369	11x1	斧之型属性亚种击破	m:story_quest_message:5127da0d
+71953fb132115466	18.5x1	杂兵+VICE WORKERδ（狙击枪）	m:story_quest_message:5340bf5e
+87f1d7e6d39086e4	10x1	潘普拉属性亚种出现	m:story_quest_message:5369f3e9
+d466ab3d01dd1ddf	20x1	stg038「星区船团战斗光」确认关卡	m:story_quest_message:5413d2be
+57a39913872c612b	12x1	奖励物品验证	m:story_quest_message:5488d0bb
+0d7323b256fd9aa6	10x1	测试关卡_No.10	m:story_quest_message:5580a5e3
+7ed77e13ba2da82f	4.5x1	inv测试	m:story_quest_message:6275ed4a
+f827d5b63758a3f9	9x1	猎鹰属性亚种	m:story_quest_message:6310a1c4
+64700f9469c5e92d	8x1	蝎之型属性亚种	m:story_quest_message:6512b77e
+0aa31c47e68bbfe2	10x1	stg030_91_海鸥LOD0	m:story_quest_message:6625b03c
+75285df3c5140171	4x1	反击开始	m:story_quest_message:6887b867
+8261efbe04e045ba	7x1	凯布利属性亚种	m:story_quest_message:7061a58d
+c6294f6dbdce106d	11x1	寄居蟹之型属性亚种击破演示	m:story_quest_message:7081f15a
+dd99a280209db306	12x1	巨大BOSS　内部卷轴	m:story_quest_message:7433d786
+350c98b867bcd8a6	19x1	056_01　虫洞（短　确认关卡	m:story_quest_message:7477a7ff
+869f72acf3641eab	11x1	江古田的偶像现身	m:story_quest_message:7529aac8
+afc692aefba58ebf	16x1	任务·常驻任务的关卡	m:story_quest_message:7531a46f
+8c07f12bbe2c41d5	12.5x1	stg030_83_阴天海面降雨量1.0	m:story_quest_message:7688cd56
+a2042d55c754ce18	6x1	镜像	m:story_quest_message:7717fa00
+eb0c771b6825008a	15x1	stg030「海上」确认关卡　夜晚	m:story_quest_message:7965bed7
+86ab911824223e74	8x1	如沙流逝	m:story_quest_message:7981ba93
+115fc7afc5962759	8x1	群星再度聚集	m:story_quest_message:8257b048
+d8afc707b37d1fcf	7x1	讨伐任务:第7项	m:story_quest_message:8307af12
+04f7340076e21e43	9x1	打击者测试	m:story_quest_message:8320c351
+b404d720f127875c	22.5x1	stg018「外壁建造中（180度旋转）」确认关卡	m:story_quest_message:8536d1da
+63364e16092d8bd8	14.5x1	061　陨石坑　确认关卡	m:story_quest_message:8617e10f
+d486de7eeae90eff	5x1	缺失与介入	m:story_quest_message:8689d94b
+2043ebe7e3204e50	9x1	成子坂，停业!?	m:story_quest_message:8744d316
+d167765276267a4d	6x1	防卫线的攻防	m:story_quest_message:8944b76e
+e7e70d1709b403e0	10x1	蝎之型属性亚种出现	m:story_quest_message:8962dbe4
+6781fd8c8a9002f2	15.5x1	胜利条件：库里欧斯50个/全灭亦可	m:story_quest_message:9038b21b
+119c3fe4edbff674	12.5x1	stg030_81_阴天海面降雨量0.3	m:story_quest_message:9130e051
+7fa0105a64cb210c	9x1	敌人锁定确认	m:story_quest_message:9226c1a5
+fe3585ce6dbd669b	5.5x1	AEGiS的裁定	m:story_quest_message:13993e34
+17829982763a9ff3	13x1	No.64 普通杂兵：收尾艾尔菲拉	m:story_quest_message:13997ffa
+78e178ad04261ae5	9x1	谜之过去，过去之谜	m:story_quest_message:14455cb3
+9b9ea11f59faa93f	9x1	海奎特属性亚种出现	m:story_quest_message:14802d66
+1cb8cb9defba64ce	8x1	镰鼬之型出现演示	m:story_quest_message:25220d01
+d7db56bdf88bb7f2	6x1	防卫目标测试	m:story_quest_message:29290bda
+0e173bfb2e2a5fba	9x1	剧毒蛾之型击破	m:story_quest_message:29646c73
+d98fdaed336718c8	1x1	谢	m:story_quest_message:29929c61
+4983e2bc11b57d65	11x1	鼯鼠之型（旧：鼯鼠）	m:story_quest_message:30378b08
+231b1f74a49dd585	3x1	黎明篇	m:story_quest_message:31163bbb
+90560589dac87a41	10x1	测试关卡_No.09	m:story_quest_message:35472c06
+1bf50d11eeb7e253	9x1	小游戏　皮皮	m:story_quest_message:44949dc0
+5ef9637531ff0fbd	6x1	VW（大剑）出现	m:story_quest_message:46682a89
+3c167d05a73d2e64	8.5x1	达斯维达尼娅	m:story_quest_message:49328eb8
+23a0c05ba2dd2f1c	5x1	未知之敌	m:story_quest_message:53278b6a
+91f52dbf3f240932	9x1	蝎之型防御种击破	m:story_quest_message:57871d5b
+d454ff7e5b4e16e6	11x1	狮鹫（暂定）逃亡演示	m:story_quest_message:57928a47
+ade4797139aa5c99	8x1	神宫寺真理，再临	m:story_quest_message:63426c25
+80ddb73267b1be16	6x1	最强之物	m:story_quest_message:69915e70
+a7c84cfed42c5a52	8x1	各种孔雀之型	m:story_quest_message:72128c75
+cca632db733c3f8f	7x1	来自中野的使者	m:story_quest_message:72446ed1
+69663399398416cc	4x1	志愿出击	m:story_quest_message:089043dc
+b3bd2c6835ea695c	13x1	成子坂的Actress雇用实态	m:story_quest_message:89861a67
+5eed731e76224d1b	17x1	stg032「海上赤城」确认关卡　夜晚	m:story_quest_message:90061be2
+98271b765d268f4f	5x1	失去与获得	m:story_quest_message:90846a65
+cf1ec5c6756e0693	7x1	瞄准大型！	m:story_quest_message:95477b65
+ad491a4a0cc00c71	9x1	stg030_92_鸽子LOD0	m:story_quest_message:112280aa
+50714a4227959905	7x1	安藤阳子，回归	m:story_quest_message:132898aa
+47d9cd63480d457c	12x1	导弹游戏（剧情）	m:story_quest_message:139540ed
+b05917259d222f94	11x1	旧运输巨龟击破	m:story_quest_message:140445c3
+9fcdfefbb8682622	11x1	我才不承认什么新队长！	m:story_quest_message:145122de
+acc1c00cce605a06	7x1	预备战力的去向	m:story_quest_message:172022cd
+c33cf95bbf7eb8ca	15x1	胜利条件：塔奇布里7个/全灭亦可	m:story_quest_message:174716f9
+1f63b29dec217346	10x1	贵族山丘的阴谋	m:story_quest_message:192046b5
+f5f7fc17601fde59	12x1	水母属性种（暂定）出现演示	m:story_quest_message:307417f8
+56695f9db3729f0e	20.5x1	杂兵+VICE WORKERε（突击＋大剑）	m:story_quest_message:338736bb
+b92fc33c5f1d6ec7	9x1	H2-BOSS（暂定）_逃亡战	m:story_quest_message:343220a9
+8af9dce0aa410f1d	12.5x1	边境：杂兵区域6	m:story_quest_message:452746a4
+25ae69cf3e99b468	4x1	愤怒的姐姐	m:story_quest_message:462933f9
+469f41f1f77d8415	9x1	通往千夜之路	m:story_quest_message:466023dd
+5c577c3aefe9ca84	7x1	指定击破数发动	m:story_quest_message:536738d2
+f618280badc8b1ee	5x1	野心的构图	m:story_quest_message:0557202a
+7d94f8044c8dca82	17x1	角色1人 有支援者（NPC1人）	m:story_quest_message:563506cb
+f02f832e6373729e	12x1	运输巨龟属性亚种	m:story_quest_message:571170b8
+71ca5af7867f474c	6x1	潘普拉击破	m:story_quest_message:581597c4
+c6cd17afab7b7fa4	6x1	章鱼（暂定）出现	m:story_quest_message:594328da
+c6bdb3f13b1968d3	21.5x1	stg026「宇宙洞窟（180度旋转）」确认关卡	m:story_quest_message:722381b7
+13421ef34222f91b	13x1	来自德克萨斯的Actress	m:story_quest_message:725010bc
+5ec405a3828216c9	8x1	镰鼬之型击破演示	m:story_quest_message:779158b2
+1a1c3f02ef32c466	17x1	孔雀之型属性亚种（暂定）出现演示	m:story_quest_message:818089cf
+cc7b1c55c3bea3a1	6x1	九头蛇出现	m:story_quest_message:846232d9
+4a3231919f85e364	10x1	孔雀之型出现演示	m:story_quest_message:857559f2
+3261218de02ade25	18x1	角色3人 有支援者（好友）	m:story_quest_message:00870082
+2a75ee4dcdc2c662	15x1	2段结构-能量耐性（燃烧）	m:story_quest_message:971811ab
+18f8422a3400cdd1	7x1	猪笼草出现	m:story_quest_message:01089722
+1e566dc067d10ce1	22x1	stg007「小行星」确认关卡（04～07）	m:story_quest_message:02497538
+c7ae2ad3c671be59	6x1	重逢之后	m:story_quest_message:3167134b
+849b12d542c87082	15x1	章节说明文（任务·常驻）	m:story_quest_message:03459336
+03ff20def9261161	20x1	055_01　虫洞（长）　确认关卡	m:story_quest_message:03709769
+2c261c41b9388ad8	5x1	听取证人陈述	m:story_quest_message:4150898d
+fecb70d7ba93ec4c	7x1	入侵之路，开启	m:story_quest_message:4221899e
+fdeb53279e1c560a	22.5x1	杂兵+VICE WORKERζ（突击＋锤）	m:story_quest_message:4480062d
+20dff953c5a374c4	15x1	stg008「森林山岳」确认关卡	m:story_quest_message:4778272c
+986643307980f542	6x1	VICE侵入	m:story_quest_message:6027125b
+691aeb6b415cb056	5x1	憧憬遥远	m:story_quest_message:7051837b
+f09a716b74601fe5	10x1	被盯上的Actress	m:story_quest_message:8029170f
+0330e8714bb2aad6	14.5x1	胜利条件：皮娜利亚个/全灭亦可	m:story_quest_message:8923835a
+e38d643c9cb7cd82	9x1	随暴风而去	m:story_quest_message:8992640a
+6f45c707019e6072	25x3	成子坂制作所大幅增员Actress并投资设备，\n正逐步发展为取代丛云工业的Actress企业。\n然而，也有人对此心怀不满——	m:story_quest_message:9631320d
+f7bfcecdcf9b2ffd	9x1	新生！成子坂制作所	m:story_quest_message:9932264e
+34daf946ddf51530	14.5x1	武装配色变更测试/四谷裕美	m:story_quest_message:17609175
+bb0f3c31d5e38506	12x1	主要为露伊卡/特异型 露伊卡	m:story_quest_message:21329955
+543f2a067422ff21	4x1	时间恢复	m:story_quest_message:24600844
+adf12f8e20b30f67	17x1	stg035「星区船团」确认关卡	m:story_quest_message:24792631
+c9ea11e7578f6165	8x1	成子坂紧急出动！	m:story_quest_message:29257503
+8cd8f58e7873b217	9x1	海星之型属性	m:story_quest_message:29541265
+e99473d3d6f603d5	12.5x1	边境：杂兵区域7	m:story_quest_message:32207632
+79774ba3c62ae2d0	9x1	维尔萨斯警报	m:story_quest_message:36951412
+895d0cba3a4be325	10x1	教程确认用	m:story_quest_message:41488939
+a144d4850305f80b	2x1	邂逅	m:story_quest_message:41922484
+e283e5bc0dea0c30	7x1	重要的人	m:story_quest_message:44176331
+2fc70cc833d64487	11x1	光荣属于莫斯科！	m:story_quest_message:50942670
+d6e57e5ba4473998	12.5x1	stg030_85_夜间都市降雨量1.0	m:story_quest_message:61487425
+f4b94355bed0564f	14.5x1	剧毒蛾之型特异型 出现演示	m:story_quest_message:62157333
+0f747567c3f6888e	11x1	旧运输巨龟出现	m:story_quest_message:63037555
+8b52bb9d46309b47	8x1	安全保障战略会议	m:story_quest_message:63561248
+6360a7e92011205b	14x1	边境-special关卡	m:story_quest_message:65182953
+7db3af697974790c	9.5x1	巨大BOSS　战斗全程2	m:story_quest_message:66867868
+2f9860c0e9bf6f1c	18x1	角色2人 有支援者（好友）	m:story_quest_message:77803014
+27ef0566e61b281b	12x1	stg042「C2」确认关卡	m:story_quest_message:78534564
+d6b33bef2173a26b	15x1	2段结构-能量耐性（电击）	m:story_quest_message:79167087
+f64d100cc483703e	7x1	前辈Actress	m:story_quest_message:84417991
+26204940f5d7a4b1	9x1	立科沙阿拉戈克击破	m:story_quest_message:91471285
+9194540db4e6a087	10x1	测试关卡_No.17	m:story_quest_message:93872016
+796a088a29ce1846	7x1	限时挑战	m:story_quest_message:97557602
+f7f406484f02ae58	4x1	章鱼（暂定）	m:story_quest_message:a0f2bdb3
+1143a71342c5e145	4x1	援救之手	m:story_quest_message:a3e28697
+16d75212f833d03b	14.5x1	剧毒蛾之型特异型 击破演示	m:story_quest_message:a3ec6ee0
+b86ebfd83f33dab3	7x1	关卡确认用	m:story_quest_message:a4f044cf
+555c764993b801db	5x1	离平静尚远	m:story_quest_message:a6e8a48a
+f91b9467821831b0	7x1	inv功能测试5	m:story_quest_message:a7e64229
+e8060ccd31542fde	19.5x1	stg040「O多摩森林」确认关卡　有敌人	m:story_quest_message:a8a81c7c
+22127a0bc6a4c454	8.5x1	inv剧情测试	m:story_quest_message:a08b8630
+b55eda45a39f4ae5	7x1	战舰出击测试	m:story_quest_message:a9a17524
+38e2c16aca205496	11.5x1	问答-脚本验证用	m:story_quest_message:a20feb8b
+15be6bde526ade2e	12.5x1	边境：杂兵区域8	m:story_quest_message:a29f6ba3
+f96034355fcd21ab	15x1	stg029「训练设施」确认关卡	m:story_quest_message:a46b46ca
+37c944b9dfd5cb5c	11.5x1	仅出现1个敌人的关卡	m:story_quest_message:a64b9c8d
+b4e9c5e050bba7c1	2x1	越境	m:story_quest_message:a73cef94
+87ee18309509cc74	9x1	卡艾鲁拉女王出现	m:story_quest_message:a78f8d00
+8b5ee63484c49d4b	3x1	跃进篇	m:story_quest_message:a81f6a01
+4149d97b407ae771	5x1	面临深渊	m:story_quest_message:a86e42f1
+4cb9f06c242a6cbd	17x1	战舰出击测试（虫洞·长）	m:story_quest_message:a338ceaa
+1c3c9b52c5d7f24d	7x1	各种猪笼草	m:story_quest_message:a380dceb
+ee740ac50b2acf9d	8.5x1	杂兵+蝎之型亚种	m:story_quest_message:a455ef33
+a249029997e3f4f7	6x1	马鞭草参战	m:story_quest_message:a0512b8d
+88461ce41a97b753	12x1	百岁兰击破演示	m:story_quest_message:a606fb24
+12987637a2318e77	14x1	主要为奥库帕德/特异型 奥库帕德	m:story_quest_message:a896b585
+fa9243855acd5cc9	10x1	孔雀之型击破演示	m:story_quest_message:a901ba48
+315a64680882d33e	6x1	两对姐妹	m:story_quest_message:a1911efe
+2bab105af2e0428c	6x1	丛云的继承者	m:story_quest_message:a2998b57
+5e0a94ee0d2c140e	8x1	杂兵+蛇神C	m:story_quest_message:a3382b2a
+cbf3504ae87ae0ae	11x1	关卡确认用（无敌人）	m:story_quest_message:a5622f92
+bb3b748d6acc3802	13x1	stg033「沙漠」确认关卡	m:story_quest_message:a30682d3
+145a8cfe0ce03cf2	14x1	小游戏　赛艇　VR	m:story_quest_message:a44174de
+86b7efb8138c517e	5x1	双胞胎的谋略	m:story_quest_message:a82752d5
+b7ef94345039c92d	12.5x1	敌人一览2（有固定炮台）	m:story_quest_message:a89014bf
+bed608c51bcacb7b	8x1	绕敌人做圆周运动	m:story_quest_message:a1265894
+310cf17bcc2e1202	15x1	stg011「宇宙洞窟」确认关卡	m:story_quest_message:a9764600
+1d0e757a02d5e2d9	11x1	战舰出击测试（云海）	m:story_quest_message:aa8e8281
+60d0050a685a7019	13x1	小游戏　射击	m:story_quest_message:aa9afcec
+1cb2ee961d4112f7	5x1	决死的觉悟	m:story_quest_message:aa54cabc
+88717535708cdda7	5x1	序章	m:story_quest_message:aa6146e9
+0b6578bf5d7f5b71	14x1	中野黄金冲刺!!·前篇	m:story_quest_message:aa19021d
+2c99281e1497d7c3	9x1	蔷薇之型击破演示	m:story_quest_message:aa078137
+1da3c49a434141de	9x1	个人测试用（mt）	m:story_quest_message:aaa37ea0
+418e8ca78c66786a	11x1	剧毒蛾之型属性亚种	m:story_quest_message:aafb577d
+b76d26cf365751dc	11x1	inv确认用1_inv1_001_01	m:story_quest_message:ab94be01
+ce9c70fb55bd008e	9x1	迅速、可靠、完美	m:story_quest_message:ab94ffcf
+aa2325827e52d88c	12x1	决战！VICE殖民地	m:story_quest_message:ab0444cc
+2f2c7b5aece924de	8.5x1	D-VICE逃亡演示	m:story_quest_message:ab916e92
+184993ef98a9fcf0	6x1	攻击准备完成	m:story_quest_message:ab8081a2
+cfdff646c908ad5e	13x1	有没有合适的人选？	m:story_quest_message:ab255951
+d55f59d66f1bd3f3	12.5x1	边境：杂兵区域4	m:story_quest_message:ab292788
+4c013e5e545d2b9b	9x1	代理权之争	m:story_quest_message:ac2fe8b2
+c3c91aa661169247	9x1	蝎之型防御种出现	m:story_quest_message:ac28d0ad
+4dbe099e36d2c386	6x1	两人的特训	m:story_quest_message:ac489d48
+76e99c55a2700034	10x1	VICE殖民地强袭	m:story_quest_message:ac6980d5
+050083b062845ff1	12x1	九头蛇·蛹击破	m:story_quest_message:acb822a6
+44205d8ab236c636	12x1	Actress联盟	m:story_quest_message:aced45bb
+be12d31bc51dafa9	10x1	背叛的世界，背叛的人	m:story_quest_message:acf93bd6
+35e184ec865df7b7	6x1	inv确认用_ko	m:story_quest_message:acf97a18
+ce89cc864e6b795c	14.5x1	小游戏　扫雷2	m:story_quest_message:adf738f5
+a3c710e7515f1e31	16x1	stg005「外壁建造中」确认关卡	m:story_quest_message:ae1b8219
+e15c3352198bd578	11.5x1	J1-铜蛇击破演示	m:story_quest_message:ae3e5c7f
+fcaee2d9cf84b75e	7x1	得分挑战	m:story_quest_message:aeccb13d
+d405e6bac6e373ca	14x1	VW（榴弹＋导弹）	m:story_quest_message:aeea0da3
+da68158c1887566e	7x1	斧之型出现	m:story_quest_message:aefec0cf
+acd8c89f74f4b86c	7.5x1	VW重型-01出现	m:story_quest_message:af5e6862
+b5f2ded0288b4aa6	5.5x1	宇时家 冬马	m:story_quest_message:af5ee8a1
+f3fe460d1d78c68d	5x1	修复与脱离	m:story_quest_message:af9c45a8
+e8ac0e85f4a5888f	3x1	侵蚀篇	m:story_quest_message:af72ae18
+9dd517bb8505a57c	8x1	超空间大门强袭	m:story_quest_message:af0386e8
+f817b3da2562d2cd	18x1	stg036「大厅」确认关卡　有敌人	m:story_quest_message:afc5d865
+10f7c19ba4cd48da	14x1	主要为塔奇布里/特异型 塔奇布里	m:story_quest_message:affb719c
+222ab9d5118b4679	15x1	stg033「沙漠」确认关卡　傍晚	m:story_quest_message:b1b32d3d
+f110d74011935336	5x1	决定性证据	m:story_quest_message:b02c24b9
+94257b5804390b50	10x1	个人测试用（酒井）	m:story_quest_message:b3b84fe1
+50c00cf48d36571e	4x1	出现演出	m:story_quest_message:b3caeebe
+3a3492827c874803	7x1	寄居蟹之型属性亚种	m:story_quest_message:b3eeab9e
+dfd1813aee0b79c2	10.5x1	个人测试用（k-tsu）	m:story_quest_message:b4d58bf8
+c25a98090a2d1221	9x1	小游戏　水管	m:story_quest_message:b4ec09b4
+2681a7ef7580e7b0	5x1	向敌人许愿	m:story_quest_message:b4f24dba
+bd7e773ae34a88cb	14.5x1	战舰出击short测试（市区）	m:story_quest_message:b4f877d9
+7bf76ab10f592c6c	12x1	后仰、击飞测试	m:story_quest_message:b4fe3363
+8c92b3e3f55042ff	17.5x1	射击测试_双联步枪　Lv20	m:story_quest_message:b5e24b59
+0437441cd53c03dd	22.5x1	杂兵+VICE WORKERα（突击＋刀刃）	m:story_quest_message:b6e040dd
+f72826e41eda15f5	9x1	维尔萨斯出现演示	m:story_quest_message:b6f2e779
+4dd75c2d54986a2e	4x1	传单背面	m:story_quest_message:b7f0463e
+992842095de46c28	2x1	加纳	m:story_quest_message:b7f609c2
+37b4418a86e6daba	5x1	合同当事人	m:story_quest_message:b09d8227
+d9f461f6e1834c20	12x1	大型VW（火箭炮＋大剑）	m:story_quest_message:b23e29de
+bf81f6d18aff0340	5x1	昔日的荣光	m:story_quest_message:b39f89a3
+aa26278ceb92c330	10x1	觉醒维尔萨斯击破战	m:story_quest_message:b39fd98a
+44e4537273f7a620	9x1	维尔萨斯击破演示	m:story_quest_message:b42e095b
+c641e711f55e819b	13x1	边境：杂兵区域10	m:story_quest_message:b55fd2d0
+ad403b35d3ad262f	17x1	角色3人 有支援者（NPC3人）	m:story_quest_message:b83b67e7
+b0bd75dabebf9870	6x1	逆转的世界	m:story_quest_message:b99a6892
+6d39f3fee430fad0	10x1	测试关卡_No.02	m:story_quest_message:b0205a60
+60349eecd81a42c0	5x1	旧影已远	m:story_quest_message:b324b110
+9d86c6750aba6067	5x1	个人测试	m:story_quest_message:b330fdbc
+179ee4f51bee83b2	17.5x1	小游戏　赛艇　剧情1	m:story_quest_message:b381cdad
+ef79f9b6b008d7e9	10x1	测试关卡_No.05	m:story_quest_message:b393f77a
+5fdddecbc6d53f4f	12x1	VW（突击刀刃）出现	m:story_quest_message:b402f254
+5f55f1c1901df7ac	13x1	舰船（多艘·舰船出击演出）	m:story_quest_message:b463b74e
+bb0b86ecd06c544c	5x1	凯布利击破	m:story_quest_message:b12444da
+60490c8e51478f59	7.5x1	VW重型-01击破	m:story_quest_message:b7283224
+6e0cb7d5b344ecd4	7x1	桑蒂的威胁	m:story_quest_message:b9215021
+d8af397a17ac311e	15.5x1	stg040「O多摩森林」确认关卡	m:story_quest_message:ba1db392
+1959fd0cb1653735	9x1	猪笼草属性亚种	m:story_quest_message:ba8c684b
+eba0ac096d15dde0	11x1	2段结构-能量耐性	m:story_quest_message:ba049de7
+baa19562085b2494	13x1	预设角色确认用	m:story_quest_message:ba86b197
+36d622089665b9c2	3x1	爱徒	m:story_quest_message:ba92fd3b
+7b655d652696f08d	5.5x1	蛇神C	m:story_quest_message:ba231a6b
+4db9e259233194b3	16.5x1	062　陨石坑90度　确认关卡	m:story_quest_message:bb333fa0
+c29701cf29ce916a	9x1	H2-BOSS（暂定）_普通战	m:story_quest_message:bc2b1345
+6c796e164a48eca9	16x1	066　T1-宇宙空间列车（有车头）	m:story_quest_message:bc5efbb9
+319c842169327680	14.5x1	射击测试_火箭炮　Lv20	m:story_quest_message:bc540772
+db52532533076a8c	5x1	以人为盾	m:story_quest_message:bd29ea46
+b0cd2d18718ad3f3	4x1	增益效果	m:story_quest_message:bd6959fe
+aed172f9f08e2409	14x1	stg036「大厅」确认关卡	m:story_quest_message:bd70778b
+4c37af154a67f847	11x1	舰船（两艘·普通演出）	m:story_quest_message:bdd5fb65
+d51b048bb8b367a2	7x1	刻耳柏洛斯击破	m:story_quest_message:be0d8d48
+dda958fedafabd80	10x1	飞回来吧！Actress	m:story_quest_message:be4c9438
+753c041831c7f55b	4x1	枫的觉悟	m:story_quest_message:be9a475c
+5df729ab8c711429	6x1	整备部的极限	m:story_quest_message:be58ea55
+ed61421b6e9c94a0	9x1	D-VICE,假击破	m:story_quest_message:be550a2c
+e85f071968d6a966	10x1	寄居蟹之型（旧：寄居蟹）	m:story_quest_message:beb88ceb
+c980e2c8dfacf145	6x1	九头蛇击破	m:story_quest_message:bf5b6efc
+a0fe109c41320cf5	5x1	水母（暂定）	m:story_quest_message:bff949a6
+58e1ed457646e1de	15x1	stg030「海上」确认关卡　傍晚	m:story_quest_message:c1d9d9b2
+13a9ac3ae0111e0d	17.5x1	射击测试_双联步枪　Lv70	m:story_quest_message:c2e57bcf
+0fb7011ed2df613f	10x1	运输巨龟击破	m:story_quest_message:c3b0dbab
+a4e949f289962c70	10x1	个人测试用（今村）	m:story_quest_message:c3d2bb6e
+8655564f6ee89a5a	13x1	小游戏　老虎机测试	m:story_quest_message:c3eb3922
+a11091a8828a1799	13x1	幸运女孩夜露酱	m:story_quest_message:c3f57d2c
+fe292d7bad6c32d3	16.5x1	战舰出击short测试（舰船·多艘）	m:story_quest_message:c3ff474f
+fba903ab7840645b	10x1	个人测试用（牟田）	m:story_quest_message:c4bf7f77
+e11271a947275b66	4x1	击破演出	m:story_quest_message:c4cdde28
+722f87c91bbd1612	7x1	蝎之型防御种	m:story_quest_message:c4ce9de4
+6f07e38a797b2cb3	19x1	stg034「沙漠大楼远景」确认关卡　夜晚	m:story_quest_message:c6b41dab
+4a33800db4c99117	13.5x1	狮鹫（暂定）,无合体逃亡	m:story_quest_message:c40cd73a
+844a5ee1ba244993	8x1	维尔萨斯逃亡战	m:story_quest_message:c42d34f0
+8eb9b5822d53e221	10x1	猎鹰特异型出现	m:story_quest_message:c44cc9ac
+efe3cd10a2bbc011	6x1	不自然的理由	m:story_quest_message:c046d036
+9815921cd0380191	9.5x1	N1-BOSS（暂定）出现演示	m:story_quest_message:c71ab6ae
+6eab8b1d337e0433	9x1	罚你打扫垃圾！	m:story_quest_message:c72b142f
+8affcb7a9cfee027	5x1	不动之敌	m:story_quest_message:c79ab2b1
+be9739af49835d5d	2x1	岩城	m:story_quest_message:c79cfd4d
+6f5b25d8590ca161	7x1	刻耳柏洛斯出现	m:story_quest_message:c90abdde
+852cc2d988f7fe97	4x1	操纵订单	m:story_quest_message:c94ba4ae
+6c1f60ca25f224f6	10x1	情报东京	m:story_quest_message:c95fdac3
+47f26f3f834db2c7	7x1	来自上海的电话	m:story_quest_message:c99d77ca
+3ca1b8d8fceaea6b	12x1	VW（突击刀刃）击破	m:story_quest_message:c305c2c2
+bb107440daa2c47e	7x1	敌人测试	m:story_quest_message:c437cd2a
+bbbf98d25d2d4e0c	16x1	小游戏　赛艇　联动	m:story_quest_message:c486fd3b
+fcd9a65ea9f720e0	10x1	测试关卡_No.04	m:story_quest_message:c494c7ec
+450837120ed1903c	9x1	尖端技术与现行技术	m:story_quest_message:c498b935
+61d98911e677594f	9x1	玩家测试用敌人	m:story_quest_message:c588bfd6
+70ab05ccb1df1f73	8x1	维尔萨斯击破战	m:story_quest_message:c4010b7a
+cf5db021e17a4585	10x1	测试关卡_No.03	m:story_quest_message:c7276af6
+016a5eff0d7ff496	7x1	D-VICE,逃亡	m:story_quest_message:c9523aba
+9823da32b10e59b4	9x1	斯特里克出现演示	m:story_quest_message:c24227c0
+d3c32c781ecf3acf	13x1	舰船（两艘·舰船出击演出）	m:story_quest_message:c36487d8
+6762f38c39b54e8a	7x1	掉落测试	m:story_quest_message:c535265f
+af403593311781b1	5x1	给羽翼以自由	m:story_quest_message:ca2edad0
+9da2e2745cb07cbd	10x1	运输巨龟出现	m:story_quest_message:ca93c2a2
+581bce864b2b4483	21x1	stg037「星区船团位置变更」确认关卡	m:story_quest_message:ca77471d
+eca3b8b764e102ec	11x1	舰船（一艘·普通演出）	m:story_quest_message:cad2cbf3
+89f034444baad807	4x1	违反规定	m:story_quest_message:caf809b4
+35d689471e0bdcc9	16x1	067　T1-宇宙空间列车（无车头）	m:story_quest_message:cb59cb2f
+9e079c5a50f5a163	14.5x1	射击测试_火箭炮　Lv70	m:story_quest_message:cb5337e4
+53db3469c835c91b	12x1	角色1人 不带支援	m:story_quest_message:cbe23e72
+e23c578870eaa062	15.5x1	063　舰船（特殊）　确认关卡	m:story_quest_message:cc340f36
+cc375a410e419954	17.5x1	stg013_05「市区上空」确认关卡	m:story_quest_message:cd1a8304
+9da4b191823121fb	6x1	随机发动	m:story_quest_message:cd03ad71
+58e52d3453f3af21	20x1	VICE WORKERα（突击＋刀刃）	m:story_quest_message:cd242afd
+14c479edba8aa6ca	6x1	VICE攻势	m:story_quest_message:cd431ec9
+1e6f09acbfdc5f2f	9x1	wave模式确认用	m:story_quest_message:cd818101
+a82c768965e3e287	5.5x1	T1-BOSS击破	m:story_quest_message:ce62e934
+4785ac2da79a5061	17x1	角色2人 有支援者（NPC2人）	m:story_quest_message:cf3c5771
+600a2a01b494d62d	7x1	inv功能测试4	m:story_quest_message:d0e172bf
+b6583972b7526067	4x1	处分双胞胎	m:story_quest_message:d1ef941c
+579715b68b1e27dd	10x1	点数不足	m:story_quest_message:d2f37fd8
+75e027ebe19f1d8b	4x1	随波逐流	m:story_quest_message:d03bdf02
+3940239b93c7748c	2x1	到来	m:story_quest_message:d4e5b601
+420bef3370fec127	25x1	stg037「星区船团位置变更」确认关卡　有敌人	m:story_quest_message:d8c2e8f3
+5f28c23bf64b795a	14x1	主要为艾尔菲拉/特异型 艾尔菲拉	m:story_quest_message:d8fc410a
+c7957cf54caf9477	8x1	巨大BOSS关卡	m:story_quest_message:d9cb81ab
+3fc40a8d973a5c1c	9.5x1	N1-BOSS（暂定）击破演示	m:story_quest_message:d34d5a27
+012aeb81faa8e8ad	13x1	stg030「海上」确认关卡	m:story_quest_message:d36c765c
+2aa642ac3aa9240d	7x1	方尖碑击破	m:story_quest_message:d37b319b
+85a1a6c13587c62e	11.5x1	杂兵+VICE WORKERα	m:story_quest_message:d43f1bbc
+612d1fdf6a9fe247	14x1	战舰出击测试（舰船·多艘）	m:story_quest_message:d43ffe3c
+2d635f50e6653077	9x1	海奎特属性亚种击破	m:story_quest_message:d56e6306
+9e279f84ee94bd3c	12.5x1	问答+剧情（新规格）	m:story_quest_message:d66c4523
+148b9b60231e9a10	8x1	双胞胎的挑战书	m:story_quest_message:d84da65a
+54b5b7c880b60b89	5x1	发现与追踪	m:story_quest_message:d89b753e
+767f009762c9a76d	13x1	stg003「外壁」确认关卡	m:story_quest_message:d91cb28f
+4b42b1773f78889e	12x1	百岁兰出现演示	m:story_quest_message:d101cbb2
+db464b56c33a1794	9x1	水母（暂定）击破演示	m:story_quest_message:d178f191
+cec39268a80957f3	7.5x1	杂兵+斧之型	m:story_quest_message:d352dfa5
+f9944cd7a608869f	19x1	stg034「沙漠大楼远景」确认关卡　傍晚	m:story_quest_message:d401b245
+3fd1569cba1dedbb	10.5x1	胡蜂之型 击破演示	m:story_quest_message:d472bc10
+a8af1a3067d2b5f0	12x1	VICE媒质验证用	m:story_quest_message:d508db1d
+c7bfce431511c381	10x1	跨越大门	m:story_quest_message:d804b67e
+8ceab8d71c39367e	10x1	创业！成子坂制作所	m:story_quest_message:d859d837
+9ea342fab35b7f29	12.5x1	边境：杂兵区域9	m:story_quest_message:d5985b35
+78744b064fd14204	6x1	为了远征	m:story_quest_message:d7561b1b
+7f6360d54f9364f6	3x1	飞翔篇	m:story_quest_message:d8759e8e
+6776f0970c46f48d	7x1	海奎特属性亚种	m:story_quest_message:d19659d3
+040b4a1b0451b235	7.5x1	D6-BOSS击破演示	m:story_quest_message:d64717a6
+7bf702bc3195a626	11x1	狮鹫（暂定）击破演示	m:story_quest_message:d774876f
+93191f7253e3c903	8x1	工作委托：000001	m:story_quest_message:d2601739
+3e31218af05ca583	8.5x1	小游戏　OBST2	m:story_quest_message:d3464448
+eb349581d86a734f	4x1	两条道路	m:story_quest_message:d3887218
+24aaa1a3f98762d5	8.5x1	点移动后消失2	m:story_quest_message:d6216802
+3df8c7cae35c2174	12x1	卧底猫	m:story_quest_message:da73f692
+8046b18fe5829efd	11x1	D-VICE（旧：i1-BOSS）	m:story_quest_message:dad9e122
+c55ac33e3c49c76c	13x1	战舰出击测试（崩坏大楼）	m:story_quest_message:dae4760e
+23e26c6ca0cca92b	14x1	小游戏　扫雷	m:story_quest_message:daf00863
+e2d49c59ec116e5b	5x1	星，来劲了！	m:story_quest_message:db4fadde
+aceaa9a73a893652	5x1	新队长上任	m:story_quest_message:db6eb043
+bb16bb81294ba3b2	4x1	对抗措施	m:story_quest_message:db28d824
+9785609273436b71	12.5x1	边境：杂兵区域1	m:story_quest_message:db43d307
+d0e0bcedefd2031c	12x1	九头蛇·蛹出现	m:story_quest_message:dbbf1230
+134ebcd7998e4689	4x1	征服帝国	m:story_quest_message:dbea752d
+33eb48330ef5b334	4x1	白色之战	m:story_quest_message:dbfe0b40
+9aaa0f4da05da6d9	12.5x1	边境：杂兵区域5	m:story_quest_message:dc2e171e
+21313212d92a15a2	11x1	狮鹫（暂定）有合体	m:story_quest_message:dc77a60e
+5b441a67e8a95856	11x1	白桃甘甜，中伤苦涩	m:story_quest_message:dc93cf59
+ceb7264e955e51a5	8x1	Alice Quest	m:story_quest_message:dc451c3d
+baee0627b60e6541	6x1	inv确认用_ts	m:story_quest_message:dc938e97
+6141c10c205fa391	10.5x1	D-VICE假击破演示	m:story_quest_message:dc965e04
+91eb8d6772012892	10x1	Actress交友作战	m:story_quest_message:dc2269c7
+ee0bd3ea40ed142c	4x1	从那以后	m:story_quest_message:dc03745a
+bd99cd7279438acf	6x1	观鸟的人	m:story_quest_message:dd1e328b
+73cb8a8ad44d6c5d	12x1	战舰出击测试（市区）	m:story_quest_message:dd89b217
+80d5c7b14ae1be55	9x1	独角仙之型击破演示	m:story_quest_message:dd9953c7
+ad21b3b548677b03	10x1	个人测试用（近江）	m:story_quest_message:dda44e36
+083f65a837b319be	9.5x1	D4-BOSS（暂定）击破演示	m:story_quest_message:de9f68b8
+e652bc13f2f33fd0	15x1	stg010「行星上空」确认关卡	m:story_quest_message:de717696
+e9ad0a95e5a27d51	7x1	Q1联动测试	m:story_quest_message:dea645b2
+2a257a5831fb22d6	3x1	阴谋篇	m:story_quest_message:df185a97
+47ccb97ecfbd85e9	4x1	迷惘的妹妹	m:story_quest_message:df206243
+2ea5219ea0107b00	14x1	主要为普露提斯/特异型 普露提斯	m:story_quest_message:df918513
+d62f0a1194f9d33d	4x1	人形敌人	m:story_quest_message:df972429
+83cf29bb58f78625	7x1	斧之型击破	m:story_quest_message:dfa8ddee
+922e164d9cc3dd02	4x1	死与孤立	m:story_quest_message:dff6b127
+495056efebe123ce	9x1	独角仙之型出现演示	m:story_quest_message:e0b8f332
+d1fb3ade6fb81d61	16x1	百岁兰·不明机出现演示	m:story_quest_message:e1a6e0a5
+eeb3e548530bec6f	18.5x1	048　崩坏大楼（太空碎片）　确认关卡	m:story_quest_message:e1bdacf3
+e9cc639a654918bd	5x1	主角换人!?	m:story_quest_message:e1f3e6e9
+ddf2e34bdbd5f8bd	15x1	2段结构-能量耐性（重力）	m:story_quest_message:e01f213d
+7008be423cd4fda8	15x1	060_01　港湾都市　确认关卡	m:story_quest_message:e3a57e77
+ccab020327d08adf	13x1	No.60 普通杂兵：收尾萨伊库德	m:story_quest_message:e3e1eb8e
+e82400a6b943e033	6x1	无绝对警告	m:story_quest_message:e3edd499
+78eda679d0a82ba5	18x1	stg030「海上」确认关卡　阴天　雨	m:story_quest_message:e4b2866e
+5af22f563a29486d	14.5x1	时间恢复100％发动（有上限）	m:story_quest_message:e4c1483e
+312892b730c5b490	7x1	VW盾之型出现	m:story_quest_message:e5dd3004
+1c38c7e1c3d97ee4	11.5x1	狮鹫（暂定）,无合体	m:story_quest_message:e5fa9acb
+5aa336510e6d2d56	13x1	千刃出现演示	m:story_quest_message:e6b61d5e
+f69c3ca81e6c8e23	47x1	BOSS确认用。按BOSS的原型主题分章归类配置。预定在正式发布时删除	m:story_quest_message:e6d58b4a
+f289bcb293d60c1c	16.5x1	stg030「海鸥+流星」确认关卡	m:story_quest_message:e6d068ea
+635cc431c7df2638	4x1	颠覆的立场	m:story_quest_message:e7e52f30
+68132bed63cfb28d	6x1	为了逆转	m:story_quest_message:e8fe9271
+ed34188f58d813ef	12x1	stg013「市区上空」反转	m:story_quest_message:e15a14de
+fb170eaf18e826a5	20x1	杂兵登场动作（弃用动作）	m:story_quest_message:e24c352a
+c15d710ed8352301	9x1	少女峰的鞍部	m:story_quest_message:e33b4633
+703ef52188cd2335	8x1	No.56 普通杂兵：	m:story_quest_message:e48c2f97
+e2821e1ff2aa7562	8x1	憧憬的Actress	m:story_quest_message:e52d8fea
+0362480bbb39c71c	25x3	秋季作战后的和平，不过是下一场战斗的开端。\nVICE大规模入侵步步逼近，内乱与恐怖袭击\n随之而起。战火尽头，Actress将看见什么？	m:story_quest_message:e65bc682
+e38fe1cd69b798ca	14.5x1	051　新山岳森林　确认关卡	m:story_quest_message:e80be0d8
+17ff775d7836f7b7	10x1	从地底爬上来	m:story_quest_message:e088eb29
+d9683cb9b748adb6	9x1	库里欧斯登场测试	m:story_quest_message:e521f133
+f39ab02130c2aa04	12.5x1	stg030_82_阴天海面降雨量0.7	m:story_quest_message:e637d0c7
+8f3e47b02654f383	5x1	混沌之中	m:story_quest_message:e758b6b9
+ee6cf47f2ab736c1	10x1	探测VICE！	m:story_quest_message:e2404bf3
+91bce6fe0f5fba49	15x1	stg031「云海」确认关卡　夜晚	m:story_quest_message:e7012b74
+2cb83f71050821f6	5x1	韵律帝国	m:story_quest_message:e7835af3
+3b00f0cc404afe70	14x1	各种镰鼬之型（旧：镰鼬）	m:story_quest_message:e12396cc
+f14f75c552d16e9d	15x1	各种海星之型（旧：海星）	m:story_quest_message:e91799a4
+306655298f4ad978	25x3	肩负东京星区防卫的民间最大企业丛云工业，\n因丑闻而消亡。Actress业界开始重组。\n成子坂制作所能否在激化的企业竞争中存活？	m:story_quest_message:e136029b
+07cbf6e67ed8ab74	2x1	平息	m:story_quest_message:e456822a
+982bd465260d2abf	13x1	蔷薇之型属性亚种击破演示	m:story_quest_message:e822864a
+8eff66f8b559c355	10x1	测试关卡_No.16	m:story_quest_message:e4801080
+e1647b902c73bc3a	7.5x1	讨伐任务:第12项	m:story_quest_message:ea766adc
+4347fd3a5db4b372	19x1	057_01　卡门线火　确认关卡	m:story_quest_message:ea13325c
+5b2b71865afab729	21x1	stg006「太空碎片地带」确认关卡（04～07）	m:story_quest_message:eb2ad00d
+efb001a7445f08cb	2x1	因缘	m:story_quest_message:eb4d3f6b
+775265eaf2a3bca7	8x1	VW战（预判射击）	m:story_quest_message:eb8f5ce3
+8dd4b93fc998d1b0	17x1	孔雀之型属性亚种（暂定）击破演示	m:story_quest_message:eb24bd35
+618b881c8e220424	6.5x1	第7年的相遇	m:story_quest_message:eb594106
+857f4ec0fef75463	7x1	各种测试用敌人	m:story_quest_message:ebd1c19a
+fa57cd8449e4eed2	10x1	各种运输巨龟	m:story_quest_message:ebdb5fb7
+a003c1b8753bcc83	8x1	电击特攻：-100％	m:story_quest_message:ebfcd83b
+985fb9475331a8a9	8x1	来自中野的挑战书	m:story_quest_message:ec20fb72
+59519490b7f272fa	9x1	VW（狙击枪）出现	m:story_quest_message:ec61e202
+8474fc570208742e	7x1	交错	m:story_quest_message:ec69eb56
+b004e0fb1785d669	12x1	武装性能测试：不期遭遇战	m:story_quest_message:ec533e29
+da0af64d166f0bfa	26x1	stg019「行星上空（90度旋转）」确认关卡（04～07）	m:story_quest_message:ec471414
+9bf0467940379c37	7x1	VW（狙击枪）	m:story_quest_message:ecb69bae
+29910bbc2bc10862	4x1	铠袖一触	m:story_quest_message:ecf62816
+f2fe37fe56386d01	7x1	巨大BOSS　外部	m:story_quest_message:ed3a863c
+ba68419291fbc1b0	14x1	053_01　火山带　确认关卡	m:story_quest_message:ed7ef645
+2db3869a849490f0	11.5x1	刻托斯（旧：N1-BOSS）	m:story_quest_message:ed19d3a4
+cf70519db60c0d87	7.5x1	D6-BOSS出现演示	m:story_quest_message:edef2783
+59d68e40bc668115	2x1	预兆	m:story_quest_message:ee1eabba
+a2f83c4f37aac2cd	11x1	猎鹰属性亚种击破	m:story_quest_message:ee9d5cbf
+877d89135925a0a5	15.5x1	胜利条件：艾尔菲拉10个/全灭亦可	m:story_quest_message:ee89cea6
+7d8889a4f10ace4b	6x1	第一个后辈	m:story_quest_message:ee3516d8
+0d97c49bc4dc29d2	18x1	角色1人 有支援者（好友）	m:story_quest_message:ee8961ae
+e8830a606f0704b9	9x1	共同的敌人造就朋友	m:story_quest_message:ef872805
+613805d9ec82f36f	7x1	接下来只需取胜	m:story_quest_message:ef935668
+78829e810a3f1044	12x1	2段结构-实弹耐性（重力）	m:story_quest_message:f2aa8ed3
+36c3cc297cdd2ce2	9x1	各种剧毒蛾之型	m:story_quest_message:f2c06ef6
+8ff3b4e55d77e85d	8x1	小游戏测试	m:story_quest_message:f2e6d268
+a3737f9a67c33da3	10x1	各种百岁兰	m:story_quest_message:f5adaaef
+3f48bd0db93bbb2c	2x1	天变	m:story_quest_message:f6e32dc4
+0396546f6bb1a60c	10x1	加纯预设验证用	m:story_quest_message:f7d973fc
+6a90f8167185e6a8	17.5x1	057　卡门线火　确认关卡	m:story_quest_message:f8a69db2
+9fe3f755a0bf6b1f	7x1	来自过去的信	m:story_quest_message:f9eceee8
+66093e555c84a3b2	11x1	搭配套装	m:story_quest_message:f9f89085
+10b7b94778090f96	10x1	近距离接触	m:story_quest_message:f18ee9dd
+3f3a582578160c82	6x1	重逢的姐妹	m:story_quest_message:f23d44c7
+29faa210dc2aa3e8	¤ 20.5x1	¤艾尔菲拉50　库里欧斯50 掉落敌人不足	m:story_quest_message:f34a37de
+5eca4b9653bd8271	4x1	野兽的本性	m:story_quest_message:f34cd72a
+446d5c9173887a69	14x1	会议热热闹闹，却无定论	m:story_quest_message:f42b8d1e
+87017c932249595d	11x1	谋略！赤坂地区争夺战	m:story_quest_message:f043e380
+b162cd5595aeb58d	6x1	蝎之型出现	m:story_quest_message:f46a946e
+3e8e94e0c1c20dfb	14.5x1	[SW]PV拍摄用-海面（预设）	m:story_quest_message:f46adee6
+dd6ad09ce6ef4bb6	5.5x1	T1-BOSS出现	m:story_quest_message:f49d0825
+6e57be68a091ffc8	21x1	stg021「小行星（90度）」确认关卡	m:story_quest_message:f55c2555
+2d2185a182989905	7.5x1	重力特攻：100％	m:story_quest_message:f58a2d63
+9b06541cbcc8c0bc	10x1	贵族山丘的反击	m:story_quest_message:f72e2799
+31769e6de3728796	7x1	生与死的夹缝间	m:story_quest_message:f92e43e1
+2b27665c089d6ca6	13.5x1	060　港湾都市　确认关卡	m:story_quest_message:f110d199
+5229ce3f4c16ae12	22x1	stg017「外壁建造中（90度旋转）」确认关卡	m:story_quest_message:f231e14c
+f903eeb7a9cfdda8	13.5x1	胡蜂之型特异型 出现演示	m:story_quest_message:f543edeb
+d3c75faa9c249ec6	13.5x1	HP恢复100％发动（有上限）	m:story_quest_message:f674e7d0
+552f411fd0b222ea	7.5x1	J1-铜蛇	m:story_quest_message:f834c074
+1c06f2a0c0e5fc1d	2x1	蠢动	m:story_quest_message:f2708c66
+1dc7edf2c165c8dd	10.5x1	[SW]PV拍摄用-海上赤城	m:story_quest_message:f3071aff
+b988e3e87e1c4e9c	13x1	武装性能测试：索敌功能确认	m:story_quest_message:f5480f68
+58db222e2864db1c	9.5x1	D4-BOSS（暂定）出现演示	m:story_quest_message:f9147c29
+c2a1d9fded64f26a	7x1	星辰已降临	m:story_quest_message:f55080de
+3c85143a182f109e	16.5x1	胜利条件：普拉奈尔33个/全灭亦可	m:story_quest_message:f94977d5
+6644743656db25c2	20x1	048_01　崩坏大楼（太空碎片）　确认关卡	m:story_quest_message:f308031d
+54fda3ac4c11bf37	7x1	各种蔷薇之型	m:story_quest_message:f658828f
+3f55d05a47372ef2	10x1	stg030_90_海鸥LOD1	m:story_quest_message:f841259f
+dff49b3ed8ac1619	9x1	蝎之型特异型击破	m:story_quest_message:f3075077
+50a9b3d77ab2eadd	7x1	我们也要！	m:story_quest_message:f3464907
+1050ddd4a5075d94	9x1	旧运输巨龟	m:story_quest_message:fa0a24ef
+57817837cfe3adb4	14x1	都会流忍术，包在我身上	m:story_quest_message:fa4b3d9f
+4073d4739d3c874e	7x1	杜拉罕出现	m:story_quest_message:fa8b8dce
+6f30e1336bfa7140	16x1	051_01　新山岳森林　确认关卡	m:story_quest_message:fabe4f36
+fc4ccf3d9561fe00	12x1	射击（剧情）	m:story_quest_message:faf6e5d8
+ff8dcf6d402f7e3d	11x1	踢馆，也要软绵绵	m:story_quest_message:fafa9b01
+cd0995f405ba1b23	21x1	180确认关卡5 短构成TAB＆属性统一	m:story_quest_message:fafc7bf5
+d10f4a6ccf00681d	12x1	大型VICE WORKER验证	m:story_quest_message:fb7cbcf0
+fb0a46c20a69f8ad	7.5x1	讨伐任务:第16项	m:story_quest_message:fb63d672
+4d5ccd07968c5aea	8x1	会议赛跑	m:story_quest_message:fbc6c04d
+57fcdb9bcc47c6ed	7.5x1	冷冻特攻：100％	m:story_quest_message:fc3c6148
+743c6831d610acfd	16.5x1	诺艾尔·瓦尔冈德（旧：D4-BOSS）	m:story_quest_message:fc9d8b96
+b58cba84f08255ed	14x1	边境-stopper关卡	m:story_quest_message:fc1178e9
+db2e975b997d015a	5x1	黄金时间	m:story_quest_message:fcab0454
+c0dc8989d3ea8604	12x1	时间轴战斗测试	m:story_quest_message:fd9b21c1
+48b6c25c35e9d133	9x1	成子坂，违规败露!?	m:story_quest_message:fd26f986
+115ed6bd7bdce93b	13x1	No.66 普通杂兵：收尾奥库帕德	m:story_quest_message:fd971ed6
+21d7ec15e1d21c1d	7x1	讨伐任务:第4项	m:story_quest_message:fd199571
+39af3346e4461771	5.5x1	D4-BOSS（暂定）	m:story_quest_message:fd443653
+dfd06553e910fdbf	10x1	觉醒维尔萨斯逃亡战	m:story_quest_message:fda00835
+dcb393fc54b2af80	10x1	蝎之型属性亚种击破	m:story_quest_message:fe65eb72
+5ad59f79d5e85022	4x1	昔日漫步	m:story_quest_message:fe812af1
+b8ccda104a13d39e	8x1	联盟结成	m:story_quest_message:fe986bb2
+0e7ffab4c5af3234	7x1	未能传达的声音	m:story_quest_message:fe4387f8
+c95d871d8c3af3b3	7x1	粉风队	m:story_quest_message:fe95549c
+d3b30c2250c02b4b	7x1	猎鹰出现	m:story_quest_message:fed44dec
+7e7e299707604d35	5x1	突入宇宙岛	m:story_quest_message:fedc44b8
+597f8d6b2da1f651	11.5x1	stg030_94_树叶MAX量x2	m:story_quest_message:ff2ce186
+16309e2a1c6759a1	9.5x1	巨大BOSS　战斗全程1	m:story_quest_message:ff8f29d2
+665aac2e7d6c2bb9	13x1	千刃逃亡演示	m:story_quest_message:ff143bd6
+c2ae42709c377577	12.5x1	053　火山带　确认关卡	m:story_quest_message:ffcb59ab
