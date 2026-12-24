@@ -1,0 +1,108 @@
+h	sig	zh	ctx
+b04ff6b232584ddd	12x1	上身主动技能	m:battle_message:0ac8626c
+1be183619e2e9a86	2x1	撤退	m:battle_message:0bdd331f
+1592ba5a5ec012d6	{1} 10x1	到达目标点：还有{1}秒	m:battle_message:0fcfbaf6
+c5c2be5c612fa2ca	13x1	经过一定时间后将复活	m:battle_message:1b199fc2
+5bb8d24439ce67ce	4x1	重新开始	m:battle_message:1d2efe96
+5b3a061a2f3b91dc	6x1	预计剩余时间	m:battle_message:2b3ba368
+c82954e35edc85fb	14x1	调查蓄力攻击的威力	m:battle_message:2fcd1cbe
+aad6bfdf2617b48c	{1} 13x1	怒涛般的连续{1}次完全回避！	m:battle_message:3ecdd846
+5bb10e77ee825baa	13.5x1	【特别奖励（竹）】GET！	m:battle_message:003fd90a
+4b7dc351be82b259	19x3	选择「放弃」后\n将失去目前已获得的道具，\n并视为任务失败，确定吗？	m:battle_message:3ff7ab8c
+c58bcb0e9e88e99c	4x1	进度报告	m:battle_message:4ca1e0c8
+c397ddc1b130ae0f	15x1	左右滑动即可闪避	m:battle_message:04e49114
+211eefd0904d6cf0	{1} 9x1	达成{1}次完全回避！	m:battle_message:4ea72cc9
+728e026d3e38e4c8	18.5x1	再次阻止蓄力攻击（剩余1次）	m:battle_message:5fa7e831
+20dd9f8b88eed7b5	8x1	好友支援	m:battle_message:6a0bd36b
+91c82084f6e4d536	3x1	SP不足	m:battle_message:6c628bcc
+69f70fc49d9ff788	3x1	未发现	m:battle_message:6fb4489d
+67c2c30545472c3f	5x1	战略撤退	m:battle_message:7c92255d
+e25b669bbc1225c2	{0} {2} {3} 8x2	限制时间：{0}分\n击败{2}只【{3}】	m:battle_message:07cbe095
+4e11520aa9778414	8x1	SP技能自动恢复	m:battle_message:7e058961
+2fb26cb393faa08b	18x2	双点（指）拖动＝移动镜头\n双指捏合/张开＝缩放镜头	m:battle_message:7f0edcd1
+db6b151da8388bfb	5x1	重新开始	m:battle_message:8d3f4fdf
+10b043fbe10aa3f8	10x1	已比通常难度减半	m:battle_message:8d6c6931
+5535bd54f8245f79	14x1	击破【蛇神/TTG】	m:battle_message:8e569ba9
+27198628dd674a38	16x4	选择「重新开始」后\n将失去目前已获得的道具，\n并从最初的区域重新开始\n确定吗？	m:battle_message:8f7e925b
+84b412fcbd0ff0b2	14x1	进行回避，不要被子弹击中	m:battle_message:9dedc0ae
+192d33c4c563add5	{2} {3} {4} 8x2	在{4}内\n击败{2}只【{3}】	m:battle_message:9ec2b12f
+be67df77e5ee5ecb	16x1	击破【剧毒蛾之型/TTG】	m:battle_message:12ad350e
+a0277fee560a57fc	7x1	继续	m:battle_message:18f8d71e
+77540029cad6bdf2	13.5x1	【特别奖励（松）】GET！	m:battle_message:21a020be
+c54341c5443ebefa	9x1	发动必杀技	m:battle_message:22aa0371
+12b8d86c828a6c45	{1} 9x1	任务时间：剩余{1}秒	m:battle_message:22d38400
+67b064138f7ca3ab	4x1	敌方攻击	m:battle_message:23b336aa
+074b77e385c3c44b	23x3	是否开启援护功能？\n目标变更和冲刺控制将变为自动，\n以更简单的操作享受高速战斗	m:battle_message:31a0db6e
+45134de18f436420	12x2	是否重新开始战斗？\n战斗中的敌人将减半	m:battle_message:33a8dd2f
+b060563358390b56	14x2	撤退后\n将失去下列已获得的道具	m:battle_message:34e2bfa2
+c9c43b2b5c3dae7a	13x1	达到一定值可伙伴链接	m:battle_message:38fff814
+59b52913e873a07c	{0} 10x1	达成{0}次完全回避！！	m:battle_message:39a01c5f
+fcb61e93624399f3	15x1	伙伴链接后冷却时间无效	m:battle_message:39f871bb
+c7503afca9afba0e	12.5x1	阻止3次蓄力攻击	m:battle_message:46b614d9
+c22cb53eeb2deafa	{1} 13x1	奇迹般的连续{1}次完全回避！	m:battle_message:49cae8d0
+cfb8b33455ae2b31	7.5x1	【贝壳】GET！	m:battle_message:56f78c57
+ae63abfa64cf39cf	{7} 13x1	在{7}内尽可能多地击败敌人	m:battle_message:60cbc423
+c92812bad4ae2d39	22x3	进行「战略撤退」后状态会下降，\n并以出击时的情况返回地图画面\n确定吗？	m:battle_message:67eaeaef
+c7781584c7379f8a	{0} {2} {3} 8x3	＜讨伐作战＞\n限制时间：{0}分\n击败{2}只【{3}】	m:battle_message:70ccd003
+ce5bff2c8f9b00da	16x1	击破【VICE媒质】	m:battle_message:89d2f744
+a8714ea124cd38af	13.5x1	【特别奖励（梅）】GET！	m:battle_message:92ebbaa4
+5593e1bc97270d57	16x1	熟练训练的状态将被重置	m:battle_message:93ee7a47
+25adf32f596885c8	{2} {3} 8x1	击败{2}只【{3}】	m:battle_message:99af7536
+383dd715a88abfd2	8x1	援护功能选择	m:battle_message:135d7ec0
+525a6f87529fb9ff	8x1	向上滑动	m:battle_message:153dc1ad
+2c3bf924e14c1b98	6x1	进行中的任务	m:battle_message:281f418c
+05038d5070bd5576	10x1	近战战斗导航员	m:battle_message:363a2df5
+de0d327a33ba5d84	4x1	未链接	m:battle_message:399a39cd
+98f4084fa76ae279	2x1	复活	m:battle_message:435d0974
+acc78cf41aa89536	{0} {1} 4x1	{0}分{1}秒	m:battle_message:473bf76f
+9e81d1f4a5851911	12x1	转向画面内的其他敌人	m:battle_message:621c5a8c
+29406eebf576b0ca	20x1	已启用高速恢复与冷却时间无效	m:battle_message:633fe056
+6dd9d7f66df10d11	9x1	到达目标地点	m:battle_message:674b38de
+b518ed0d73548cce	{0} {3} 11x1	守住【{3}】{0}分钟	m:battle_message:806cc837
+a6ad2b159a53575d	9x1	搜索目标	m:battle_message:846a2923
+0e535be9cfdb773d	13x1	多目标显示无效	m:battle_message:1508aaea
+6cb547297f376ea5	12x1	SP·主动技能消耗无效	m:battle_message:5335a5fe
+a89cff690daed411	7x1	恢复SP	m:battle_message:6184c9d8
+a6b4ea1ce267a4b9	{4} 11x2	在{4}内\n全歼全部区域的敌人	m:battle_message:25739cb6
+ff79aab7de8953e6	{0} 14x1	战斗{0}分钟并前往目标点	m:battle_message:191872f0
+915b8eeb2fee9582	8.5x1	【道具】GET！	m:battle_message:791218f1
+41bb03e93e0599ce	12x1	是否结束熟练训练？	m:battle_message:3353011a
+04b7cf02d8b6f725	23x1	继续所需的克拉不足	m:battle_message:22481010
+5b95cb70795fa389	10x1	发动技能	m:battle_message:31601447
+a59f5a0701f6a504	10x1	转向画面外的敌人	m:battle_message:42176896
+fb003c9c0eb5d03c	{0} 9x1	达成{0}次完全回避！	m:battle_message:a0a94de5
+b6f9c7bc2b5ccd05	{1} 12x1	达成连续{1}次完全回避！！	m:battle_message:a7c489fc
+fcd0c2b608a8a8cf	13x1	用近战攻击击倒敌人	m:battle_message:a08de91e
+f67e0550dff79f85	6x1	伙伴链接	m:battle_message:a23fd3b0
+c137e9f1994c9202	{1} 2x1	{1}秒	m:battle_message:a9359643
+49f6fdd989a59efa	10x1	多目标显示	m:battle_message:ac495cb1
+37302d28a96d6965	13x1	此任务中无法选择	m:battle_message:ae936fc0
+213eeb703e7e3eda	5x1	任务执行中	m:battle_message:ae26738f
+b970d016f6034de7	16x4	选择「撤退」后，将保留战斗中\nHP和技能次数的消耗情况，\n返回地图画面\n确定吗？	m:battle_message:b3df941a
+c698f2a2dfda29bc	15x1	攻击敌人，阻止其蓄力攻击	m:battle_message:b6c44d04
+2475dab6f0a33d79	23x2	教程完成后，可随时在菜单内的选项中\n变更援护功能的ON/OFF	m:battle_message:b12f48ea
+c0ece1c8a6abe271	2x1	结束	m:battle_message:b148c8aa
+1101356c536c8875	18.5x1	再次阻止蓄力攻击（剩余2次）	m:battle_message:c1c37d92
+d3f85667928d51e7	16x1	击倒【蛇神/TTG】	m:battle_message:c9f6e179
+4d44921c6307c516	{2} {4} 15x1	在{4}内击败{2}只大型VICE	m:battle_message:c559f4af
+3c0be4262b57565f	10x1	正在重新开始熟练训练	m:battle_message:c929ebaa
+eb2e4475895edcd7	14.5x2	方向键＝移动镜头\nShift/Ctrl＝拉近/拉远	m:battle_message:cc41ba1a
+89a7aeb812b09fe1	{1} 11x1	达成连续{1}次完全回避！	m:battle_message:d0c3b96a
+8a43b2c22dd5df94	10x1	链接槽高速恢复	m:battle_message:d9b78fbe
+0fa5a7a92e6c0a9a	12x1	变更操作的队员	m:battle_message:d82e7322
+b8663f8a943a5dd3	{1} 14x1	势头不停的第{1}次完全回避！	m:battle_message:d975f541
+f00f2382c907a139	4x1	撤退	m:battle_message:da20cc2f
+4652183fa4d69db4	7x1	测试菜单	m:battle_message:dac24a56
+f38f21b5b363c69d	{4} 8x1	在{4}内全歼敌人	m:battle_message:dbaa5ebb
+c9329df2f42ba96b	6x1	切换队员	m:battle_message:dff55eb3
+d7cb9f5bcdfe91f6	{0} 7x1	存活{0}分钟	m:battle_message:e04c1fb5
+0e028fd36ca14c9b	12x1	下身主动技能	m:battle_message:e7469cb7
+2133375df7e7bd8c	4x1	立即复活	m:battle_message:ec94cebc
+fbd72465e5db6b70	10x1	画面内切换锁定	m:battle_message:ee21e275
+b4cda4d7eb48ff1b	{0} {2} 14x1	在{0}分钟内击败{2}只VICE	m:battle_message:eea845a0
+ac0def69797af72d	12x1	接受好友的援护	m:battle_message:f66c9a9f
+adc0e5122549239b	15x2	选择「放弃」或「重新开始」后\n将失去下列已获得的道具	m:battle_message:f417d81e
+d2ff9a7225f664a8	{4} 9x1	在{4}内回避攻击	m:battle_message:f496c8c9
+ddc741815c9ad682	13x2	是否使用克拉\n立即重返战斗？	m:battle_message:f17231c6
+38a9611d215aad94	{0} 15x2	是否消耗克拉×{0}\n继续战斗？	m:battle_message:f39077a9
+29c2672f3ac576bc	3x1	贝壳	m:battle_message:fd4c21f5

@@ -1,2 +1,30 @@
 h	sig	zh	ctx
+5ab7270b0c3b61a3	8.5x1	远程武器 变更	m:page_party_message:0a35ff9b
+4f53fdd01fa9cfe6	26x1	※武装系统将改变，普通武装会被卸下	m:page_party_message:03a04037
+3a82b10674282f45	6x1	通信语音/N	m:page_party_message:3ed71d5b
+1e5197ffe41c3eec	23x1	※包含其他角色装备中的武装※	m:page_party_message:5bd3007d
+74f4fffe00b92251	6.5x1	通信语音/EX	m:page_party_message:5fb96971
+61e2e91d65f38c79	13.5x1	请按【3DMODEL】	m:page_party_message:6c5b0203
+49b70873d3ff435c	4x1	武装一览	m:page_party_message:7f265c42
+ebce9021852446a0	5x1	角色一览	m:page_party_message:09e184f7
+5bdd1406202b6bb8	2x1	可	m:page_party_message:24b90c1f
 8801e777669820b3	{0} 2.5x1	+{0}个	m:page_party_message:25fb0d6e
+b1df98c464a4b088	9x1	已变更装备	m:page_party_message:70cff032
+a8293d683936b8dc	19x1	已卸下其他角色装备中的武装	m:page_party_message:755a7533
+a8eb33cdcaf272b7	26x1	※武装系统将改变，特殊武装会被卸下	m:page_party_message:786c0908
+693338e2292be9e9	8x1	协力战斗担当	m:page_party_message:00917b4a
+8bd4cf50e725bc2e	19x1	（将从对应角色身上卸下）	m:page_party_message:949f86f6
+a04eb9e086844755	6x2	后援\n角色一览	m:page_party_message:5609fd39
+456da730cdddab28	4x1	点击确定	m:page_party_message:40664b04
+af4f02f41b14982a	10x1	选择星吧	m:page_party_message:a31fdb49
+e45222c88fca68b3	8x1	变更角色	m:page_party_message:b9ee8918
+a78386dd670942a9	6.5x1	上身 变更	m:page_party_message:c83d3ba6
+12ae1c22ea84690f	11x1	来指定第２人吧	m:page_party_message:d55f6f2a
+4bbf340c3f7443fb	12x1	先返回主页吧	m:page_party_message:d88735ca
+32a3f05886557989	7.5x1	近战武器 变更	m:page_party_message:dea51410
+269abf6b34e1393c	5x1	武装整备室	m:page_party_message:e9e03006
+6c792b23bee81f6f	4x1	擅长属性	m:page_party_message:e13efcc3
+521c03221b8273b0	6.5x1	下身 变更	m:page_party_message:eb7cbb8d
+81657d67c5877ca5	4x1	擅长武装	m:page_party_message:ee048c4c
+3d806113a7e3604c	17x1	将变更装备，确定吗？	m:page_party_message:ef70f3d4
+2a0daa900810a3c4	24x1	※若武装系统改变，当前装备会被卸下	m:page_party_message:f9729d6e

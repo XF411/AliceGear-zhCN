@@ -1,24 +1,380 @@
 h	sig	zh	ctx
+71771d5ed43d0562	{0} {1} {2} {3} 15x2	获得选拔点！ {0}/{1}\n"{3}" +{2}pt	m:system_message:0a71052a
+95581ecb2cb7de96	14.5x1	银河特急 银河☆地铁	m:system_message:0a803079
+4a97c0760a3f4bc5	10x1	【调查】正在施工中	m:system_message:0acf1ad0
+7a5f13dd8d3d9d37	6x1	道具转换	m:system_message:0adf6b7f
+a7b439d14f372f1f	15.5x1	8/31（周一）15:00起可使用	m:system_message:0b20c40e
+7184100f8387f7de	10x1	超出技能负载上限	m:system_message:0bb68590
+39cdfd32967f10b5	12x1	无法登录	m:system_message:00c78444
+8f9c5fe0e95fb55b	18x2	将使用彻底删除\n以往游玩信息的功能，确定吗？	m:system_message:0dd32a14
+8b4f8ac1bedd3235	10x1	【解析】正在施工中	m:system_message:0e4f7c0f
 0035061d7a979590	11x1	强袭魔女	m:system_message:0f03b4ef
+98a0ec33923acd4f	16x4	与家庭安心设置中\n设置的密码不一致\n\n请重新输入密码	m:system_message:0f5286b1
+755c8185a8e55bb7	5x1	队伍评价	m:system_message:0fad723a
+67cfcfd9677a63e8	10x1	点按画面即可解除	m:system_message:1a2f4f75
+8243afc15cd134cd	8x2	可用于各种地方	m:system_message:1a4de172
+a396f47f9f3a5b14	12x1	【外出】正在施工中	m:system_message:1a07e8da
+fa25d0606212528c	3.5x1	匹配3	m:system_message:1a557d61
+1b26bf8842a9bac5	14.5x1	继承到其他Android设备时	m:system_message:1b3e7314
+7dc882cf1c8cfae3	6x1	选择SP技能	m:system_message:1b31afab
+dea2ab1f2d951a94	22x2	当前程序版本不支持\n需要更新至最新版本	m:system_message:1c75ae2c
+c92ee380d0130ca0	19x2	支付时间·方式　  购买时　持有克拉\n提供时间　　　　  购买后立即	m:system_message:1d6f372e
+34e7ce1a913818d2	{0} 15x2	已在负责{0}的后援\n确定要变更负责对象吗？	m:system_message:1df06cc1
+c2f905db919f93be	9x1	网络错误	m:system_message:01e565b5
+5d1b1cab6deae3a3	24x1	已在负责其他角色的后援	m:system_message:1eb2cd4e
+ada898083481e484	5x1	近战一览	m:system_message:1ed66254
+0566113f33144795	4x1	原因不明	m:system_message:1ee2a028
+c1fdac116fa9ffb8	15.5x1	输入密码（4位半角字母数字）	m:system_message:1eedbbe8
+b20d3fc62350c8b4	15x1	【剧情一览】正在施工中	m:system_message:1f909a06
+f27c6c31a438bd06	20x1	收集一定数量后，可获得选拔券。	m:system_message:02a11688
+8d9a8ee33994db5b	19x1	此功能随剧情推进解锁	m:system_message:2b42a9a4
 e1faa5f41437053a	2x1	属性	m:system_message:02bb2fce
+959a816504445b68	8x1	选择饰品	m:system_message:2c8b12e6
+fbce964063bd696b	16x1	任务的举办期间已结束	m:system_message:2c90d669
+4d5331ac78aa822a	7x1	确认密码	m:system_message:2d701a5a
+1675a67bc21b4609	14x2	能量已达持有上限，\n超出部分已被舍弃	m:system_message:2db0e6b8
+06859d5e0e179871	8x1	评价邀请	m:system_message:2e08b688
+a132b63170e6a6c2	16x3	与所选房间的host\n应用版本不一致，\n无法一同游玩	m:system_message:2f84580f
+8db2204c770aeac6	13x2	将游戏数据\n备份至iCloud	m:system_message:3ae8e345
+6ea1e4bad849a361	12x1	【活动】正在施工中	m:system_message:3b01b5ee
+1677dd9482ea468a	7x3	收集一定数量\n可获得选拔券	m:system_message:3b2a3a2f
+ba9f50951dbce1af	3x1	刚刚	m:system_message:3c735019
+c15d5b5cec775149	12x1	机甲少女 Frame Arms Girl	m:system_message:3d35d66d
+95225c98510a5b00	10x1	技能栏未解锁	m:system_message:3f87388a
+d358651c52a4c599	5x1	欢迎新手	m:system_message:3fd89876
+9ea8a1b6ec103974	9x1	成员已达上限	m:system_message:3ffff91d
+b062c62541ffded2	4x1	Stellar	m:system_message:4ad4af52
+395ab93706086ced	4x1	获取时间	m:system_message:4ae61e6c
+c811c0fcd56951fb	11x1	请选择插件	m:system_message:4c4515c0
+4b9bc0868a4a963c	{0} 2x1	{0}秒	m:system_message:4d087c5a
+75cd52f79f1203b7	2x1	名字	m:system_message:4e31964d
+9b7eccd94c770378	2x1	一览	m:system_message:4e162684
+aaf643affdcf8dc5	11x1	【照相馆】正在施工中	m:system_message:4ebc077c
+bbf591e091c261ab	12x1	选择防具·下身	m:system_message:4f18f551
+640d5b74404f52ba	16x3	由于host的账号状况，\n无法与您的账号一同游玩\n	m:system_message:4f95a107
+d2087a475c2204fa	19x1	此画面无法使用返回键	m:system_message:5ac9a9d4
 1f9416679085852c	3x1	未使用	m:system_message:5ad2dff4
+b434f140b3fc5729	18x2	购买需要密码\n请输入密码	m:system_message:5af92b16
+fb1f19a6a30368de	1x1	手	m:system_message:5b7b466a
+b09919518c779477	12x1	同一插件	m:system_message:5bf31178
+f7c1599947d315b7	17x4	东京星区的货币。\n想强化武装，没有钱\n也什么都做不了。\n积少成多，聚沙成塔。	m:system_message:5c9267bf
+7e3fe1e0d87c649a	25x5	购买克拉和\n使用消息功能\n需要进行年龄确认\n为进行确认，\n请登记出生年月	m:system_message:5cb36f87
+a7bf18bea4c81698	3.5x1	匹配0	m:system_message:5df507b1
+695458b6b39ed127	23x1	无法负责同一角色的后援	m:system_message:6a3914dd
+4c210133e88dfe59	4x1	条件设置	m:system_message:6ad27d6a
 f4e2ea8068923579	2x1	是	m:system_message:6b3aa766
+c5f72f10898fae75	12x1	东京偶像计划	m:system_message:6b6f71eb
+70b51ca1d3c54637	14x1	Enigma未解锁，无法变更	m:system_message:6d17a094
+84dcbae02d10e673	2x1	转换	m:system_message:6dc5d3d2
+e927cd2fc630485e	5x1	平衡用	m:system_message:6eab65c2
+c9bafaa7e1a7c245	11x1	机甲爱丽丝	m:system_message:6eecf57d
+0546ad87a4946e37	16x1	不在可游玩期间内，即将结束	m:system_message:6ef24fb1
+b4d2bc99e6fef73e	{0} 14x1	变更slot{0}的被动技能	m:system_message:6ffb7d4f
+006c751c103bb78d	17x1	请选择后援角色	m:system_message:7aa91aa4
+6025085fee31681f	{0} 3.5x1	{0} 一览	m:system_message:07b5551c
+67523a77a0127278	15x2	金币已达持有上限，\n超出部分已被舍弃	m:system_message:7c242ecc
+ad9dc2cb0a640bca	22x1	同意以上全部内容，并执行删除账号	m:system_message:7d63998e
+9ef93ef462320789	12x1	删除账号时	m:system_message:7ea66b16
+712dae155f60e820	4x1	获得奖励	m:system_message:7f2e8f66
+cf290f30fd394c41	{0} 2.5x1	{0} 前	m:system_message:07f57b53
+8841535f7683b365	{0} {1} 4.5x1	{0}分 {1}秒	m:system_message:7fd2608a
+7862a5d46561d556	7x1	不评价	m:system_message:8c1a3a99
+416394c74ec1aa21	5x1	继承ID	m:system_message:08c3bbcb
+05317c4a2ce46a8e	8x1	好友从新到旧	m:system_message:8c9decc2
+06a1167033e68cd6	11x1	最后登录从新到旧	m:system_message:8c770c98
+ffe56e067f0afc6c	13x1	通信已断开，即将结束	m:system_message:8cd19759
+5f53b67477475be2	2x1	前额	m:system_message:8d595743
+399033cc2647a7ed	13x2	将解除家庭安心设置\n请输入密码	m:system_message:8f22122a
+f765bb67bb3313a9	2x1	进入房间	m:system_message:8ff65f57
+2dcf4e1dbba80157	8x1	饰品一览	m:system_message:9a977bfd
+0069de406c9d6421	{0} 17x1	请将角色等级提升至{0}以上	m:system_message:9a81207b
+7790fe91630cfe26	6x1	前往评价	m:system_message:9cb747f3
+7ec21fa65be6bceb	4x1	近战用	m:system_message:9ec0fb3c
+0b90fff477f18002	9x1	房间创建失败	m:system_message:9ef9dfa3
+b4f13c5f0f211bde	10x1	活动登录奖励	m:system_message:11b927c9
+038d4da6e89d3c71	6x1	最大作业精度	m:system_message:13d65b0d
+52e09099385a8a2e	{0} {1} {2} {3} 9.5x2	将{0} {1}个\n转换为{2} {3}个	m:system_message:18d667a8
+f3471309373f320c	7.5x1	武装整备室-合成	m:system_message:21ddb153
+fdf36234fde7ffdb	19x3	蕴含神奇力量的能量。\n将能量给予角色，\n便能引出她们的能力。	m:system_message:26a2150f
+18f9c5ede6a8aa4c	2x1	评价	m:system_message:32dc963f
+d0c7c7d87e6d0e63	11x1	未找到房间	m:system_message:33fccd14
+e48b2276727ed4c4	15x1	请按下准备完成按钮	m:system_message:38fe94cc
+45fcd35aa3560260	21x1	不在票券的可游玩期间内，即将结束	m:system_message:39db300e
+c1575e299c10895a	13x1	出生年月不正确	m:system_message:40c074f5
+5bdce989fc093ff6	13x1	未满足参加条件	m:system_message:43a289cd
+bbb13b11eecedf87	19x2	设置密码后，\n购买时将需要确认密码	m:system_message:44a5ec6d
+e1e975d2676c405b	13.5x1	魔法少女奈叶 EXGV	m:system_message:45c1a6be
+3dece1a2d8076bbb	16x2	Pay点和里程点已达持有上限，\n超出部分已被舍弃	m:system_message:47ad67ff
+c3d6d83420b5b9f8	15x1	蕴含神奇力量的能量。	m:system_message:48d22faf
+dfe9eff303473fc0	4x1	不指定	m:system_message:48dfa8e0
+134cad755668e9f7	9x1	随机匹配	m:system_message:48f54a5c
+47d29bf9db9be00b	19x1	没有匹配的标签，无法负责	m:system_message:50df3f11
+b2dfc39de1defd30	2x1	概要	m:system_message:053cf122
+8a1cdd9597dfc417	7x1	剧情一览	m:system_message:57b7ae51
+773529c613dcc038	2x1	退出房间	m:system_message:61d0d500
+db2f82d2cbbd779f	7x1	不带支援	m:system_message:62a1d2ff
+1f28bd566578b375	11x1	超出可设置数量上限	m:system_message:63f12deb
+cc19a36a4d9562e1	13x1	请输入出生年月	m:system_message:65e104c4
+e4013f95531cc447	13x1	选择射击·武器	m:system_message:65ff9a95
+6e1cd4d79e1865d2	15x1	名字中包含违禁词	m:system_message:66e40949
+5f4abd34ef74e544	5x1	粉丝增加	m:system_message:66f68c5a
 3ab740aeaac05e86	5x1	Factor	m:system_message:67b657c3
+b44140adafa1cddd	24x2	※信息一经登记，\n便无法变更	m:system_message:68b7aedf
+a9515a2a29f0cc85	13x2	名字无效\n请输入其他名字	m:system_message:68ec595e
+1ee52f4ad085577f	26x1	该关卡不支持指挥官模式，即将结束	m:system_message:75e47029
+a50efe955e5040bb	4.5x1	E双枪	m:system_message:79a08986
+73677bf4031475be	{0} 9x1	克拉持有数：{0}	m:system_message:79d19014
+c0927b970478cd49	§ 8x2	§Google Play\n账号绑定	m:system_message:80fcd8c9
+77c81ada702c5c82	8x1	将返回首页	m:system_message:82d5ef39
+f566ebad22f53422	10x1	东京星区的货币。	m:system_message:83c9ac51
+f84f4731bd100113	9x1	密码（确认）	m:system_message:89d1559f
+71eb4f2855455a25	3x1	燃烧用	m:system_message:91a904f0
+978425cdc1f0f8eb	14x1	包含无效字符	m:system_message:92b2f084
+44e91bcee0ba3a5a	10x1	房间已解散	m:system_message:99e2b8a6
 c024602dab59d5ec	4x1	奖励	m:system_message:148accf8
+784e0392342bbeee	4.5x1	E火箭炮	m:system_message:0183d1c3
+20ad7c21d84396a5	4x1	特殊武装	m:system_message:254a5b83
+25b27667ab587e5d	15x2	发生错误\n请稍后重试	m:system_message:321c93bd
+5b25a6e29cb602f9	19x2	持有的付费货币将失效，\n此账号今后将无法使用	m:system_message:344d917b
+b990d2fd7ece13a2	30x2	感谢您游玩机甲爱丽丝。\n如果方便，恳请您为本应用撰写评价！	m:system_message:352c5cb3
+3abce13b00d1c162	{0} 5x1	关于{0}	m:system_message:367dc43e
 36ca6a9da581eef4	4x1	飞速	m:system_message:0484c216
+0215f36a491aff49	13x1	【角色一览】正在施工中	m:system_message:490f7f04
+87d48180bd672d47	12x1	是否重新连接房间？	m:system_message:496adfaa
+a5afcba946ebbc2b	3x1	稍后	m:system_message:498dd722
+7ed5d917f953bc5a	2x1	专用	m:system_message:502f07c5
+33d7c1456747e0a8	13.5x1	继承到iOS以外的设备时	m:system_message:0543ee82
+b774294f9ddada0e	16x1	武装的【系统】已切换	m:system_message:546b24b1
+92424a4ccc1ec82b	13x1	出击中，无法进入房间	m:system_message:559ce9d3
+01c1020cd2864da3	11x1	后援角色一览	m:system_message:607df55d
+55aa6904bcc7274d	9x1	选择插件	m:system_message:717e979a
+3c1f2a6662739533	10x1	【任务】正在施工中	m:system_message:721cb381
+b409ac295e984527	12x1	【选拔】正在施工中	m:system_message:722eb8fb
+9a7dcc0ba4705494	1x1	脸	m:system_message:790d7f82
+7623f80dfabc111d	12x1	【好友】正在施工中	m:system_message:854f3e27
+bb7799e3d109aa9a	5x1	最高等级	m:system_message:00864ad7
+efd83eea8235f5fe	16x1	机甲爱丽丝 Expansion	m:system_message:889ba820
 4d35e35501ec67a2	4x1	金币	m:system_message:0904b5ed
+f1b781dfab5f29af	2x1	解散	m:system_message:923b987a
+605a8bb04413c274	11x1	【协力】正在施工中	m:system_message:943c7c66
+5960c44e18a4061e	13x1	【武装整备室】正在施工中	m:system_message:1806a229
+27ceb9fe49479f23	16x1	其他角色正在使用	m:system_message:01878c5f
+d90b030920cb018b	14x1	【武装调校】正在施工中	m:system_message:4031fa77
+8fa112085d1816d5	12x1	选择防具·上身	m:system_message:4158b53e
+19171b1a553dc77a	13x1	【队伍管理】正在施工中	m:system_message:4811ff25
+e0e5c4097233d021	8x1	选拔点	m:system_message:5737c4da
+7ead172d5fe06fe5	{0} {1} 17.5x1	公历{0}年 {1}月	m:system_message:6381bcd4
+8cf7cde4b90dc097	2x1	创建	m:system_message:6963cdce
 dd4c36658601a30f	3x1	能量	m:system_message:7334c75d
+cebc464a2c63b2cb	24x1	确定要向该用户发送好友申请吗？	m:system_message:7615c341
 4baaac77732f09fd	1x1	个	m:system_message:7870f617
+cdd573b78ffd6096	15.5x1	继承到Android以外的设备时	m:system_message:8250c0ab
+7f987bdb13df3e5a	8x1	不支持摄影室	m:system_message:8402eed3
+29d3fa941f965ab1	5x1	下身用	m:system_message:08638db4
+be011722f9d4cdf0	{0} 7x1	slot{0}装备中	m:system_message:8674e709
+b406c40f5aa5952e	20x4	【致未满１８岁的玩家】\n请务必先征得爸爸或妈妈的同意，\n再购买道具。	m:system_message:9548c41e
+1435ab21c1ab272e	9x1	技能标签不一致	m:system_message:11380c04
+bc11e179017dbe7c	5x1	大师LV	m:system_message:11788cb8
+6cc5557eaac13b58	4x1	结果报告	m:system_message:22488ff0
+1e01cc4da3f9d86a	4x1	再次抽取	m:system_message:27069ac9
+45fc85f0f0c07a3d	5x1	合作方一览	m:system_message:32292fd9
+09266b86312abbd5	19x1	【后援角色一览】正在施工中	m:system_message:36182eca
+5be83dcd6f0ad6be	4x1	EX语音	m:system_message:50618c9e
+9a0bacf7862ecfc7	4x1	希望周回	m:system_message:52658ff5
+21c3930970bbeb33	3x1	搜索中	m:system_message:53140f24
+3058e8097fa6706e	3.5x1	匹配1	m:system_message:60952e01
+adcde51e9cd8676a	{0} {1} {2} {3} {4} 19x2	{0}年{1}月{2}日{3}时{4}分之前\n无法重新发行继承ID	m:system_message:86341ca7
+160cb7d0d3636d37	13.5x1	将登录Game Center	m:system_message:87354abe
+0c83f211c1fa21fa	§ 17.5x2	将绑定§Google Play账号\n是否绑定？	m:system_message:87955d86
+80ef66ff2ae6ca05	3x1	重力用	m:system_message:98425f9b
 560ffa426c7fd536	7x1	女神装置	m:system_message:161885ae
+735357f26027d010	3.5x1	匹配2	m:system_message:273554d1
+75714ff6447dbd2a	18x2	执行删除账号后，\n无论任何理由均无法恢复数据	m:system_message:442765f4
+60ae191121656850	{0} 4x1	队伍{0}	m:system_message:480333e4
+4de9a8add6803602	18x1	收件箱中有即将消失的道具	m:system_message:509689c3
+d9b5a75390015b5b	</color> <color=red> {0} 15x7	将以出生年月\n{0}\n进行登记\n确定吗？\n\n<color=red>※登记后\n无法变更。</color>	m:system_message:511574c8
+73e1dc0236478541	6x1	协力战斗	m:system_message:604815ae
+c0f35e677823cf9b	4x1	匹配数	m:system_message:642221ae
 3a913342c14c59b5	10x1	桌面军队	m:system_message:727440aa
+9a516e217065ede4	14.5x2	请输入4位半角字母数字\n作为密码	m:system_message:02057900
+56325288b84974a1	{0} {1} 5.5x1	{0}天 {1}小时	m:system_message:2475122f
+aaf87ea690b291ca	4x1	充电时间	m:system_message:3851984b
+7e33cacc104275b1	20x2	选中了其他角色正在使用的武装\n将进行替换，确定吗？	m:system_message:4797405f
+2898c041e0360de4	19x3	请设置密码\n继承ID将在下一画面发行\n请注意不要忘记密码	m:system_message:6487958e
+f9894e66ffca65d0	7.5x1	武装整备室-出售	m:system_message:7014305e
+0b97efc0494be8ce	5x1	可担任顺序	m:system_message:7101400e
+04869eaaccf57acf	6x1	空栏位	m:system_message:07136242
+8bac06b9718edcc1	3x1	已扩展	m:system_message:8116009c
+5c58777c5f76aa66	{0} 8x1	需要「{0}」	m:system_message:10302602
+cce43baccdec55df	15x2	Pay点已达持有上限，\n超出部分已被舍弃	m:system_message:12346265
+be95781a8318269c	{0} 13x2	{0}已装备此项\n确定要换装过来吗？	m:system_message:16803972
+a3b7db5a67841f27	2x1	公历	m:system_message:20093911
+15b9f2398e696455	9.5x1	武装整备室-属性转换	m:system_message:32869172
+5c23c7b5abc6e70e	19x3	执行删除账号后，\n将无法受理与原账号\n相关的咨询	m:system_message:33205562
+eb365d4aa758c292	12.5x1	战斗女子学园	m:system_message:40422228
+5b7994aed4ef4eb0	3x1	应用中	m:system_message:53511263
+7230d06c7cd986ba	11x1	请稍候	m:system_message:58760923
+01a31386ae7618c1	5x1	射击用	m:system_message:62708584
+3f30b787706465f2	15x1	继承ID已发行	m:system_message:63475740
 2190fdaf13050178	4x1	初音未来	m:system_message:91809961
+c74b46ea7a282591	12.5x1	『摇曳露营△ 第三季』	m:system_message:a3b6fbe3
 8037b9d718c393ad	4x1	Another	m:system_message:a4a00941
+78d04c44499ad61b	10x1	发生原因不明的错误	m:system_message:a5a60dfd
+4d4fd4e81531b2ed	12x1	存在相同用户	m:system_message:a5a0266c
+777ae91ebe7d3abe	5x1	招募高手	m:system_message:a6d1c9cc
+e1a8a98695af4464	1x1	身体	m:system_message:a7b10f57
+55eb2936dbe920be	4x1	可否进化	m:system_message:a7b89231
+2ce1933a2e6c8255	5x1	许可证类别	m:system_message:a8e0726c
+11321630eb78cd94	5x1	上身用	m:system_message:a9d63085
+e4935f24ebe132bb	3x1	电击用	m:system_message:a027dfcc
 5b4a3fa6e1e7972e	6x1	创彩少女庭园	m:system_message:a43c87d7
+94f97c16cdfd05ca	4.5x1	E锤	m:system_message:a69f6d42
+b80f53ae19ca67ec	13x2	请输入同时包含\n字母和数字的密码	m:system_message:a77bb71c
+0381f1f07e68ddb1	7x1	删除账号	m:system_message:a83d1c91
+42388dd0af8a53a6	15x1	【游戏厅】正在施工中	m:system_message:a665d0fc
+13e1135a4d92de8f	5x1	稀有度	m:system_message:a47656ba
+eee8b91b2b266e7a	18x2	【技能装备中】\n将从装备中的栏位卸下技能	m:system_message:aa358d86
+4ce85efded6533f1	15x1	请输入半角字母数字。	m:system_message:aa661e5b
 9f934871ddd06976	4x1	普通	m:system_message:ab0bd327
+651569e646dad3db	4x1	已结束	m:system_message:ab0c383f
+cc9db6e7a14c8fd3	{0} {1} 12x1	提供期间　　　　  {0}～{1}	m:system_message:ab3fdf83
+76dc799353815493	3x1	主页	m:system_message:ab242d58
+f3783291c881deee	2.5x1	E手枪	m:system_message:ad7f4b38
+702936969787d094	19x3	此账号信息也将从\n已关联账号的全部平台上删除	m:system_message:ad44c0c1
+34af8d5d92bd65c3	12x1	选择近战·武器	m:system_message:ae9ba2d2
+30491f8266c6de8d	11x1	已登记出生年月	m:system_message:b1c6083e
+e3697d8d46ddef12	5x1	选择房间	m:system_message:b2d74bba
+0bd5237307d18d56	§ 14.5x1	将登录§Google Play	m:system_message:b4eac693
+a57a823805954812	14x2	密码过长\n请输入１２位以下的密码	m:system_message:b5a97b69
+3c0981b92ea5d085	5x1	适合检查数	m:system_message:b5b7b9b4
+076065b8cd969121	16.5x2	已绑定账号\n是否以当前账号重新绑定?	m:system_message:b7dd11b7
+19f52a0bb91e6821	15x2	将使用iCloud进行继承\n是否继承？	m:system_message:b8abeac2
+dc04e12c9b41928c	9x1	插件一览	m:system_message:b9e49de7
+f747b838d666b396	3x1	未扩展	m:system_message:b40f0064
+7fdcd879d54c7395	{0} 3.5x1	剩余{0}	m:system_message:b52badc5
+0df4531df4578bf7	1x1	年	m:system_message:b56dc235
+0ce787de9130551a	16x1	※购买后无法取消	m:system_message:b59dfdbc
+e9da68958a535b50	1x1	耳	m:system_message:b65bc8c1
+6a053973a83a2a95	4x1	锁定中	m:system_message:b370b281
+75106f4289edca18	3.5x1	E单手剑	m:system_message:b377c88b
+021dd080d1dca945	14x1	选择后援角色	m:system_message:b486f29a
+8914b2300b889f17	3x1	冷冻用	m:system_message:b0623d5d
+6610937de23f0d02	9x2	对应的战斗\n尚未解锁	m:system_message:b751f005
+1f537df11c80e7a3	1x1	眼	m:system_message:b793d55f
+40c4c0061e232f32	10x1	请选择武装	m:system_message:b836f838
+383b1cc34de75c00	{0} 7x1	slot{0}未解锁	m:system_message:b03776d1
+b70e5a5604ed4658	7.5x1	武装整备室-进化	m:system_message:b6332bc7
+56773af3d07b65bf	14x1	是否跳过动画？	m:system_message:b96708bb
+c5ff86d355fe535a	10x2	此服装\n无法装备该饰品	m:system_message:b2789236
+b582ce51b72d74c6	14.5x1	Code Geass 反叛的鲁路修	m:system_message:baadcaa2
+d683a0e5e8a3a52d	2x1	刷新	m:system_message:bb5f03e7
 0ab4980eea3c6a88	3x1	否	m:system_message:bbca8fad
+5e26eb9c833e1992	5x1	栏位数	m:system_message:bc1cc82c
+07cb35fd64b23c87	8x1	角色一览	m:system_message:bcb4833c
+c904eebc9ebe7472	12x1	【武装拍卖所】正在施工中	m:system_message:bdde2747
+d64661d30868fe23	{0} 18x3	未满足条件\n推进{0}\n后即可游玩	m:system_message:bdef0686
+07ef6b659c15d859	{0} 16x3	所选服装可在\n{0}\n获得，是否前往？	m:system_message:be83efdf
+fe40a0041ece549a	4x1	BU技能	m:system_message:c0f02e25
+b9b8f55dc774f61b	18x1	未找到招募中的房间	m:system_message:c1dafe4a
+929f76ee25636e88	11.5x1	武装整备室-武装调校	m:system_message:c4da61c9
+6a30af41bedca5e6	10x1	未收到邀请	m:system_message:c05d8549
+f4dff432e2480645	6x1	饰品负载	m:system_message:c6e82cdf
+560c7bbd0ac583f4	7x1	其他筛选	m:system_message:c7cfaab5
 fcf9d0c0fbf2da2d	6x1	搞怪拍档	m:system_message:c7da3ee7
+6984d0fc69027cd0	{0} {1} {2} {3} {4} 17x1	有效期：至{0}年{1}月{2}日{3}时{4}分	m:system_message:c12a3c37
+03378c194da2f4e2	2x1	头部	m:system_message:c37ee38c
+e440d9f9d5b0b385	{0} 3x1	{0}小时	m:system_message:c76db5b6
+b93aba7b8d74f7e8	7x1	收藏以外	m:system_message:c81df787
+0bfcf4b80d8ec0ce	14x1	协力任务中无法变更	m:system_message:c93e85ff
+c093f9eb98010a35	{0} 12.5x1	Rank.{0}起可负责	m:system_message:c378f962
 94fd959c75e28d88	3x1	防御力	m:system_message:c456f0db
 880e5fc99f12e10f	2x1	下一步	m:system_message:c4284275
+9e0f92e0caac4602	§ 13x2	§Google Play账号的\n继承绑定已完成	m:system_message:ca0e1ceb
+5fd9ba8c09388571	{0} 8x3	剧情\n【 "{0}"】\n已解锁	m:system_message:ca56b0a8
+ffb0ef60b9535a4c	20x2	※密码须同时包含字母和数字，\n长度为６位以上、不足１２位	m:system_message:caa83ab0
+e327640095b14283	3x1	评价值	m:system_message:cb3fcede
+089fb7547243db51	4x1	仅1次	m:system_message:cb6cde4f
+1319c71e7253aec5	4x1	可进化	m:system_message:cbb37e9f
+b68a248ca2c00a3b	3x1	卸下	m:system_message:cbce9200
+316399329d03c1c7	20x4	输入的密码与\n确认用的密码不一致\n\n请重新设置密码	m:system_message:ce533c35
+ab164055ca9cbb8e	20x6	由于您的账号状况，\n无法与该host一同游玩\n如您对此没有头绪，\n烦请联系客服中心\n是否进行咨询？\n※将启动外部邮件应用	m:system_message:ce027958
+3b2d2c69d1f49398	9x1	超出负载上限	m:system_message:ced317a7
+d08dbf1608e78cd6	{0} 18x1	请将大师等级提升至{0}以上	m:system_message:cf750574
+67df813db67f3c10	18.5x1	无法登录Game Center	m:system_message:d0a976da
 1e24db1cd7540aec	4x1	活动	m:system_message:d0dc259c
+1c801eb001397028	4.5x1	E步枪	m:system_message:d6fa2cbd
+ad49b0a9480db5b0	19x3	绽放耀眼光芒的宝石。\n稀少又昂贵，是富人的身份象征\n据说有了它，差不多什么都能办到。	m:system_message:d18efebc
+a27f4d330ae0e2af	16x3	无法使用iCloud\n请登录iCloud，\n并启用iCloud Drive	m:system_message:d20cbaff
+b610f532789f5900	3.5x1	N语音	m:system_message:d77b8fad
+0966c92e6bcd5e84	8x1	选择服装	m:system_message:d96d6fd7
+559751c6d2b9bb13	5.5x1	E狙击枪	m:system_message:d642afbf
+980c63f06700507a	4x1	连接失败	m:system_message:d714ff20
 a9fb5c656c7bbdba	3x1	无属性	m:system_message:d876e326
+2336dbacb6ee506b	5x1	射击攻击力	m:system_message:d2412b4a
+5ccabcc657cfd0c3	22x5	设置账号后，在使用其他设备\n或更换设备时，可将游戏数据\n继承到新设备，完成设备迁移\n\n※继承后，原设备仍可继续游玩	m:system_message:d8301eef
+21308c4ca6ce7bc0	14x1	部分饰品已卸下	m:system_message:d8518d4c
+d48136158c516c9b	5x1	近战攻击力	m:system_message:da3b6c83
+2b8477904a329f04	19x2	支援者设置等部分功能，将在删除后\n经过一定时间才反映到游戏中	m:system_message:da43f057
+855c9ab87a9f02d2	{0} {1} {2} {3} {4} 14x1	有效期至{0}年{1}月{2}日{3}时{4}分	m:system_message:db315458
+a92ce56cf4b629fd	7.5x1	武装整备室-强化	m:system_message:db868002
+53dae3045b0b7500	8x1	未持有	m:system_message:dbe7d39d
+c467956ce0e24340	1x1	头	m:system_message:dbeaf279
+e82c23647a85f25c	13x1	请选择风格	m:system_message:dcdfc540
+ef0cc8a0f8e8541b	§ 19.5x1	无法登录§Google Play	m:system_message:dd575156
+01c5c40459ae6789	21.5x1	至少需要装备1个擅长武装标签技能	m:system_message:de0ce721
 efeddf2a95693cd1	4x1	幼女战记	m:system_message:dec10fa6
+11b8272e0843f9da	8x1	创建房间	m:system_message:ded68d19
+ad8b835804ed5995	10.5x1	武装整备室-安装插件	m:system_message:e0c068c5
+48bdf418a1eac149	2x1	发型	m:system_message:e0ee65fc
+cc7af83f29a97282	5x1	密码	m:system_message:e0f4b460
+9476069a8d8d0af8	18x1	服务器通信失败，即将结束	m:system_message:e1cba15d
+990de9e40f8f67e6	16x1	没有可显示的饰品	m:system_message:e3dac07c
+056e998b5c874e76	17x1	留言中包含违禁词	m:system_message:e4ff6b34
+051cd26df43c2a87	3x1	轻量用	m:system_message:e6db260f
+5c282dac89f09a8d	{0} 4x1	剩余{0}秒	m:system_message:e78a3454
+37be8b72594f84a6	17x1	已提醒各位队长完成准备	m:system_message:e2126e54
+47444680cd99e096	4x1	普通武装	m:system_message:e03809b4
+979279505e2c53d3	16x2	里程点已达持有上限，\n超出部分已被舍弃	m:system_message:e4397e70
+96f724b307a8e183	14x1	【限定活动】正在施工中	m:system_message:e63974ae
+423102c36f7dee7d	16x2	金币和能量已达持有上限，\n超出部分已被舍弃	m:system_message:e4702270
+a7d5010f65cef2bc	4x1	Enigma	m:system_message:eaaed4be
+d6e9556982b3f112	16x1	队伍中已有同一角色	m:system_message:eb8f7fd2
+b6ee29a0c435b730	18x1	没有可显示的后援角色	m:system_message:eb60098c
+f58f8a2e2db61867	16.5x1	⚠有道具即将到期	m:system_message:eba88477
+0cc8a6c0a52f48c2	15x2	无法登录\n请稍后重试	m:system_message:ec8c54e2
+840b34368489f88d	12x1	【3D模型】正在施工中	m:system_message:ec8465b4
+6172ba5f5d297031	17.5x1	DARIUS 宇宙启示录	m:system_message:ecf76d24
+b533ca17774dbb88	14x2	已删除账号信息\n即将关闭应用	m:system_message:ed0056e2
+ce7de3e9e2ab2def	12x1	没有可显示的武装	m:system_message:ed70fcb1
+6b7dcc6aa765e09a	12x1	密码不一致	m:system_message:ef1f25cb
+bb8820f37f43f6b1	3x1	攻击力	m:system_message:eff56d9d
+2dad005adb904187	2x1	失败	m:system_message:f0e36b7f
+beb0182d38cf77fb	3.5x1	E长枪	m:system_message:f2b058cb
+5226437caedca7f5	2x1	品质	m:system_message:f3c42307
+faf2a97bea284b50	9x1	格式错误	m:system_message:f7b3e22a
+dd6dfd7d6b7725c6	3.5x1	E双手剑	m:system_message:f7cb1167
+2390e5689502a43b	3x1	重装用	m:system_message:f7f000a7
+3348beb7079d0a29	6x1	射击一览	m:system_message:f8a73eef
+c4a3467fa2034167	{0} {1} 5.5x1	{0}小时 {1}分	m:system_message:f8aaa9ac
+72962c580dae6d31	17x1	账号信息删除失败	m:system_message:f0061cf3
+a6c5886ae286cac4	{0} 20x1	装备后，【{0}】系统的装备将被卸下	m:system_message:f171a407
+b9b00747050a3228	13x2	密码过短\n请输入６位以上的密码	m:system_message:f463cc8d
+339e2933dafdccc2	8x1	服装一览	m:system_message:f711f85c
+780c59ddf90db4a7	6x1	上身一览	m:system_message:f11575b8
+b88b2de94fa3ba2f	9x1	选择被动技能	m:system_message:f488949a
+a5522e3cbb476fe9	{0} 10.5x2	距离获得选拔券\n还差{0}点	m:system_message:fa1e0cbd
+f0adbc3148db5a1e	6x1	支持K.I.S.S.	m:system_message:fa8416ea
+4f2776a140a91281	12x1	【武装一览】正在施工中	m:system_message:fae1d97e
+5a904ab48cac1dfe	2x1	标签	m:system_message:fbfdee4a
+6bf58ab1be811973	10x1	最后登录从旧到新	m:system_message:fc1df817
+8dfbb3ee501e94c6	11x1	请选择角色	m:system_message:fc896ef0
+0f560719bdaf388a	7x1	好友从旧到新	m:system_message:fcf7184d
+d4746a7de7893544	13x2	iCloud的\n继承绑定已完成	m:system_message:fd8cfc5e
+9fee3359eac2293e	5x1	收藏	m:system_message:fd699d5d
+efaae304acbdb178	4x1	年龄确认	m:system_message:fe58d63e
+436922fec66effdc	12x1	【Enigma】正在施工中	m:system_message:fe084528
+c3565140bf8c75ac	3x1	负载	m:system_message:ff3fd77d
+d95b84c9a1e310f3	12.5x1	继承到其他iOS设备时	m:system_message:ff8aa824
+2a92a5d8529e4100	{0} {1} {2} 8x1	获得{0}的{1}{2}奖励	m:system_message:ff8e6a0c
+95fcedc1c364a6ef	6x1	下身一览	m:system_message:ff5535d7
+90ad116e1e36a8f5	6x1	已登记	m:system_message:ffeaf230

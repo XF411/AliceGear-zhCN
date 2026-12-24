@@ -1,0 +1,103 @@
+h	sig	zh	ctx
+1179d1da9c56aa28	3x1	已同意	m:pregame_message:0aa14542
+78a11c50e9e352e4	19x1	机甲爱丽丝【咨询】	m:pregame_message:0bbf7c73
+2d6e15c9a7b8c920	5x1	不同意	m:pregame_message:0c645f76
+a281f2c0f498dfc3	15x1	点击画面重新连接	m:pregame_message:0c443016
+9c72efd76f3e1e2c	13x3	应用有更新\n是否从商店\n下载最新版本？	m:pregame_message:1b1b9c80
+3fbd4e66fa899a52	10x1	关联账号	m:pregame_message:01d71fb6
+39335747a5f0878f	6x1	登录失败	m:pregame_message:1db2442a
+6effb30c03ac98a3	29x2	选择「否」也可以进行游戏，\n必需数据将立即下载，其他所需数据将随时下载	m:pregame_message:2b4eadba
+10fa54e257ce0be8	</color> <color=red> 19x4	选项中的推送通知设置已开启，\n但iOS的通知设置尚未允许\n请在<color=red>设置 > Alice Gear > 通知 ></color>中\n允许通知	m:pregame_message:2c5b45fa
+503acbd03136e3cb	11x1	输入最后登录时间	m:pregame_message:2d3c6542
+676ac3e166d7d957	{0:0.##} 3x1	约{0:0.##}GB	m:pregame_message:3de82af9
+516891efb513d998	26x1	输入继承ID和密码以继承数据	m:pregame_message:04c73833
+08f2ef66b914cc74	2x1	最大	m:pregame_message:4e0b302d
+f50a3fb8687f05c1	8x1	关联，我已同意	m:pregame_message:4f8bff62
+8577ebf4f8b2b569	20x2	如不同意隐私政策，\n将无法开始游戏	m:pregame_message:04fffac6
+4c5e17070bd4a92d	{0} {1} {2} {3} {4} {5} {6} {7} {8} 18x15	继承密码丢失\n\n玩家名：{0}\n玩家等级：{1}\n游戏内设置的出生年月：{2}年{3}月\n开始游戏的时间：{4}\n最后登录的时间：{5}\n使用过的设备：{6}\n\n\n\n※请勿删除以下内容\n\n应用版本：{7}\n机型信息：{8}	m:pregame_message:5a2bf30d
+97c69a93f9fd2daa	7x1	开始游戏	m:pregame_message:5d7ac196
+2519374b697189ec	13x1	请输入使用设备	m:pregame_message:7a7c78ba
+8afa422491ba83f5	{0} 4x3	当前有\n{0}名\n等待	m:pregame_message:7a810811
+da5026f0db7dc7e7	8x2	请输入\n玩家名	m:pregame_message:7e2919ce
+b433efb12e939cbd	6x1	前往官方网站	m:pregame_message:7fe386fa
+367c23dc0a959784	13x1	下载已完成	m:pregame_message:8fb67915
+64ab56c0f69da53f	12x1	确认隐私政策	m:pregame_message:9bd280a8
+52086d4b233d887b	16x1	已继承账号数据	m:pregame_message:9cb397e1
+d1225cb196a14de7	14x1	继承数据不存在	m:pregame_message:021cefaf
+f82f238635aef8ee	{0} {1} {2} {3} 7x2	{0}/{1}/{2} {3} ～\n未定	m:pregame_message:21e1b8f2
+64816a9b3e02ed9f	16x1	从iCloud备份数据关联	m:pregame_message:32e40a59
+cdc10232330b99bd	11x1	输入出现的症状	m:pregame_message:42e8ab80
+cddc9d98916cb50a	10x1	使用继承ID继承	m:pregame_message:44a4753f
+298811264207177a	28x1	非常抱歉，请通过以下网站使用新版本	m:pregame_message:048ff935
+25542caefc79a6c5	§ 12.5x1	§使用Google账号关联	m:pregame_message:50e24778
+b2b87f5e5ac111ca	13x2	如设备中没有所需数据，\n将随时下载	m:pregame_message:54fc0ebc
+1ce7ea382f102fb9	14.5x1	是否下载数据？	m:pregame_message:57ca6cdd
+19210a6adcdf8dc7	7x1	（原来如此……）	m:pregame_message:64ed48f8
+23d8b68f8b0b3483	</color> <color=red> 22x3	将重置选项设置\n确定吗？\n<color=red>「家庭安心设置」等付费设置将会保留</color>	m:pregame_message:71b5dbac
+3c56e4494813b4a7	11x1	目前正在维护	m:pregame_message:71b5dc42
+232ab6acc5e98607	{0} {1} {2} {3} {4} {5} 14x12	账号恢复\n最后登录时间：{0}\n用户名：{1}\n任务进度：{2}\n出现的症状：\n{3}\n\n\n※请勿删除以下内容\n\n应用版本：{4}\n机型信息：{5}	m:pregame_message:89cbcd41
+88491d89cd61282e	2x1	节省	m:pregame_message:99e0826c
+5b0fa0249d4e34b3	12x1	已删除缓存	m:pregame_message:0155d7e4
+640c56b7b5d9f700	{0} {1} 14x9	\n\n\n\n\n※请勿删除以下内容\n\n应用版本：{0}\n机型信息：{1}	m:pregame_message:0184c52d
+0eb2bd044bf29d49	4x1	确认同意	m:pregame_message:195b0dc8
+4701219ee8b7d22a	17x1	请选择下载容量	m:pregame_message:0264a000
+f0aca33a887ce2ca	14x1	将启动外部邮件应用	m:pregame_message:612eed24
+23f617dfbf2d542d	17x1	请输入玩家等级	m:pregame_message:614b2ee8
+068be848b8fe422b	11x1	最后登录的日期和时间	m:pregame_message:632e590d
+8b6b8b84f119c444	{0:0.##} 17x2	下载大小约为{0:0.##}MB\n是否下载？	m:pregame_message:658b4645
+d1f0dfbc4593a869	9x2	请输入\n玩家等级	m:pregame_message:689d86fb
+fae61e1c86639dd4	11x1	忘记密码的玩家	m:pregame_message:0876e487
+1e9490cd4d14622f	17x3	需要更新应用版本\n请从商店\n下载最新版本	m:pregame_message:882ce461
+fad7d2102b24c506	18.5x1	※流量消耗较大，推荐使用Wi-Fi	m:pregame_message:0941b0eb
+f0fe20302139d643	15x1	请输入开始游戏的日期	m:pregame_message:974c4450
+f1182b7699720dfe	7x1	输入继承ID	m:pregame_message:1995c8a7
+a80b76bde2047810	6x1	登录成功	m:pregame_message:4137ebd4
+ffa09db42c9e021b	4x1	前往商店	m:pregame_message:4597c042
+9263636baba726e4	</color> <color=red> 21x2	是否下载数据？\n<color=red>※由于需要确认差异，可能会花费一些时间</color>	m:pregame_message:4797f152
+105055800df316fd	23x1	玩家名（游戏内使用过的名字）※必填	m:pregame_message:9473adef
+5449d5a5d924d672	14x1	数据继承失败	m:pregame_message:10963ee8
+daabf68b30d8eb37	14x1	数据继承成功	m:pregame_message:34506c32
+7ec35d61406eab21	15x1	继承数据已损坏	m:pregame_message:53772ed5
+44f21b844893fa50	15x1	请输入登录日期和时间	m:pregame_message:120763e3
+9538922eda3f4291	{0:0.##} 3x1	约{0:0.##}MB	m:pregame_message:999875b7
+f30ca8bf91cf5c13	10x1	继承失败	m:pregame_message:9677553b
+11106517783e1111	13x2	下载已完成\n将加载启动数据	m:pregame_message:48407389
+1cf691cc62cb7026	{0} {10} {11} {1} {2} {3} {4} {5} {6} {7} {8} {9} 11x7	OS : {0}\nCPU : {1} ({2})\nGPU : {3} ({4})\nAPI : {5} ({6})\n显示器：（{7},{8}）\n游戏画面：（{9},{10}）\nHDD : {11}	m:pregame_message:a4d01d99
+2ae50f4ef1ec225e	7x1	关联	m:pregame_message:a18c09d1
+247c7291705cce57	14x2	将重新发放密码\n请通过下方联系我们	m:pregame_message:a27b15fc
+106f2fb2dd0115fa	8x1	重置选项	m:pregame_message:a34422fa
+2b101274443861c5	15x1	详情请查看官方网站	m:pregame_message:aa826bd8
+d3f9e6a751d6ab59	</i> <i> 11x1	<i>使用条款</i>	m:pregame_message:abd97e07
+6972f198487ec6e3	10x1	我已同意	m:pregame_message:ae81159a
+cd97f3ca326c54aa	</color> <color=red> 26x4	选项中的推送通知设置已开启，\n但系统的通知设置尚未允许\n如不允许通知，将无法收到通知\n<color=red>※设置方法请咨询设备的制造商</color>	m:pregame_message:b5e224c9
+eb80eaeb9659a8ef	7x1	数据继承	m:pregame_message:b41b31a2
+d16c08f7e3126467	13x2	发生错误\n请重新启动应用	m:pregame_message:bdf76ad1
+7976e6fe339b5185	8x1	输入继承ID	m:pregame_message:bdfe4389
+2d5baed7353f3310	16x1	出现的症状（自由填写）	m:pregame_message:beb5659f
+aa4bfb65e6c77b09	{0} 10x1	将下载{0}	m:pregame_message:bed67b4b
+c31dc22eb3d53457	6x1	确认使用条款	m:pregame_message:c0ea69ac
+6ed2439fc2b0fb56	15x1	已重置选项设置	m:pregame_message:c2dd2ced
+fd1582d6e5624a13	8x1	输入密码	m:pregame_message:cd63cf5c
+b04006a887527e55	9x1	开始游戏的日期	m:pregame_message:d09feb66
+ec2ee2c6bb2dc3f9	14x4	您已在其他设备上\n使用新版本进行过游戏\n请从商店\n下载最新版本	m:pregame_message:d168cef5
+79f01118a695cb94	8x1	清除缓存	m:pregame_message:d555b3b6
+7dcf254124bde42d	</i> <i> 10x1	<i>隐私政策</i>	m:pregame_message:da4c5963
+5bb406eaff7ab107	12x2	继承ID或密码\n有误	m:pregame_message:db09e464
+de25ec810f103f21	{0} {1} {2} 11x1	{0}年{1}月{2}日：条款修订	m:pregame_message:dc852a5a
+9b861661d64788a8	6x1	联系我们	m:pregame_message:dc632188
+742e7a0c2af46286	15x2	无法连接\n请稍后重试	m:pregame_message:dd57a128
+a5ae3cc75ae290a5	8x1	更换设备点此	m:pregame_message:dd476da6
+4b4877147f51a532	14x1	当前的玩家等级※必填	m:pregame_message:dee865cd
+e5e2acc0e90a6546	7x1	维护中	m:pregame_message:e4f6ed82
+8ab71ca8e6ebee1d	14x2	如不同意使用条款，\n将无法开始游戏	m:pregame_message:e27422a5
+97da3dcf5aa50dd7	9x1	使用过的设备	m:pregame_message:e8931899
+fc5abd159dedb08f	21x4	未满１８岁的玩家，\n请务必与监护人\n一同确认，\n并征得其同意	m:pregame_message:ea180cad
+9299752b70ece385	</color> <color=red> 15x4	<color=red>开发用（正式版中不会出现）</color>\n下载数据时，\n是否同时进行完整性检查？\n否=与正式版相同的行为	m:pregame_message:ee55b530
+56a6d2d87eb44c69	16x2	下载的容量越大，\n越能节省游戏中的流量	m:pregame_message:f34e160c
+2853ab4ffbac2de0	5x1	PC版网站	m:pregame_message:f42b0344
+9b5bdf875699cbe7	15x1	请输入玩家名	m:pregame_message:f07075fa
+42e6994cd4d4eeca	13x1	游戏内设置的出生年月	m:pregame_message:f76617a2
+c8af24457c1c6111	20x3	删除缓存后，\n将重新下载数据\n确定吗？	m:pregame_message:f925441c
+617a871028e3c80d	{0} 21x1	{0}:机甲爱丽丝 一般支持窗口	m:pregame_message:fc8715c4
+b5b0f947c08b53ac	15.5x1	是否退出应用？	m:pregame_message:fe05f5ab
+5e207a1d0e91b9e2	8x1	最后登录时间	m:pregame_message:fe83974f

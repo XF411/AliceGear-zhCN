@@ -1,33 +1,52 @@
 h	sig	zh	ctx
+31791be1d7551b14	15x1	请输入要设置的按键	m:option_message:0ca77962
+07b32fa8f7a9230c	5x1	移动模式	m:option_message:0da65d3f
 4e6f31290af02c1c	2x1	部分	m:option_message:0f0e6892
 1b4817b50b50c063	12x1	摇杆灵敏度	m:option_message:0f306aa4
 77ce2feff024a624	6x1	垂直同步设置	m:option_message:1ca6a01c
+d673cd8eb1e977c1	8x1	派生输入指引α	m:option_message:1ea7dd8e
+b2d57face4b03ef4	9.5x1	切换队员按钮2	m:option_message:1edaa5cf
+e5008ada7a21a37e	3x1	暂停	m:option_message:1f4d1716
+f12c819ea10f9cf8	{0} {0} 14x2	已用于【{0}】\n是否解除【{0}】？	m:option_message:1f8f22db
 ebe7aa10e5bb73fe	§ 12.5x1	§Google Play登录状态	m:option_message:01fcfe66
 5127b1faee48f9cf	2x1	无效	m:option_message:02a22d4c
 8a90d911229e52c9	1x1	中	m:option_message:2b5a525f
 32b3015f244e58f0	7x1	完成购买处理	m:option_message:2b8e543f
+5f74897f02ff5f89	9.5x1	切换队员按钮1	m:option_message:2e7def89
 a636104435fdabb4	12x1	自动隐藏虚拟光标	m:option_message:3a8c1efd
 f83ba666833bccf5	9x1	虚拟光标灵敏度	m:option_message:3bfa576a
+06bd6ca16d65352f	6.5x1	切换队员1	m:option_message:3d3a19d0
+918dc91539416d19	8x1	支援者按钮	m:option_message:3f62e631
 90603a3042c1c7fd	23x3	处理已完成\n若问题仍未解决，\n请通过[帮助]->[联系我们]进行咨询	m:option_message:3f329f6a
 b230e520791e50d8	12x1	按下画面时显示特效	m:option_message:3f96447b
 696dc88abecf54b9	5x1	实验性功能	m:option_message:4ab38aa7
 fb1471875e0a3975	10.5x1	使用旧版WebView	m:option_message:4b02f1a8
 e5b81afb6639b839	11.5x1	抗锯齿-战斗	m:option_message:4c7b71f8
+1dab72855bf69930	</color> <color=blue> 32x7	装备协奏SP的角色在伙伴链接中，与伙伴各自消耗\n规定的SP槽，即可发动协力攻击「协奏」\n\n长按SP按钮时，长按<color=blue>左/右移动键</color>选定协力的伙伴，\n松开SP按钮即可发动协奏\n\n	m:option_message:04e71d50
+cf433e61fe90aa39	7x1	输入的按键：	m:option_message:4fa06636
 d6953586220d6355	8x1	指挥官模式相关	m:option_message:5a270d8e
 badf612f970734ca	5x1	语音音量	m:option_message:5bcf1be9
 71faa15c43802f92	11x1	※减少画面刷新次数	m:option_message:5cb7473f
 c6937da45d3e9272	</color> <color=red> 12x1	<color=red>※省电设置、协力无效</color>	m:option_message:5d0c3adc
+3b105989becf6b1f	2x1	保存	m:option_message:5d220b9d
 266579cc1e9d6fff	9x1	协力画面分辨率	m:option_message:5d4649dc
 7c7753ca6ce92c25	5x1	目标角色	m:option_message:5e3f30b5
 e00de164361a84b6	14x1	将画面上侧固定在特定方向	m:option_message:5e005000
+ae5516d4d0f91820	14x1	武装调校演出３倍速模式	m:option_message:6a5ea597
 b880052d003373ed	8x1	伤害显示设置	m:option_message:6abaf45a
 c927e0efb5b66a92	2.5x1	右手1	m:option_message:6c0c3cf7
 1bba8fbaf66196de	2x1	最佳	m:option_message:6c3be475
+afcc5034481ca104	17x1	是否将按钮布局恢复为初始状态？	m:option_message:6c99f0dc
+63ed54b9a2b5d050	7x1	SP技能按钮	m:option_message:6cb706f7
+51c935c288c23e4a	10x1	按键重复	m:option_message:6d4bfc9c
 136b0ce72d55b956	</color> <color=red> 20x4	<color=red>※协力等部分画面强制设为[标准]</color>\n标准：游戏的标准设置\n有效：以显示器的设置为准\n无效：忽略垂直同步	m:option_message:7b073ad3
+9f0a8b9d6210cdcd	4x1	HP槽	m:option_message:7c57de45
 577a602e1b53a638	7x1	返回标题画面	m:option_message:7c087e86
 60bcb8e2955bc06a	7x1	半自动操作	m:option_message:7ddbd0f7
+909d0a9b23a3c0a4	10x1	上身技能按钮	m:option_message:7e3a00e1
 72fce6c01c5fad66	4x1	总音量	m:option_message:7e0604a5
 a3a9062552143a57	2x1	快	m:option_message:7efd6842
+2a37b485c7b9b7b1	10x1	武装技能：上身	m:option_message:7ff3150a
 8f1a421e77d5de6c	19x1	协力断线时继续自动战斗（仅房主）	m:option_message:8b38e85f
 43351a248cbd8973	14x1	启用SP演出中的摄影模式	m:option_message:8c0ee648
 bcadc66ca720bd13	13x1	虚拟光标高速移动速度	m:option_message:8c06c097
@@ -35,19 +54,29 @@ bcadc66ca720bd13	13x1	虚拟光标高速移动速度	m:option_message:8c06c097
 d8eed153965eda70	</color> <color=red> 18x1	<color=red>※OS已终止支持，本项目预定删除</color>	m:option_message:8c92968d
 a4b80cc38a98a411	11x1	虚拟光标移动速度	m:option_message:8cb01832
 46ada0c28f70b3ce	3x1	其他	m:option_message:8e6633cd
+5253082c21b0a557	10x1	左右移动键选择方式	m:option_message:8f3ed645
 5b2c7e3290d292f4	17.5x1	不显示金币/能量持有上限警告	m:option_message:9a54e1c1
 613b1b4ced9fb698	5x1	每天显示1次	m:option_message:9a1767dd
+99ecbbc3f307892a	9x1	链接时间槽	m:option_message:9a7179d5
 fcf08e6a87a8946e	20x4	各持握方式的「目标切换按钮」\n将变更为「1⇒下部」/「2⇒上部」\n选择「自定义」后，\n可自由调整按钮布局	m:option_message:9b3f8208
+6372a5a11e118755	4x1	协奏	m:option_message:9b9c9198
 94d94f8fbc2064fc	11x1	BU技能特写演出	m:option_message:9c11dd47
+680c3908ed26d255	8x1	攻击：近战武器	m:option_message:9c983f41
+9cf0d56dbff591c4	16x2	变更此项目后，\n键盘的按键设置也会随之变更。	m:option_message:9ce9083a
 b3aa838bc6d73ca3	18x3	已将消费限额提醒设为ON\n当月购买金额超过50,000日元后，\n购买克拉时将显示警告画面	m:option_message:9d12cecc
 85dd5a13126da1e3	11x1	减少战斗中的输入遗漏	m:option_message:9e256720
 12011a8e7a570c97	6x1	剧情相关	m:option_message:9ee373db
+7b28618ccfbe4981	4x1	高速移动	m:option_message:012eb1ce
 50895a1abc232134	1x1	低	m:option_message:13e7d00f
+8a8bedc972c8505a	11.5x1	其他玩家1状态	m:option_message:23b83555
 6504e2f04a1ca4be	8x1	一键装备相关	m:option_message:27df0046
 55277196211fe17f	10x1	解析机充电完成通知	m:option_message:40b8d9d2
 ca6f7156ade87a62	13x1	贝壳持有上限警告简易显示	m:option_message:44d836a0
+a0cc726232202591	9x1	目标切换：左	m:option_message:45ed66a1
+133db47d47494e50	7x1	头目状态	m:option_message:45ff4726
 5a8ea2d680dff76d	18x1	连接手柄时启用虚拟光标	m:option_message:49c7cd42
 db9dbc077f0e3677	18x1	启用战斗暂停时的摄影模式	m:option_message:49cf6d2a
+5988f297ccc0e874	11.5x1	其他玩家2状态	m:option_message:54bf05c3
 a955b0dcbacc74dd	3x1	全屏	m:option_message:59eb1690
 342fe6fd00251b45	14x1	登记继承ID和密码	m:option_message:61db620b
 319ddd9761b6f85e	5x1	省电设置	m:option_message:0064de32
@@ -55,22 +84,33 @@ a955b0dcbacc74dd	3x1	全屏	m:option_message:59eb1690
 5f25eabc4df04cfe	12x1	没有未完成的购买	m:option_message:70f87678
 0c324bc720afb4e0	17x1	保存社交菜单的开关状态	m:option_message:71a69943
 48c80b8f972ae884	13x1	搜索时包含装备中的武装	m:option_message:72b4109b
+bcc06c7a8cd93182	12x1	此按键无法变更	m:option_message:72d85654
 5a72e0aba3a2974e	6x1	按键设置	m:option_message:73f78cb9
 f684d1b4531fca34	</color> <color=red> 17x1	<color=red>※更改后游戏将关闭一次</color>	m:option_message:75d5a6fe
+34f94fdddd65757a	2x1	低速	m:option_message:75ee167d
 0161e0a665d5fd8b	10x1	战斗画面省电设置	m:option_message:78ca692a
 1bfe9b7889c2e0f6	1x1	高	m:option_message:092d4958
 f3c5d701cf97ec7a	6x1	移动操作灵敏度	m:option_message:98b49960
+f4927cd3e1f43870	4x1	低速移动	m:option_message:114f89d7
 82759c279ee6b174	14.5x1	战斗中的派生输入指引 α版	m:option_message:273a8661
+3d96ff2434f62377	7x1	拖动：移动	m:option_message:337f0855
 c2a460f798120563	3x1	SE音量	m:option_message:356b6b90
 9b38922fb44d5732	6x1	启用Xinput	m:option_message:423c3bf9
+60ec4958a88636ec	12x1	声音低延迟播放模式	m:option_message:518bcfe2
+37c381f2c3dd6100	10x1	画面内目标切换	m:option_message:519e22f9
 fd785670486494b2	8x1	图像相关	m:option_message:606f075b
 67f721ed5bdbc08f	2x1	设置	m:option_message:651d3177
+cedfa84e125bb92d	2x1	高速	m:option_message:658f2e64
+e19575cc949fa646	21x1	将下载数据保存至应用内存储	m:option_message:661dd965
 eb377f7e20c70040	17x1	显示器不支持该分辨率	m:option_message:696bff0f
 83ccbb26e2c1245e	3x1	队伍	m:option_message:716de299
 40f595265b34ddc1	</color> <color=red> 20.5x1	<color=red>※高负荷 公告无法显示时使用</color>	m:option_message:777c150c
 505fe6cb069a67d5	11.5x1	抗锯齿-主页	m:option_message:779d8e74
 f282a85157e1b5bd	7.5x1	数据整理完成：	m:option_message:786ff44e
+a8c75ca0a8cd2179	12x1	目标切换按钮	m:option_message:787b17e8
 49897a0a9307eaae	18x1	半自动时自由切换目标功能	m:option_message:806cb58c
+f8ff2affc6bb88f0	30x5	长按时同时按下切换队员键，\n会与该键对应的角色发动伙伴链接\n与TAB同时按下支援键，会切换为D阵型\n\n	m:option_message:806cc39f
+f9ce90652a17297e	10x1	是否保存更改？	m:option_message:812bc38e
 93c5aca323a2d171	1x1	近	m:option_message:823f719d
 751f2996144e4b34	8x1	手柄支持	m:option_message:832ca889
 640aad28d9f15684	20x1	战斗中防止鼠标光标移出窗口	m:option_message:874e53c8
@@ -79,11 +119,15 @@ f258a7bbb505d2f5	21x1	战斗操作时合并半自动与手动	m:option_message:9
 b83bdc67a6160354	2.5x1	左手1	m:option_message:981c43ca
 900b50fb5e4389c8	18x1	指挥官模式随机镜头的初始状态	m:option_message:993a90aa
 ffd43e6d35b0f485	15x1	战斗中武装技能的预输入	m:option_message:1121d8d2
+c71271ae88b15877	3x1	重置	m:option_message:1243c582
+2f8b1f10bee9f461	18x1	在选项画面的滑块上显示数值	m:option_message:1262b4d1
 c2f49071cee8cc2c	</color> <color=red> 22x1	<color=red>※不保证涵盖所有派生输入</color>	m:option_message:1491d8a2
 1c0b5ac31368f8b1	15.5x3	全部 ：显示自己/其他玩家\n部分 ：仅显示自己\n不显示：隐藏自己/其他玩家	m:option_message:2087b5b2
 ea0ab5ede2f22f0e	2x1	单独	m:option_message:2693c08a
 f5284692cfc21c56	5x1	主页相关	m:option_message:2765c484
+5e4017dd1569cad5	6x1	通常移动设置	m:option_message:03743dd1
 2a2a083f45fb4b3f	7x1	家庭安心设置	m:option_message:4114cf26
+d0dc8a73c3ed8fb3	20x4	按住此按钮移动时，\n会进行不消耗推进器的通常移动\n\n	m:option_message:4210d82f
 ec0ca12a3ae3a43a	16x2	主页画面显示的Actress\n与队伍１的成员同步	m:option_message:6133fd07
 994e998854d48c60	</color> </color> </color> <color=red> <color=red> <color=red> 28x10	本选项的功能为实验性质，\n不保证将来会正式实装\n使用本功能须<color=red>自行承担责任</color>，\n故障等问题<color=red>不在客服支持范围内</color>，\n对相关提问、要求一概无法答复\n此外，使用本功能时若发生问题，\n请立即停止使用\n※本功能可能不经预告变更规格或删除\n\n是否<color=red>同意</color>上述内容并使用该功能？	m:option_message:7762a368
 a8c76a9bf65fdef7	14x1	选拔点获得简易显示	m:option_message:7908dc63
@@ -91,6 +135,7 @@ a8c76a9bf65fdef7	14x1	选拔点获得简易显示	m:option_message:7908dc63
 ef5600faba2b09a4	9x1	下载数据	m:option_message:8393c6b9
 d49bf3a8a83ddcd4	10x1	仅标题画面静音	m:option_message:9026e3bb
 6039a088075f2c02	2x1	普通	m:option_message:9665aa01
+2bd29f5e51b79aa5	9x1	BU主动技能	m:option_message:14708bf3
 490e74823fa9a209	8x1	推送通知设置	m:option_message:19788ab8
 d058c918da105be9	12x1	整理已下载数据	m:option_message:19965e6b
 420d0ff1803f963c	16x1	将「不带支援」添加至最上方	m:option_message:20713e7a
@@ -104,8 +149,11 @@ a986891bf4159a54	3.5x1	BGM音量	m:option_message:0587814a
 ded26977ef23063b	2.5x1	左手2	m:option_message:01151270
 6375a66b45bd29e5	16x1	目标切换按钮置于上部	m:option_message:1820495e
 5e49630c38978c89	16x1	将目标切换为按下的敌人	m:option_message:3295811a
+8ee1f7416259efa8	10x1	无法设置此按键	m:option_message:4611195e
 6a8b5e05c94ce423	8x1	奖励获得简易显示	m:option_message:9833935b
 b281ba0844c63489	15x1	反转主页的镜头操作	m:option_message:39579735
+4baae49b122292e2	9x1	攻击：远程武器	m:option_message:54212064
+f9e78354f643cd79	7x1	防卫目标按钮	m:option_message:56977816
 70f9b4d99849238a	13x1	提升战斗按钮的响应速度	m:option_message:69527586
 b1f9ca4cf9bbff7b	2x1	全部	m:option_message:78095804
 113a15c9a9adcf22	7x1	后处理滤镜	m:option_message:83652507
@@ -114,53 +162,77 @@ b1f9ca4cf9bbff7b	2x1	全部	m:option_message:78095804
 191657bd93b66949	11x1	游戏中防止休眠	m:option_message:a1ae111c
 a48955f959ec6a30	11x1	反转确定按钮的位置	m:option_message:a4adbd80
 d9b47b7761cd9539	2x1	有效	m:option_message:a6a18d72
+ff177eb9de5f794b	6x1	手柄	m:option_message:a7be2f3e
 57c3b36680828c78	6x1	深色模式	m:option_message:a262ff5b
 b6d778bc9ea85eb0	16x1	启用剧情中的高速播放按钮	m:option_message:a4978dac
+aa5562cba73cda40	18x1	是否将按键设置恢复为初始状态？	m:option_message:a61183af
+95d8e3d23028c15e	6.5x1	切换队员2	m:option_message:a433486a
+f7207824dd2f3d7d	19x4	按住此按钮移动时，\n会消耗推进器进行高速移动\n\n	m:option_message:ac348d90
 091efaac6fa20c63	17.5x1	金币/能量持有上限警告简易显示	m:option_message:acbce585
 eda8ba3ef4b54b17	6x1	横屏模式	m:option_message:ade482e6
 123e2eccbc8825b5	6x1	声音相关	m:option_message:afb0c569
 162c615e3db02860	9x1	消费限额提醒	m:option_message:b6fdc2f9
 c9c1034691ad3430	{0} 2x1	{0}名	m:option_message:b8e7f691
 bb4187d75f5d152d	10x1	自动近战攻击模式	m:option_message:b14fb447
+22900ff7ab797637	8x1	切换键选择方式	m:option_message:b25efff5
 9ee0d26b35fe7de7	8x1	手柄相关	m:option_message:b31e2910
+660442b1fd3bd888	11x1	武装调校演出高速化	m:option_message:b6402ac3
 ce79475d33f4e57a	7x1	AUTO推进速度	m:option_message:b45501ae
 51633358a707f0a1	11.5x1	抗锯齿-协力	m:option_message:b7721665
 ba9c7dff8ab67edc	18x1	仅在使用耳机时开启声音	m:option_message:ba229cf6
 2280bd0de9509d92	4x1	显示确认	m:option_message:bba52aa7
+7f29ddad25836007	9x1	目标切换：右	m:option_message:bfe25bc2
 a27f84a4403c9643	17x1	使用设备的刷新率	m:option_message:c2afae48
 f55a121fe38dca04	10x1	将显示区域设为9:16	m:option_message:c2b351e1
+d0fb7c5e382fdc8e	6x1	摄影模式	m:option_message:c4df74a1
 ba30a8545bd2e23d	13x1	解除刷新率限制	m:option_message:c5ab0e45
 ba8cb2751c0356be	18x1	手柄操作时关闭滑动输入修正	m:option_message:c07e874a
 359bea0ceb1266d1	15x1	启用主页UI的隐藏按钮	m:option_message:c8d1ba08
+e0b38a97b62b55ce	5x1	键盘	m:option_message:c61f07d0
+2a4b4676f02a40a8	</color> </color> <color=blue> <color=blue> 32x7	装备协奏SP的角色在伙伴链接中，与伙伴各自消耗\n规定的SP槽，即可发动协力攻击「协奏」\n\n长按SP按钮时按下<color=blue>切换队员1/2</color>，会立即与\n<color=blue>切换队员1/2</color>对应的伙伴发动协奏\n\n	m:option_message:c84d1dce
 ef9d98fe077b24d6	3x1	分辨率	m:option_message:c98f7fa0
 a61e3ea559a157b0	</color> <color=red> 12x1	<color=red>※半自动操作设置无效</color>	m:option_message:c977b8f7
 93cdde5c8902e177	4x1	摇杆死区	m:option_message:c4042c07
 f81fc624520468dd	</color> <color=red> 11x1	<color=red>※应用分辨率设置无效</color>	m:option_message:ca3e0032
 7cd7e2751ee86e12	2x1	右手	m:option_message:cc5720be
+7ac32cf4011a3544	11.5x1	其他玩家3状态	m:option_message:cdb65479
+fdb74c546db73709	19x1	该功能正在开发中，目前无法使用	m:option_message:ce9f4fb2
 9416b71eee0fe7df	</color> <color=red> 7x1	<color=red>※战斗时无效</color>	m:option_message:ceeb7d2e
 80cc13604774da14	7x1	启用鼠标	m:option_message:d1fb5be3
 676901a8c332dc4f	</color> <color=red> 21x1	<color=red>※战斗按钮多点触控支持无效</color>	m:option_message:d2c0a498
+66ac05e0d403d059	10x1	下身技能按钮	m:option_message:d6c18c52
 32237bd78186e9ae	22x3	已将消费限额提醒设为ON\n当月购买金额超过50,000DMM点后，\n购买克拉时将显示警告画面	m:option_message:d9e39c4f
 c5764590bbab0885	1x1	远	m:option_message:d62ef940
+c2e97a2a87373ea9	8x1	呼叫支援	m:option_message:d83ad276
 350ead3af9827f43	7x1	账号设置	m:option_message:d4134e28
 49d0d0dcf418b6e4	23.5x1	设置已更改 请重新启动应用	m:option_message:d789386e
 26612071d09ec99a	7x1	按钮布局设置	m:option_message:d984574f
 963d2e478c448ddf	5x1	选项	m:option_message:da9f8aa9
 3b5eb05f202ebbe6	6x1	退出游戏	m:option_message:daff52c6
 9d8f2463ed922414	16x1	主页画面显示的Actress数	m:option_message:e3fc4be7
+60295e610fe919c1	</color> <color=red> 13x1	<color=red>※下次启动应用时生效</color>	m:option_message:e6cbad8d
+ba6073bf8151f14d	5x1	组合键	m:option_message:e45ba030
+542c81c22a76e3b5	4x1	解除分配	m:option_message:e52e92d9
+26c9335672734f1e	10x1	武装技能：下身	m:option_message:e59e3dc4
 920ace5750df72bd	16x1	解析预约时默认选中贝壳	m:option_message:e95be846
 176bc21874a28d8b	7x1	网页显示模式2	m:option_message:e475bcf3
+ad43c1ccc9d9b917	6x1	选择并结束	m:option_message:ed51f07c
 7a9c6663e54a0da8	2x1	慢	m:option_message:eef2f954
+da96a6f9b7ec75ea	2x1	移动	m:option_message:efea4c6a
+4e70d31f8593ef7b	7x1	近战攻击按钮	m:option_message:f1acaf28
 833374583a12bacd	9.5x1	将WebView恢复为旧式	m:option_message:f1b96b6d
 e9f46c43c3125a2e	8x1	※有效10帧	m:option_message:f1f8e5f6
 43c67b22cb9994bb	4x1	字幕显示	m:option_message:f7d003f8
+6104a015379ea178	15x1	防御阵型	m:option_message:f9c0a185
 1fd128de08f0a66c	13.5x1	全屏（Alt+Enter）	m:option_message:f9ef5426
 72f0d8f9552c2294	13x1	近战蓄力攻击发动灵敏度	m:option_message:f17bcb9b
 9692e74e992bd9ce	5x1	战斗相关	m:option_message:f61b973f
 75fc657abdff44a3	11x1	使用设备的分辨率	m:option_message:f569d202
 d0f7687cec0140d8	2.5x1	右手2	m:option_message:f5056d4d
+a41bdbf8cbaf3588	16x2	按键重复\n请设置为不重复的按键	m:option_message:f5169f3a
 66f04dfff66f4533	{0} 5x1	自定义{0}	m:option_message:f111121f
 c32b4f7dd06a741f	15x1	继续时购买克拉	m:option_message:f730303b
 20505c622d7fd985	12.5x1	*允许Actress自律战斗	m:option_message:fb35946b
 153ddd78d52a8f8e	9x1	战斗画面分辨率	m:option_message:fbed2740
+fa1e61c437728c41	11x1	战斗画面自定义	m:option_message:fe0e4123
 b2803d87f9818f97	6x1	链接槽	m:option_message:fe21bffb

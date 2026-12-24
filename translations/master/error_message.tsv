@@ -1,0 +1,45 @@
+h	sig	zh	ctx
+e50a3430e3fccd05	3x1	错误	m:error_message:0de7bf66
+088cae9cd5477c86	22x4	未获得照片、媒体和文件的\n访问权限\n请前往应用设置，\n允许存储空间的访问权限	m:error_message:0f4a1abe
+fc81e822404565e4	20x4	您使用的网络已被限制使用，\n无法登录\n如果您对此没有头绪，\n请联系客服支持	m:error_message:1d581c59
+79f37078bc123bed	17x2	由于您的设备处于非正常状态，\n无法启动游戏	m:error_message:1fa8c61a
+9a910b9ec3fbdaaa	15x2	由于服务器数据已更新，\n将返回标题画面	m:error_message:4f82dd72
+96316f0f69182aa9	22.5x2	内存不足\n启动游戏需要4GB以上的内存	m:error_message:6cd8fc83
+64cd93d77171608f	22x2	您的账号出现问题\n如需恢复，请联系客服支持	m:error_message:6e8a7f74
+33c2919a0e94f0cd	24x4	即将下载数据\n请在网络良好的环境下进行通信\n视情况可能需要较长时间，\n推荐使用LTE或Wi-Fi环境	m:error_message:7e84e9f5
+460b3fd43b7ab5bd	20x2	为允许存储空间的访问权限，\n是否显示应用的详细设置画面？	m:error_message:7e98102e
+0596630ef789156e	13x2	由于发生未知错误，\n将返回标题画面	m:error_message:8a6514ec
+00bc7b31a62b52f8	20x4	由于内存不足，\n可能会发生意外故障\n关闭其他正在运行的应用，\n或许能够改善	m:error_message:8d9a0b32
+1f82cf1ee39ff45f	21x2	模拟位置的权限已开启\n请将设置改为off后再启动	m:error_message:9b0502c3
+6213c364dd60e61d	{0} 10x3	由于发生错误，\n将返回标题画面\n（状态：{0}）	m:error_message:42bba05c
+33d02d6d61e6e105	25x2	设备搭载的RAM（内存）不足\n运行可能会不稳定，敬请注意	m:error_message:43c93dd8
+9f94af135a5d1c6c	{0} 12x3	为重新连接服务器，\n将返回标题画面\n（代码：{0}）	m:error_message:49c4524b
+71b3d347964918fd	16x2	追加数据已损坏\n将重新启动游戏进行修复	m:error_message:55a60eea
+ddf9fcbb91b25de0	26x5	您设备的系统版本为4.3.1以下，\n即将不再受支持，\n届时将无法启动游戏\n请将系统版本更新至4.4以上\n※更新方法请咨询设备的销售商	m:error_message:60ac6d4a
+ada793763d6d66af	18x2	由于检测到与服务器的时间相差过大，\n将返回标题画面	m:error_message:1011d7bd
+1adc1b9f84445756	{0} 10x3	由于发生错误，\n将返回标题画面\n（代码：{0}）	m:error_message:02034d4c
+d5e9958eb667b8bc	{0} 16x3	可用空间不足。\n要进行游戏，\n还需要{0}MB以上的可用空间	m:error_message:3224c7fe
+f1cb81d2c1319ff3	19x2	无法连接网络\n请在网络良好的环境下重新操作	m:error_message:3613b4a7
+1ad4039abd578aa0	16x2	发生错误\n请稍后重试	m:error_message:6058cd99
+5041af5676cd6e93	14x3	由于应用遭到篡改等原因，\n处于非正常状态，\n无法启动	m:error_message:8600c54b
+3bbb8ccfe724aed4	24x5	您的环境无法使用WebView2\n请安装\n「Microsoft Edge WebView2 运行时」\n在当前环境下，\n公告等内容可能无法正常显示	m:error_message:8869a971
+aaeb72e927a06789	25x4	未获得照片、媒体和文件的\n访问权限\n要在使用应用功能时保存截图，\n需要允许存储空间的访问权限	m:error_message:96434b04
+71257c2fdbed8890	19x3	通信超时\n请在网络良好的环境下重新操作\n（代码：995）	m:error_message:639776d0
+8d05a62a1a74ed39	14x1	是否以横屏模式启动？	m:error_message:889257ae
+39a43c259bfbc656	48x3	本应用会使用广告标识符（IDFA）进行跟踪，用于广告效果的测定和分析等。\n\n无论是否允许跟踪，均可使用应用的全部功能。	m:error_message:49949193
+7eaea31e1190075f	23x3	由于账号信息缺失，\n将自动进行恢复\n※选项设置可能会被重置	m:error_message:a0ca4da7
+7b6210ed107b1b75	18x2	SSL通信失败\n请确认设备的时间是否正确	m:error_message:a7b6c1ce
+99fa6011a3cec753	{0} 16x3	文件读取错误\n请确认以下文件\n[{0}]	m:error_message:ae1dd965
+f7a5eb362ef0f52f	18x2	从服务器获取信息失败\n请稍后重新连接	m:error_message:b21ca8d5
+27d183b19ac67a1c	16x1	目前服务器正在维护	m:error_message:b32cda7f
+c0f11187f8c7d3d4	19x3	通信超时\n请在网络良好的环境下重新操作\n（代码：993）	m:error_message:b457731f
+021898ce103235b4	17.5x2	USB调试已开启\n请将设置改为off后再启动	m:error_message:be22effb
+d0a89977c6a8438e	13x2	与DMM的连接已断开\n请重新启动游戏	m:error_message:c8e35d9f
+f6270c2cfde18694	19x3	通信超时\n请在网络良好的环境下重新操作\n（代码：992）	m:error_message:c3504389
+1fdcd4557856f5ef	22x3	保存至存储空间失败\n可能是存储空间不足，\n或写入受到限制	m:error_message:d348bdfe
+5a40c0714736ba0a	21x2	您使用的账号信息已被删除\n将退出应用	m:error_message:e0cfa7f7
+a84b3fde7e5e5eb5	11x2	由于账号无效，\n登录失败	m:error_message:e4b6d13b
+6577405e53741d57	26x2	分辨率过小\n启动游戏需要1280x720以上的分辨率	m:error_message:e63d3ec3
+f05524d1cf66668a	17x2	您设备的时间不准确。\n请调整为正确的时间	m:error_message:ea688de3
+abc45827858de28c	19x3	通信超时\n请在网络良好的环境下重新操作\n（代码：994）	m:error_message:f329cea6
+6eeeabf82796811e	18x1	无法在模拟器环境中启动	m:error_message:f6573051

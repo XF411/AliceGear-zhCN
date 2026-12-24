@@ -1,4 +1,50 @@
 h	sig	zh	ctx
+5ea05bfda169db12	15x1	无法重复设置同一角色	m:toast_message:0fa5385e
+a2bf45d7ba6ce585	14x1	已临时变更角色	m:toast_message:1a72b01b
+f8b0776e6c322341	{0} 8x1	已获得{0}	m:toast_message:1aecdc26
+b799c7d1ec623acb	14x1	已设置家庭安心设置	m:toast_message:2a0c76bd
+58ca3b3d7a378f42	18x1	未持有后援角色	m:toast_message:3f3396cf
+c453f45b83964469	15x1	关注者上限数已增加	m:toast_message:4b985568
+8d75b03366d64344	11x1	已超过购买期限	m:toast_message:4dc72fd2
+38b710aa12d4ea57	14x1	已解除家庭安心设置	m:toast_message:4fa5b44a
+988407e5d4f02644	14x1	尚未设置通讯员	m:toast_message:5d58c82b
+1dababc129b7d8f2	19x1	请选择要发送救援请求的用户	m:toast_message:7c3dcdbc
+d2c2581f9224de44	6x1	正在评价信息	m:toast_message:7da9a3e3
+58654b4e2894a5f1	13x1	兑换所需资源不足	m:toast_message:8ca527ee
+1c3bfacdbbf2be19	14x1	能量持有上限已增加	m:toast_message:8fa1db29
+7284d57a46d0087d	14x1	贝壳持有上限已增加	m:toast_message:9c7a7358
+9f590de314129d5f	15x1	已复制到剪贴板	m:toast_message:9d38f067
+9bb61211f2374449	17x2	与执勤中的Actress重复，\n无法显示后援角色	m:toast_message:36d3aed8
+603ce6c7c6993f83	16x1	库存无限制的道具不在全选范围内	m:toast_message:37f0895a
+b242d15aa2e0622e	17x1	没有进行中的集章卡	m:toast_message:45edfe5f
+8f418b8734b87592	10x1	已发送救援请求	m:toast_message:048e7700
+31fb7186508f5e13	20x1	未达到可使用聊天的年龄	m:toast_message:073dfb27
+23f095d29b35aaca	12x1	请选择房间	m:toast_message:322f9465
+888dd9371c3b4b02	{0} {1} 14x2	已获得任务奖励\n"{0}" ×{1}	m:toast_message:411e3547
+95baa39cba2ea063	12x1	已刷新主页信息	m:toast_message:700c9f93
 1f7491afacf69df1	{0} 7x1	{0}不足	m:toast_message:01423e9d
+ec70053340cb5043	13x1	无法发送救援请求	m:toast_message:7125c19c
+102513a0ca3269ff	16x1	兑换所已追加道具	m:toast_message:7838d07e
+1fbe7dff8d89ce3c	11x1	已超过兑换期限	m:toast_message:8014d2d6
+baae11d5bc2262a0	8x1	没有库存	m:toast_message:009992f7
+3f73f8db2431147d	{0} {1} 20x2	已获得关卡目标全达成奖励\n"{0}" ×{1}	m:toast_message:271914c4
+74acf79239e97af5	17x1	请等待战斗结束	m:toast_message:43472845
+13b81b495f6da25e	{0} {1} 9x2	已获得奖励\n"{0}" ×{1}	m:toast_message:a7b20a41
+4c1eb32186849ace	6x1	锁定中	m:toast_message:a718a82f
+ef25e290215e3d72	18x2	尚未设置通讯员\n及负责后援的角色	m:toast_message:a091560e
+44ac0840a39f95ed	18x1	尚未设置负责后援的角色	m:toast_message:a107842c
+34df5c7c88d14de7	6x1	已兑换	m:toast_message:adb00ce7
+486a30905d427f26	{0} 15x2	对应的★{0}角色尚未加入，\n无法兑换	m:toast_message:aef7e7ee
+79aa19436d8f5cca	14x1	已保存选项设置	m:toast_message:b0a78679
+2747fa3dd7e7836e	19x1	将超过持有上限，无法全选	m:toast_message:b3c5c9af
+9094c6c4f6ff4bb8	9x1	勋章不足	m:toast_message:b4f2e62e
+c4f4115eba75e556	15x1	已放弃按键设置变更	m:toast_message:bcb03560
+65610768de795f19	9x1	兑换已完成	m:toast_message:c77730ed
 14a99e5287a19278	4x1	已兑换	m:toast_message:cf5a2204
+f749916a0b956725	15x1	已保存按键设置	m:toast_message:d5974351
+99213baf58833d06	13x1	请选择道具	m:toast_message:dc58c6fa
+2098a6faa0a42be6	14x1	目前没有举办活动	m:toast_message:de82ac90
+dabd6d6d81f66678	15x1	金币持有上限已增加	m:toast_message:eb2ddfb1
+dbe28f8258e9dbe1	14x1	关注上限数已增加	m:toast_message:edcabcee
+3e74c1f24843cdee	{0} 16x1	{0}持有数将超过上限	m:toast_message:f473c5a1
 141add1cdbe3e8aa	{0} 10x1	未持有{0}	m:toast_message:fbae9ecb

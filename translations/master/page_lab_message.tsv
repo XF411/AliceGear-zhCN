@@ -1,6 +1,136 @@
 h	sig	zh	ctx
+b84b1753def84e7e	26x1	作业精度越高，越容易出现高稀有度技能	m:page_lab_message:0ac1850d
+34aca1b328f6df48	3x1	素材数	m:page_lab_message:0c8d8975
+53fbc8195043b03b	6x2	可转换属性的\n武装一览	m:page_lab_message:0c59ddc5
+02f7d47b1f88cef5	9x1	选择要交付的素材	m:page_lab_message:0cfe9abd
+e009302a7fb061b2	20x1	插件没有空栏位	m:page_lab_message:0e56bdae
+e58c634918345c15	21x1	所选武装中包含活动武装	m:page_lab_message:0ead2591
+9d9cea59f22ada18	6x1	返还作业笔记	m:page_lab_message:1b50b5cc
+44aa2114d2ebe136	</color> <color=#E61836> 21x2	\n<color=#E61836>※超过持有上限的Pay点将被舍弃</color>	m:page_lab_message:1cb6b6b3
+e01ba690daa69242	11x1	※素材不足	m:page_lab_message:1dfd50cf
+d443a1be211aa590	16x3	作为基底的武装已达LVMAX，\nLV不会上升，是否仍要合成？\n（品质会合并计算）	m:page_lab_message:1e0f2b29
+f74cc6a1804ff9eb	{0} 10x2	消耗以下素材\n进化为{0}	m:page_lab_message:2c5707a9
+ffdd907ee493605c	12x1	请选择许可证	m:page_lab_message:2dada15f
+ee7fa50d0700886b	6x1	［Pay点］	m:page_lab_message:2e61fd77
+1a834ee373499825	19x2	改装无法达成与进化或武装持有数\n相关的任务	m:page_lab_message:3a30d93d
+1d57628c00533daa	18x1	※LV不足，无法进化	m:page_lab_message:3d8c88f8
+4879c398c5462489	10x1	安装插件	m:page_lab_message:3fe2ac42
+03cc167310743333	8x1	一键选择设置	m:page_lab_message:4a012ce4
+c6c7cc458ba40530	{0} 14x1	请选择要{0}的武装	m:page_lab_message:4b8051ee
+2d27a26c5a79d801	5x1	武装持有数	m:page_lab_message:4d1c9ef6
+fa0a987a3805d7ca	</color> <color=#b2ffa6> 6x1	品质<color=#b2ffa6>从低到高</color>	m:page_lab_message:4f66c1b6
+d7ba4a14d12d9661	12x1	没有装备此项的角色	m:page_lab_message:4fef14c2
+106840e637b6e06c	</color> <color=#E61836> 17x2	\n<color=#E61836>※超出部分的Pay点已被舍弃</color>	m:page_lab_message:4fff1290
+bf828f852d399795	6x1	栏位扩展	m:page_lab_message:5aa0a089
+71be191950093bf2	22x1	※等级不会重置，性能也不会变化	m:page_lab_message:5d68c799
+93cb089a001b4ca1	3x1	出售数	m:page_lab_message:5dfc5221
+5e422411d294a963	4x1	素材不足	m:page_lab_message:5e095a62
+7dd1c61ad3c1d6cf	2.5x1	确 定	m:page_lab_message:6aeffc8e
+0a5ffc0b01d60c14	4x1	普通进化	m:page_lab_message:6f79aefc
 0670a1a16c1ba5a2	4x1	全选	m:page_lab_message:7c6592a9
+3ab1ba234c2a3262	11x1	插件栏	m:page_lab_message:7e3ec98c
+528951efb3fbbba9	6x1	改装进化	m:page_lab_message:8baedde9
+0f97f5f08143a163	4x1	取下	m:page_lab_message:8c4820b7
+145bebc8298488d6	14x1	没有可用的许可证	m:page_lab_message:8e3d634a
+3a41efd39d682e90	6x1	［金币］	m:page_lab_message:9d194b5e
+59de1171e9ddd97f	13x1	无法继续进化	m:page_lab_message:11f47196
 78f42d7a8eeba163	3x1	准备中	m:page_lab_message:030d6f94
+0f8ca2c0c1f0ce55	17x1	现在可以安装到扩展栏位了	m:page_lab_message:32a26c88
+41bd4996cac70355	7x1	添加素材	m:page_lab_message:43d413fc
+d3b0bcf3c08db92b	17x1	请选择要变更的栏位	m:page_lab_message:44b081eb
+4512485fd77b12d7	9x1	确认升阶	m:page_lab_message:52c61b84
+833c9a85455ec10a	5x1	确定基底	m:page_lab_message:54ced092
+ca9bda66e31b46bf	6x1	优先近战	m:page_lab_message:55b93363
+16bf696b047b53d7	7x1	优先上身	m:page_lab_message:57ad7765
+89f36bde83020f4d	18x1	未持有栏位扩展工具	m:page_lab_message:58dc70a6
+ff4dde8eb3ff9454	8x1	可扩展栏位	m:page_lab_message:61ecd22e
+b4996d311f688fdd	4x1	调校	m:page_lab_message:71d831cd
+65b95beaed5d6687	16x1	是否变更作为基底的武装？	m:page_lab_message:82f7484f
+dabbebed21ef1a63	7x1	调校效果示例	m:page_lab_message:084df6ac
+709aad951c798608	19x1	※素材不足，无法进化	m:page_lab_message:091e6267
+872728d9f4856972	6x1	进行属性转换	m:page_lab_message:93c73ec5
+151dd6b0b487e7a8	5x1	已选为素材	m:page_lab_message:150cd13c
+2fb1f1ae4b612e6a	21x1	已安装的插件将被取下	m:page_lab_message:419b8ae6
+ae724f16bc904b52	12x1	无法用于此武装类别	m:page_lab_message:420bbb11
+0ed0a547b09446c0	7x1	发放里程点	m:page_lab_message:610da55f
+2c90119d6157f4b7	4x1	武装进化	m:page_lab_message:646cbb3d
+1a37ab7f669a800b	</color> <color=red> 18x5	\n<color=red>已锁定，无法选择</color>\n\n是否解除锁定？\n	m:page_lab_message:942aa4c3
+aeb9e58f7391dcd8	6x1	调校对象	m:page_lab_message:2290d83c
+2d4e2227e679934d	16x1	消耗以下内容进行武装调校	m:page_lab_message:3308b4e2
+d3566f417a9b914b	8x1	同意并出售	m:page_lab_message:4507cf77
+ee84e904464fdde1	</color> <color=#b2ffa6> 9x1	稀有度<color=#b2ffa6>从低到高</color>	m:page_lab_message:6017fd0b
+bb07e71c9240f651	4x1	交付素材	m:page_lab_message:6330e6ed
+6e5631d0ef5499be	{0} 10x1	未持有{0}	m:page_lab_message:8406e4ac
+b0a7e36c492fd430	8x1	调校效果一览	m:page_lab_message:8939cac0
+76307b3c55b4293d	4x1	解除	m:page_lab_message:8947cec5
+11d98f02ab394f09	5x1	属性一致！	m:page_lab_message:9662c508
+80913976fff0e806	3x1	获得：	m:page_lab_message:24465c8e
+abb6cf316e44591c	2x1	安装	m:page_lab_message:34814f1c
+1e101884d42a9b19	24x1	不符合限制的插件已被取下	m:page_lab_message:38489d86
+56bd60f98734d1e4	{0} {1} 21x2	将取下{0}{1}\n※取下的插件不会被删除	m:page_lab_message:79231ca8
+d5cc7bf1e1770d9c	4x1	进化	m:page_lab_message:86183d89
+98e33d1565592029	6x1	已扩展	m:page_lab_message:93022f93
+27790c3aabcd0573	8.5x1	合成后的EXP合计	m:page_lab_message:163956fd
+0f0b035a4be7f391	6x1	对象武装一览	m:page_lab_message:655989c0
+8d3e388b1ed783db	{0} 5x1	栏位{0}	m:page_lab_message:725822d3
+43dbdeb7be3601a8	{0} {1} 7x1	作业精度 {0}/{1}	m:page_lab_message:2941470f
+9f4136682ea911fa	20.5x3	包含★3以上稀有度的素材\n\n真的确定吗？	m:page_lab_message:49295536
+a01a39505e9ae9a6	19x1	※因超出负载上限，武装已卸下	m:page_lab_message:58358190
+5acba3af30ff9122	{0} 8x1	{0}专用的对象武装	m:page_lab_message:59082516
+6b4c6157230d38f9	13x1	没有插件	m:page_lab_message:63039948
+79bed07e78512c96	4x1	取消	m:page_lab_message:a3e6df04
+42f9dd00b1769a3e	11x1	调校尚未确定。	m:page_lab_message:a4ff4de1
+178f5a2aa6a842c4	4x1	进化完成	m:page_lab_message:a6c74fc5
+2462e4a98a5a78f4	8x1	同意并合成	m:page_lab_message:a56ad502
+cacf8edaff96e418	9x1	升阶	m:page_lab_message:a366b81b
+9c26cb1cb4181536	4x1	属性转换	m:page_lab_message:ac0acf06
+8ef7e11c32bde0bc	20.5x3	包含★3以上稀有度的武装\n\n真的确定吗？	m:page_lab_message:acd3dc14
+3b4ebee0683852ec	12x1	仅变更外观。	m:page_lab_message:adf04708
+0c124b39fc3bd953	2x1	扩展	m:page_lab_message:aef3d36e
+82bd85a5f7cede27	{0} 16x2	确定要对「{0}」\n进行合成吗？	m:page_lab_message:af1b8ae9
+556544d8b6e4e6e6	{0} 10x1	已出售武装{0}	m:page_lab_message:b2e41829
+7543fcfc649ce0ca	14x1	只能安装到扩展栏位	m:page_lab_message:b63dfb51
+ae653755c632ed81	3x1	作素材	m:page_lab_message:b66e9205
+94aeb1f43ee9983d	9x1	降阶	m:page_lab_message:b614320e
+ed1dc8667a7e9112	3x1	持有：	m:page_lab_message:b0778598
+54f8987ace1beab2	7x1	优先下身	m:page_lab_message:ba2389be
+efa9d466a2e43c1c	6x1	改装	m:page_lab_message:bc0c1971
+a317afc0737c1710	8x1	改良	m:page_lab_message:c3f5660a
+1e6687e8e5cbb088	4x1	强制解除	m:page_lab_message:c3fd86d9
+c848eabce74200fd	16x1	此许可证无法使用素材	m:page_lab_message:c7af8ca7
+b45535269c7d4828	9x1	距离下一级还差	m:page_lab_message:c24e75af
+4b86bb75425451f2	7x1	无法安装	m:page_lab_message:c96f5d5f
+c75f7f79a980950a	2x1	进化	m:page_lab_message:c5301f80
+a1ad8213a6fca9ca	22x1	交付一定数量的素材可提升作业精度	m:page_lab_message:c9201694
+944fd2197a6d3e80	7x1	优先射击	m:page_lab_message:ca8cb823
+3ecc71c15f9273de	4x1	作基底	m:page_lab_message:cc37ce13
+b68dae76987644f1	21x3	若将尚未完成调校的武装进化，\n未完成的调校结果将会丢失\n真的确定吗？	m:page_lab_message:ccc3545a
 31301eaa76606ca8	4x1	重置	m:page_lab_message:ccd325a0
+659f9ea97f47d36f	9x1	选择要交付的数量	m:page_lab_message:cea7c07f
+53449b6da45aecf4	</color> <color=#E61836> 21x2	\n<color=#E61836>※超过持有上限的金币将被舍弃</color>	m:page_lab_message:d2dde146
+17ef1a0f282f8360	{0} 23x3	已安装的插件已被取下\n\n{0}	m:page_lab_message:d3e55d72
+1cddd232745bf3ab	4x1	合成完成	m:page_lab_message:d4a4ae6c
+dd6c1d36bc445f0a	11x1	素材·金币均不足	m:page_lab_message:d17c03bf
+d384ed81beff5992	6x1	合成后的品质	m:page_lab_message:d74f4e74
+6b76e1d1ec04e2e1	25x1	将消耗栏位扩展工具x1来扩展栏位	m:page_lab_message:d96b1616
+498a8cad20efaa3b	</color> <color=#E61836> 17x2	\n<color=#E61836>※超出部分的金币已被舍弃</color>	m:page_lab_message:d22722b6
+54973260d11c0eb4	{0} {1} 18x1	超过持有上限的{0}{1}将被舍弃	m:page_lab_message:dd16788f
+ac5c7426f75500ac	4x1	作业精度	m:page_lab_message:decf38a4
+4968bb5946c7c5f1	7x1	查看不足素材	m:page_lab_message:df97bb94
 9edaeed46732916e	4x1	筛选	m:page_lab_message:df634465
+dce3475d8feea4c7	13x2	将取消选中的素材\n确定吗？	m:page_lab_message:e1bad6c7
+11d4c59479ab0241	17x1	颜色信息已恢复默认	m:page_lab_message:e3aebb14
+e7883c07e7fdafdd	2x1	添加	m:page_lab_message:e3e40725
 4a9fd11f80f2e347	6x1	武装调校	m:page_lab_message:e4decd61
+817714553a7fa855	3x1	装备中	m:page_lab_message:e5b509ae
+eba081b36fd149ca	22x2	包含尚未完成调校的武装\n真的确定吗？	m:page_lab_message:e6c23d40
+21cc5f77a20b399b	2x1	出售	m:page_lab_message:e9c8f077
+1af40dc91a27563e	6x1	金币不足	m:page_lab_message:e769361d
+7083b4c281aeb232	{0} 18x2	确定要将这些武装\n用作「{0}」的素材吗？	m:page_lab_message:eecc3351
+f52a6441f920b9db	{0} 14x2	已取下{0}\n现在可以再次使用	m:page_lab_message:f63a040b
+dc4f508c186b5fc0	12x1	是否出售上述武装？	m:page_lab_message:f66b5d0b
+99a0cf83ec5e47d6	4x1	维持现状	m:page_lab_message:f4946e3f
+04bf6a628d25c7ae	6x1	已选为基底	m:page_lab_message:f624189d
+ebb13d2f1e7f13e2	16x1	颜色信息将恢复默认	m:page_lab_message:fb265666
+a1fb412579f87af7	6x1	扩展栏位	m:page_lab_message:fcfcf02a
+2fe3fadf6d3da4c0	16x3	技能抽选概率在小数点后\n第五位舍去，因此合计值\n可能不等于100％	m:page_lab_message:fff0d2f3

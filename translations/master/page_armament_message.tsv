@@ -1,19 +1,149 @@
 h	sig	zh	ctx
+9cd2fa204cc106be	20x1	没有可显示的后援角色	m:page_armament_message:0a521802
+51f100b985a3b403	2x1	确认	m:page_armament_message:00ac877a
+0d02bef5bd42a463	5x1	喜欢的东西	m:page_armament_message:0eb25298
+aacf7ff9e369690d	{1} {2} 11x1	™Factor★{1} Lv.{2}	m:page_armament_message:1ac03f7c
+9f9203f62c48cb53	3x1	所属数	m:page_armament_message:1b239d34
+a2c4de908a878a4e	3x1	扩容	m:page_armament_message:1ba2f27e
+d3e81ff14798a108	{1} {2} ℡ 11x1	℡Factor★{1} Lv.{2}	m:page_armament_message:1c0b9bc3
 91e4cd6e2e56921d	4x1	双枪	m:page_armament_message:1c18b1b7
+d5b86c693cbe710c	</color> <color=#e61836ff> 23x2	是否装备此插件？\n<color=#e61836ff>※当前装备的插件将被卸下</color>	m:page_armament_message:1f4c7fcf
+92fd408ce02ebfe2	{0} {1} 16x2	消耗{0}，\n以{1}格为单位扩展武装持有栏	m:page_armament_message:2ac0509b
+089555fcbbb81cc2	1x1	型	m:page_armament_message:2e0f4502
+92e6690404fb583d	{0} 4x1	·播放{0}	m:page_armament_message:2ec7c438
+079a1596058370ee	2x1	目的	m:page_armament_message:2f3e7339
+3e5af297229c7a3b	2x1	无	m:page_armament_message:4a5d4388
+fb292f214e0e7cbd	5x1	解除锁定	m:page_armament_message:004d1824
 026e63d2157d4873	2x1	职业	m:page_armament_message:4dbbb9fb
+6527618c90089b1f	11x1	没有武装技能	m:page_armament_message:4e30c1fc
+7bfe3e183c9e5565	{1} {2} 10x1	™Another★{1} Lv.{2}	m:page_armament_message:4e97855f
 2508b22baba1a374	2x1	手枪	m:page_armament_message:5af343bf
+89891ada37a1cbeb	2x1	出身	m:page_armament_message:5bed49fc
 593325f83cb084c9	2x1	兴趣	m:page_armament_message:5c447c60
+1058d415a1b8de94	3x1	语音	m:page_armament_message:5c921c59
+f6bf99b221856c56	4x1	首次奖励	m:page_armament_message:5cfa6c50
 77662f82eb0ee443	3x1	单手剑	m:page_armament_message:5d28121f
 88ab5871582aaaa9	5x1	将来的目标	m:page_armament_message:5e0df905
+d227274d8d7851d0	1x1	型	m:page_armament_message:5e656f1c
+182c25edd9b30c46	4x1	平衡	m:page_armament_message:6b208964
+47bde69916c832b1	2x1	机动	m:page_armament_message:6bf6cf4d
+2b88306c5c17c280	</color> <color=#e61836ff> 23x3	是否装备此插件？\n<color=#e61836ff>※一旦装备便无法卸下\n※可以用其他插件覆盖</color>	m:page_armament_message:6f268b40
+27971670fedfc832	13x1	在东京星区感兴趣的事物	m:page_armament_message:6f0581a2
+3b6c0372631e900b	3x2	人间界\n年龄	m:page_armament_message:7b43d3d8
+be005f2241e0d9a4	{0} 13x1	※最多可扩展至{0}格	m:page_armament_message:7be19e93
+a32509d3df947cbb	5x1	进行扩容	m:page_armament_message:7cc5cba6
+a57deda644ff63be	9x1	与VICE战斗的理由	m:page_armament_message:7e56b3fb
 a9aeaf3918f3e59d	3x1	血型	m:page_armament_message:7e205394
+7c7258e309af2488	2x1	军衔	m:page_armament_message:7eedf3d6
+deea99d6a323a615	4x1	获得奖励	m:page_armament_message:8a6be5eb
+c0c2660c47788cb8	5x1	装备中的武装	m:page_armament_message:8cc09409
+29ecb2093a557c44	16x1	未持有插件	m:page_armament_message:8d8f59cf
+ea06d2dec061d77c	2x1	特长	m:page_armament_message:8e5ea336
+3e39d19c58e34d2d	{1} 9.5x1	™持有普通★{1}	m:page_armament_message:8ff58f3b
+f1eb881cc411d9c4	3.5x1	插件	m:page_armament_message:9ae863ce
+22a86b940909f976	7.5x1	EXCEEDS加入理由	m:page_armament_message:9c9bb0b5
+ec5c3dbe5db00288	3x1	技能	m:page_armament_message:9cd76d76
+a836d0d6a4a8698b	17x1	武装持有栏已扩展至上限	m:page_armament_message:9e88bfac
 5f77d5ad49b54109	1x1	月	m:page_armament_message:19c6189c
+2e9648f14508ffb0	8x1	主动技能	m:page_armament_message:32a0720b
+de16b7dcdb338cfa	{1} 9.5x1	™持有Stellar★{1}	m:page_armament_message:32e0d83d
+a806c832363f5fc5	1x1	类	m:page_armament_message:38eacbb7
 90d27c2bad893a50	4x1	锤	m:page_armament_message:48c0b7d6
+071e5dee8e3904ca	8x1	没有奖励	m:page_armament_message:49adb320
+0fa721f9792a6473	3x1	近战	m:page_armament_message:49fac94c
+60d87744676d141f	1x1	日	m:page_armament_message:53c37093
+f5e3d5f6c6ecdcf2	8x1	角色剧情	m:page_armament_message:57f81de2
+709a9a5723dd73d8	{0} {1} {2} {3} 13x1	·【{2}】{3}或【{0}】{1}	m:page_armament_message:64ab78fa
+24cdccf84ade7160	11x1	来东京星区的理由	m:page_armament_message:65ad3b9f
+9b5bda2bc76d9f80	3x1	完成日	m:page_armament_message:67e037f4
 9d76d75aa587c82a	5x1	支援笔记	m:page_armament_message:70b59626
+1bcce1f03d5b46f7	{0} {1} 6.5x1	·持有★{1} {0}	m:page_armament_message:79e2dbc4
+2b3871880bf640c9	4x1	地球年龄	m:page_armament_message:82e344b8
+f5d13c50dfded71b	5x1	编辑插件	m:page_armament_message:87e6a05b
 470ad37357368a33	11x1	志愿成为Actress的理由	m:page_armament_message:109ba296
+4bd014956fcedd87	5.5x1	喜欢 / 讨厌	m:page_armament_message:152ba808
+15b4e99637b2c947	{1} {2} ℡ 10x1	℡Another★{1} Lv.{2}	m:page_armament_message:154fe0e6
+c6d94f3c9ca29d04	{0} {1} ℡ 6x1	℡播放{0}:{1}	m:page_armament_message:311f9504
+a5d41fbf2a52c545	{0} {1} {2} {3} 13x1	™【{2}】{3}或【{0}】{1}	m:page_armament_message:354bd6dd
 604f1009326efc9d	5x1	狙击枪	m:page_armament_message:381d752b
+bec62f1d12f08dc2	1x1	别	m:page_armament_message:465cdace
+16f51ef90ac51ce2	2x1	志向	m:page_armament_message:565dbd29
+6b01696a0a138c42	7x1	擅长的曲风	m:page_armament_message:0604b8dd
+7dc5d2b548a0b7a6	5x1	技能一览	m:page_armament_message:615fc738
 f862ffdf3ca15e2f	4x1	步枪	m:page_armament_message:659d8503
+31c59095db529d8d	4x2	LabMem\n编号	m:page_armament_message:878d43ed
+4cae550ed1787a55	{1} ℡ 9.5x1	℡持有普通★{1}	m:page_armament_message:893e2b84
+0bf60f95b7076f20	1x1	岁	m:page_armament_message:893e8de6
+8c98f43ad3bc2048	{0} ℡ 4x1	℡播放{0}	m:page_armament_message:2831b1de
 26140af46ee54d5d	2x1	完成	m:page_armament_message:3095cf0c
+ac2dbceab82e9378	{0} {1} 6x1	·播放{0}:{1}	m:page_armament_message:3525e6db
+2fd5a0e05893fff2	{1} ℡ 9.5x1	℡持有Stellar★{1}	m:page_armament_message:6938bd84
+a710f0d1a2943ae6	17x1	是否装备此插件？	m:page_armament_message:8128ea6c
+9e7acec92a14807d	{0} {1} {2} 11.5x3	是否消耗克拉×{0}，\n将武装持有栏从 {1}\n扩展至 {2}？	m:page_armament_message:25102fce
+5c88e4aab75fe5d2	{0} 8x1	已装备{0}	m:page_armament_message:67535ab5
+57c69d4eba2871ea	{0} {1} {2} {3} ℡ 13x1	℡【{2}】{3}或【{0}】{1}	m:page_armament_message:67701c02
+5c0507f6d3dbaaa9	2x1	年龄	m:page_armament_message:175349b1
+fd224050a14202e7	10x1	已解除锁定	m:page_armament_message:414986e3
+f0a04e4df4662cf2	</color> <color=#e61836ff> 25x2	\n<color=#e61836ff>※已装备同系统效果的插件</color>	m:page_armament_message:942025db
+ace5f00e319f7789	{1} {1} {1} {2} ℡ 26.5x1	℡普通★{1}或Another★{1}/Stellar★{1} Lv.{2}	m:page_armament_message:979495c8
+efb2bbd266e83abc	{0} 4x1	™播放{0}	m:page_armament_message:6881194c
+71d4c830e5470a8d	10x1	关于东京星区	m:page_armament_message:13728018
+c9e1f72613970402	19x1	没有可阅览的角色剧情	m:page_armament_message:41409251
+e65abf63c1b8fd28	6x1	想做的事	m:page_armament_message:54083910
+769e91928cd8cb50	2x1	备注	m:page_armament_message:61920632
+a38ebd54e3344792	</color> <color=#3f58d9> {0} {1} 12x5	已扩展武装持有栏\n\n武装持有栏：{0}\n↓\n武装持有栏：<color=#3f58d9>{1}</color>	m:page_armament_message:a9a7b021
+cad206d3e2c8b618	10x1	有无Actress经验	m:page_armament_message:a22a3f5e
+596019331dcc2e95	2x1	所属	m:page_armament_message:a28a3955
 55b6ddd489c0d8d0	3x1	长枪	m:page_armament_message:a30be0c9
+0f1deecef8aa18c8	6x1	装备时的效果	m:page_armament_message:a235e2b5
 f194006920a0ceba	3x1	双手剑	m:page_armament_message:a670a965
+de21a361d09be17b	{1} 9.5x1	™持有Another★{1}	m:page_armament_message:a1587213
 09decb35aac05208	3x1	排序	m:page_armament_message:aa86c0e3
+311a28ac8c74baa3	{1} {1} {1} ℡ 26x1	℡持有普通★{1}或Another★{1}/Stellar★{1}	m:page_armament_message:abbf1111
+bd24bf32a8df2ffb	2.5x1	装甲B	m:page_armament_message:ac97ade1
+088a0ed9aa1bd3f4	5x1	爱好·特长	m:page_armament_message:ae14fbad
+b42176e5cd99c76a	{1} 5.5x1	™持有★{1}	m:page_armament_message:aeb740ae
+343741d68442535f	7x1	已锁定	m:page_armament_message:af4ed6cc
+89810bbebb3c2e76	3x1	启动日	m:page_armament_message:b6a66150
+e3093d0a3775c3c6	3x1	履历书	m:page_armament_message:b8f3bb03
+fc96e5a4d5caa450	3x1	生日	m:page_armament_message:b9f6303d
+8394e26ef909bcc2	11x1	未持有武装	m:page_armament_message:b021d37c
+e9e32c5f93060282	3x1	锁定	m:page_armament_message:b96728e9
+a8171f79963bc2f1	4x1	下身	m:page_armament_message:bc06b46a
+335de87aeec178f8	11x1	语音档案未实装	m:page_armament_message:bcba5ecb
+b8b5bd3277f67749	3x1	自我推荐	m:page_armament_message:bd5a69cb
+e5548d44eb9b822e	4x1	上身	m:page_armament_message:c2b7c8d7
+9ffd0a32cd10be68	{1} {1} {1} {2} 26.5x1	™普通★{1}或Another★{1}/Stellar★{1} Lv.{2}	m:page_armament_message:c4bc7c7b
+df5550e9c77a4c43	4x1	射击	m:page_armament_message:c4f2c4b9
+a9b320e0cc6b2d2a	4x1	自我介绍	m:page_armament_message:c5a47a72
+90992825f64f7cd7	2x1	经历	m:page_armament_message:c19b47df
+0885d465740a8ad0	11x1	此武装不支持插件	m:page_armament_message:cad8ae59
+edcda79cf715aca6	9x1	是否重播？	m:page_armament_message:cb1ceaf1
+ab2bb02f30460472	12x2	未满足条件，\n无法阅览	m:page_armament_message:cc704d7c
+7419f57f81757901	2.5x1	装甲C	m:page_armament_message:ce428362
+3b5e4179d1e18366	5x1	讨厌的东西	m:page_armament_message:d5a49512
+71ec7046d631357d	12x1	没有可显示的角色	m:page_armament_message:d35ef8db
+7f2660a1df757668	4x1	3D模型	m:page_armament_message:dc3eb657
+eddb4ed69b67e257	2x1	身高	m:page_armament_message:de6ecf95
+a154d6a34d6a33b9	{0} {1} 6x1	™播放{0}:{1}	m:page_armament_message:de8c151c
+eb5238b8f9687595	2.5x1	装甲A	m:page_armament_message:df69a5ca
+e1c7d153f5d8bf8f	7x1	持有任意一个	m:page_armament_message:e1ba1dfc
+e70b4c9f38fec2a7	3x1	高机动	m:page_armament_message:e3d60b55
+8c101e2a74e2352e	6x1	羁绊剧情	m:page_armament_message:e352c768
+833e345fe1a9832f	15x1	请推进探索区域的调查	m:page_armament_message:e4006ec7
+a1a3cc864c5fc0c3	12x1	在东京星区想要的东西	m:page_armament_message:eb9c8023
+c22f460c43e181c2	6x1	擅长的节奏	m:page_armament_message:eb11dd43
+b47c6d59be85e8a2	{1} ℡ 5.5x1	℡持有★{1}	m:page_armament_message:ee07e83c
+a247105de5d7ecff	2x1	重装	m:page_armament_message:f2fd2dfd
+10b4b4554c9da0fc	{1} ℡ 10.5x1	℡持有Factor★{1}	m:page_armament_message:f5a610d9
+81ca0a268b729ce6	5x1	擅长的音域	m:page_armament_message:f6dfaee9
+2d50e79e569c8f03	{1} 10.5x1	™持有Factor★{1}	m:page_armament_message:f36db466
 7ec2f7363764cecb	4x1	火箭炮	m:page_armament_message:f60fd944
+ce3736299e5c4caa	</color> <color=#e61836ff> 18x3	是否装备此插件？\n<color=#e61836ff>※当前装备的插件将被删除\n※一旦装备便无法卸下</color>	m:page_armament_message:f62fdafa
+1f0d2e8d513d6e08	17x1	没有可阅览的羁绊剧情	m:page_armament_message:f123c137
+6c61b54ae2f061a5	{1} {1} {1} 26x1	™持有普通★{1}或Another★{1}/Stellar★{1}	m:page_armament_message:f897f8a2
+1da46b84067dc0f3	{0} {1} 11x6	{0}\n{1}\n推荐在此之后阅览\n\n将播放剧情\n确定吗？	m:page_armament_message:f18327ea
+b499a287e896641e	4x1	装备	m:page_armament_message:fa90bd18
+7757669e3ed12403	{1} ℡ 9.5x1	℡持有Another★{1}	m:page_armament_message:fa8017aa
+0f40ec90f914e9f9	2x1	装甲	m:page_armament_message:fe4196bf
+73caf103afbb7b85	2x1	喜好	m:page_armament_message:ffdb35bc

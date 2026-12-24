@@ -1,0 +1,44 @@
+h	sig	zh	ctx
+d1afad732e7aa705	3x1	未开始	l:Common.Arbeit.Window.SubPages.PrjList.Holder.Elem::refreshRemainLbl
+2a5c086095fee3dc	{0} 4x1	*成功 {0}	l:Common.Arbeit.Window.SubPages.ResultComp.Main::setup
+3ed8325182a0bf5a	{0} 9x1	*总分数 {0}	l:Common.Arbeit.Window.SubPages.ResultComp.Main::setup
+b5d19e7183d31e6f	{0} 4x1	*失败 {0}	l:Common.Arbeit.Window.SubPages.ResultComp.Main::setup
+cf23eaa169a0649d	{0} 5x1	*大成功 {0}	l:Common.Arbeit.Window.SubPages.ResultComp.Main::setup
+1ed091df920fcd3b	25x1	*5秒后将显示奖励窗口，此为临时演出	l:Common.Arbeit.Window.SubPages.ResultTask.Main::setup
+413028304d4f4cf0	4x1	*分数	l:Common.Arbeit.Window.SubPages.ResultTask.Main::setup
+6454cc216e84b7f6	3x1	*评价	l:Common.Arbeit.Window.SubPages.ResultTask.Main::setup
+0f4e743bc37d8286	12.5x1	*请选择任务	l:Common.Arbeit.Window.SubPages.TaskList.CtrlStateDescLbl::setup
+59b2009412aac9f0	10.5x1	*等待结束时间中……	l:Common.Arbeit.Window.SubPages.TaskList.CtrlStateDescLbl::setup
+8dc96cd01d77bbe5	12.5x1	*可领取全达成奖励	l:Common.Arbeit.Window.SubPages.TaskList.CtrlStateDescLbl::setup
+9fdfb7ec4f63d522	11.5x1	*可领取中途奖励	l:Common.Arbeit.Window.SubPages.TaskList.CtrlStateDescLbl::setup
+d04ccd620ba43c04	17.5x1	*选择角色进行分派吧	l:Common.Arbeit.Window.SubPages.TaskList.CtrlStateDescLbl::setup
+52b59d4e0007f17a	14.5x2	*将放弃执行中的任务。\n确定吗	l:Common.Arbeit.Window.SubPages.TaskList.Main::setup
+bee311b1296f8083	{0} 3x1	*役 {0}	l:Common.Arbeit.Window.SubPages.TaskList.TaskHolder.ComboView.Counter::update
+92648679cd2402de	12.5x1	*预定执行即时复活处理！！	l:Common.BattleWindow.BattleContinueWindow::toContinue
+ecde05fef90abdae	{0} 5x1	*分数 {0}	l:Common.DetailWin.Arbeit.Project.Body::setup
+10a05295c629c891	5.5x1	文件(*.	l:Common.FileExporter::export_Phase0
+7d40c86db06955bc	17x1	请选择要保存到的文件	l:Common.FileExporter::export_Phase0
+b277cc9d0c10bd38	{0} {1} {2} 6x1	{0}月{1}日({2})	l:Common.FollowWin.PrivateMessageElemInfo::getDateString
+4706db68cfac17a1	1x1	金	l:Common.FollowWin.PrivateMessageElemInfo::getDayOfWeekString
+4c31a944c45e6922	1x1	火	l:Common.FollowWin.PrivateMessageElemInfo::getDayOfWeekString
+710b5009d63f15d5	1x1	水	l:Common.FollowWin.PrivateMessageElemInfo::getDayOfWeekString
+84b1224ac363a836	1x1	土	l:Common.FollowWin.PrivateMessageElemInfo::getDayOfWeekString
+b334986fbcbdcbfb	1x1	木	l:Common.FollowWin.PrivateMessageElemInfo::getDayOfWeekString
+b495e54f35e12412	7.5x1	*使用保底点	l:Common.RewardWin.Body::createForBUCeil
+1f2f2df0d92a5d2c	11.5x1	*属性反转表中不存在	l:Pages.Frame.ArmamentTop.SubPages.ArmamentList.ArmaBlock::setup
+30253c8941ff020d	6x1	无法重置	l:Pages.Frame.ArmamentTop.SubPages.ArmamentList.ArmaBlock::setup
+c5a9d52e809e282e	13.5x1	重置处理被调用了2次	l:Pages.Frame.ArmamentTop.SubPages.ArmamentList.ArmaBlock::setup
+53d3d66a399ff738	10.5x1	*预定显示登录奖励一览	l:Pages.Frame.Config.SubPageRoot::showTopMenu
+91144e362ca25a02	9.5x1	*预定返回标题画面	l:Pages.Frame.Config.SubPageRoot::showTopMenu
+b4d9e4b8766c26ad	12.5x1	*预定显示成就一览	l:Pages.Frame.Config.SubPageRoot::showTopMenu
+3a87ae229e335891	3.5x1	*帮助	l:Pages.Frame.Config.SubPages.Help.Main+StaticParameters::get_Title
+6bb472079372ec54	3.5x1	*返回	l:Pages.Frame.GachaTop.SubPages.GachaView.CategoryRoot.CostumeHolder.Set.EDtlRootSimple::resetBack
+edd62cb6a9141dab	2.5x1	*返回	l:Pages.Frame.GachaTop.SubPages.GachaView.CategoryRoot.CostumeHolder.Set.EDtlRootSimple::resetBack
+4a79122617962618	12.5x2	*须先兑换１件，\n才能成套购买	l:Pages.Frame.GachaTop.SubPages.GachaView.CategoryRoot.CostumeSetFree::show
+9f1977c54aca96f8	8.5x1	*已经有了吧	l:Pages.Frame.GachaTop.SubPages.GachaView.CategoryRoot.CostumeSetFree::show
+a17ab13f3aef7794	3.5x1	*攻击！	l:Scenario.MiniGame.Volleyball.Body::playAttack
+eaea395ecacca3ac	5.5x1	*拦网！	l:Scenario.MiniGame.Volleyball.Body::playBlock
+90b3c282c150c451	7.5x1	*来接球吧	l:Scenario.MiniGame.Volleyball.Body::playReceve
+d84775d835ae642b	5.5x1	*接应！	l:Scenario.MiniGame.Volleyball.Body::playReceve
+191488a8b6329ec5	3.5x1	*发球	l:Scenario.MiniGame.Volleyball.Body::playServe
+ca4f1fdb03937dcb	8.5x1	*来施加增益吧！	l:Scenario.MiniGame.Volleyball.Body::playToss

@@ -1,9 +1,132 @@
 h	sig	zh	ctx
+1519e5b22565e0e5	8x1	兑换套组	m:page_gacha_message:0cf39130
+93a64e87bdb41e2f	{0} 11x5	将放弃当前的抽取结果，\n重新抽取\n＜{0}＞\n\n确定吗？	m:page_gacha_message:0e341d46
+0abdd838996ffac7	8x1	风格切换	m:page_gacha_message:0fe75542
+54ab1dd6b7533172	19x1	维护中。目前无法查看。	m:page_gacha_message:01b6b0ff
+0511347888282562	{0} {1} 19.5x3	＜{0}＞\n\n是否消耗克拉 × {1}进行选拔？	m:page_gacha_message:1e13d9cd
+c7347144a706c70c	{0} {1} {2} 9x4	＜{0}＞\n将消耗{2}张{1}\n进行抽取\n确定吗？	m:page_gacha_message:2a930080
+88054cb0f3f42189	4x1	首次免费	m:page_gacha_message:2ae8b653
+b2ea964cfaf0dfda	{0} {1} {2:00} {3:00} 7.5x1	至{0}/{1} {2:00}:{3:00}	m:page_gacha_message:2ef785f9
+570cde379b8674de	14x1	确定吗？	m:page_gacha_message:3aa73ba3
+9c0e3b5e3776cf45	21x1	请选择要用点数兑换的内容	m:page_gacha_message:3ece24c8
+76ca0b4f59a2cbb0	24x1	※如果已经持有，可获得奖励道具	m:page_gacha_message:3fb1a051
+bcf0ac5ac1487e16	{0} {1} 20x9	※此选拔不影响选拔等级，\n会按稀有度提供规定数量的角色\n\n★4…1名\n★3…3名\n★2…7名\n\n＜{0}＞\n是否消耗克拉 × {1}进行选拔？	m:page_gacha_message:4aebc932
+7f86fe61212a3e4d	4x1	提供概率	m:page_gacha_message:4c08b52d
+9c258219417d590b	1x1	，	m:page_gacha_message:4da00b35
+9455c9b4dc558e0f	{0} {1:00} {2:00} {3:00} {4:00} 9.5x1	至{0}/{1:00}/{2:00} {3:00}:{4:00}	m:page_gacha_message:04de101a
+004913de21a28a0c	8x1	加入后可兑换	m:page_gacha_message:5c7b17b4
+caf427f50ff92726	{0} {1} {2} 16.5x3	＜{0}＞\n\n是否消耗{1} × {2}进行？	m:page_gacha_message:5c38c1b3
+66cb47caeca0cfde	{0} {1} {2} 16x7	※此抽卡不提供「调查目录」和\n「服装兑换券」\n\n＜{0}＞\n将消耗{2}张{1}\n进行抽取\n确定吗？	m:page_gacha_message:5d943016
+c1909dfeb0573cee	¤ 4x1	¤已兑换	m:page_gacha_message:6c13a0e5
+cde308a59f628c29	19x2	包含尚未加入的BU角色的服装，\n确定要兑换吗？	m:page_gacha_message:7a1d9218
+02895dcf3cfcc2e8	5x1	重新抽取	m:page_gacha_message:8cf4aeec
+0a4709e31d94f382	{0} {3} 11x2	＜{0}＞\n是否免费进行{3}？	m:page_gacha_message:8db29b05
+9164de81dd5dc135	5x1	兑换品详情	m:page_gacha_message:09aa9441
+9a36b95d7a6fafbf	{0} {1} 11x4	举办期间已结束\n\n抽取结果未确定，\n已返还{1}个{0}	m:page_gacha_message:9c9b123a
+6a712299d2b12841	5x1	附赠品	m:page_gacha_message:9d02fdec
+d4a95309208bde13	{0} {1} 20x10	※此选拔不影响选拔等级，\n会按稀有度提供规定数量的角色\n\n★4PickUp…1名\n★4…1名\n★3…20名\n★2…8名\n\n＜{0}＞\n是否消耗克拉 × {1}进行选拔？	m:page_gacha_message:9f6586b7
+3e157951ac1af6e8	{0} {1} {2} 8x1	{0}（{1}专用） {2}	m:page_gacha_message:10fabce3
+cdd9c16ca03ce9b0	</color> <color=#e61836ff> {0} 25x6	将确定＜{0}＞的\n抽取结果\n\n<color=#e61836ff>确定后将无法重新抽取</color>\n\n真的确定吗？	m:page_gacha_message:13d3f22c
+b015a26580d61a73	1.5x1	2次	m:page_gacha_message:18e0ecd2
+79b1980ab648a329	7x1	没有设置保底	m:page_gacha_message:21d4c15d
+7c0c61a97c853d5f	17x1	请确认提供的服装	m:page_gacha_message:23d4fd22
+49f546f9ec11f93c	2x1	10次	m:page_gacha_message:27f2aea5
+4b8bc4bb1c7d7d6f	{0} {1} 23x16	※注意※\n提供角色及各稀有度的提供概率，\n请查看「角色提供概率」。\n\n此选拔不影响选拔等级。\n\n点击「确定」按钮确定结果之前，\n可以重新抽取。\n\n确定结果之前不会消耗克拉，\n也不会获得角色。\n\n＜{0}＞\n将使用{1}个克拉\n进行选拔\n确定吗？	m:page_gacha_message:36bb4cd5
+a98769818a4418d6	4x1	取消选择	m:page_gacha_message:46bf6a3b
+f81b2fc4c54e0ea7	{0} {1} 7x1	已选择{0}/{1}件	m:page_gacha_message:058f7649
+71be63220d91c04e	{0} 4x1	兑换{0}件	m:page_gacha_message:61d79b4d
+f4cebb586860a4db	14x2	请选择要查看\n能力值的角色	m:page_gacha_message:74fdb0e2
+70a0825597613ae8	{0} 6x1	剩余{0}次折扣	m:page_gacha_message:83db21da
+22ffe31c953da9c6	7x1	服袋＆活动	m:page_gacha_message:88c8b173
+2aa4105426dbf6b8	12x1	无法选择更多	m:page_gacha_message:112d5222
+e77f99d1c0edc552	4x1	提供概率	m:page_gacha_message:0112f185
 9a0dd786a346f809	6x1	服装	m:page_gacha_message:119f2387
+3f338e9733be1f5b	16x1	将提供以下服装	m:page_gacha_message:289a9ae7
+4f4575b20fa66345	2x1	剩余	m:page_gacha_message:323ac193
+66ffbdf51df02874	18x1	可选择的服装不足	m:page_gacha_message:363e5422
+4a38ed4b2b7657f5	{0} 9x1	请选择{0}件	m:page_gacha_message:474e892f
+c1157638897d185d	5x1	战斗显示	m:page_gacha_message:670d62ce
+4a237c0464d45d5e	11x1	举办期间已结束	m:page_gacha_message:766ce8fb
+df0c523326d865f1	3x1	已持有	m:page_gacha_message:927d123e
+f2294ca31c8a4d17	21x2	此道具正在其他商店打折销售\n是否前往打折销售的商店？	m:page_gacha_message:943bbdab
+8f9cb64ddbc1d704	15x1	不支持后援角色	m:page_gacha_message:959ed708
+e4efdb64c4c715ec	8x1	前往体验任务	m:page_gacha_message:1440dcd5
+75dd5e1e814927d3	4.5x1	10+1连	m:page_gacha_message:3587e832
+bb46df020bff1693	{0} 4x1	剩余{0}次	m:page_gacha_message:03969da1
+93323144d829ea12	{0} 16x2	兑换{0}后，\n将提供以下服装	m:page_gacha_message:4647f865
+f016dd0829e7087c	6x1	多件购买奖励	m:page_gacha_message:4767c8ec
+f4a6ec445530b35e	{0} 5x1	选择{0}件	m:page_gacha_message:4803b966
+7fd98382319b1684	16x2	由于等级提升，\n选拔内容已切换	m:page_gacha_message:5045f407
+f5d6c6da9a2c7f80	8x1	已全部兑换	m:page_gacha_message:5301b587
+636e4662ab14c40c	5x1	特别	m:page_gacha_message:5688b40a
+8511f9795782753d	{0} {1} 13x2	作为商品的赠品，\n{1}个{0}已送至收件箱	m:page_gacha_message:7285b9d8
+8a584bccd5e3357e	12x1	无法继续使用	m:page_gacha_message:7564abcd
+aa6831208d76a723	{0} {1} 6.5x1	【{1} 专用】{0}	m:page_gacha_message:9273a6da
+15fec1f7ad63c0a4	{0} {1} {2} 12x4	确定获得上述角色，\n并消耗{1} × {2}\n＜{0}＞\n确定进行选拔吗？	m:page_gacha_message:89637f94
+a165d204368d9900	1x1	次	m:page_gacha_message:97454c1d
+d7e4d3fde136724d	{0} {1} {2} 17x8	＜注意＞\n\n{0}\n\n已持有上述道具\n\n确定要消耗{1} × {2}\n获取服装套组吗？	m:page_gacha_message:443518f4
+c8817058c0aa4b8c	{0} {1} 22x4	※此选拔不影响选拔等级\n\n＜{0}＞\n是否消耗克拉 × {1}进行选拔？	m:page_gacha_message:872248b9
+49edb388a98e25c5	{0} {1} {2} 10.5x4	＜{0}＞\n剩余{1}次免费\n将免费获得{2}\n确定吗？	m:page_gacha_message:942280eb
+1c4e31b6db5bac99	9x1	选择角色	m:page_gacha_message:32250606
+3e05462720bb8d4b	{0} {1} {2} 19.5x3	＜{0}＞\n{2}\n是否消耗克拉 × {1}进行选拔？	m:page_gacha_message:a0e35751
 0e47c1fd44535505	4x1	星探	m:page_gacha_message:a679dfa3
+fc5cfce9f8650e85	{0} 3x1	共{0}种	m:page_gacha_message:a3690b2b
+c99e4828c55a9d73	{0} {1} {2} 20x11	※注意※\n点击「确定」按钮确定结果之前，\n可以重新抽取。\n\n确定结果之前不会消耗道具，\n也不会获得服装。\n\n＜{0}＞\n将使用{2}个{1}\n进行抽取\n确定吗？	m:page_gacha_message:a6599cb2
+c3b6790a8f5a2dba	3.5x1	兑换1件	m:page_gacha_message:a75514cf
+158e1cb7d3b59660	17x1	获得服装兑换券后解锁	m:page_gacha_message:aa45d67b
+d4ce3cc0b9feef04	18x1	请选择确定获得的角色	m:page_gacha_message:ab21f69d
 e45075a4db12861f	4x1	兑换	m:page_gacha_message:ae4fcf3b
+68a9cbacd921f982	8x1	BU角色选拔	m:page_gacha_message:af21db0f
+9afcb1e1f85af20b	7x1	查看能力值	m:page_gacha_message:b1e60afd
+20fd078c2a15b37d	4x1	Lv.MAX时	m:page_gacha_message:b2c0afc5
+1d98b4c776966b81	{0} {1} {2} 9x4	＜{0}＞\n将消耗{2}个{1}\n进行抽取\n确定吗？	m:page_gacha_message:b4f79523
+731d674dae72daee	4.5x1	选择1件	m:page_gacha_message:b154b7d9
+295e550188792f8a	{0} {1} 6x1	获得{0}×{1}	m:page_gacha_message:b0242aed
 6886a1e5b446c684	2x1	领取	m:page_gacha_message:b647fd9d
 f54d67e58ad835d9	6x1	批量兑换	m:page_gacha_message:b562873c
+4f4f2c4bd11c8f4a	10x1	角色提供概率	m:page_gacha_message:bc6a75bf
+3cf1c2c11e47b56d	{0} {1} 20x9	※此选拔不影响选拔等级，\n会按稀有度提供规定数量的角色\n\n★4…1名\n★3…2名\n★2…2名\n\n＜{0}＞\n是否消耗克拉 × {1}进行选拔？	m:page_gacha_message:bdfe995f
 d2e8cf806b4aaa7d	6x1	饰品	m:page_gacha_message:beaeb8e5
+0def49a54aaa340d	20x10	※注意※\n此选拔不影响选拔等级，\n会按稀有度提供规定数量的角色\n\n提供角色及各稀有度的提供概率，\n请查看「角色提供概率」\n\n可选择的★4…1名\n★3…2名\n★2…8名	m:page_gacha_message:bf3e048c
+48103ef9569673c1	13x1	请选择兑换对象	m:page_gacha_message:bfab02de
+6648553f6f3f0ce3	11x1	选拔等级重置	m:page_gacha_message:c2bb1ace
+b1052fca09d21edb	{0} 22x4	※此选拔不影响选拔等级\n\n＜{0}＞\n是否进行？	m:page_gacha_message:c3f0a5b5
+f479601accaa2535	{0} 19x3	※注意※\n此选拔不影响选拔等级，\n会提供1名可选择的★{0}角色	m:page_gacha_message:c5e0f0f2
+c8f702951ff703ff	6x1	长按确定	m:page_gacha_message:c8b31c54
+8988b89ed20b92f5	{0} {1} {2} 22x6	※此选拔不影响选拔等级\n\n＜{0}＞\n将消耗{2}个{1}\n进行抽取\n确定吗？	m:page_gacha_message:c49d61ac
+606434cf5de0b772	11x1	目前没有举办	m:page_gacha_message:c101de93
+14db5cb1830b566f	{0} {1} 20x9	※此选拔不影响选拔等级，\n会按稀有度提供规定数量的角色\n\n★4…1名\n★3…2名\n★2…8名\n\n＜{0}＞\n是否消耗克拉 × {1}进行选拔？	m:page_gacha_message:c453e690
+5a5593f64ee4e601	4x1	获取	m:page_gacha_message:c73275e7
+cf44a9a4e728218a	11x1	已获得全部奖品	m:page_gacha_message:cbed19de
+5c8c67aa7d0fbcf8	5x1	返回一览	m:page_gacha_message:cbfa421e
+b86c2dc3e749e851	1.5x1	3次	m:page_gacha_message:cc577a64
+8de4da336194fb81	{0} {1} 8x1	消耗{0}×{1}获取	m:page_gacha_message:d4a95a8f
+75ef1a32892b2e7f	{0} {1} 20x8	※此选拔不影响选拔等级，\n会按稀有度提供规定数量的角色\n\n★4…1名\n★3…10名\n\n＜{0}＞\n是否消耗克拉 × {1}进行选拔？	m:page_gacha_message:d48f5c91
+6bad84fe78a9e711	7x1	教程	m:page_gacha_message:d492e56b
+035fb5107f9b38bc	20x10	※注意※\n此选拔不影响选拔等级，\n会按稀有度提供规定数量的角色\n\n提供角色及各稀有度的提供概率，\n请查看「角色提供概率」\n\n可选择的★4…1名\n★3…3名\n★2…7名	m:page_gacha_message:db1cac7e
+084d38fa41463a66	{0} 9.5x1	已获得{0}！	m:page_gacha_message:dbe60e19
 497d110fb2f84734	6x1	兑换点	m:page_gacha_message:ddb1d9dd
+fbbdf88d85bd6421	5x1	重复奖励：	m:page_gacha_message:df13cb3d
+50c478924a50498f	10x2	将以此结果确定\n确定吗？	m:page_gacha_message:dff83e03
 550fac9d28d62ce9	6x1	PickUp	m:page_gacha_message:e230bbaf
+530c5989a50beefd	{0} 2x1	{0}次	m:page_gacha_message:e471ad0d
+67aa733d03e0cbfa	16x2	等级已重置，\n选拔内容已切换	m:page_gacha_message:e5723c72
+e705c47c1177810a	19x1	获得饰品券后解锁	m:page_gacha_message:e8158f34
+46ab8ab42aa6800d	1.5x1	1次	m:page_gacha_message:e5185828
+22d59bb4aed61d28	14x2	请选择1名\n确定获得的角色	m:page_gacha_message:e7455636
+51a0a8a50fca1a17	5x1	每天限1次	m:page_gacha_message:f03ab696
+7861a13ce5749895	12x1	点击画面继续	m:page_gacha_message:f5c1d61f
+fcce92b79e8e11c8	{0,2} 4x1	剩余{0,2}次	m:page_gacha_message:f9c6e29d
+75aeadbda06d6901	2x1	擅长	m:page_gacha_message:f17ef4ff
+eed15bab92c2cfff	7x1	查看最终结果	m:page_gacha_message:f56a25de
+67ea3b6613daac2c	6x1	已兑换	m:page_gacha_message:f61be754
+5c89250eadba92a3	{0} 12x1	已选择的服装{0}件	m:page_gacha_message:f89cdcb3
+4e83acc27153b090	{0} 16x2	对应的BU角色{0}尚未加入\n确定要兑换吗？	m:page_gacha_message:f19243d8
+7ee081f2b48fa1d3	{0} {1} {2} {3} 16.5x3	＜{0}＞\n{3}\n是否消耗{1} × {2}进行？	m:page_gacha_message:f34164e9
+318cd17165c69030	{0} {1} {2} {3} 9.5x3	＜{0}＞\n是否消耗{1} × {2}\n获取{3}？	m:page_gacha_message:fa8741a1
+e87096463ea1147c	17.5x2	同一件服装无法持有2件\n请注意不要重复兑换	m:page_gacha_message:fb1f5f2e
+aee892b83f13a876	2x1	确定	m:page_gacha_message:fce5bdf2
+0296adb76ad8afcf	{0} {1} 12.5x4	确定获得上述角色，\n并消耗克拉 × {1}\n＜{0}＞\n确定进行选拔吗？	m:page_gacha_message:fe644f02
+8219f53eaf06aeca	20x2	滚动查看完提供服装一览后，\n即可进入下一画面	m:page_gacha_message:fe35093b
+fdb97821b112a49f	14x1	不支持风格切换	m:page_gacha_message:feb052e9
+50957c328256dd8b	2x1	自己	m:page_gacha_message:ffdc8372

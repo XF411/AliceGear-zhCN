@@ -1,3 +1,31 @@
 h	sig	zh	ctx
+59cd056952f1020c	4x1	照片一览	m:page_photo_message:2bd512fc
+6b67d9e5cea63adb	{0} 10x1	通关条件：{0}分以上	m:page_photo_message:2ec2ee9d
+59c56be5c2cca0cf	9x1	达成任务拍摄	m:page_photo_message:8fb8740a
+64c0e9dc104e0fde	{1} {2} {3:00} {4:00} 9x1	截至{1}/ {2}  {3:00}:{4:00}	m:page_photo_message:9b549ded
+7b7d4c68ba34c940	16x1	没有可选择的任务	m:page_photo_message:26cd4029
+03614dbbd154983b	11x1	选择中的拍摄任务	m:page_photo_message:31fe135c
+d95e4de1e3aa07a9	7x1	拍摄任务	m:page_photo_message:73c6045d
+177587327f3789ee	6x1	拍摄点评	m:page_photo_message:77d5a40d
+872753c95437c199	5x1	拍摄等级	m:page_photo_message:80f13593
+5e3d9b79f7f09ef4	14x1	此功能目前无法使用	m:page_photo_message:454be9c2
+047d3b7e31f45422	5x1	前往结算	m:page_photo_message:910cc0d5
+ca4b8672e46dbfdb	4x1	拍摄对象	m:page_photo_message:930a3eda
 049b6028a4152218	5x1	放弃	m:page_photo_message:37040059
+9b2876effaacc430	6x1	获得印章	m:page_photo_message:a4a4db93
+bad083ca8044d6bf	7x1	点击关闭	m:page_photo_message:a28a9508
+46b6ea357dac12e1	{0} {1} {2} {3:00} {4:00} 11x1	截至{0}/ {1}/ {2}  {3:00}:{4:00}	m:page_photo_message:a249dee0
+9a73f0cc55a53910	4x1	选择背景	m:page_photo_message:ab997f7e
+1feb61a030f8651a	7x1	开始拍摄	m:page_photo_message:b5f55a13
+aa366de5fb39e049	9x1	对应任务一览	m:page_photo_message:b832a5f9
+b685ca620b35812c	14x1	请至少拍摄１张照片	m:page_photo_message:cab7982c
+24100b3cf008f5b5	10x1	是否保存照片？	m:page_photo_message:cf98d347
+3c8f7a55a82975ec	16x1	存储空间不足	m:page_photo_message:d03d6870
+cb20023562372413	4x1	拍摄结果	m:page_photo_message:d197b2bb
 b9643e5d4e821915	8x1	选择角色	m:page_photo_message:e1a24c46
+c3928680c205d54d	9x1	选择拍摄任务	m:page_photo_message:e2b28f9e
+7c2b0ebea80da3cd	4x1	暂停	m:page_photo_message:e5f49170
+f43a04ed4596f3b7	9x1	保存失败	m:page_photo_message:e9491d52
+6832f5619ce89ab2	7x1	结束拍摄	m:page_photo_message:e23498b0
+3a3672175a9f04eb	9x1	已保存照片	m:page_photo_message:f20f511a
+e97aa7063fe98e3d	14x1	请选择任务	m:page_photo_message:fefa92b3

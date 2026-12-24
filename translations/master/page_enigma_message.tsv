@@ -1,5 +1,93 @@
 h	sig	zh	ctx
+ab0fa8f2cc8d69e3	</color> <color=#ff0000ff> {0} {1} 6.5x1	·达成<color=#ff0000ff>{0}+{1}</color>	m:page_enigma_message:0d6e3c16
+2efa3b5cdeca88e5	</color> <color=#ff0000ff> {0} 11x2	·获得以下任意一项\n<color=#ff0000ff>{0}</color>	m:page_enigma_message:0fa84503
+457dd114960a9c5a	</color> <color=#ff0000ff> {0} 5x1	·获得<color=#ff0000ff>{0}</color>	m:page_enigma_message:1a7b818b
+b67ce3a539798ba8	4x1	所需素材	m:page_enigma_message:01a56ba3
+a186357738830409	16x1	以下技能将可以更换	m:page_enigma_message:1bdb526a
+5ea367043a8ee66c	4x1	库存不足	m:page_enigma_message:01c5c338
+47d1e22a84e827cb	17x1	灵感已解放	m:page_enigma_message:1c15b216
+5a9ff459e24d8b56	18x1	解放所需的资源不足	m:page_enigma_message:1d44d3f6
+addb3d34a6a7c27a	3x1	未持有	m:page_enigma_message:1d63cb1c
+dfb057f1c4af8891	4x1	一键解放	m:page_enigma_message:1f62418d
+1d690c76addffd55	8x1	负载上限扩展	m:page_enigma_message:2bb229b8
+c614f5d4058748d8	{0} {1} 8.5x1	Stellar★{0} / {1}	m:page_enigma_message:2bda1620
+53313f12e0c033bb	7x1	技能栏	m:page_enigma_message:3bb652d4
+63d2896946786d8d	7.5x1	技能变更解锁！	m:page_enigma_message:4c2ac19f
+defa9b08fde70da5	12x1	大师等级已达上限	m:page_enigma_message:4d2d9df5
+4dbf608b9f347889	6x1	持有感质	m:page_enigma_message:4d9d5573
+59709d700b542b08	8x1	已获得奖励	m:page_enigma_message:7b334181
+0024b4dc13498ec0	6x1	技能栏解放	m:page_enigma_message:7e663d76
+a0de92f0afb6ab86	6x1	技能等级	m:page_enigma_message:8b4225f6
+a6dd41661c28ad83	8x1	能力值提升	m:page_enigma_message:08b40566
+5748a1f1c2330af1	7x1	技能强化完成	m:page_enigma_message:8d852a51
+b79fa3ef51d746c4	10x1	强化对象被动技能	m:page_enigma_message:9b28a560
+ee01f0310f390f8c	4x1	已获得	m:page_enigma_message:09c662fe
+dac0514e3df46f85	11x1	技能等级已达上限	m:page_enigma_message:9d416bb4
+15000532847afce3	{0} 9.5x1	是否兑换{0}个？	m:page_enigma_message:9ddcbbf6
+9b89e046b4ec3247	7x1	技能强化确认	m:page_enigma_message:036a601b
+0bd1acce4824de6b	</color> </color> <color=#ff0000ff> <color=#ff0000ff> {0} {1} 16x2	·以下任意一项达到等级<color=#ff0000ff>{1}</color>\n<color=#ff0000ff>{0}</color>	m:page_enigma_message:37fe25a7
+26528458f0a3e6ee	</color> </color> <color=#ff0000ff> <color=#ff0000ff> {0} {1} 13.5x2	·以下任意一项达成<color=#ff0000ff>+{1}</color>\n<color=#ff0000ff>{0}</color>	m:page_enigma_message:38a99e63
+07234704693744d0	{0} {1} 9.5x1	Factor★{0} / {1}	m:page_enigma_message:41d62d8b
+8f35d63a11ca4f87	5.5x1	Another★4	m:page_enigma_message:42fc5cfd
+4275818115a87384	13x1	找不到解放路线	m:page_enigma_message:046b464f
+0268b44221e72c4f	19x2	由于存在未满足解放条件的单元格，\n一键解放仅适用于上述单元格	m:page_enigma_message:050d1927
+356683fe6a82695f	6x1	获得奖励	m:page_enigma_message:56bdc097
+7599f09ca654bee7	6.5x1	Factor★4	m:page_enigma_message:58bfea8c
+67b428e1c4ea6fbb	15x1	请先解放兑换项目	m:page_enigma_message:64f8b692
+55479b25fc60763b	{0} {1} 8.5x1	普通★{0} / {1}	m:page_enigma_message:66d1208d
+17e8119da8f0d3ef	8x1	单元格解放奖励	m:page_enigma_message:67abd838
+6397ea4a660255f1	</color> <color=#ff0000ff> 17x1	<color=#ff0000ff>※数值已计入技能效果加成</color>	m:page_enigma_message:69b68032
+dd41d8743173f4aa	9.5x1	技能栏解放！	m:page_enigma_message:73cf30f1
+40d4d2bb25bfc658	14x1	请先解放周围的单元格	m:page_enigma_message:76b66d04
+d5361c61d429e759	11x2	感质和以下素材\n不足	m:page_enigma_message:79de2000
+5b87fe6464e1c27b	5.5x1	技能强化！	m:page_enigma_message:745fc11d
+485a7e47aca56c93	4x1	单元格详情	m:page_enigma_message:752a105d
+15b61ea174026149	10x1	资源不足	m:page_enigma_message:754e3600
+a7c7567e6ddab82a	8x1	技能等级MAX！	m:page_enigma_message:952cd48b
+9ed0ef9d2927dfd6	20x2	将感质转换为大师元素\n确定吗？	m:page_enigma_message:1188ebf6
+6ca2e0ece602da7a	12x1	未持有角色	m:page_enigma_message:1862f617
+682b11485d6fec1a	9x1	技能栏扩展	m:page_enigma_message:3223c2f0
+cf5e11d3ddc1941f	6x1	库存不足	m:page_enigma_message:86916aba
+2dda3dbe6eeedff4	12x1	将一键解放上述单元格	m:page_enigma_message:800103b6
+85f8f43c2bbfa3ec	5.5x1	普通★4	m:page_enigma_message:8805772e
+6939dcafc5642d88	4x1	解放格数	m:page_enigma_message:8819894a
+10c7ba5efacbbe18	11x1	灵感解放	m:page_enigma_message:48616419
 b232504a64da4de2	2x1	兑换	m:page_enigma_message:a0510e3b
+cd773c3bece2ee4d	15.5x1	技能栏负载上限扩展！	m:page_enigma_message:a1363752
+8d11a14fb72b67cc	4x1	领取	m:page_enigma_message:aab9cbd0
+e36357d3b4f5096a	5x1	技能强化	m:page_enigma_message:aae31353
+c678d18921b71e70	5.5x1	Stellar★4	m:page_enigma_message:ac88faee
+23c4fe93e6caba48	19x1	·未持有对应的被动技能	m:page_enigma_message:ae82759a
+0f7380df0d8c9922	11x1	灵感兑换	m:page_enigma_message:afc99f46
+acfb0943d84d02b8	{0} {1} 8.5x1	Another★{0} / {1}	m:page_enigma_message:b862bc0e
+b40b4f568831c504	17x2	由于所需资源不足，\n一键解放仅适用于上述单元格	m:page_enigma_message:b897d72a
+0d3723bf3f1349b7	15.5x1	技能栏更换功能解放！	m:page_enigma_message:baf920e0
+87d3845348a8dff4	4x1	感质	m:page_enigma_message:bed09800
+e8837097129f2fa1	9x1	习得被动技能	m:page_enigma_message:bfc0ad7b
+43d185eddc966ceb	</color> <color=#ff0000ff> 23x1	<color=#ff0000ff>※提升值为各类技能加成前的数值</color>	m:page_enigma_message:ca2eb94d
+56b762478c0c06eb	4x1	兑换限制	m:page_enigma_message:cc0dc083
+40247411532903a7	10x1	请等待实装	m:page_enigma_message:cedcd9cc
+04fe56b9fe11edd4	13x1	以下素材不足	m:page_enigma_message:cf3cbb13
+ccbc211ddbba4a8b	5.5x1	习得技能！	m:page_enigma_message:d2aa3d73
+ea116880e8899668	17x2	此单元格将在达成以下条件时\n解放	m:page_enigma_message:d3efa133
+5fc1fa5c17421442	7x1	提升的能力值	m:page_enigma_message:d8c21077
+8b82d9f485492e16	</color> <color=#ff0000ff> {0} {1} 10x1	·<color=#ff0000ff>{0}</color>达到等级{1}	m:page_enigma_message:d62b8265
+563d8c000dc2f506	9x1	兑换项目未解放	m:page_enigma_message:d063fff1
+43be2aa913e68efc	7x1	无法解放	m:page_enigma_message:d4128a51
+4c8cb85fca5f497e	6x1	已达兑换上限	m:page_enigma_message:daefc8bd
+6addecbfba19bfb4	13x1	灵感解放信息	m:page_enigma_message:daff5049
+f8d8ade79462113a	13x1	未满足解放条件	m:page_enigma_message:e1c55f71
 7c31c685e4e828af	3x1	无限制	m:page_enigma_message:e6f8b26b
+2879fd574bad5c8c	12x1	感质不足	m:page_enigma_message:e4501d1e
 394dc870ecacd9c2	2x1	库存	m:page_enigma_message:e4889dbb
+449a90b10820a55b	5x1	习得技能	m:page_enigma_message:ec21d9e4
+c7dd1406dfd734f3	6x1	习得SP技能	m:page_enigma_message:ee218a39
+54dea65564687567	2x1	解放	m:page_enigma_message:eecdaa8a
 dff550a9cb24372f	2x1	详情	m:page_enigma_message:ef6dcd19
+1209a18813f536ba	11x1	·请等待解放	m:page_enigma_message:f1aea547
+9258069dbdc65755	24x1	灵感的兑换项目已解放	m:page_enigma_message:f01da69d
+192a58b5704bf417	7x1	大师等级	m:page_enigma_message:f8c9cfd1
+775dbf33cb6211d7	4x1	已解放	m:page_enigma_message:f9d04252
+935c9db595453861	{0} 10x1	当前最多可兑换{0}个	m:page_enigma_message:f45b850d
+4a82ab4f0ff3fab0	4x1	获得次数	m:page_enigma_message:fa4ae788
+6c6af14c7f9721b1	8x1	更换功能解放	m:page_enigma_message:fa5356d8
