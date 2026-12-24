@@ -1,0 +1,29 @@
+h	sig	zh	ctx
+7ef0e8d4fc2a1b49	3x1	持有数	m:lvupupg_win_message:1d98b3fc
+73690d0d1ecc0111	11x1	新习得的被动技能	m:lvupupg_win_message:2e4b0a58
+3181a86b12e6a971	2x1	消耗	m:lvupupg_win_message:6f039bfa
+ce4d7d98da9d1ad5	14x2	请选择\n用于界限突破的道具	m:lvupupg_win_message:9ed00661
+4a932aef89afdd67	8x1	熟练度提升完成	m:lvupupg_win_message:71bad8bf
+c5fd2b9b5338b246	4x1	为目标	m:lvupupg_win_message:0310d072
+d4fad91ea9b3b167	{0} {1} 14x3	将使用当前全部资源\n强化至等级{0} EXP{1}\n确定吗？	m:lvupupg_win_message:379ad1be
+6021a3eedb95cd50	8x1	为目标	m:lvupupg_win_message:486b6912
+1849cd8c456d6aaf	4x1	开始强化	m:lvupupg_win_message:0967e47e
+96447ff92b4c24f3	15x1	无法继续升阶	m:lvupupg_win_message:3687fee7
+651cc477e5bf2a49	6x1	升阶	m:lvupupg_win_message:13679b41
+2a8e1b6a716fe886	8x1	为目标	m:lvupupg_win_message:49631f76
+4ae6f3aca603b487	4x1	界限突破	m:lvupupg_win_message:ad45044e
+3d2338dab7820019	{0} 11x2	将强化至等级{0}\n确定吗？	m:lvupupg_win_message:ae938004
+f3e70c435f5ff161	3x1	属性值	m:lvupupg_win_message:bfdb2e0d
+e35961134cef3d55	2x1	奖励	m:lvupupg_win_message:bff2e1d0
+dd1ead126e225543	5x1	技能解锁	m:lvupupg_win_message:c4a06c98
+6ef06e2a2d46b7ad	6x1	熟练度提升	m:lvupupg_win_message:cc1eb2be
+88c496e79e926898	11x1	无法继续强化	m:lvupupg_win_message:de1d8509
+6186d28aa21bb755	15.5x1	将进行界限突破 确定吗？	m:lvupupg_win_message:e3ab62c5
+fdb49e00d7dbb4db	16x1	熟练度无法继续提升	m:lvupupg_win_message:e9fed718
+e89491541ac12a94	16x1	颜色信息将变为默认	m:lvupupg_win_message:e9043629
+8e8a72edc195f05f	3x1	所需数量	m:lvupupg_win_message:ea4b75b0
+316b260fde92403d	4x1	跳过	m:lvupupg_win_message:edfc70a2
+e7d57c26fcb6cef2	2x1	所需	m:lvupupg_win_message:f4c55c0f
+6dffc13de7528071	6x1	界限突破完成	m:lvupupg_win_message:f7202e63
+d1783c7f60de1b21	2x1	强化	m:lvupupg_win_message:fbfde0af
+498a1ff8af5db1d3	4x1	强化完成	m:lvupupg_win_message:ff6f8c37

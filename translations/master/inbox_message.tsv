@@ -1,0 +1,46 @@
+h	sig	zh	ctx
+9da161193925ed3d	15x2	因已过领取期限，\n未能领取	m:inbox_message:0a1e85b9
+d89090d31132486a	{0} 13x1	道具有效期：剩余{0}天	m:inbox_message:0ecaaa73
+f3467b849660ba27	{0} 11x1	领取期限：剩余{0}天	m:inbox_message:1c12fb50
+64576e4524751f9d	12x1	由管理工具发放	m:inbox_message:1fc80f4d
+c968deb46d881e09	{0} 13x1	道具有效期：剩余{0}分钟	m:inbox_message:4a119e33
+189a1dfd0753eebd	11x1	请选择项目	m:inbox_message:4d614095
+d6f9e4dd5262a076	16x2	因超出持有上限，\n未能领取	m:inbox_message:14f4bb8f
+1fdc5a9723e688dd	31x1	获得角色时因重复，已转换为界限突破道具	m:inbox_message:17b1898d
+9f6755308b01fe88	11x1	是否全部领取？	m:inbox_message:55a3cc9a
+cc665d372896e221	{0} 11x1	领取期限：剩余{0}分钟	m:inbox_message:58c9cf10
+c1fbfe7fd5674a71	8x1	已过领取期限	m:inbox_message:140ff3f3
+8f5b24265c1bca56	15x1	没有可领取的项目	m:inbox_message:153d8e70
+61d31a52434b44bc	15x1	输入AppPay礼品代码	m:inbox_message:288b89d6
+6c87aaf1566a040b	14x1	定期通行证购买宣传活动奖励	m:inbox_message:289fdbad
+87e9c78ad0db2ecc	6x1	全部领取	m:inbox_message:290e8db3
+f65790cf855f9549	{0} 7x1	部分项目{0}	m:inbox_message:460d4c81
+45f33f5b111e3675	3x1	收件箱	m:inbox_message:667c8c27
+0671f3d772ed503d	10x1	宣传活动奖励	m:inbox_message:716becd7
+bec1dcc785800bd5	{0} 14x1	道具有效期：剩余{0}小时	m:inbox_message:7298e8c7
+53a80e9f2cb77f76	{0} 9x1	已领取{0}	m:inbox_message:210077c5
+1fe2d82dccc118fb	6x1	邀请特典奖励	m:inbox_message:0852892c
+c045a9ce08e4dea1	8x1	服装兑换赠品	m:inbox_message:6055703f
+89a510d0bb8bd596	{0} 12x2	{0}已过期限，\n未能领取	m:inbox_message:a4c02be4
+df7f34fb77d91275	9x1	输入活动代码	m:inbox_message:a71f0eb2
+65752b9f3e880afb	{0} {1} 9x1	{0}已变为{1}	m:inbox_message:aca4cf7f
+829ad2bd06ffe7e5	10x1	定期通行证登录特典	m:inbox_message:b1c42159
+b3b216936bd192bf	10x1	道具已过有效期	m:inbox_message:b67a5ad0
+3a298b72f1453066	15x1	倒计时宣传活动奖励	m:inbox_message:bd331b57
+95c17d6c7e2216d4	18x1	因不明原因未能领取	m:inbox_message:be77cf35
+6e8931fa6d68f68c	{0} 17x1	有 {0} 个项目可领取	m:inbox_message:be9187dd
+1419993e8ff818dc	6x1	问答奖励	m:inbox_message:ca9aecac
+52deafc439e48004	22x1	超过显示期限的道具已自动转换	m:inbox_message:cb24e1e9
+8e7c86e433340086	{0} 12x1	领取期限：剩余{0}小时	m:inbox_message:d0ed41e4
+64cced6c4177cf82	{0} 10x3	【克拉商店】\n{0}\n兑换赠品	m:inbox_message:d3e3956c
+a59bc27b7b117f35	18x1	没有可领取的项目	m:inbox_message:dae04834
+0b4ac439508de098	8x1	清理处理	m:inbox_message:dfb0d96e
+6a16cf1774f816f2	13x1	选择项目时无法使用	m:inbox_message:e1ada7ef
+9377f219c47b2185	5x1	抽奖奖励	m:inbox_message:e7de15e5
+6d9766176f2270d4	4x1	领取	m:inbox_message:e76e41e4
+4b0f83aaaa751242	7x1	测试发放	m:inbox_message:e7444f90
+94e6618f37b15c5f	{0} {1} 3x1	{0}{1}	m:inbox_message:e72235ae
+aafd33bf44778dc6	7x1	来源不明的发放	m:inbox_message:ee619737
+58753a6797c568e8	8x1	登录选拔点转送	m:inbox_message:f1ed9bb9
+f97e5e5377a402a1	7x1	无中弹奖励	m:inbox_message:f2f3a615
+5eb9f69170380f64	11x2	因已经持有，\n未能领取	m:inbox_message:fcbdcab7

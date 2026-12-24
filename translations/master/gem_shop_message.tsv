@@ -1,0 +1,45 @@
+h	sig	zh	ctx
+d05a58c5b3e8ae17	{0} {1} 13x2	将以{1} DMM点\n购买{0}	m:gem_shop_message:0d6df64c
+3bb4065b4fed4742	15x2	正在维护中\n请耐心等待维护结束	m:gem_shop_message:0efa32bf
+453c6093e59cf55b	25x1	赠送的克拉和道具均为无偿道具	m:gem_shop_message:1cb180d9
+eea204b6154915af	13x2	销售期已结束，\n无法购买	m:gem_shop_message:3d90d9a7
+a6961321f1942013	15x1	克拉×1000（附新服袋2个）	m:gem_shop_message:4bc020f6
+bcc42ce9d24a84dd	15x1	您的年龄无法购买	m:gem_shop_message:8d3d769e
+7ee2991561397392	12x1	处理已正常完成	m:gem_shop_message:8e1f9be5
+43a570a99049dc71	14.5x1	克拉×525（附新服袋1个）	m:gem_shop_message:8ecbffe2
+a046a40709a57a67	6x1	新手通行证	m:gem_shop_message:9a59af5f
+b2046a4f4d3f6698	11x1	销售期已结束	m:gem_shop_message:9d132fb1
+3d31e54e8bb1cac8	7x1	克拉×223	m:gem_shop_message:62e74c52
+c5634de7cd5c5fdc	16x2	消费限额提醒已触发\n是否继续购买？	m:gem_shop_message:72c0e906
+0e447255b243d368	4x1	处理完成	m:gem_shop_message:84e1fc83
+dac10b616e01b727	4.5x1	AEGiS通行证	m:gem_shop_message:88ec00b1
+3b21f61ba40b709b	5.5x1	DMM点	m:gem_shop_message:781ee49c
+63a2e490b73d2aaa	{0} {1} 4x1	{0}  {1}个	m:gem_shop_message:895de735
+aa920e1b94879181	7x1	克拉×102	m:gem_shop_message:2590a01f
+6881986726afa51a	14x1	感谢您的购买	m:gem_shop_message:5086f1f1
+8ee0bfff47fd1c68	11x2	有购买正在等待批准，\n无法进行新的购买	m:gem_shop_message:6587ce49
+0a89756efe3d760d	3x1	赠品	m:gem_shop_message:8161bc4f
+4fca75a0753032a7	15x1	发生了原因不明的错误	m:gem_shop_message:72712b5b
+dbc41c5611ac836f	18x3	之前的购买尚未完成\n请在选项画面的「完成购买处理」中\n完成购买	m:gem_shop_message:97201fdc
+242a37798624ebd9	8x1	进阶通行证	m:gem_shop_message:305067d4
+188068cc7c95e2af	6x1	购买克拉	m:gem_shop_message:348787bb
+de821b2ac73f2f0c	21x5	因退款次数较多，付费功能已受限\n如您对此并不知情，\n烦请联系客服中心\n是否进行咨询？\n※将启动外部邮件应用	m:gem_shop_message:6140764b
+ee7243dc41419165	{0} 4.5x1	剩余{0}分钟	m:gem_shop_message:96926151
+194ae5941964d4d0	9x1	高级商店	m:gem_shop_message:a0fac7e5
+e7fa922497c7876a	9x1	购买失败	m:gem_shop_message:a4ed3ad4
+256363ec6f8a53c6	6.5x1	克拉×40	m:gem_shop_message:a277d7f8
+3934cdc3ed8e14b8	14.5x1	克拉×540（附新服袋1个）	m:gem_shop_message:a07985ef
+84e555d7c80f7cf7	16x3	仍有未完成的支付\n若重启后仍发生错误，\n请联系客服	m:gem_shop_message:b1ba3106
+79cf701de6207ac9	14x1	密码不正确	m:gem_shop_message:b09ddefa
+81b851bc2d158a1c	14.5x3	DMM点不足\n是否充值？\n※将打开网页浏览器	m:gem_shop_message:b75eef61
+88fd3fa4dba002a0	11x1	将超出购买金额上限	m:gem_shop_message:bdb3e0b9
+e937b7fbc2de524e	7x1	克拉×220	m:gem_shop_message:c96cb9cc
+06008bdd36ff2bc8	11x1	任务中无法使用	m:gem_shop_message:d5be0fe3
+5ed59bbbbaa79bc0	7x1	克拉×100	m:gem_shop_message:d07caf06
+73a625ba323c88a8	{0} 5.5x1	剩余{0}小时	m:gem_shop_message:e6f895de
+9698aac041d1c424	6.5x1	克拉×51	m:gem_shop_message:e3733a34
+9a71c155c60691ca	10x1	尚未登记年龄设置	m:gem_shop_message:eb3ddbe5
+f8d272061fb68686	{0} 4.5x1	剩余{0}天	m:gem_shop_message:ef4ed9f5
+e628cc8ce16b10a4	{0} {1} 9x3	{0}\n购买完成\n持有数：{1}个	m:gem_shop_message:f1f64839
+7fce42624a1fade2	6.5x1	克拉×10	m:gem_shop_message:f018cfa6
+f737e6ac493c0410	{0} {1} {2} {3} 10.5x1	（{0}个+{2}赠送{1}个{3}）	m:gem_shop_message:f21d25ed

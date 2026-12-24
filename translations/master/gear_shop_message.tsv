@@ -1,0 +1,30 @@
+h	sig	zh	ctx
+cd8ddc12b51bb712	{0} 15x2	{0}商店将反映此变更\n变更前请稍候	m:gear_shop_message:0c9c89e6
+a737218ee2909960	6x1	每周	m:gear_shop_message:1d5a3cdb
+0e8e55a69586a304	4x1	已购买	m:gear_shop_message:3aae17ba
+4dc22e30c71bacf7	17x1	购买不消耗任何道具	m:gear_shop_message:04df6670
+12b90a4fd736d3a8	4x1	购买确认	m:gear_shop_message:6ef442c8
+83f1887c25a313c6	4x1	变更心愿	m:gear_shop_message:12ca6349
+968bb4da3ff0314c	{0} {1} {2} {3} 9x2	将消耗{1}个{0}\n购买{3}个{2}	m:gear_shop_message:16d37a59
+04ea204afcbbbab3	12.5x1	周一15:00起，每周	m:gear_shop_message:50f829b5
+f893ccb878ea6145	4x1	武装拍卖所	m:gear_shop_message:78ecf792
+73c7fe733285152a	{0} 9x1	{0}不足	m:gear_shop_message:89a03e92
+97a423a7196a2a60	{0} 17x1	选择要在{0}优先进货的Actress	m:gear_shop_message:152aac96
+93081bfc554bddac	2x1	免费	m:gear_shop_message:417bc30d
+5f162eecca0927f4	9x1	已持有	m:gear_shop_message:550f3ae9
+b98e8ebb3577c941	2x1	购买	m:gear_shop_message:654b1d5e
+5b03106105817ceb	4x1	每日	m:gear_shop_message:0666fa97
+25d96be0172bbc27	6x1	-优先进货中-	m:gear_shop_message:71987b4c
+ad36eda3508ef6a8	7x1	变更心愿申请中	m:gear_shop_message:604505b0
+afe3281ee95e4736	8x1	K.I.S.S.对应武装	m:gear_shop_message:925786b9
+b61b65f226522641	10.5x1	次日15:00起，每日	m:gear_shop_message:71960842
+95e611deabf6d93e	4x1	购买完成	m:gear_shop_message:90658912
+ace490a91a529583	3x1	申请中	m:gear_shop_message:acf9ce01
+2b04bb6a552154b9	4x1	距离刷新	m:gear_shop_message:b2635234
+ffb7c81b33c8fe87	{0} {1} 9x1	将购买{1}个{0}	m:gear_shop_message:ba003205
+9e7f2ba6e76cbf4c	5x1	即将结束	m:gear_shop_message:cf36c875
+5d05ecd547506125	{0} 3x1	剩余{0}	m:gear_shop_message:d7e70321
+207944937fdb88ce	2x1	持有	m:gear_shop_message:e61c0b0b
+6599fb0eb9b2e224	10x1	K.I.S.S.对应武装一览	m:gear_shop_message:ed18735b
+03fab8eec5848752	8x1	-变更心愿申请中-	m:gear_shop_message:f09fe700
+382e67ed02e1b3a3	9x1	变更心愿Actress	m:gear_shop_message:fce50918

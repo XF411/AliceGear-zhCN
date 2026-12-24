@@ -1,0 +1,17 @@
+h	sig	zh	ctx
+31bcb7a90d84bda0	9x1	角色经验值	m:consume_message:1ff3859d
+b0f6ecc6342276e6	18x2	效果低于当前有效的道具，\n无法使用。	m:consume_message:03a0c03e
+46865f7752b59782	9x1	玩家经验值UP	m:consume_message:6cacf69d
+346b4f92f4e50943	10x2	一定时间内\n玩家经验值上升	m:consume_message:6db11d55
+acecdffb3bb1467f	18x1	一定时间内金币获得量上升。	m:consume_message:30ffcc40
+b046faca8c75d10a	17x1	一定时间内能量获得量上升。	m:consume_message:47f8fcd6
+56908ed45dae92ff	{0} 8x1	是否使用{0}？	m:consume_message:74b7c8e3
+b82b715474d2d525	4x1	能量UP	m:consume_message:82a297b1
+88614f5675d5f795	9x2	一定时间内\n能量获得量上升	m:consume_message:83bf7c79
+11733c1990817c50	8x1	玩家经验值	m:consume_message:86fad427
+cb3525753623200a	{0} {1} {2} {3:00} 11.5x2	{0}变为{1}倍，持续至{2}:{3:00}\n	m:consume_message:94d48627
+0366ec13ae4ecdea	{0} 5x1	已使用{0}	m:consume_message:8989f86c
+d87f37421c0693c8	18x2	将覆盖部分或全部效果。\n确定要使用吗？	m:consume_message:00979468
+766a781bcad967a3	20x1	一定时间内玩家经验值上升。	m:consume_message:a9f69dfa
+9ba002d26ab9eac6	9x2	一定时间内\n金币获得量上升	m:consume_message:f4b84cef
+887e006242961608	5x1	金币UP	m:consume_message:f5a5a727

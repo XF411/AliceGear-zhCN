@@ -1,0 +1,66 @@
+h	sig	zh	ctx
+3472da5659370708	\\@ \\@ 6.5x2	    追踪器ABU，\\@\\n开始轨道控制\\@\\n    	s:invation_story_00593_test:0
+264ea71ea7de1241	\\@ \\@ \\@ 13x3	    目标AJTF 1.05，\\@\\n请保持当前轨道\\@\\n与速度矢量\\@\\n    	s:invation_story_00593_test:1
+07a4cb9deb8d1e07	\\@ \\@ 13x2	    装备推进器单元时，\\@\\n无法使用普通武装\\@\\n    	s:invation_story_00593_test:2
+c4cd735763734548	\\@ \\@ 13x2	    突击推进器的\\@\\n能量射击与导弹\\@\\n    	s:invation_story_00593_test:3
+e4245d9da892ae2d	\\@ 8x1	    现已允许使用\\@\\n    	s:invation_story_00593_test:4
+e52a5842ca6a1594	\\@ 9x2	    为避免损伤超空间大门的功能——\\@\\n    	s:invation_story_00593_test:5
+39b4b3d3680ce360	\\@ \\@ \\@ 9x3	    请避开内部构造物，\\@\\n将残存的VICE\\@\\n扫荡干净\\@\\n    	s:invation_story_00593_test:6
+9d36a4479af9a0cc	\\@ \\@ 9x2	    轨道前方，\\@\\n出现大型VICE反应！\\@\\n    	s:invation_story_00593_test:7
+1bd912ea659a9188	\\@ \\@ 12x2	    新种VICE１只……\\@\\n不对，它分离了！\\@\\n    	s:invation_story_00593_test:8
+f28771c9ed22dee5	\\@ \\@ 9x2	    推测为新种的\\@\\n分离合体型狮鹫！\\@\\n    	s:invation_story_00593_test:9
+c8cd74529cdd70d2	\\@ \\@ 14x2	    推进器转向不灵活，\\@\\n可以抛离了！\\@\\n    	s:invation_story_00593_test:10
+554928e35e766915	\\@ \\@ 8.5x2	    ACJTF 1.11，收到。\\@\\n抛离ABU\\@\\n    	s:invation_story_00593_test:11
+734ebbfecc2a815b	\\@ \\@ 10x2	    前方检测到\\@\\n小型VICE的反应！\\@\\n    	s:invation_story_00593_test:12
+bec3cadf33fe72d2	\\@ \\@ 10x2	    本区域内\\@\\n不允许使用火器！\\@\\n    	s:invation_story_00593_test:13
+a035becd145f41d0	\\@ 14x1	    请优先抵达目标！\\@\\n    	s:invation_story_00593_test:14
+24b4844a418f6070	\\@ \\@ 12x2	    CCP呼叫AJTF 1.05，\\@\\n确认你们已进入宇宙岛设施内部\\@\\n    	s:invation_story_06040101:0
+b1b2d17a017976c4	\\@ \\@ 15x2	    请尽可能避免战斗，\\@\\n优先抵达目标\\@\\n    	s:invation_story_06040101:1
+ae4f73e8d3a2abed	\\@ \\@ 14x2	    前方有障碍！大量构造物！\\@\\n请避免接触\\@\\n    	s:invation_story_06040101:2
+1ea70afeb0034f04	\\@ \\@ 9x2	    CCP呼叫AJTF 1.05，\\@\\n紧急联络！\\@\\n    	s:invation_story_06071601:0
+1bd053f9aee454b5	\\@ \\@ 14x2	    会合点\\@\\n检测到利维坦的反应！\\@\\n    	s:invation_story_06071601:1
+8706be39e2393521	\\@ 6x1	    接敌！\\@\\n    	s:invation_story_06071601:2
+65a6e786d2c02435	\\@ 15x2	    突击推进器的轨道换装赶不上了！\\@\\n    	s:invation_story_06071601:3
+4c4308a9d8a42486	\\@ \\@ 10x2	    请立即\\@\\n脱离战斗区域！\\@\\n    	s:invation_story_06071601:4
+d923bb3594629064	\\@ 11.5x1	    这里是AJTF 1.05队长机\\@\\n    	s:invation_story_06071601:5
+507e1f151f4892f5	\\@ \\@ 9x2	    推进器的换装\\@\\n将在战斗中进行\\@\\n    	s:invation_story_06071601:6
+1b7fb1ce3b0c0fcf	\\@ \\@ 5x2	    在战斗中!?\\@\\n这太乱来了\\@\\n    	s:invation_story_06071601:7
+237a6ce63f37fc0d	\\@ 8x1	    我会做到的！\\@\\n    	s:invation_story_06071601:8
+d48a7976e3296bfa	\\@ 16x1	    请继续准备对接！\\@\\n    	s:invation_story_06071601:9
+8fb167136f1a71fd	\\@ 9x1	    CCP呼叫AJTF 1.05\\@\\n    	s:invation_story_06071601:10
+163cc0ebac3e3d36	\\@ \\@ 15x2	    强袭用推进器单元\\@\\n即将抵达会合点\\@\\n    	s:invation_story_06071601:11
+3e4dabe6ac3d6b17	\\@ \\@ 11x2	    预计最终接近点\\@\\n位于利维坦内部\\@\\n    	s:invation_story_06071601:12
+0dd9d74b6a1af0a1	\\@ \\@ 7.5x2	    AJTF 1.05，收到。\\@\\n开始突入\\@\\n    	s:invation_story_06071601:13
+e7e6c07531cbb695	\\@ \\@ 12x2	    TEST_STATE3\\@\\n距离目标地点还有2020公里\\@\\n    	s:invation_story_06071601:14
+db4168d2c107d0c5	\\@ \\@ 12x2	    已抵达目标正上方，\\@\\n请转入下降态势\\@\\n    	s:invation_story_06071601:17
+19aec5180796e8ee	\\@ \\@ 11x2	    接触！\\@\\n对接完成\\@\\n    	s:invation_story_06071701:2
+71c34c9523a59938	\\@ \\@ 12x2	    即将进入利维坦的\\@\\n控制中枢区域\\@\\n    	s:invation_story_06071701:6
+0045e5bc0c27ccab	\\@ \\@ 19x2	    突击推进器单元转向不灵活，\\@\\n请将其抛离\\@\\n    	s:invation_story_06071701:7
+f2255255d61c8b44	\\@ \\@ 8.5x2	    AJTF 1.05，收到。\\@\\n抛离ABU\\@\\n    	s:invation_story_06071701:8
+a8a6af04ba822b62	\\@ \\@ 9x2	    哇哦……这条路线\\@\\n真的一个敌人都没有诶\\@\\n    	s:invation_story_07050701:0
+a13b7bca137c2d79	\\@ \\@ 14x2	    传感器目前也没有反应，\\@\\n看来可以全速飞过去呢\\@\\n    	s:invation_story_07050701:1
+ff7a8331c2a37519	\\@ \\@ 12x2	    能省点体力就好了，\\@\\n不过这么窄，好费神啊……\\@\\n    	s:invation_story_07050701:2
+70819fe18f99be24	\\@ \\@ 13x2	    毕竟到了目的地，\\@\\n也不算结束嘛……\\@\\n    	s:invation_story_07050701:3
+62f9c14d8623f315	\\@ \\@ 12x2	    呜……\\@\\n糟糕，开始紧张了……\\@\\n    	s:invation_story_07050701:4
+000c34153fa16874	\\@ \\@ 11x2	    啊，对不起——嗯？\\@\\n有反应……是VICE\\@\\n    	s:invation_story_07050701:5
+f9f1d0131376514a	\\@ \\@ 11x2	    唔唔……在这种地方开打，\\@\\n也太难了吧……!?\\@\\n    	s:invation_story_07050701:6
+a5c66dfb5d1ff038	\\@ \\@ 15x2	    再往前一点，\\@\\n有个稍微开阔的地方……\\@\\n    	s:invation_story_07050701:7
+b3ef4b74b00f1c91	\\@ 9x1	    那就赶紧过去吧……！\\@\\n    	s:invation_story_07050701:8
+8ef4ca3947bf7037	\\@ \\@ 11x2	    对利维坦强袭用\\@\\n推进器单元\\@\\n    	s:invation_story_82130101:0
+dd957f8aad452db4	\\@ 11x1	    对接完成了\\@\\n    	s:invation_story_82130101:1
+f07dc11574a2c07a	\\@ \\@ 14x2	    改修型推进器\\@\\n全面增强了火力，还有SP兵装——\\@\\n    	s:invation_story_82130101:2
+926f06ffca183d9d	\\@ 12x1	    也就是H.D.M.\\@\\n    	s:invation_story_82130101:3
+ec54af2a95f47a38	\\@ \\@ 13x2	    敌方对空炮火来了，\\@\\n请破坏炮击部位\\@\\n    	s:invation_story_82130101:4
+7c0690246129afb5	\\@ \\@ 10x2	    正在顺利压制\\@\\n敌方的防空网\\@\\n    	s:invation_story_82130101:5
+18f594ce1a39afb5	\\@ \\@ 12x2	    结合粒子，集束完成。\\@\\n能量通量密度达标\\@\\n    	s:invation_story_82130101:6
+a176817238835a93	\\@ 10x1	    H.D.M.可使用！\\@\\n    	s:invation_story_82130101:7
+69d7d2405ef93be0	\\@ \\@ 13x2	    收到。\\@\\n东京欠下的账，我这就还给你\\@\\n    	s:invation_story_82130101:8
+85a695a428c3eda0	\\@ 8x1	    CDC呼叫AJTF 1.05\\@\\n    	s:invation_story_82130102:0
+06d05d14b498df5b	\\@ \\@ 11.5x2	    ASFGp已击破\\@\\n１只利维坦\\@\\n    	s:invation_story_82130102:1
+6b00fedd8e1c458d	\\@ \\@ 6x2	    加纯……\\@\\n真不愧是你\\@\\n    	s:invation_story_82130102:2
+d4fe8d4fc2af16f5	\\@ \\@ 9x2	    改修型推进器\\@\\n对敌人有效\\@\\n    	s:invation_story_82130102:3
+cb2c3374c74ffc45	\\@ 11x2	    收到。\\@\\n这次我一定会阻止它\\n    	s:invation_story_82130102:4
+7c74551536978e57	\\@ \\@ 13.5x2	    AJTF38.01也击破了\\@\\n利维坦\\@\\n    	s:invation_story_82130102:5
+e781b2a84b45c365	\\@ \\@ 9x2	    绀堂小姐也……\\@\\n我也要跟上！\\@\\n    	s:invation_story_82130102:6
+796770f10071ca9a	\\@ 8x1	    这股高涨的感觉是……\\@\\n    	s:invation_story_82130102:7
+123f637b6104e6a9	\\@ \\@ 9x2	    已确认攻击许可，\\@\\n现在可以开火！\\@\\n    	s:invation_story_82130102:8
