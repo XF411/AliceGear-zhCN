@@ -521,7 +521,7 @@ a73a19edd0edd37d	40x1	日本职业棒球连续无失分局数纪录的保持者�
 77fa06a1276c3f09	6x1	育英高中	m:quiz_sports_message:4ad0b9a4
 b13dcee2e9256fad	37x1	日本第一所在健身俱乐部开设大学课程的大学是哪所？	m:quiz_sports_message:4ad26daf
 b15a078b14e99226	4.5x1	被击出6支	m:quiz_sports_message:4adbfe91
-32767f07c51adf0f	34x1	棒球选手「川上哲治」的背号是哪支球队的永久欠番？	m:quiz_sports_message:4ae86db7
+32767f07c51adf0f	34x1	棒球选手「川上哲治」的背号是哪支球队的退役号码？	m:quiz_sports_message:4ae86db7
 2682de274b6f4763	34x1	健身课程之一“莱美课程（Les Mills）”诞生于哪个国家？	m:quiz_sports_message:4af45dfc
 146f896e87af2e09	26.5x1	下列哪座日本城市没有举办过奥运会？	m:quiz_sports_message:4b0c37d3
 1e3adc42bd0a4904	43.5x1	效力于大阪钢巴的远藤保仁高中毕业后加入的是哪支球队？（截至2010年4月）	m:quiz_sports_message:4b2a0780
@@ -670,7 +670,7 @@ a5d15baad61bd858	4x1	奥萨苏纳	m:quiz_sports_message:5acf570b
 a9c255529649fab7	39.5x1	职业棒球选手井川庆在阪神虎队时期获得过几次胜投王？	m:quiz_sports_message:5afcc42d
 9cf6de8afaa1dba5	10x1	凯瑟琳·恩德雷巴	m:quiz_sports_message:5b1f9d53
 5c47907f5585966c	42x1	在美国开业的健身房「Gold's Gym」原本是什么健身房？	m:quiz_sports_message:5b2bcfa5
-abd57940f6ccb291	35x1	棒球选手藤村富美男的背号是哪支球队的永久欠番？	m:quiz_sports_message:5b3eae1a
+abd57940f6ccb291	35x1	棒球选手藤村富美男的背号是哪支球队的退役号码？	m:quiz_sports_message:5b3eae1a
 74348e9e7781f8b3	32.5x1	在电视剧版《柔道一直线》中饰演主角的演员是谁？	m:quiz_sports_message:5b5ac2df
 539ef9463c7d9b58	5x1	拉面店	m:quiz_sports_message:5b6e6028
 3ae79b4819c10be7	5x1	飞（とぶ）	m:quiz_sports_message:5b7bf196
@@ -1111,7 +1111,7 @@ aab29321f7486f9c	45x1	FC町田泽维亚主教练“相马直树”在球员时�
 ff4c3e92270bc1d5	4.5x1	被击出8支	m:quiz_sports_message:8e2dd137
 91e0ac794fc932a9	21.5x1	滑雪后留下的痕迹用德语怎么说？	m:quiz_sports_message:8e6d59aa
 a7da8c95aa3a62a3	13x1	三得利控股	m:quiz_sports_message:8e49bdf2
-bf7fe294a70201a4	35.5x1	波士顿红袜的永久欠番1号是谁的背号？（截至2010年7月）	m:quiz_sports_message:8e85f865
+bf7fe294a70201a4	35.5x1	波士顿红袜的退役号码1号是谁的背号？（截至2010年7月）	m:quiz_sports_message:8e85f865
 617c812526cb9707	30.5x1	2003-2004赛季意大利足球联赛意甲的最佳射手是？	m:quiz_sports_message:8e7169e1
 121a517c2ea9c175	27.5x1	2014年FIFA世界杯已确定由哪个国家举办？	m:quiz_sports_message:8e09356f
 88eb96abf6217039	15.5x1	PL学园高中位于哪个都道府县？	m:quiz_sports_message:8e150524
@@ -1410,7 +1410,7 @@ fcd150a32da01853	41x1	田径400米栏中，须跨越几个栏架？	m:quiz_sport
 161320d8adc004a5	27.5x1	职业棒球选手金本知宪在选秀中以第几顺位加入广岛鲤鱼队？	m:quiz_sports_message:30f25deb
 eefdf6934b35b079	31.5x1	2008年北京奥运会上获得金牌最多的国家是哪个？	m:quiz_sports_message:031a6515
 3d5a083a39b60245	40x1	下列选手中，谁曾在奥运会“男子100米蛙泳”中获得金牌？	m:quiz_sports_message:31afd37f
-cc339af6734171d4	45x1	东北乐天金鹰的永久欠番10是谁的背号？（截至2010年7月）	m:quiz_sports_message:31bcfad6
+cc339af6734171d4	45x1	东北乐天金鹰的退役号码10是谁的背号？（截至2010年7月）	m:quiz_sports_message:31bcfad6
 62b2715df9f24853	15.5x1	大相扑“呼出”的定员是多少人？	m:quiz_sports_message:31cbbfba
 61c53aa3788ff757	6x1	帝京高中	m:quiz_sports_message:31f82c9c
 09dd873dbd618927	45x1	效力于格勒诺布尔足球38的足球选手松井大辅，在日本时属于哪支球队？（截至2010年4月）	m:quiz_sports_message:32a8d3f9
@@ -1802,7 +1802,7 @@ e5aad53e128b5168	43x1	下列哪个不是富士体育俱乐部「Fitta」成人�
 1354c773478a27f0	41x1	ORICON STYLE调查的“2010年最喜欢的运动员排行榜（女性部门）”中，第5名是谁？	m:quiz_sports_message:78e40f2d
 be65133478a59438	42.5x1	北美职业篮球联盟“NBA”中，夺冠次数最多的是哪支球队？（截至2010年4月）	m:quiz_sports_message:78f83f66
 1ef1f0fd09187788	3x1	阪神战	m:quiz_sports_message:79db67a0
-ac32fad36c998af6	4x1	秃鹰	m:quiz_sports_message:80a372ed
+ac32fad36c998af6	4x1	秃鹫	m:quiz_sports_message:80a372ed
 9936d04599ce8014	7x1	鹿儿岛县姶良市	m:quiz_sports_message:80b40593
 abb372f0c0646857	5x1	千叶彻弥	m:quiz_sports_message:80c71e28
 b12ca6cb7db02f16	2x1	43代	m:quiz_sports_message:80c98e0c
@@ -1898,7 +1898,7 @@ d0b7e64dec9fc8ba	25.5x1	1975年获得泽村荣治奖的是下列哪位？	m:quiz
 6f3675cc826f726f	27.5x1	日本乒乓球国手福原爱引发话题的喊声是？	m:quiz_sports_message:95ba53ae
 4acc4e0d21438d30	3x1	冲泰司	m:quiz_sports_message:95e6eb78
 8b5d07290461f501	32.5x1	东北乐天金鹫队的队服以什么颜色为主色调？	m:quiz_sports_message:96a83297
-20aeaa485eb6f109	21.5x1	读卖巨人川上哲治的永久欠番是几号？	m:quiz_sports_message:096aa1c6
+20aeaa485eb6f109	21.5x1	读卖巨人川上哲治的退役号码是几号？	m:quiz_sports_message:096aa1c6
 2553f450ead298aa	17x1	箱根驿传首次举办是什么时候？	m:quiz_sports_message:96b402dc
 f2e64c9c577e54fa	7x1	庞巴迪	m:quiz_sports_message:96c5cd6c
 60de79ba2d8e0f7f	31x1	成为首位非裔美国人MLB总教练的前大联盟选手是谁？	m:quiz_sports_message:96cc5e52
@@ -2357,7 +2357,7 @@ e20c463eae7f4e69	49x1	1991年第1届女子足球世界锦标赛在中国举办�
 b2801e720316e518	8x1	罗马（意大利）	m:quiz_sports_message:1433c6a4
 758f6ed8b5ddf59a	5x1	俄亥俄州	m:quiz_sports_message:1436e1b4
 83d76da54555d543	31.5x1	2012年夏季奥运会将在哪个国家举办？	m:quiz_sports_message:1484b0bb
-62c67187508a8dbe	24x1	读卖巨人队的永久欠番1号是谁的背号？	m:quiz_sports_message:1522b649
+62c67187508a8dbe	24x1	读卖巨人队的退役号码1号是谁的背号？	m:quiz_sports_message:1522b649
 0a19dbc2aab94181	22.5x1	职业足球选手平山相太踢什么位置？	m:quiz_sports_message:1546da8c
 52e5528ff4cba3e0	34.5x1	2005年选拔高中棒球大赛的冠军学校是下列哪所？	m:quiz_sports_message:1560eadf
 887d70cfabfc5d83	2x1	雷门	m:quiz_sports_message:1574c06c
@@ -2503,7 +2503,7 @@ bca15e06ffa2079a	4x1	川渊三郎	m:quiz_sports_message:5735efec
 d47d5062ecdbcee9	4x1	前田辽一	m:quiz_sports_message:5758d2dd
 bb5183f35d93e2f3	8x1	京瓷巨蛋大阪	m:quiz_sports_message:5760c404
 79bf5a3758f21897	4x1	北原宪彦	m:quiz_sports_message:05798eac
-cc50f4d070497c5a	22x1	读卖巨人的长岛茂雄的永久欠番是几号？	m:quiz_sports_message:5839ae9c
+cc50f4d070497c5a	22x1	读卖巨人的长岛茂雄的退役号码是几号？	m:quiz_sports_message:5839ae9c
 49193339c8d09976	28x1	雪场“斑尾高原丰田滑雪场”位于哪个都道府县？	m:quiz_sports_message:5841f212
 c7d852689bf88651	10x1	日本火腿斗士	m:quiz_sports_message:5860c15b
 4dc4f181a147a5fb	28x1	2011赛季日本职棒中央联盟排名第4的队伍是？	m:quiz_sports_message:5867c241
@@ -2987,7 +2987,7 @@ f8927c5ca41a588d	43.5x1	以佛罗里达州纯品康纳球场为主场的MLB队�
 10a52bf935bb9672	4x1	平野丽美	m:quiz_sports_message:25864199
 e260d3d9a3f5f0c6	4x1	藤田和之	m:quiz_sports_message:26689917
 d104bdc43dd3bca5	4.5x1	1小时24分钟	m:quiz_sports_message:26931171
-8d089115ce932879	21.5x1	读卖巨人黑泽俊夫的永久欠番是几号？	m:quiz_sports_message:27970023
+8d089115ce932879	21.5x1	读卖巨人黑泽俊夫的退役号码是几号？	m:quiz_sports_message:27970023
 10e86f2a69334888	20.5x1	下列哪支是以色列的职业棒球队？	m:quiz_sports_message:29768809
 382103037f4d528e	34.5x1	在职业足球队伍中，负责打理球员队服和用具的人叫什么？	m:quiz_sports_message:29913024
 cecf68ef5cf7c147	4x1	内海哲也	m:quiz_sports_message:30222837
@@ -3181,7 +3181,7 @@ b66377ac25ef290c	2.5x1	251条	m:quiz_sports_message:a50bc5c1
 886e637a4d3f903c	8x1	2010年（第19届）	m:quiz_sports_message:a51cb2bf
 bc34e3a0613f1f82	15x1	印度·巴基斯坦·斯里兰卡	m:quiz_sports_message:a053a43a
 91247f0d56e668d4	16.5x1	王贞治共获得过几次本垒打王？	m:quiz_sports_message:a55c3a22
-c0bb6389fea0462d	29x1	下列哪位选手拥有「阪神虎」的永久欠番？	m:quiz_sports_message:a56f6bce
+c0bb6389fea0462d	29x1	下列哪位选手拥有「阪神虎」的退役号码？	m:quiz_sports_message:a56f6bce
 39a3e76b3128bd9a	26.5x1	“水球”的英文，以下4个中哪个是正确的？	m:quiz_sports_message:a59db25c
 1a50a90f1aed4fcb	4x1	长岛清幸	m:quiz_sports_message:a61e9529
 4b68ab64735f831d	32x1	滑雪场“APA度假村妙高松谷”位于哪个都道府县？	m:quiz_sports_message:a62c7fc8
@@ -4118,7 +4118,7 @@ d54f24a31ccd3272	29x1	效力于广岛三箭的斯托亚诺夫是哪国国籍？�
 25a15df40aa07259	49.5x1	在温哥华冬奥会花样滑冰冰舞项目中夺金的是哪个国家的组合？	m:quiz_sports_message:d7ef9457
 36cf86ffe783a9b9	43.5x1	南梦宫格斗游戏《铁拳》系列中登场的罗杰，是什么样的角色？	m:quiz_sports_message:d7faf5e8
 973433f0b8cdcac0	7x1	骑士	m:quiz_sports_message:d8a8d845
-eb770383c6f9c620	32.5x1	曾身披读卖巨人军永久欠番之一“14号”的名将是谁？	m:quiz_sports_message:d8a81a8f
+eb770383c6f9c620	32.5x1	曾身披读卖巨人军退役号码之一“14号”的名将是谁？	m:quiz_sports_message:d8a81a8f
 4fec73a436c4d445	22.5x1	东京马拉松每年大约在什么时候举行？	m:quiz_sports_message:d08b01ba
 58edb3f0b58a127b	9x1	丘比特谷	m:quiz_sports_message:d8b329de
 4ae7c7d90a533b3e	30x1	足球教练“阿尔贝托·扎切罗尼”来自哪个国家？	m:quiz_sports_message:d8cc764a
@@ -4196,7 +4196,7 @@ bbdb1d721c35ee20	17.5x1	2011年世界乒乓球锦标赛在哪座城市举行？	
 3997b71e467e398a	20.5x1	下列哪个是柔道中实际不存在的招式？	m:quiz_sports_message:d536cead
 737fbedd555e958d	44x1	“2010年FIFA世界杯”使用的10座球场中，海拔最高的一座是多少米？	m:quiz_sports_message:d552a268
 fe0dea7fe0c90f56	14.5x1	第7届安特卫普奥运会	m:quiz_sports_message:d587f0a4
-696d4fce72fe8ac7	25.5x1	下列哪个不是读卖巨人的永久欠番？	m:quiz_sports_message:d617fe78
+696d4fce72fe8ac7	25.5x1	下列哪个不是读卖巨人的退役号码？	m:quiz_sports_message:d617fe78
 60994ce3e583474d	31x1	2011年世乒赛的举办城市鹿特丹在哪个国家？	m:quiz_sports_message:d624af94
 d965a7fd4103e740	7x1	艾迪·格雷罗	m:quiz_sports_message:d688d811
 0d463f4355edaa69	3x1	福原相	m:quiz_sports_message:d693d98b
@@ -4403,7 +4403,7 @@ ec7eea3796fc8414	35.5x1	2014年FIFA世界杯预定在哪里举办？（截至201
 e5225e68d29d5801	43.5x1	安东尼奥猪木被日本职业摔角选手会除名后，创立了哪个职业摔角团体？	m:quiz_sports_message:e6ba9a96
 213aa84f4f64a39e	27.5x1	足球中，误将球送入己方球门而失分，叫「什么」球？	m:quiz_sports_message:e6c2c618
 76123c76887d21a9	2x1	唐红	m:quiz_sports_message:e6cb5526
-c81336e438fb8330	34x1	棒球选手“吉田义男”的背号是哪支球队的永久欠番？	m:quiz_sports_message:e06d6836
+c81336e438fb8330	34x1	棒球选手“吉田义男”的背号是哪支球队的退役号码？	m:quiz_sports_message:e06d6836
 12590e2485b3ef51	4x1	28支	m:quiz_sports_message:e6d7656d
 e19b5d29c6af88bd	31.5x1	被称为冰上国际象棋的「冰壶」，正确的英文拼写是哪个？	m:quiz_sports_message:e6def653
 250a1b7abb8c264e	11x1	1984年洛杉矶奥运会	m:quiz_sports_message:e6fa120b
@@ -4721,7 +4721,7 @@ e6e71aa708e95821	7x1	Amino Vital	m:quiz_sports_message:f952bd2f
 237edce3cc6584b1	30.5x1	下列哪个是读卖巨人的单赛季最低胜率？（截至2010年10月）	m:quiz_sports_message:f982c8f3
 a454ef14dab83b69	9x1	托尼·里金斯	m:quiz_sports_message:f1194c3a
 055d29959af31b6b	37.5x1	下列健身俱乐部中，真实存在的是哪家？（截至2010年9月）	m:quiz_sports_message:f1244f38
-3623b7e54b25f026	29x1	下列哪位选手拥有「中日龙」的永久欠番？	m:quiz_sports_message:f1387f73
+3623b7e54b25f026	29x1	下列哪位选手拥有「中日龙」的退役号码？	m:quiz_sports_message:f1387f73
 aa2412dbaf8862ab	2.5x1	9连霸	m:quiz_sports_message:f2847f0e
 8be8faa4075d1ebd	23.5x1	发明排球的是下列哪个国家？	m:quiz_sports_message:f3069da4
 f76af4985d602a15	10x1	产经新闻旧东京本社前	m:quiz_sports_message:f3275eec
@@ -4833,7 +4833,7 @@ ad596e3ef01b9056	4x1	明德义塾	m:quiz_sports_message:fea09d95
 a2ecdf887d6154ed	5x1	富士重工业	m:quiz_sports_message:fec877b5
 8c700a76f92225af	31x1	阪神甲子园球场位于兵库县的哪个市？（截至2010年3月）	m:quiz_sports_message:feef0cea
 4652074472517c46	9x1	Rydeen舞	m:quiz_sports_message:ff0a1d82
-d47027aa9bd07938	32x1	职业棒球队“读卖巨人”的永久欠番“3”属于哪位选手？	m:quiz_sports_message:ff2d66dd
+d47027aa9bd07938	32x1	职业棒球队“读卖巨人”的退役号码“3”属于哪位选手？	m:quiz_sports_message:ff2d66dd
 c7f7afa2c103cd1c	7x1	1970年（第九届）	m:quiz_sports_message:ff58f7ba
 f04f38b41ef1487e	4.5x1	泽村荣治	m:quiz_sports_message:ff069b67
 1ccbe1f4bde47241	1.5x1	5所	m:quiz_sports_message:ff9238f1

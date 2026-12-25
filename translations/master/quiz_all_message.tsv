@@ -801,7 +801,7 @@ d4792787dee17e69	5x1	片山津温泉	m:quiz_all_message:1ce289d6
 7ce71a0a2c436447	4x1	显性生殖	m:quiz_all_message:1ce2608e
 6b640d87ca878ff5	5.5x1	唐·卡洛	m:quiz_all_message:1ce3949c
 2a9161a69efde8d2	15x4	首位在纽约\n古根海姆美术馆\n举办个展的\n日本美术家是？	m:quiz_all_message:1ce46787
-1d324eb3587bb53c	6x1	风筝冲浪	m:quiz_all_message:1cea2c30
+1d324eb3587bb53c	6x1	风筝板	m:quiz_all_message:1cea2c30
 619f548500444530	9.5x1	血腥玛丽？	m:quiz_all_message:1cece9f3
 d7561225f4feb784	3x1	爱丽丝	m:quiz_all_message:1cedf4b9
 5bc86fb06dd73f20	6x1	钢之炼金术师	m:quiz_all_message:01cee1a8
@@ -1696,7 +1696,7 @@ ac17bfb08439ba77	4x1	灰烬	m:quiz_all_message:3ad3c795
 834b879dd00cd5f3	5x1	ばかすがく	m:quiz_all_message:3adc53a2
 afde41f36724b1ce	3x1	柏原崇	m:quiz_all_message:3adda7b0
 0392148cfb16e08b	3x1	Rine	m:quiz_all_message:03ae7c0c
-f452fabd826ba8d0	4x1	汪汪	m:quiz_all_message:3ae54b9f
+f452fabd826ba8d0	4x1	巴呜巴呜	m:quiz_all_message:3ae54b9f
 c6a0ca6f07605a13	6x1	世嘉土星	m:quiz_all_message:3ae9378c
 c5da17a048228427	4x1	实无事根	m:quiz_all_message:3ae29316
 e8a8cd40a2fd9087	5x1	樱井Senri	m:quiz_all_message:3aeb2bba
@@ -3740,7 +3740,7 @@ acfbfba6d9a70510	15x3	下列4项中，\n不属于女子体操项目的是？\n�
 c9c11d300905741b	7x1	八号病房	m:quiz_all_message:6fb90b23
 39e56e0705232c34	5x1	物镜	m:quiz_all_message:6fbed3aa
 181209494368f052	11x2	普通钢琴的琴键，\n黑白键加起来共有多少个？	m:quiz_all_message:6fc29eec
-478b58c4db4aeb14	15x2	传统工艺品“飞弹春庆”\n产自哪里？	m:quiz_all_message:6fc383a6
+478b58c4db4aeb14	15x2	传统工艺品“飞驒春庆”\n产自哪里？	m:quiz_all_message:6fc383a6
 068bbcf042fbf1cd	8x1	大量使用特粗明朝体	m:quiz_all_message:6fc04010
 bf07fe528164d5fd	7x1	Young Sunday	m:quiz_all_message:6fc59701
 683493a9baff7f7e	4x1	生生流转	m:quiz_all_message:6fcb1e7c
@@ -3958,7 +3958,7 @@ aa5c78280235ff12	6x1	雪浓汤	m:quiz_all_message:7c0a6194
 37a4a469840187ab	9x1	约翰·加德纳	m:quiz_all_message:7c1eed60
 591b8973beedf8a1	4x1	落花流水	m:quiz_all_message:7c2a6ef2
 39bc123d0382e3a0	12x2	1804年发表倍比定律的\n是以下哪一位?	m:quiz_all_message:7c2c7a55
-979030ef68f0e1d0	15.5x2	读卖巨人的永久欠番1号\n是谁的号码？	m:quiz_all_message:7c2d671f
+979030ef68f0e1d0	15.5x2	读卖巨人的退役号码1号\n是谁的号码？	m:quiz_all_message:7c2d671f
 414a86045ddcdb5e	5.5x1	2channel	m:quiz_all_message:7c2db67b
 bf1ef3958d20aea0	3x1	绵羊	m:quiz_all_message:7c3d198c
 ee66a8a949db5989	4x1	饭前饭后	m:quiz_all_message:7c03d938
@@ -4197,7 +4197,7 @@ e4e90fa0474bf4da	12x3	以下谁出演了电视剧\n《水手服反叛同盟》�
 33872a49d087cd1e	3x1	三中策	m:quiz_all_message:7eb7a7aa
 ebdcdb0329c4845f	12x1	《汤姆·索亚历险记》	m:quiz_all_message:7eb37e5f
 a9caf537edee944f	4x1	铁人日	m:quiz_all_message:7eb270bb
-1da0062a231f0588	14.5x4	以下哪首是\n下列哪位不是\n“Horipro星探大篷车”的\n大奖得主？	m:quiz_all_message:7eb4641c
+1da0062a231f0588	14.5x4	下列哪位不是\n“Horipro星探大篷车”的\n大奖得主？	m:quiz_all_message:7eb4641c
 5ada54148a823388	4x1	沟口和洋	m:quiz_all_message:7eb8339d
 3b772a554270a051	4x1	方形座	m:quiz_all_message:07ebca9a
 d40f6f399698817d	3x1	1976年	m:quiz_all_message:7ec09f12
@@ -5205,7 +5205,7 @@ aaafcbc9942855c7	6x1	绿色凝灰岩	m:quiz_all_message:9ea1c952
 cd83dda53207373b	3x1	占星术	m:quiz_all_message:9ea41e43
 0d30c092cea36185	15x4	电视剧『交响情人梦』中，\n江藤耕造手持什么\n进行斯巴达式指导，\n令学生畏惧？	m:quiz_all_message:9ea95488
 371814dd7a1db736	11x1	因为伞是借来的	m:quiz_all_message:9eaa973e
-90c7b08f4fb13dae	6x1	米妮	m:quiz_all_message:9eab8a74
+90c7b08f4fb13dae	6x1	米妮老鼠	m:quiz_all_message:9eab8a74
 80ee65a7cd17a890	7x1	薛景求	m:quiz_all_message:9eae5d65
 64da0a01dc8783c8	4x1	高斯年	m:quiz_all_message:9eb6be2c
 131cc248a1710389	3x1	硫磺岛	m:quiz_all_message:9eb7a366
@@ -5302,7 +5302,7 @@ b738a26fb19f71dd	12x4	在奥运会上，\n获得“女子800米自由泳”\n金
 c3cebf4ecb648231	5x1	Hara Taira	m:quiz_all_message:9fc078eb
 64bc0911fa315ebc	14x1	能胜任多个位置的球员	m:quiz_all_message:9fce0b60
 0640bd091817f868	11x1	Be-Bop高校	m:quiz_all_message:9fce18ce
-6078746082e247dc	13x3	以下哪首是\n下列漫画中，\n哪部不以“游泳”为题材？	m:quiz_all_message:9fd0ef20
+6078746082e247dc	13x3	下列漫画中，\n哪部不以“游泳”为题材？	m:quiz_all_message:9fd0ef20
 5fbd7c761d01e993	7x1	任意圈	m:quiz_all_message:9fd03e44
 0354c542f9d68f19	14x2	箱根驿传\n在每年几月举行？	m:quiz_all_message:9fd9bed4
 a9e681aee86f6fce	4.5x1	K先生	m:quiz_all_message:9fd71c3b
@@ -6334,7 +6334,7 @@ b05718c9f72c4bd0	6x1	击剑	m:quiz_all_message:39ae6404
 8ad7384fa29e97f8	5x1	Spur	m:quiz_all_message:39ca08c1
 2f435865faba3276	13.5x2	2002年凭《茜空》\n获得直木奖的小说家是谁？	m:quiz_all_message:39cd012c
 36626c667b09b3f9	2x1	茶	m:quiz_all_message:39d2eb88
-60bd252cc04e2d42	5x1	ひらいびと	m:quiz_all_message:39d3f6c2
+60bd252cc04e2d42	5x1	飞来人	m:quiz_all_message:39d3f6c2
 ccec9982f8566f22	4x1	藤冈 弘_	m:quiz_all_message:39d8bb00
 55742458acb7c8f4	2x1	天空	m:quiz_all_message:39d31f9a
 510895320d3a4db8	1x1	铅	m:quiz_all_message:39d53301
@@ -7103,7 +7103,7 @@ d469d58bf35defe1	2x1	苍蝇	m:quiz_all_message:63a03129
 5df891e43365ed3e	10x1	Lost Crime-逆光-	m:quiz_all_message:63aa720f
 5f03fbf2b8eea0e4	12.5x3	日语惯用语中，\n对能力或技术有自信\n叫做“对哪里有把握”？	m:quiz_all_message:63af747a
 0df28a0d5e4141b5	3x1	母亲	m:quiz_all_message:63b6b245
-a7505d7d0010f396	5x1	巴松管	m:quiz_all_message:63b8d260
+a7505d7d0010f396	5x1	大管	m:quiz_all_message:63b8d260
 f209b0af28e07dd3	8x1	希腊式计算法	m:quiz_all_message:63b74657
 7780bdcca6bfc6ea	5x1	桥岩正二郎	m:quiz_all_message:63befefb
 1e094dc6cb184b1e	2x1	诞生	m:quiz_all_message:63c18afd
@@ -7387,7 +7387,7 @@ e38be8cfcfd90f99	15x2	第1届箱根驿传\n是公元哪一年举行的？	m:quiz
 28252a329215334e	16x2	名称中带“福”字的都道府县\n有几个？	m:quiz_all_message:71d11a3b
 e2ec6c43fc4ae951	3x1	孙悟空	m:quiz_all_message:71d70e9c
 0ad883332c27d49c	5x1	强迫症	m:quiz_all_message:71de5f68
-11943230026f33a5	13x3	以下哪首是\n曾入选花样滑冰\n日本代表队的选手？	m:quiz_all_message:71de8e0c
+11943230026f33a5	13x3	以下选项中，\n曾入选花样滑冰\n日本代表队的选手？	m:quiz_all_message:71de8e0c
 886323c6e9dff10c	9.5x1	欢喜的 女儿节	m:quiz_all_message:71e8d362
 1afe0451420f4d9b	4x1	中尾隆行	m:quiz_all_message:71e38d0e
 771806060096812d	10x2	莎士比亚的作品：\n《罗密欧与“什么”》？	m:quiz_all_message:71e153f2
@@ -8745,7 +8745,7 @@ f5097513b04db09d	14x2	Mobage Town内可使用的\n虚拟货币是什么？	m:qui
 2697ae1d04af0c5e	11x1	循环训练	m:quiz_all_message:303bcf6d
 fc16de2971cf5796	6x1	刮奏	m:quiz_all_message:303c17e4
 d2005c1db41adfc2	4x1	武田修宏	m:quiz_all_message:303e187c
-dbca34b7e3a37d75	2x1	あ座	m:quiz_all_message:303f0536
+dbca34b7e3a37d75	2x1	啊座	m:quiz_all_message:303f0536
 2a811dad54e9605e	11x1	反文化	m:quiz_all_message:304ac8e0
 2c07fc68d7953c07	6x1	侧耳倾听	m:quiz_all_message:304adb4e
 2bd83be375ea6538	6x1	诺贝尔制果	m:quiz_all_message:304cf7d5
@@ -9812,7 +9812,7 @@ fc84a513ed9a512f	8.5x1	沙加 边境	m:quiz_all_message:823c39f8
 87dbdc189a6e27a2	4x1	3700亿日元	m:quiz_all_message:826fc47d
 db7707d9cf17104e	4x1	Moja公	m:quiz_all_message:827e656e
 fafb8ff080463c05	4x1	事风流韵	m:quiz_all_message:828ca5a5
-776a924be8ec9465	9.5x2	读卖巨人的\n永久欠番「34」属于谁？	m:quiz_all_message:828e7b59
+776a924be8ec9465	9.5x2	读卖巨人的\n退役号码「34」属于谁？	m:quiz_all_message:828e7b59
 6ac1a77eaf2a850c	10x1	技术潜水	m:quiz_all_message:828eb993
 e7c620d69e0a1508	16x1	“寸”是用来计量什么的单位？	m:quiz_all_message:828f6613
 e3d2f57533a97fce	4x1	蝴蝶夫人	m:quiz_all_message:829bc175
@@ -9966,7 +9966,7 @@ c2cdf06dae1f4fe8	13.5x4	近代奥林匹克的\n第1届夏季奥运会\n于1896�
 2a0528a9b13c06da	9x2	下吕温泉位于\n哪个都道府县？	m:quiz_all_message:908d9470
 896ac5b05d8e0337	4.5x1	小学6年级	m:quiz_all_message:909bc678
 2713b6eaf2519dcb	10x1	里约热内卢	m:quiz_all_message:909c1ef1
-4fc8250201b27c98	2x1	飞弹	m:quiz_all_message:00909e41
+4fc8250201b27c98	2x1	飞驒	m:quiz_all_message:00909e41
 760a2acf8c30c65a	9.5x3	以下选项中，\n铁人三项中\n不包含的项目是哪个？	m:quiz_all_message:910b6712
 12e34933bca38246	5x1	Ropapello	m:quiz_all_message:910c9409
 ca261c72914b3ed5	15.5x2	没有为游戏《TRICK×LOGIC》\n撰写剧本的作者是？	m:quiz_all_message:911c03c2
@@ -10053,7 +10053,7 @@ bccff618e368da2b	14.5x3	电视动画「西顿动物记\n小熊杰奇」的故事
 42cf59abfee055a1	13x3	加法的结果叫“和”，\n那么减法的结果\n叫什么？	m:quiz_all_message:952bb3a5
 2a19b0c9c415ee22	3x1	国王	m:quiz_all_message:952db4ac
 37970f89a4c7052b	5x1	筏串小鱼	m:quiz_all_message:954c1cd6
-8c78dc9ad7a3a56b	13x2	读卖巨人\n长岛茂雄的永久欠番是几号？	m:quiz_all_message:954ec22a
+8c78dc9ad7a3a56b	13x2	读卖巨人\n长岛茂雄的退役号码是几号？	m:quiz_all_message:954ec22a
 36aa2769514a44d1	14x2	日食中，太阳整体\n被遮住的是哪一种？	m:quiz_all_message:954fdf60
 28d68834cfdc3f2d	16x3	利口酒“Frangelico”是\n哪个国家的公司\n推出的？	m:quiz_all_message:956e37ba
 afc399b710277cb5	5x1	F.肖邦	m:quiz_all_message:956fe83a
@@ -11484,7 +11484,7 @@ e23bdd3800304b02	4x1	宇都宫站	m:quiz_all_message:30318c4b
 bd619e03e3117022	5x1	丸鹤团扇	m:quiz_all_message:30607e56
 249c2e59b5998cfb	14x4	『THEKINGOFFIGHTERS』\n因系列作品而为人熟知的\n麻宫雅典娜，首次登场\n是在哪款游戏？	m:quiz_all_message:31124af6
 335acbd2f94c824a	3x1	佐贺市	m:quiz_all_message:31492aa9
-8d0de0bd39c8b3a8	4x1	飞弹山脉	m:quiz_all_message:31503df2
+8d0de0bd39c8b3a8	4x1	飞驒山脉	m:quiz_all_message:31503df2
 71a6aad209ef42b5	3x1	介子	m:quiz_all_message:31723d0c
 16693e0cd4d68479	11x2	山田今日、明日姐妹\n登场的作品是？	m:quiz_all_message:31919e1e
 f7d17eac4aba41a8	4x1	集体蝉	m:quiz_all_message:31925da8
@@ -12060,7 +12060,7 @@ bd5ac3d094d1327b	2x1	紫青	m:quiz_all_message:110234b8
 1ecbd98e95b4aaab	8x1	吉甘提亚	m:quiz_all_message:112878f8
 e4f259761a3a8a5f	6x1	野田梅琳达	m:quiz_all_message:118638d9
 a3e4e7a119f264b5	16x1	Nipponosaurus sachalinensis	m:quiz_all_message:122016bf
-3a38d01abb4031c2	9.5x2	读卖巨人的\n永久欠番「14」属于谁？	m:quiz_all_message:123166c8
+3a38d01abb4031c2	9.5x2	读卖巨人的\n退役号码「14」属于谁？	m:quiz_all_message:123166c8
 c4e41667b7eddcc0	6x1	国王尾	m:quiz_all_message:123901e4
 483ce64f115bbd10	3x1	浅田舞	m:quiz_all_message:124768a8
 e79bdf575810eb46	4.5x1	金栗 四三	m:quiz_all_message:128337c7
@@ -13070,7 +13070,7 @@ c236786243518eb7	2.5x1	852条	m:quiz_all_message:59242540
 ff8e83fb3cbde312	4x1	新宿之女	m:quiz_all_message:60089632
 c79b98edcceb059b	8x1	使细胞变薄	m:quiz_all_message:60213256
 f9143fe68d3f1d72	7x1	会死掉。	m:quiz_all_message:60408982
-e430d75327facb06	3x1	つばめ	m:quiz_all_message:60502675
+e430d75327facb06	3x1	燕子	m:quiz_all_message:60502675
 84f31f87c71bc624	3x1	Casio	m:quiz_all_message:60597781
 466c2f66984c84ca	8x1	味噌炖乌冬	m:quiz_all_message:61628311
 59060323995321f6	4x1	羽生善治	m:quiz_all_message:61675400
@@ -16098,7 +16098,7 @@ c93f759b2c4d692d	1.5x1	X射线	m:quiz_all_message:c6d029b5
 152f322e42c444b5	15.5x2	创造新世界。\n这是哪家的广告语？	m:quiz_all_message:c6de6202
 658c4e5836191a95	12.5x1	北野武首次执导的电影是？	m:quiz_all_message:c6e0a2b6
 417d1d717ccde70c	1x1	池塘	m:quiz_all_message:c6e9d8d0
-a8075403c2a4a2e7	5x1	悬疑	m:quiz_all_message:c6e27c4a
+a8075403c2a4a2e7	5x1	推理	m:quiz_all_message:c6e27c4a
 521230130b2ad6a4	3x1	23.4度	m:quiz_all_message:c6e83f6c
 fad193e06c15ed20	12x1	吉利斯·格拉夫斯特伦	m:quiz_all_message:c6e92226
 aba41b1ce2befcf0	7x1	列王纪	m:quiz_all_message:c6eb2dbe
@@ -17718,7 +17718,7 @@ a8a182d9f95b9d2d	15x3	《彼得·潘》里的船长\n叫○○船长。\n空格�
 cbb8dc316197d99a	2x1	75岁	m:quiz_all_message:d284eb5f
 d5cf5620baba65b2	3x1	非行体	m:quiz_all_message:d286e4c7
 23d59e08405faa35	4x1	算化锌	m:quiz_all_message:d0296bce
-dd7428b1f24a2cbd	14x3	职业棒球队\n「读卖巨人」的永久欠番\n「3」号属于哪位球员？	m:quiz_all_message:d315ad89
+dd7428b1f24a2cbd	14x3	职业棒球队\n「读卖巨人」的退役号码\n「3」号属于哪位球员？	m:quiz_all_message:d315ad89
 2a46d49939588b7f	4x1	Konpasu	m:quiz_all_message:d319fa08
 1f63c7a3eee7b112	6x1	Panting	m:quiz_all_message:d322edad
 3cb5662fed98db5d	15.5x3	前写真偶像\n“安田美沙子”的\n出道单曲叫什么？	m:quiz_all_message:d324f90a
@@ -17832,7 +17832,7 @@ c4b6a49600ba434f	5.5x1	美浓川 门太	m:quiz_all_message:d5434c64
 26ef35c4d96a5cd2	7x1	无法接受	m:quiz_all_message:d5822d42
 292017f007edec07	14x3	奈良时代圣武天皇所建\n“国分寺”的总本山是\n哪座寺？	m:quiz_all_message:d6010a37
 c287d0dc80f877b8	16x1	阿诺德·施瓦辛格	m:quiz_all_message:d6088aa7
-ebb4803967408905	5x1	おくりひと	m:quiz_all_message:d6119dfc
+ebb4803967408905	5x1	入殓师	m:quiz_all_message:d6119dfc
 0c9fb0560a40d543	3x1	翻身	m:quiz_all_message:d6223c11
 70be6ee97d4b8802	9.5x2	K芭蕾舞团的\n艺术总监是谁？	m:quiz_all_message:d6390f40
 3b69bc33631a3802	3x1	自卫官	m:quiz_all_message:d6444ce2
@@ -18432,7 +18432,7 @@ d9e358a05b9b0a6e	3x1	朝仓宫	m:quiz_all_message:def85a2c
 ed6f0a3c62898893	12.5x2	「かぼちゃ」用汉字写作？\n是以下哪一个?	m:quiz_all_message:deffa937
 d624652d79c32cdf	5x1	细胞核生物	m:quiz_all_message:df0a908a
 3c4e0902a905c852	15x4	德川家的菩提寺之一，\n安葬着秀忠、家宣、家继、\n家重、家庆、家茂共6人的\n东京寺院是？	m:quiz_all_message:df1bf353
-de2b6ecc263a7056	15x4	播出电视动画《勇者斗恶龙\n 达伊的大冒险》的，\n以下哪首是\n属于哪家电视台的系列？	m:quiz_all_message:df1c2bda
+de2b6ecc263a7056	15x4	播出电视动画《勇者斗恶龙\n 达伊的大冒险》的，\n以下选项中，\n是哪家电视台的系列？	m:quiz_all_message:df1c2bda
 9466ded4106f0833	5x1	喧哗与骚动	m:quiz_all_message:df1c0048
 f2dbfe3a1b41b0c2	16x3	与上村松园、伊东深水\n齐名的近代日本\n美人画家是谁？	m:quiz_all_message:df2aa7d0
 8f11339bf9201854	12x2	1964年日本最早开通的\n新干线是哪条？	m:quiz_all_message:df2bba9a
@@ -18763,7 +18763,7 @@ ad1d49e5bc75e045	2x1	打数	m:quiz_all_message:e7d50ee2
 434b9bc2b8aead2f	4x1	河豚火锅	m:quiz_all_message:e7da9ad5
 f08c9b4393b33551	14x1	东京箱根间往返大学驿传锦标赛	m:quiz_all_message:e7dc5f16
 2d101c21cc7dad55	7x1	空弁（そらべん）	m:quiz_all_message:e7df4dc4
-9523a0bb4d0e1912	3x1	奇牙	m:quiz_all_message:e7e18d70
+9523a0bb4d0e1912	3x1	奇犽	m:quiz_all_message:e7e18d70
 2343fc348da8c93b	2x1	17岁	m:quiz_all_message:e7e45a61
 46d9e24cac858fba	15x2	20世纪最后一届冬季奥运会\n在哪个国家举办？	m:quiz_all_message:e7e80de0
 b6a17870b6eea172	3x1	松本城	m:quiz_all_message:e7e382e8
@@ -18787,7 +18787,7 @@ b46e689e728f3f71	5x1	祖师谷大藏	m:quiz_all_message:e8bfe4f2
 84f0ff31d10cf14f	11x1	詹姆斯·库克船长	m:quiz_all_message:e8c93bf6
 0546f56813ca2c2f	4x1	Hudson	m:quiz_all_message:e08c4969
 d7fb79cae6c768f9	9x1	《生化危机》	m:quiz_all_message:e8c7487d
-23f616dc4575857a	15.5x2	以下哪首是\n美国的职业棒球队？	m:quiz_all_message:e8d7dfb6
+23f616dc4575857a	15.5x2	以下选项中，\n美国的职业棒球队？	m:quiz_all_message:e8d7dfb6
 7cfd7b53ac753c30	9x1	Vespa（踏板摩托）	m:quiz_all_message:e8d70ed2
 05d4f4f77a269230	12x3	拉面里放的\n带漩涡花纹的鱼糕\n一般叫什么？	m:quiz_all_message:e8d84b81
 04f5ab7cb0f9257c	4x1	河野景子	m:quiz_all_message:e8db8837
@@ -19662,7 +19662,7 @@ ecca26f269ff1470	15.5x3	速度滑冰所用\n冰场的一圈长度是\n是以下�
 035dfd952475830f	12x2	婴儿车是由西方的\n什么东西普及而来的？	m:quiz_all_message:ee3ce8cd
 30bc044eb51d4f4c	3x1	青木功	m:quiz_all_message:ee3dde15
 bd3060fd3d4fb9b6	5x1	地理英里	m:quiz_all_message:ee03e457
-d9413ef48106d930	5x1	人情巧克力	m:quiz_all_message:ee4ae6ad
+d9413ef48106d930	5x1	情面巧克力	m:quiz_all_message:ee4ae6ad
 ba58392cb3bcd291	10x1	金格斯先生	m:quiz_all_message:ee4e2cf6
 38312d4b535701aa	12x2	白凤文化繁荣于\n哪个时代？	m:quiz_all_message:ee4efd92
 a2a776c9c9772f8d	4x1	日本铁道	m:quiz_all_message:ee4f31bc
@@ -20503,7 +20503,7 @@ eebba7016e7dc5fb	8x1	全日本歌谣选手权	m:quiz_all_message:f4936fb9
 403ba3945c101271	5x1	汤加海沟	m:quiz_all_message:f5434cb9
 e0cc2bf0de872ced	15x2	用来讨人欢心的甜言蜜语。\n这个四字成语是哪个？	m:quiz_all_message:f5771e4f
 8b750792c5d04ec4	6x1	Pearl化妆品	m:quiz_all_message:f5812ce3
-1fab0d74ba1f5fd2	12.5x2	读卖巨人\n泽村荣治的永久欠番是几号？	m:quiz_all_message:f5894bcf
+1fab0d74ba1f5fd2	12.5x2	读卖巨人\n泽村荣治的退役号码是几号？	m:quiz_all_message:f5894bcf
 a31247ece1884471	4x1	阿格拉	m:quiz_all_message:f5983bb8
 e19fac745b988d7f	4x1	班迪球	m:quiz_all_message:f6040c9f
 de84b7cc70b67f04	5x1	猪熊滋悟郎	m:quiz_all_message:f6137be1
@@ -20866,7 +20866,7 @@ eb92ed836e1d264e	4x1	小林一茶	m:quiz_all_message:fc59b5dd
 b45cda97c4a2bd23	5x1	东海道本线	m:quiz_all_message:fc60ade0
 23d5be431f0fe2fe	15x1	亨利·卡文迪许	m:quiz_all_message:fc62a278
 3a25a7c3ae609d4f	6x1	链球	m:quiz_all_message:fc63bf32
-91093677a383737f	15x3	被称为日本阿尔卑斯的3条山脉，\n是飞弹山脉、木曾山脉\n和什么山脉？	m:quiz_all_message:fc64b6df
+91093677a383737f	15x3	被称为日本阿尔卑斯的3条山脉，\n是飞驒山脉、木曾山脉\n和什么山脉？	m:quiz_all_message:fc64b6df
 024b078b5fd96c00	4x1	大蒜	m:quiz_all_message:fc69fc14
 eee47ae7b6bc8b58	4x1	一定动物	m:quiz_all_message:fc75d506
 e6d94b93cc65755b	4x1	おしろい	m:quiz_all_message:fc82c2dc
@@ -21114,7 +21114,7 @@ e25625ab9ed1989d	3x1	硫化铁	m:quiz_all_message:ff821ad3
 267fb7d2a48e8ebe	14.5x2	下列小说中，\n「我孙子武丸」的作品是？	m:quiz_all_message:ff840e74
 8629054baccaf743	1x1	减	m:quiz_all_message:ff956dad
 eb212a101ab7285c	3x1	底钓	m:quiz_all_message:ff1095de
-c26926a6b841415d	12.5x2	以下哪首是\n下列哪项不是“球类运动”？	m:quiz_all_message:ff1766c5
+c26926a6b841415d	12.5x2	下列哪项不是“球类运动”？	m:quiz_all_message:ff1766c5
 5816139e87811cd3	6x1	丹布尔公国	m:quiz_all_message:ff2879f1
 fe4557f380dfbe88	4x1	危言危行	m:quiz_all_message:ff7403ed
 b81d4fc02803c539	7x1	哥特市	m:quiz_all_message:ff8859f5

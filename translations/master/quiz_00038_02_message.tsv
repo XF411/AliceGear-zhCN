@@ -24,7 +24,7 @@ d8a6aeb73d5d8bdb	11.5x2	御茶水 美里江的祖父\n称呼美里江的型号�
 b11a958b368b17ac	4.5x1	吾妻 重和	m:quiz_00038_02_message:0df6e0cf
 86122cfdad3da807	10x1	圣阿玛尔蒂亚女子高中	m:quiz_00038_02_message:0e4a0d0d
 94546a714c3d910f	13x1	古斯塔夫·雷兰德	m:quiz_00038_02_message:0e958c8c
-9a2ad96793bf0e93	5x1	阿拉克涅	m:quiz_00038_02_message:0e7234a1
+9a2ad96793bf0e93	5x1	阿拉克妮	m:quiz_00038_02_message:0e7234a1
 75f7342a3c1f60ae	11x4	相河 爱花、一条 绫香、\n小芦 睦海的\n队伍名「马鞭草」的\n花语是？	m:quiz_00038_02_message:0e65853b
 5387d05aec879bb4	3x1	奖状	m:quiz_00038_02_message:0eadb520
 e8f62b6b25fbeb7c	8x1	熬夜做的	m:quiz_00038_02_message:0ed16dc9
@@ -87,7 +87,7 @@ f90731cce38b7355	6x1	珍珠之路	m:quiz_00038_02_message:3b6d737f
 77c1bd1d86a12602	3x1	帮助别人	m:quiz_00038_02_message:3b635a0e
 2eabbfa51b861cd2	7x1	皇家卫队	m:quiz_00038_02_message:3b29923a
 94e524f0e7d4e4ce	4x1	莲花	m:quiz_00038_02_message:3bf613bb
-a237533e755b4bd3	7x1	御藏座梓希	m:quiz_00038_02_message:3c00b766
+a237533e755b4bd3	7x1	みくらざあずき	m:quiz_00038_02_message:3c00b766
 6ce0cf3ab0d364c0	15.5x2	与琴村 朱音成套的连衣裙\n琴村 天音背后的蝴蝶结是什么颜色？	m:quiz_00038_02_message:3c53e7b9
 45ec085eab931e1b	6x1	Pomme de terre	m:quiz_00038_02_message:03c24472
 00d139c963a123aa	9x1	乌克兰星区	m:quiz_00038_02_message:3c445623
@@ -101,7 +101,7 @@ ab597b8b8b20e5f0	12.5x1	州天顷 椎奈的弟弟叫什么？	m:quiz_00038_02_me
 4837f88cbc16b133	14x2	文岛 明日翔养的\n文鸟皮皮酱是什么品种？	m:quiz_00038_02_message:3e570576
 66cab95d2010c3d6	5x1	自助餐	m:quiz_00038_02_message:3ea1b112
 6311e761b0b7b0b2	7x1	成子坂面包工厂	m:quiz_00038_02_message:3ee3ed84
-92e35fb90c749bdb	6x1	梅特林克	m:quiz_00038_02_message:3f1f03cc
+92e35fb90c749bdb	6x1	玛塔林克	m:quiz_00038_02_message:3f1f03cc
 0e90349ed26af491	8x1	德克萨斯星区	m:quiz_00038_02_message:3f82dedb
 e6dd9e84aafa644e	14.5x2	宇佐元 杏奈没有参演的节目是\n以下哪一个？	m:quiz_00038_02_message:3f956f41
 3d67e56e0321f68a	12x1	圣阿玛尔伽姆女子学院初中部	m:quiz_00038_02_message:3f2187b3
@@ -243,7 +243,7 @@ d848721bfb3e6c4b	4x1	皮埃尔	m:quiz_00038_02_message:9f929e10
 4aa544f55f80128a	3x1	曼锦丹	m:quiz_00038_02_message:10a79891
 2410c951ada27cda	2x1	女帝	m:quiz_00038_02_message:12ad532f
 76030af1aa98014f	10x1	君主军官	m:quiz_00038_02_message:12e126c8
-825feabda06354e0	14x2	以下哪首是\n不在东京星区长大的人？	m:quiz_00038_02_message:12f02a81
+825feabda06354e0	14x2	以下选项中，\n不在东京星区长大的人？	m:quiz_00038_02_message:12f02a81
 5f5f2cae57cb9128	9x1	粗纹锉刀	m:quiz_00038_02_message:13cadda3
 31aa158186125acd	11.5x1	神宫寺 真理的生日是？	m:quiz_00038_02_message:13d5f89b
 68dec4d8dddb9c07	6x1	１２月１０日	m:quiz_00038_02_message:14a719ba
@@ -458,7 +458,7 @@ ac7deef149ca0f3f	8x1	土豆奖杯	m:quiz_00038_02_message:890d9043
 47616bcf9f123321	6x1	１０月１８日	m:quiz_00038_02_message:905c6936
 a044a4053f767ca1	7x1	成子坂钣金工业	m:quiz_00038_02_message:908b7c15
 57db3a7fec3fd6e1	7x1	女子工艺院大学	m:quiz_00038_02_message:930fa87b
-6bba4784f5838b03	4x1	彗星	m:quiz_00038_02_message:934df4ed
+6bba4784f5838b03	4x1	菲辛	m:quiz_00038_02_message:934df4ed
 bc13b52c1c883e07	15x2	下落合 桃歌爱用的帽子\n会让可爱程度如何变化？	m:quiz_00038_02_message:944de454
 95498c14c47d4cbd	10.5x1	大关 小结的生日是？	m:quiz_00038_02_message:958f8e63
 a7e6a5bb392eb259	5x1	枝叶纹	m:quiz_00038_02_message:959e822a

@@ -128,8 +128,11 @@ def main(args):
     for r in read_tsv(TRANS / "glossary.tsv"):      # 游戏里有的界面靠两个名字是否相同决定显示什么
         if r["kind"] == "角色" and names.setdefault(r["zh"], r["ja"]) != r["ja"]:
             report("错误", "glossary.tsv", f"{names[r['zh']]} 和 {r['ja']} 译成了同一个名字 {r['zh']}")
-    leaked = [r["h"] for r in rows.values() if xxh(r["zh"]) == r["h"] and KANA.search(r["zh"])]
-    for h in leaked:
-        report("错误", h, "译文就是日文原文")
+    for h, r in rows.items():
+        if xxh(r["zh"]) == h and KANA.search(r["zh"]):
+            if r["ctx"].startswith("m:quiz_"):      # 考读音、考日语词的题，选项只能保留假名
+                report("警告", h, "译文就是日文原文，确认是考日语的题")
+            else:
+                report("错误", h, "译文就是日文原文")
     print(f"译文 {len(rows)} 条，错误 {count['错误']}，警告 {count['警告']}" + ("" if args.warnings else "（加 --warnings 看警告）"))
     raise SystemExit(1 if count["错误"] else 0)
