@@ -30,7 +30,7 @@ be747ecd87e42570	17x4	2026年5月\n可在黄金饰品抽卡中使用的券。\n�
 c3dc4f1200be58b1	8x1	SW抽卡券Plus	m:item_ticket_message:05bf1239
 4f7178d4c4e2614f	19.5x5	2026年5月「哥特式魔法少女×\n机甲爱丽丝联动」中获得的券。\n可用于饰品抽卡。\n※6/15（周一）14:59后，金币×100\n　进行转换	m:item_ticket_message:5e01b7ba
 5a92fd7a70606dbc	19x4	2021年万圣节中获得的糖果。\n可用于万圣节抽卡。\n※11/8（周二）14:59后，解析电池×1\n　进行转换	m:item_ticket_message:5e23d54d
-52923b59d5390f06	11x2	可用于后援选拔的\n点数。	m:item_ticket_message:5f221219
+52923b59d5390f06	11x2	可在后援选拔中\n使用的点数	m:item_ticket_message:5f221219
 4df0537b2ff12392	16x4	可在6周年纪念 泳装兑换所\n使用。\n※2/12（周一）14:59后，新服袋×1\n　进行转换	m:item_ticket_message:5fd9e57b
 d8dd8524da47997b	9x1	月光兑换券	m:item_ticket_message:6bf8c26b
 e54e9462072bf6bc	19x2	收集后可用于特别选拔的券。\n※将于10/14（三）14:59消失	m:item_ticket_message:6c513781
@@ -125,7 +125,7 @@ b0656da235615f19	6.5x1	邀约券/SW	m:item_ticket_message:58701091
 f8e34a9176c2e2a1	8x1	复刻饰品兑换券	m:item_ticket_message:a4f23306
 b3db21fb9ebb9c0c	19.5x5	2020年3月「死或生 Xtreme\nVenus Vacation × 机甲爱丽丝\n联动」纪念服袋。\n可在快乐泳装服袋选拔中使用。\n※4/14（二）14:59后将无法使用	m:item_ticket_message:a9e51f6e
 760867c34e4b9e56	17x3	装有Actress们服装的\n人气服袋。至于装了什么，\n打开后才能揭晓。	m:item_ticket_message:a13fc8f8
-bc9f2b0330e459ac	19.5x2	可进行1次★4角色必得选拔\n5周年版的券。	m:item_ticket_message:a70de424
+bc9f2b0330e459ac	19.5x2	★4角色必得星探5周年版可使用1次的券	m:item_ticket_message:a70de424
 704f587c77dd7fa6	5x1	猫咪勋章	m:item_ticket_message:a5080330
 d3e6055bbfef1cb6	7x5	2025年\n强袭魔女\n联动活动中\n获得的券	m:item_ticket_message:aa33320d
 4b6e3fb0f3f727ba	8x4	1次免费 SW\n泳装服袋选拔\nvol.2\n中可使用	m:item_ticket_message:ac011ed1
@@ -165,7 +165,7 @@ da71ef7165e39ed2	14x2	可在泳装兑换所 6周年版\n使用的券。	m:item_t
 5e55352ef4f21f56	7.5x1	邀约券/BGHS	m:item_ticket_message:d71287c6
 c28570a3b883a2f7	19x4	2022年万圣节中获得的糖果。\n可用于万圣节抽卡。\n※11/7（周一）14:59后，解析电池×1\n　进行转换	m:item_ticket_message:d141421a
 554e03aae5fac0f6	16x3	可在复刻活动服装兑换所\n使用。\n※将于2/11（四） 14:59消失	m:item_ticket_message:da05abae
-84aecd936099aa55	11x2	可用于后援选拔的\n券。	m:item_ticket_message:dae4b536
+84aecd936099aa55	11x2	可在后援选拔中\n使用的券	m:item_ticket_message:dae4b536
 5110d694cec241e0	20x5	2024年9月「命运石之门 ×\n机甲爱丽丝联动」中获得的\n硬币。可在乌帕抽卡中使用。\n※10/12（六）14:59后将按金币×100\n　进行转换	m:item_ticket_message:dbff9b98
 16e43457808418e3	9x3	2025年\n万圣节中\n获得的糖果	m:item_ticket_message:dda7c6f2
 01c4693d206de77d	8.5x1	魔女抽卡券2	m:item_ticket_message:dfc85050

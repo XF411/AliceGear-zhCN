@@ -121,7 +121,7 @@ cffe67672308a2a8	3x1	喵	m:actress_message:2b38eabe
 61063710e90627e9	20x4	用完就能扔的棋子。\n却又挺派得上用场的方便棋子。\n本人想必也不会说讨厌这种待遇。\n当然，也没打算白白输掉。	m:actress_message:2b46f1fe
 feae86344096be2f	2x1	莉莉	m:actress_message:2b554706
 07fc1d145a84c48c	4.5x1	铃木 有人	m:actress_message:2bac7bc6
-e8afb8f9cc141293	18x2	购物和手机游戏！这边稀奇的\n东西好多，都看花眼了呢	m:actress_message:2bea6590
+e8afb8f9cc141293	18x2	购物和手机游戏！这边稀奇的\n东西好多，都看花眼了	m:actress_message:2bea6590
 941df8ce7f6820b3	3.5x1	同学D	m:actress_message:2c02fd28
 51111aa4d4900311	14x2	缝纫与打扫，\n还有就是腌制咸菜吧	m:actress_message:2c436fa7
 fd7e854b5fb5bdbd	4x1	～～女性	m:actress_message:2c0571f1
@@ -362,7 +362,7 @@ d4a98c0df4e64199	6x1	酒吧老板	m:actress_message:6f61ee5e
 ba19f5597923e770	4.5x1	依城 纪	m:actress_message:6fb05dc3
 1c6efed1315b292a	3x1	大学生	m:actress_message:06fcd42b
 42d88976149f4b0d	4x1	芹泽莲华	m:actress_message:6fd5666a
-712aead5267f4f37	3.5x1	藤重 昂	m:actress_message:6fe78e4c
+712aead5267f4f37	3.5x1	藤重 昴	m:actress_message:6fe78e4c
 35666faa10f1ee83	18x2	看时尚杂志，还有自己设计衣服。\n这是为了将来。	m:actress_message:6ff64395
 98487c0f05a19b2c	7.5x1	Watagi Michelle	m:actress_message:7a5b75b4
 f82e5b32eb01ea79	18x2	看到在秋季作战中大显身手的夜露，\n我一下子就被电到了！	m:actress_message:07a94f2c
@@ -1226,7 +1226,7 @@ deef04f55ff5a977	4.5x1	鹤见 知爱	m:actress_message:3186215b
 082edaed24cc2fb3	5.5x1	艾莉卡·H	m:actress_message:5775436c
 34b4a09dd3061027	4.5x1	高阶 泰美	m:actress_message:6084323b
 3b7c07593e979956	19x2	呵呵，是贤妻良母。我希望能\n成为一个好新娘。	m:actress_message:6739405a
-16f868047216e0b1	20x3	涅洛伊…不对，是叫VICE来着？\n嘛，哪个都行。飞起来，射击，\n打下来，这些又没有变嘛	m:actress_message:7132080b
+16f868047216e0b1	20x3	涅洛伊…不对，是叫VICE来着？\n算了，哪个都行。飞起来，射击，\n打下来，这些又没有变嘛	m:actress_message:7132080b
 25e603ad4c829bfa	6x1	维修站人员	m:actress_message:7455858d
 688ee67e5436b7ad	3x1	纳蕾	m:actress_message:7663796e
 6689b33a8d5d0b46	4.5x1	山野 薰子	m:actress_message:07696142
@@ -1332,7 +1332,7 @@ f3acd134a346e621	3x1	霞	m:actress_message:a149b979
 1a6413c08262ce63	4x1	我龙绘美	m:actress_message:a320bff8
 e2be057416d9307a	4x1	佩琳	m:actress_message:a489b5cf
 93046a713d45bf38	6.5x1	Fujino Yayoi	m:actress_message:a507a23a
-30fe097c8b2e5349	17x2	上网和游戏，生存游戏也喜欢。\n还有，更新博客也少不了呢。	m:actress_message:a716cce5
+30fe097c8b2e5349	17x2	上网和游戏，生存游戏也喜欢。\n还有，更新博客也少不了。	m:actress_message:a716cce5
 5ed5944d52f7709d	5x1	椎名真由理	m:actress_message:a735e91a
 fa3b2b84e458fac1	4.5x1	北条 大洋	m:actress_message:a750d2b3
 3d211e484348f1bb	7.5x1	Agatsuma Kaede	m:actress_message:a817c04b
@@ -1445,7 +1445,7 @@ bab40fe2847a073b	7x1	歼灭贝尔萨	m:actress_message:b044ec3e
 f1fc324d37965288	5x1	波佐见利佳	m:actress_message:b95d36ea
 159ae89c4ba0bf2b	3.5x1	粉丝C	m:actress_message:b96fdecc
 5c7ebf434721e6c8	4x1	志摩凛	m:actress_message:b98c8577
-dde25d753a2d4716	19x2	嘛，应该是发明家或者科学家吧？\n对开发星守的武器也有兴趣。	m:actress_message:b160a347
+dde25d753a2d4716	19x2	嗯，应该是发明家或者科学家吧？\n对开发星守的武器也有兴趣。	m:actress_message:b160a347
 2742b63fffe4905b	4.5x1	三岛 康子	m:actress_message:b174db11
 200d6d7f3ea04451	3.5x1	宅男C	m:actress_message:b212e277
 f71ecd704ef1ff3f	5x1	裁缝、刺绣	m:actress_message:b316c8ce
@@ -1455,7 +1455,7 @@ c9e2e2ab8fedcadc	19x2	在游戏公司当设计师或程序员。\n或者当个�
 31b87ce0316e0d8d	11.5x2	书、露营YAKINIKU　/\n牛鬼的亡灵、贝类	m:actress_message:b635cfe9
 1de25d1c94faff53	7x1	EXCEEDS队员	m:actress_message:b0781b35
 1f11bc22800e31fd	6.5x1	桃荫学园学生C	m:actress_message:b787fc4e
-d82dc2fd7594a270	12x1	因为好像能赚到打工费	m:actress_message:b899f14d
+d82dc2fd7594a270	12x1	因为好像能赚到打工钱	m:actress_message:b899f14d
 bc580d91081e1ae1	2x1	穆吉	m:actress_message:b5365e7c
 c5c461bde848ee19	5.5x1	仁纪藤 真史	m:actress_message:b5618df3
 4654f2b9c28f44f9	5x1	高町奈叶	m:actress_message:b7324ab9
@@ -1516,7 +1516,7 @@ b47262d3ff1a3064	2x1	员工	m:actress_message:bdfce83c
 9e0b424c5097be2a	5x1	德瓦	m:actress_message:be40b4e9
 97f48f9968dc49ba	4.5x1	雾岛 良马	m:actress_message:be83f61e
 c51f61dc0e1e43a0	5x1	御藏座梓希	m:actress_message:be258f40
-40cde0adf667b29c	21x4	用战斗脚的速度，我本来就有自信，\n不过这个Alice Gear？也相当快嘛。\n嘛，不管哪个，我都会证明\n最快的是我。	m:actress_message:beaa3ed1
+40cde0adf667b29c	21x4	用战斗脚的速度，我本来就有自信，\n不过这个Alice Gear？也相当快嘛。\n反正不管哪个，我都会证明\n最快的是我。	m:actress_message:beaa3ed1
 e14af33a720ec2b8	5.5x1	齿轮党党员A	m:actress_message:beb25e07
 a7f4b1b71395c55d	5.5x1	爱咲森 遥星	m:actress_message:bec6d4fb
 53c9baa81841944b	8.5x1	格温德琳·A	m:actress_message:bed42591
@@ -1843,7 +1843,7 @@ b635671c7aa9c520	19x1	成为最强的机甲少女！	m:actress_message:e879b5fa
 e297e6f0d67e6f0a	2.5x1	观众A	m:actress_message:e00994a3
 39b06fc403000476	20x2	当个知名博主兼居家程序员，\n一直活在网络世界里。	m:actress_message:e2116e21
 d325e9ccf1946a14	6x1	神秘黑手党	m:actress_message:e2410a51
-8513b4831be29918	2x1	Yuri	m:actress_message:e2766b77
+8513b4831be29918	2x1	百合	m:actress_message:e2766b77
 27d8e17a0d54556c	4.5x1	山中 雪乃	m:actress_message:e4639e93
 4fb72aef17e8854d	4.5x1	黑部 四水	m:actress_message:e5024cf3
 5a63d122c63c394f	3.5x1	天狐 天	m:actress_message:e5842ce1

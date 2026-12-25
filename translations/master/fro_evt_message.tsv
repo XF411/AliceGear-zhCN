@@ -170,7 +170,7 @@ c7e5b397ad30c330	13x1	试用：朱音/天音/桑蒂	m:fro_evt_message:3fe31404
 8b7998e29d105093	9x1	金币讲习：应用	m:fro_evt_message:4a0c51d5
 476e88379253a902	7x1	高加索宙域	m:fro_evt_message:04a2acb7
 a324226f1c4cfc9a	7x1	嘲笑生命的小丑	m:fro_evt_message:4a63dfe4
-449723b5c0cb8b28	6x1	动摇的心意	m:fro_evt_message:4a1634b1
+449723b5c0cb8b28	6x1	摇曳的心意	m:fro_evt_message:4a1634b1
 9104b29eb6126ab9	7x1	邪神宫殿	m:fro_evt_message:4a4943ea
 a52f28d5d6953534	6x1	塞浦路斯宙域	m:fro_evt_message:4a50317b
 dda93639b2800a5a	12x1	非常浪漫的夜景	m:fro_evt_message:4aaca8c9
@@ -235,7 +235,7 @@ a8171cb930a2e01f	9x1	孤狼吞食灯火	m:fro_evt_message:5da36697
 f8d44974a2865d29	6x1	超强的敌人	m:fro_evt_message:5dacf60b
 af4753fc8acd757c	5x1	白兔作战	m:fro_evt_message:5dfe98ef
 bb2f807173db1bd1	3x1	被炉	m:fro_evt_message:5e4fa8ae
-1582a1db7baa94f6	5x1	江户式抬轿	m:fro_evt_message:5e66e776
+1582a1db7baa94f6	5x1	江户前抬法	m:fro_evt_message:5e66e776
 65898b1ff2da04d8	16x1	了不起　代表董事	m:fro_evt_message:5e246da1
 9761b0cf6a7cb2de	10.5x1	燃素泄漏宙域D	m:fro_evt_message:5e246dd0
 8102e6f66959d414	6x1	击壤之歌 D.4	m:fro_evt_message:5ed3c026
@@ -415,7 +415,7 @@ e9a51fbd5daa5450	6x1	剑山刀树 D.3	m:fro_evt_message:9d2451a9
 5908ce1a668fd7c7	6x1	构思下一部作品	m:fro_evt_message:9e46b3db
 c0bd8640884f6ed3	8x1	击破重穿针	m:fro_evt_message:9edb6bd2
 0bbc1409da69422b	10x1	秋季作战·接近路线10	m:fro_evt_message:9edc247a
-a8112c518e8290a4	15x1	拉斯克尔宣传集团	m:fro_evt_message:9ee5e45d
+a8112c518e8290a4	15x1	拉斯克尔推广集团	m:fro_evt_message:9ee5e45d
 5f8010d2ee7c3948	11.5x1	讨伐任务：宙域　区域1	m:fro_evt_message:9f6f5632
 e5d7c0ff47d2c8f5	9x1	E:舒缓之海区	m:fro_evt_message:9f8ab9c9
 9dac85b76306f9c8	8x1	名寄 → 音威子府	m:fro_evt_message:9f19f6c2
@@ -585,7 +585,7 @@ e85ca5269946046b	12x1	壮烈的交锋 D.1	m:fro_evt_message:66d466f4
 2f753c805ec15b2c	4x1	联合练习	m:fro_evt_message:66eb7182
 5c09ce70ecb1be5b	5x1	红莲飞翔	m:fro_evt_message:66f89192
 2d6d8c8d96fa3cbe	16x1	摩艾是从哪里来的？	m:fro_evt_message:67ba7070
-0bc71d8a8208fbfa	6x1	南瓜的守护者	m:fro_evt_message:67db5f95
+0bc71d8a8208fbfa	6x1	南瓜守护者	m:fro_evt_message:67db5f95
 014c3a98b18bdb31	6x1	新手讲习所	m:fro_evt_message:67f4f99f
 f2004347939cdac6	7x1	向宙许愿	m:fro_evt_message:68a5dd19
 e3549c18b283f583	7x1	稳健的战斗机械	m:fro_evt_message:068e9ea9
@@ -776,7 +776,7 @@ c756ff6d283193c2	7x1	深层的穷命 D.5	m:fro_evt_message:491f4119
 3c29c8387c3093d7	15x1	包在甜蜜天使身上！	m:fro_evt_message:502d127e
 1d008554df85c8de	7x1	刀刃的超越者 D.3	m:fro_evt_message:506f4af8
 18a2b0bbf9a00137	4x1	蛙鸣战斗	m:fro_evt_message:510b1e9f
-0b75d8fca50002ca	4.5x1	第3温室	m:fro_evt_message:515e46f2
+0b75d8fca50002ca	4.5x1	第3学舍	m:fro_evt_message:515e46f2
 0758caa6808608d3	13x1	雷云之主	m:fro_evt_message:535ac24f
 74a7a98579954ff7	5x1	后街	m:fro_evt_message:548eca4e
 0c160d703ef6a9c4	10x1	仆从：危险	m:fro_evt_message:0549f90e
@@ -1013,7 +1013,7 @@ e0d85df0fe043604	13x1	噩梦不会放过你 D.6	m:fro_evt_message:84635da2
 15343105a97cdf2a	8x1	未年快乐	m:fro_evt_message:88988b13
 63609e5094c95517	9x1	没完没了的编辑工作	m:fro_evt_message:89255d2e
 7aad78c7df927cd0	3x1	勇与美	m:fro_evt_message:90866fc5
-1f4c1d543877b3f9	10.5x1	第6宿舍的运动组	m:fro_evt_message:98486dc4
+1f4c1d543877b3f9	10.5x1	第6学舍的运动组	m:fro_evt_message:98486dc4
 0534e712aaf84526	8x1	深度测试 D.5	m:fro_evt_message:98816dbf
 a9d0bab97a1d30a2	8x1	热带海滩	m:fro_evt_message:99270b76
 8319de0c81ddd302	8x1	高速破碎作战：甲	m:fro_evt_message:99364f92
@@ -1079,7 +1079,7 @@ f2768a48f36cb546	7x1	雷巴克山脉	m:fro_evt_message:14437487
 dddbaa9f9f2c1506	5x1	地狱看门犬	m:fro_evt_message:15679586
 4a75d02b8d107a48	4x1	探索准备	m:fro_evt_message:19973665
 cd5e4650c61bb400	7x1	确保行进航线B2	m:fro_evt_message:23539995
-dd202dfb3bc60bb2	4.5x1	第4温室	m:fro_evt_message:26597664
+dd202dfb3bc60bb2	4.5x1	第4学舍	m:fro_evt_message:26597664
 68cbe334faddb451	4x1	准备运动	m:fro_evt_message:28233602
 e6f58fa23c8c37b3	4x1	被窝	m:fro_evt_message:29489838
 622d277ace8aa5f2	4x1	异音残响	m:fro_evt_message:31269189
@@ -1161,7 +1161,7 @@ ecb54e455b968785	4x1	妹背牛站	m:fro_evt_message:a89cca9a
 adc7f7365abed8dc	8x1	回归天空 D.1	m:fro_evt_message:a97e280a
 1e9eb03c7f7d2344	4x1	锻炼：唯	m:fro_evt_message:a126d286
 e23de892767e8373	6x1	威力侦察任务	m:fro_evt_message:a166a768
-1723891107aeffdf	5x1	穆诺城堡	m:fro_evt_message:a198bd50
+1723891107aeffdf	5x1	穆诺特城堡	m:fro_evt_message:a198bd50
 328402311b2798ca	5x1	岩船的水田	m:fro_evt_message:a445b9cc
 58f5f2efc59543d3	4x1	羽坏欲求	m:fro_evt_message:a590e355
 85f7242c2a3fd1c0	14x1	蒸汽朋克之城	m:fro_evt_message:a727fc6f
@@ -1284,7 +1284,7 @@ f3dc4fcb9eca83b2	8x1	实战：猎鹰	m:fro_evt_message:b57a8c7f
 6b2e77014b1b6f46	6x1	致挣扎之人	m:fro_evt_message:b72fa301
 63e56d39d1f1800c	8x1	泳装维纳斯	m:fro_evt_message:b77a6019
 aeb6760c247a74d2	4x1	基础训练	m:fro_evt_message:b78f5a1d
-5919f3a94d689e26	4.5x1	第1温室	m:fro_evt_message:b83de3c7
+5919f3a94d689e26	4.5x1	第1学舍	m:fro_evt_message:b83de3c7
 96c874514c2eece1	6x1	在光环之中	m:fro_evt_message:b87d9629
 ca65602b1542c181	7x1	刀刃的超越者 D.5	m:fro_evt_message:b90cefcd
 c287b6944563f96d	9x1	临时警卫	m:fro_evt_message:b99c40a6
@@ -1352,7 +1352,7 @@ d818fce92456dc48	6x1	蹦蹦跳跳	m:fro_evt_message:becc2c32
 be7214a76bb42e39	6.5x1	确保行进航线G	m:fro_evt_message:bef184ce
 4842c31c01716581	4x1	天空之苍	m:fro_evt_message:bf057fb3
 d3529a76931ef397	11x1	再诞之弦 D.4	m:fro_evt_message:bf988b47
-b25b1935297e7f55	4.5x1	第5温室	m:fro_evt_message:bf5027de
+b25b1935297e7f55	4.5x1	第5学舍	m:fro_evt_message:bf5027de
 e997a10c7bca1e44	11x1	伊亚·雷托纳，出发	m:fro_evt_message:bfbaba58
 67efd9a94eb040fc	5x1	零下的大花	m:fro_evt_message:bfef7940
 2d07e5c9aa069baf	11x1	试用：花浪/绘传/丽塔	m:fro_evt_message:bff045b7
@@ -1433,7 +1433,7 @@ e7599ffd8064229f	7x1	启程前往星海	m:fro_evt_message:c1446099
 cef83172343b7eb3	4x1	雷鸣与风暴	m:fro_evt_message:c3472265
 5dbed33d47eb7cef	5x1	佐渡的水田	m:fro_evt_message:c4823029
 1464696de1b48f56	3x1	移动中	m:fro_evt_message:c7537578
-ea2ebb49294c9247	4.5x1	第6温室	m:fro_evt_message:c8571748
+ea2ebb49294c9247	4.5x1	第6学舍	m:fro_evt_message:c8571748
 54b8c013e9156375	8.5x1	RPG_MOE（开发中）	m:fro_evt_message:c8577525
 832301fb3859f942	2x1	下越	m:fro_evt_message:ca59b81b
 f072940aa1d823b4	4x1	战斗待命	m:fro_evt_message:ca303ca0
@@ -1461,7 +1461,7 @@ a0118c91478227fc	6x1	冲击性的真相!!	m:fro_evt_message:ce146b8c
 ed136f101fa845b3	10x1	想参加比赛！	m:fro_evt_message:cead596e
 f79a1698f80a7569	5x1	冰封的海	m:fro_evt_message:cec6a203
 6fb7c863708702fb	15x1	扩展武装运用试验：Another宁里	m:fro_evt_message:cee53953
-3335de166ebd27eb	4.5x1	第2温室	m:fro_evt_message:cf3ad351
+3335de166ebd27eb	4.5x1	第2学舍	m:fro_evt_message:cf3ad351
 b41e39e229c91052	6x1	迅捷而华丽	m:fro_evt_message:cf9fe8ab
 d9b8add37ebc1a5c	9x1	换班！？	m:fro_evt_message:cfc6f754
 f0babd015fb389d6	11x1	再诞之弦 D.1	m:fro_evt_message:cff27fc8
@@ -1820,7 +1820,7 @@ f84c96d0c120eed1	7x1	Actress名鉴	m:fro_evt_message:fe226db8
 acee66234291fd0b	9x1	博物馆区	m:fro_evt_message:ff9d0262
 36597828a030d921	6x1	补休：最后一天	m:fro_evt_message:ff0092f7
 124d8a4fb9bae5fb	7x1	演习：重力 D.2	m:fro_evt_message:ff392663
-a02605389a8487cf	6x1	伟大的意志	m:fro_evt_message:ff770491
+a02605389a8487cf	6x1	伟大意志	m:fro_evt_message:ff770491
 12e73cb76781fd3e	7x1	下击暴流	m:fro_evt_message:ffa9ee9f
 b3ddc0752b3a22b3	13x1	变装请遵守规则	m:fro_evt_message:ffa49845
 b30ffec6d6ea2e12	9x1	Mission6：强行突破	m:fro_evt_message:ffb7b3db

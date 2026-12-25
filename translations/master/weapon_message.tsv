@@ -174,7 +174,7 @@ c13407cb2bba64ba	28x2	次世代型步枪的原型机。\n辅助性地搭载了�
 b880a46d9667d0be	9x1	新方向μ·α	m:weapon_message:1c0b914a
 c3b1f1ee02fc506f	10.5x1	载云号OMsS2	m:weapon_message:1c00ceb4
 134b3af07deefbee	12.5x1	武士大师剑Mk5	m:weapon_message:1c3d79fc
-e56648beb2efa66a	20.5x2	【二子玉舞 专用】为配合专精白刃战的\n使用者，考虑了单手使用的需求。	m:weapon_message:1c60d136
+e56648beb2efa66a	20.5x2	【二子玉舞 专用】为配合专精白刃战的\n使用者，考虑了单手运用。	m:weapon_message:1c60d136
 2335c6663e2ddfb1	27x3	将为律花开发的轻量剑调整得人人都能使用的复制型号。\n虽然变得易于操控，\n但要运用自如仍需训练一段时间。	m:weapon_message:1c85d61c
 fd64f014d3937174	6.5x1	一二式太刀AKs	m:weapon_message:1c93fc49
 bd793858eb540f65	8.5x1	三式自动步枪一型F	m:weapon_message:1c39459a
@@ -205,7 +205,7 @@ ee6b839207a99abf	8x1	机关手枪·火狩	m:weapon_message:1d7f3ad3
 da101d7b76c408ac	25x3	【笼目深沙希 专用】\n提升了盖亚的静音性与动作稳定性的定制型。\n与专用头戴式耳机的联动也得到强化。	m:weapon_message:1d180da0
 db73c1dfb480d64e	20x3	【藤野弥生 专用】应用高输出扬声器\n技术的振动长枪。将超振动汇聚于尖端，\n发挥出极高的贯穿力。	m:weapon_message:1d403b9f
 5280a71b87f456d3	11x1	捕鲸枪	m:weapon_message:1d475c4b
-343b705314acd640	25x3	【莉涅特 专用】\n仿照魔女随身携带的手枪开发的武装。\n使用威力较高的455威伯利弹。	m:weapon_message:1d805cd0
+343b705314acd640	25x3	【莉涅特 专用】仿照魔女携带的手枪\n开发的武装。使用威力较高的\n455威伯利弹。	m:weapon_message:1d805cd0
 3d7dad6241f69343	12.5x1	试制松肉锤A甲	m:weapon_message:1d6569b7
 8ec2d991d6b082f1	19.5x3	【绵木蜜雪儿 专用】在神树峰女子学园\n协助下，由成子坂制作所开发的\n星守用武装。	m:weapon_message:1d891629
 11b766d5b626ec42	4x1	满天星α	m:weapon_message:1da3f333
@@ -230,7 +230,7 @@ ce4094dd21d04ce2	9x1	毕宿五SGen.3	m:weapon_message:1eca8272
 59751143cb3e3d92	20x3	【兼志谷星 专用】她说名字要自己取，\n想得可认真了。能对它倾注这么多感情，\n真让人高兴呢。	m:weapon_message:1ed6ebd1
 9eea6dff6632cc97	30x3	【在贺奈奈 专用】\n形状特殊的单手剑，比起劈砍更适合突刺和撕裂。\n为了确定这一形状，与负责人进行了相当多次的沟通。	m:weapon_message:1ee004a5
 ad42448e2a9ce880	4.5x1	二一式TRs	m:weapon_message:1efdeded
-e526c28ba65ae2b9	19x3	【阿德莱德 专用】为实现连续射击，\n搭载了高效率发射极和\n强力冷却单元。	m:weapon_message:1f3ba485
+e526c28ba65ae2b9	19x3	【阿德莱德 专用】为实现连续射击，\n搭载了高效率放射器和强冷却单元。	m:weapon_message:1f3ba485
 a3c6dbb110b27e12	9x1	勇气MFsMk3	m:weapon_message:1f4c31e4
 d04e7c54e8ba2e46	5.5x1	安蒂克斯S	m:weapon_message:1f7b5e7b
 2c8164f28a5d1634	7.5x1	运动回旋G	m:weapon_message:1f7cea5e
@@ -239,7 +239,7 @@ ff4fc1838fe75329	8x1	闪电IAsS	m:weapon_message:1f50e373
 4db6e0b8780cd9c5	10x1	球体粉碎者	m:weapon_message:1f76d262
 313f7ac3441ce7df	17x3	将为FA Girl开发的战术刀改\n调整得人人都能使用的复制型号。	m:weapon_message:01f266d3
 c64608fe64a91e26	23x2	爆能枪的量产型号。\n通用性有所提高，但也难免因此火力不足。	m:weapon_message:1f398ac9
-e901f39cd43b09c7	29x3	【山田 专用】\n为对VICE作战而准备的、适应了环境的杀戮礼装。\n重量相当大，难以运用自如，但具有很高的破碎力	m:weapon_message:1f974ada
+e901f39cd43b09c7	29x3	【山田 专用】\n为对VICE作战而准备的、适应了环境的杀戮礼装。\n重量相当大，难以运用自如，但拥有很高的破碎力。	m:weapon_message:1f974ada
 1b9849b9154fc3aa	30x3	【九炉铁悠都 专用】\n负责人发消息说「正在开发分裂弹」，我就回了句「不错嘛！」，\n结果（虽然是各说各的）做出了好东西咧！	m:weapon_message:1f9924d3
 558c240eaf52cfbe	20x3	【一条绫香 专用】听闻您不想让护盾\n留下伤痕，因此施加了能自我修复\n轻微划痕的特殊涂层。	m:weapon_message:1f12209c
 cf08c9914e093dec	9.5x1	罪恶粉碎炮R	m:weapon_message:1f143431
@@ -642,13 +642,13 @@ cb16e3133514d51b	7.5x1	库库里·拉胡雷S	m:weapon_message:4f4f9c23
 84df204a4b9da153	26x3	【巴克霍隆 专用】\n仿照魔女随身携带的机关枪开发的武装。\n利用开放式枪机的后坐力，提高了供弹效率。	m:weapon_message:4f7d71f8
 67e7dc30542e77db	3x1	鬼会	m:weapon_message:4f19d94e
 7226d68cac789213	3.5x1	PP202改	m:weapon_message:04f72c60
-5fbf85a0ed1103d9	17x3	特别定制专用武装。\n已根据特性进行调整，\n其他人无法装备。	m:weapon_message:4f79a431
+5fbf85a0ed1103d9	17x3	专用的特别定制武装。\n根据特性进行了调整，\n因此其他人无法装备。	m:weapon_message:4f79a431
 fe205dcc5a862b99	9x1	奥托克莱尔·0A	m:weapon_message:4f357feb
 8bde9d63bb8c5c90	7x1	39竖琴/胡蝶R	m:weapon_message:4f8112ad
 fb5c684e49a38a96	9x1	云隙银边	m:weapon_message:4f37458b
 40dfb0e8a8016469	7.5x1	艺术长枪PRO	m:weapon_message:4f76549b
 56679ddbd24a0588	20x3	【笼目深沙希 专用】将刀刃换装为锯齿型。\n有效角度增大，得以实现多样的运用。	m:weapon_message:4fbe5661
-b9ca4c2af36e18c0	25x3	【百科文嘉 专用】\n将动作稳定性追求到极致的等离子卡诺发射器。\n尽可能抑制了发射时的后坐力。	m:weapon_message:4fce23db
+b9ca4c2af36e18c0	25x3	【百科文嘉 专用】追求极致动作稳定性的\n等离子卡诺发射器。\n尽可能抑制了发射时的后坐力。	m:weapon_message:4fce23db
 1c99d98bffbebd6a	7.5x1	马鞭草·RIFα	m:weapon_message:4fd3eaf3
 be6fc0dcaf4e7677	27x3	【日向琳 专用】\n由于使用者有甩动手腕发力的习惯，为防止受伤，\n将此前省去的控制系统调强后装入的测试用定制款。	m:weapon_message:4fe59ed3
 384a25b7ec4b3ff7	29x3	AEGiS为促销准备的武装，\n制作成圣诞派对用拉炮的样子。\n以制造惊喜为目的，可从更远处鸣响。	m:weapon_message:4fe429c7
@@ -707,7 +707,7 @@ f9d7570ae5996b4c	9.5x1	试制新方向μA	m:weapon_message:5c35e70e
 c1c868f7412f6743	27x2	以桌面军队用天使射手为主题制作的武装。\n由于做得小型轻量，压制力较低。	m:weapon_message:5c376ed2
 1e75795a9335e05d	26x2	桑德斯制的新型双枪。由普通步枪强行轻量化、\n缩短而成。威力虽高，但不好驾驭。	m:weapon_message:5c665bb9
 ec579d2d3fdecb56	6.5x1	TNF斯特鲁尔	m:weapon_message:5c924b38
-c895524313a037f8	26x3	【艾莉卡 专用】\n仿照魔女随身携带的机关枪开发的武装。\n耐泥沙灰尘，不易卡弹。	m:weapon_message:5cb44cdc
+c895524313a037f8	26x3	【艾莉卡 专用】仿照魔女携带的机关枪\n开发的武装。耐泥沙灰尘，\n不易卡弹。	m:weapon_message:5cb44cdc
 5c454a278f311456	5.5x1	TR锤H	m:weapon_message:5cb190e9
 b1d791e3e59d97aa	7x1	马鲁特KNsMk3	m:weapon_message:5cb811fd
 ef3a2f576530ae51	29x3	【百科文嘉 专用】\n装入特殊机构，提高了能量转换效率的双手剑。\n传导率虽高，但使用时需要留意能量分配。	m:weapon_message:5cb816a8
@@ -1015,7 +1015,7 @@ c785b3d66842d0de	10.5x1	障碍之神A	m:weapon_message:7eaa6345
 a43e44fbde1029a5	29x3	【夏洛特 专用】\n仿照魔女携带的自动步枪开发的武装。\n可选择全自动或半自动射击，也能像轻机枪一样使用。	m:weapon_message:7ecc276f
 8aeee1429f1e6a6d	8.5x1	MD步枪BS-涂装	m:weapon_message:7ecf7420
 a906510ae0059354	7.5x1	无畏Mk2	m:weapon_message:7ee8ceac
-85f06ece4112110c	19.5x3	【小芦睦海 专用】更新了控制单元，\n更便于调整。附带打开维护舱门时\n系统联动关机的功能。	m:weapon_message:7ee21b7f
+85f06ece4112110c	19.5x3	【小芦睦海 专用】控制单元更新后，\n调整变得更容易。新增了打开维护舱盖时\n系统联动停机的功能。	m:weapon_message:7ee21b7f
 81b9c3b96beb3883	9x1	单杆衣帽架T333	m:weapon_message:7f1c539b
 562847316d53f0aa	5.5x1	TS32-MFsS极	m:weapon_message:7f1d2aa5
 556e435b5b75a7c1	9x1	神器红桃·MM	m:weapon_message:7f2a6729
@@ -1098,7 +1098,7 @@ fa77ab343bf2fbe0	18x3	【米良渊花浪 专用】采用了相比以往型号\n�
 befe11c772df1920	6x1	毒液NKsMk2	m:weapon_message:8ce9dcf2
 570334917715d9e8	18.5x3	【猎刃 专用】为近战开发的长枪。\n为便于操控而进行了调整。	m:weapon_message:8ce9535f
 036d12fbeb7c792c	9x1	秃鹰STsMk2	m:weapon_message:8cee759e
-e1689fe43e22b6af	17x3	为初学者开发的火箭炮。\n输出虽然偏低，但搭载了\n多种辅助功能，设计令人放心。	m:weapon_message:8cf89e61
+e1689fe43e22b6af	17x3	为初学者开发的火箭炮。\n输出较为保守，但搭载了多种\n辅助功能，设计令人安心。	m:weapon_message:8cf89e61
 540f2a32a98dce69	8.5x1	试验用小火器Y型六	m:weapon_message:8cfeb025
 d7cf9869acff622f	30x2	训练用的授权生产品。威力也压到了最低限度，\n新人也能放心使用。	m:weapon_message:8d2a9db2
 874ff8755b7fd8bb	18.5x3	【下落合桃歌 专用】内置使用特殊气体的\n试制型荷电装置的双手剑。\n维护由实验室进行。	m:weapon_message:8d2b2948
@@ -1141,7 +1141,7 @@ e5bc49bb1f5b4a94	10.5x1	神器蜀葵·DSWα	m:weapon_message:8e849c2b
 2ac5b1b12b1e00d2	19x3	【文岛明日翔 专用】搭载高精度复合\n传感器的电磁炮。虽然需要专用电池，\n但其命中精度很高。	m:weapon_message:08eafe7d
 19fd33ae5d064f6c	6x1	观测者	m:weapon_message:8eb99a4b
 2ec19126135857af	6x1	支配者	m:weapon_message:8ebc2edb
-ee5ef8922419cc90	17x3	为初学者开发的狙击枪。\n输出虽然偏低，但搭载了\n多种辅助功能，设计令人放心。	m:weapon_message:8ebe2038
+ee5ef8922419cc90	17x3	为初学者开发的狙击枪。\n输出较为保守，但搭载了多种\n辅助功能，设计令人安心。	m:weapon_message:8ebe2038
 08137b4f24f96651	31x2	漫步公司制的纤细柔韧的刺剑型单手剑。\n为便于使用，抑制了独特的弹性。作为典礼用品也很受欢迎。	m:weapon_message:8ec01304
 1d4b2e51b4afb23b	9.5x1	战术刀S	m:weapon_message:8ed5f005
 f091dbc56088bb9d	6x1	雅纳Y6AR	m:weapon_message:8ee30151
@@ -1576,7 +1576,7 @@ ba0594c095661f57	11.5x1	帝国之锤Mk2	m:weapon_message:46c9718d
 31f8feb7e4095fab	17x3	【大关小结 专用】考虑到齐柏林的\n操控性，特意进一步加重\n握柄末端的型号。	m:weapon_message:46cfa8f7
 105986a0255dbccf	20x3	【州天顷椎奈 专用】通过尽可能增大刃角，\n调整得更加易用的剑。几乎失去了锋利度，\n被当作打击武器使用。	m:weapon_message:46dece02
 14139a59d195e2a4	29x2	将猎人的零件逐一重新设计，提升了性能的定制品。\n外观几乎没有变化，但规格已截然不同。	m:weapon_message:46e16c58
-ae7969b610ae4031	19.5x3	【下落合桃歌 专用】由搭载\n口型同步OS的装置控制追踪飞鸠的\n挑战性武装。	m:weapon_message:46ebf9bf
+ae7969b610ae4031	19.5x3	【下落合桃歌 专用】从搭载口型同步OS的\n设备控制追踪飞鸠，\n极具挑战性的武装。	m:weapon_message:46ebf9bf
 0afe53a5039453d9	8.5x1	MK16斯卡ASsASG4	m:weapon_message:46f14229
 6d0f4317fe47ac3f	28x3	【乐华明瑠 专用】\n为了不被重量带着走而大幅轻量化的定制款。\n还加上了特殊涂层，切断力也有所提升。	m:weapon_message:46fa1923
 1bba68fb7c4c8cc2	18.5x3	【短剑 专用】为能更快挥动，\n将刀身部分打造得更薄、更锋利，\n同时进行了轻量化的武士刀。	m:weapon_message:47a28586
@@ -1663,13 +1663,13 @@ b7e973fe6e3a4f4e	18x2	【须贺由芽美 专用】由屋岛以睦海的\n武装�
 71accaeb9b9871bc	7.5x1	新方向μA	m:weapon_message:56f0ee17
 55eb0e48fa48d8d3	11x1	试制齐格弗里德AMk3	m:weapon_message:57ad0933
 2c5fea3129d1a2ff	8x1	活板回旋	m:weapon_message:57b6964c
-70a489c81dab8ad9	19.5x3	【御茶水美里江 专用】活用了载云号\n可变机构的锤。以夹住目标\n并将其破碎为目的。	m:weapon_message:57cd16b1
+70a489c81dab8ad9	19.5x3	【御茶水美里江 专用】活用载云号\n可变机构的锤。\n以夹住目标并将其破碎为目的。	m:weapon_message:57cd16b1
 15abfc2a6ab822ff	8.5x1	毕宿五Gen.2	m:weapon_message:57cea675
 d2c51c4df2a0b12e	30x3	【吾妻京 专用】\n对出道以来一直使用的一二式太刀进行了微调。\n仅将刀身换成了向博多星区订制的产品。	m:weapon_message:57dcb3c8
 0394b8067697bb1f	8.5x1	花盆Mk3	m:weapon_message:57e67d48
 d8d6f701d1a8e3de	28.5x3	【相河爱花 专用】\n将TYPE-TH35轻量化，并调校得更易挥舞的型号。\n同时也进行了输出调整。	m:weapon_message:57edbebd
 11e401080501f336	11x1	角天兔A1	m:weapon_message:57eecdf5
-5fe44aa7e4bee795	27.5x3	【雪 专用】\n为对VICE作战而准备的、适应了环境的杀戮礼装。\n将能量集中于1点，产生强大的攻击力。	m:weapon_message:57f732ec
+5fe44aa7e4bee795	27.5x3	【雪 专用】为应对VICE战而调整至\n适应环境的杀戮礼装。\n将能量集中于1点，产生强大的攻击力。	m:weapon_message:57f732ec
 49c1567692a6ce45	28x3	【二子玉舞 专用】\n对护手的剑与盾进行重量调校的型号。\n虽已达到同等质量，但使用时仍有重心偏移。	m:weapon_message:57fcd848
 63aa9a9cf48c39e5	30x3	【四谷裕美 专用】\n在保留简单构造的同时，定制成可使用大型炮弹的样式，\n但因为用后写报告太麻烦，很少被使用。	m:weapon_message:58a48156
 8dd1c8b85f41753b	20x3	【兼志谷星 专用】以一击脱离为主旨的\n突击用长枪。重视与专用装备的契合度，\n活用推力，拥有极高的贯穿力。	m:weapon_message:58b5927b
@@ -1960,7 +1960,7 @@ af6622677dfa0f34	27x3	【艾拉 专用】\n仿照魔女随身携带的冲锋枪�
 b61c194d3d7ebd24	11.5x1	试验用大剑Y型〇七·小国	m:weapon_message:93b33f9c
 cf7ee61f7a3292fc	10x1	突进尖锥SR	m:weapon_message:93be6b2e
 ab35dfc2db8fd6e4	10x1	闪耀花束AMk2	m:weapon_message:93c488e6
-f2be6a9b5fb24da7	24x2	能产生冲击波的地钉型武装与锤的套装。\n也可以当作适用于各种地面的超硬地钉使用。	m:weapon_message:93c523bc
+f2be6a9b5fb24da7	24x2	能产生冲击波的地钉型武装与锤的套装。\n也可作为适应各种地面的超硬地钉使用。	m:weapon_message:93c523bc
 8e29d874f781667c	5x1	红桃	m:weapon_message:93c850ae
 c55e7da7945d771d	17.5x2	【妮可尔 专用】设计思路堪称\n幻影后继的单手剑。	m:weapon_message:93dfb3d4
 35cb115c908c5683	5.5x1	雅纳Y6R	m:weapon_message:93e89d44
@@ -2034,7 +2034,7 @@ e62c8483819f6a15	10.5x1	冬将军S	m:weapon_message:122ad80f
 5be4748c0ebe782b	20x3	【比良坂夜露 专用】正式搭载了通过局部\n降低放射传导率来产生积聚，再利用其发散\n提高干涉力的机构。	m:weapon_message:128d41a8
 d9f00777f3828c16	30x3	【华符丸美 专用】\n为支持特殊设计的能量弹而重新设计枪身的定制型号。\n振荡器由旧型换成了最新型。	m:weapon_message:129ce58f
 ff1b94495c7e4fc6	5x1	C鹰ANs	m:weapon_message:130a3348
-c0815b31a5cf759c	19x3	【煌上花音 专用】星守的武器。\n已证实对VICE同样有效。\n以敏捷的动作和频繁的攻势玩弄敌人。	m:weapon_message:131be2f4
+c0815b31a5cf759c	19x3	【煌上花音 专用】\n星守的武器。已查明对VICE同样有效。\n以敏捷的动作和频繁的攻势玩弄敌人。	m:weapon_message:131be2f4
 4c81b701fcc7280d	18x3	【女天狗 专用】为形成反力场、\n使攻击能够触及VICE\n而开发的小型武装。	m:weapon_message:131dd032
 6766bbf5e2a2c109	8.5x1	格列茨格鲁斯A	m:weapon_message:133f4773
 2edbc580684ef644	9.5x1	德尔斐清扫者S	m:weapon_message:137cca94
@@ -2096,7 +2096,7 @@ a906ff729d752a82	6.5x1	AN004_长枪+	m:weapon_message:243ef8bd
 667fd491e2610348	30x3	【相河爱花 专用】\n为提升十字军的操控性而卡宾化的型号。\n曾有人担心威力下降，但并未成为问题。	m:weapon_message:245a5952
 dd7f002a60a3bc7c	9x1	吸血鬼KCsMk2	m:weapon_message:246f6d63
 7ba974ac504aac52	7.5x1	R猎人OMsS改	m:weapon_message:246fa67d
-9e61edb4f823cd3f	19.5x2	【绀堂地卫理 专用】由使用者提供的\n手枪与小刀的组合。	m:weapon_message:249d4862
+9e61edb4f823cd3f	19.5x2	【绀堂地卫理 专用】由使用者\n提供的手枪与小刀组合而成。	m:weapon_message:249d4862
 fb94006c002effa6	17x3	将MG42机关枪调整得人人都能使用的\n武装。为提高命中精度，\n威力略有抑制。	m:weapon_message:252a5aa3
 cd723a11bfc27715	8x1	龙骑兵·专业版	m:weapon_message:253cf2e6
 72b8d32dd2d4d37b	14x2	仿照旭日之心：F2\n制作的复制武装。	m:weapon_message:256bad5e
@@ -2374,7 +2374,7 @@ aa30034227c99d2c	20x2	【百科文嘉 专用】稳定了能量的转换率，\n�
 4bb3810f2b5ce105	30x3	用冷冻属性的素材打磨后变得更加闪亮的长枪。尖端呈板状，\n无论斩击还是突刺都有很高的稳定性。但接触面积也因此较大，\n损伤率高，需要勤加维护。	m:weapon_message:0776ef7d
 496f17afd745ffee	8.5x1	大丁草ε·RIFβ	m:weapon_message:785d450c
 87e27f4b3737a068	19.5x3	【驹添绘传 专用】搭载小型反力场和\n短光束的近战武器。\n陀螺功能可在手边操作。	m:weapon_message:792d53f9
-09e3a8d0dd37a200	27x3	【爱彩 专用】\n为对VICE作战而准备的、适应了环境的杀戮礼装。\n根据在东京星区的战斗数据进行了优化。	m:weapon_message:795e2678
+09e3a8d0dd37a200	27x3	【爱彩 专用】为应对VICE战而调整至\n适应环境的杀戮礼装。\n已根据在东京星区的战斗数据进行优化。	m:weapon_message:795e2678
 fc612983ec361103	29x2	将传感器移至整流罩部，并将枪管部大型化，\n使其可使用大型弹头的型号，也进行了轻量化。	m:weapon_message:797b2e8b
 f8c04ecb6d85addc	20x3	【琴村朱音 专用】使用了效果验证用的\n刀身，锻接刀刃时将层数锻打至\n以往的两倍。	m:weapon_message:798c1d49
 09bccc9a5770f649	6.5x1	奥利昂Mk3	m:weapon_message:798f73d5
@@ -2447,7 +2447,7 @@ f8cbc0f32d9489ac	18.5x3	【米娅 专用】新型振荡器清洁头\n已开发�
 31e2260f3e5549df	30x3	【仁纪藤奏 专用】\n因为有意见认为过轻反而不好用，于是以带刀的38型号为基础。\n加上使用者腕力强劲，命中率很高。	m:weapon_message:937cb0cc
 1bdbb2c2e8835ae4	5x1	试制PG417A	m:weapon_message:939f0d91
 9a97ac63248c68d2	28x3	【君影唯 专用】\n为提升操控性，将冷却机构换装为最新单元以实现轻量化，\n并进行了长枪管定制的型号。	m:weapon_message:0942eb57
-ed334ee40c9f5a91	26x3	【粒樱杏子 专用】\n星守的武器。已查明对VICE同样有效。\n以稳定的威力和命中精度著称的远距离武器。	m:weapon_message:943ec742
+ed334ee40c9f5a91	26x3	【粒樱杏子 专用】星守的武器。\n已证实对VICE同样有效。以稳定的威力\n和命中精度著称的远距离武器。	m:weapon_message:943ec742
 733ca16a6ee042ec	30x3	【小芦睦海 专用】\n装有大型锤头与加速推进器的标准结构锤。\n控制系统选用了处理速度优先的运动用型号。	m:weapon_message:944f5b23
 80d03f7ca7c2fe43	30x3	【天狐天 专用】\n针对挥舞式的用法进行了定制。为避免重心偏移，缩小了刀刃，\n同时成功增大了有效角度。	m:weapon_message:945edeb6
 3b8a762edeba88cf	10.5x1	载云号SCsG1	m:weapon_message:947d251e
@@ -2489,7 +2489,7 @@ e22719825879bfb2	30x3	【下落合桃歌 专用】\n采用御成屋提出的新�
 cec309d6e4c6b20d	7.5x1	米浴S	m:weapon_message:1345a4bb
 b0fdbabbca478da9	30x3	【小鸟游怜 专用】\n她一脸歉意地告诉我「辅助强一点可能更好」。\n我之前说她进步了，肯定合适，看来也许是说错话了。	m:weapon_message:1373a519
 19ec2b38f958599f	29x3	在PANEM的球棒上搭载屋岛制单元的近战武器。\n原本的素材并非用于武装，特殊涂膜使之成为可能。\n使用起来很危险，不推荐用来打棒球。	m:weapon_message:1373c9d6
-e0de385563be3841	18.5x2	【兼志谷星 专用】调整时重视\n对多战斗中操控性的长枪。	m:weapon_message:1413e2c8
+e0de385563be3841	18.5x2	【兼志谷星 专用】调整时重视\n一对多战斗中操控性的长枪。	m:weapon_message:1413e2c8
 8fab0fb3009fa9b3	30x2	将为长闲设计的雅纳Y6A调整得人人都能使用的武装。\n通用性有所提高，但也难免因此火力不足。	m:weapon_message:1417fda8
 5d6c75bde615404e	9x1	十字军MVsSG2	m:weapon_message:01435e0d
 dc35c5579ff23f42	7x1	猛禽喙	m:weapon_message:1438e4f4
@@ -2500,7 +2500,7 @@ fd7ca599df52a182	8.5x1	幻影IAsSMk2	m:weapon_message:1509e938
 717382a48a5172f3	28.5x3	大阪星区开发部推出的战术军械系列第2弹，\n转轮式榴弹发射器。传感器单元为最新式，\n初学者也易于使用。附带追加高汤单元。	m:weapon_message:1516b020
 b3c70678f9a9ef43	10.5x1	光束枪刃-SG	m:weapon_message:1521d044
 411fd75c9ee10dee	8x1	黑夜追寻者A1	m:weapon_message:1522a5e8
-83b049286743543d	20.5x3	【御茶水美里江 专用】采用新开发的\n特殊弹头和弹道控制系统，\n可从各种角度发动攻击的步枪。	m:weapon_message:1524d01e
+83b049286743543d	20.5x3	【御茶水美里江 专用】\n通过采用新开发的特殊弹头与弹道控制系统，\n可从各种角度发动攻击的步枪。	m:weapon_message:1524d01e
 8afcf1a54ca44561	7.5x1	MK16斯卡ASsG4	m:weapon_message:1527e282
 3c0f31a105c01962	4x1	斯佩林	m:weapon_message:1543e0a6
 0f711db2d0569b4b	29x3	以桌面军队用天使打击者为主题制作的武装。\n由于提高了还原度，\n调校成了行家偏爱的风格。	m:weapon_message:1564aa0b
@@ -2634,7 +2634,7 @@ ba1a4454bc49cab3	5.5x1	绿电FYsDope	m:weapon_message:5616bd3d
 bfc2152087ba7d1d	23x2	将MP40冲锋枪调整得人人都能使用的武装。\n以抑制威力为代价，提高了连射速度。	m:weapon_message:5624eaf7
 75b7a96bedee9533	6x1	阿特里布特	m:weapon_message:5738a55b
 c95ea3851fafc9a7	25x3	【金潟直美 专用】\n根据商谈结果，增设了简易型飞鸠用的货柜。\n各种驱动程序也基于运用数据进行了更新。	m:weapon_message:5744decb
-6abe891afaba7b62	20x3	露营基本套装风格的武装。\n兼具炉头和炊具的功能，既能冲泡咖啡，\n又能做饭的好东西。	m:weapon_message:05763e88
+6abe891afaba7b62	20x3	露营基本套装风格的武装。\n兼具炉头和锅具的功能，可以冲咖啡，\n也可以做饭，是件出色的好东西。	m:weapon_message:05763e88
 207693b6f63cd9dd	29x3	有效利用防具剩余零件制成的悠悠球型近战武器。\n在收藏者中人气高涨，衍生出了众多款式。\n这是由伊吹赞助的『伊吹·冰冻』款。	m:weapon_message:5763f815
 232a6ed23cac509d	5.5x1	巴库鲁斯Mk3	m:weapon_message:05809ed5
 95505f63d5816cda	26x3	【美纱希 专用】\n星守的武器。已查明对VICE同样有效。\n以迅捷的连续攻击，不给对手反击的机会。	m:weapon_message:5824d720
@@ -2694,7 +2694,7 @@ adeb8aa63cedcd49	17x3	【初音未来 专用】\n炒热演唱会气氛的特殊�
 30e4fe50021c0a97	7x1	神器飞廉	m:weapon_message:7536c728
 619b10d88d408a23	6.5x1	薄膜E	m:weapon_message:7553c44c
 30350cc96e50d446	30x3	将为武希子开发的水武装\n调整得人人都能使用的复制型号。\n通用性有所提高，但也难免因此火力不足。	m:weapon_message:7586f0d4
-ee41b4f2c345bbf2	26x3	【艾拉 专用】\n仿照魔女随身携带的机关枪开发的武装。\n能够稳定地连射高火力弹药。	m:weapon_message:7597a4b9
+ee41b4f2c345bbf2	26x3	【艾拉 专用】仿照魔女携带的机关枪\n开发的武装。能够稳定地连射\n高火力弹药。	m:weapon_message:7597a4b9
 3c9bcc5c0d53a8f5	6.5x1	二一小剑SOs乙	m:weapon_message:7626fcaf
 a2538ff309119e1a	30x3	仿照竹蜻蜓发射器制作的复制武装。\n为了让人人都能使用，简化了控制器的操作，\n因此无法做出太复杂的动作。	m:weapon_message:7650d7b5
 f9d1db8ff2dd424d	8x1	红龙掩月刀SIII式	m:weapon_message:07660d69
@@ -2764,8 +2764,8 @@ cd3caf4b41aa2d76	8x1	三二式自动步枪甲	m:weapon_message:9445cc7e
 f097453bdd618869	27x3	AEGiS为宣传活动准备的\n东京Actress庆典限定款近战武器。\n通过施加气压来提高单次打击火力的锤。	m:weapon_message:9518fa6d
 05fc7e8c511e6be7	4x1	寒雪	m:weapon_message:9576e197
 2ff171a54748f81c	9x1	菲昂赛伊AMk3	m:weapon_message:9634d38f
-a872da5400dd236e	19x3	【新谷芹菜 专用】为手枪装上\n改装插件，大幅提升操作性与\n稳定性的定制型。	m:weapon_message:09647c08
-f5d7c4d749035a39	27x3	【爱彩 专用】\n为对VICE作战而准备的、适应了环境的杀戮礼装。\n稳定性高，无论何种姿势都能进行高精度射击。	m:weapon_message:9679ed2c
+a872da5400dd236e	19x3	【新谷芹菜 专用】为手枪装上\n改装套件，大幅提升了操作性和\n稳定性的定制款。	m:weapon_message:09647c08
+f5d7c4d749035a39	27x3	【爱彩 专用】为应对VICE战而调整至\n适应环境的杀戮礼装。稳定性高，\n无论何种姿势都能进行高精度射击。	m:weapon_message:9679ed2c
 feea751c5ab1100f	7.5x1	驱鬼S·天	m:weapon_message:9689b662
 f4e33080e8bc7f30	12x1	克雷塞尔·明黄	m:weapon_message:09720d37
 a63acc9e6a51ce86	13x2	与AIT用的LSHB-001 DUA\n采用相同框架的双枪。	m:weapon_message:9733fb90
@@ -3283,7 +3283,7 @@ cef978777777515b	18.5x3	【百科文嘉 专用】为了能应对突发的\n近�
 736f505caf500a38	19x3	【SOL 猛禽 专用】以更高境界为目标，\n连细节都经过调整制作而成。\n成品非常顺手。漆膜也很牢固。	m:weapon_message:a5c543a0
 0759dd475c74f4d8	20x3	【九乘千春 专用】会感应脑波而动，\n控制器只要拿在手里就行，\n不过身体似乎还是会不由自主地跟着动。	m:weapon_message:a5cee788
 040f5d78e067b121	10.5x1	战术刀Mk5	m:weapon_message:a5f8a3c6
-fc96d35b35cab50f	29x3	【大关小结 专用】\n调整了平衡，使重力场也能用于推进。\n虽然变得难以驾驭，但若能运用自如，可望获得很高的效果。	m:weapon_message:a6a7e1b2
+fc96d35b35cab50f	29x3	【大关小结 专用】\n调整了平衡，使重力场也能用于推进。\n虽然更难驾驭，但若能运用自如，效果值得期待。	m:weapon_message:a6a7e1b2
 cd9de9fae110e341	19x3	Crystal Quest Online中登场的剑。\n战士系职业的初始装备。攻击力和\n捡来的树干差不了多少。	m:weapon_message:a6af6e91
 2d4d5c70062c68d6	29x3	【米娅 专用】\n新型振荡器清洁头已开发完成，便兼作测试换装了上去。\n冷却单元的寿命也大幅提升。	m:weapon_message:a06c1157
 78dcba9e366585f0	7x1	火球	m:weapon_message:a7a7eb52
@@ -3322,7 +3322,7 @@ aea4a4f00d32d37d	11.5x1	双手长枪动作测试1	m:weapon_message:a27a79ad
 a7ab0c1957f8e4a3	7x1	神器彼岸花α	m:weapon_message:a037e60b
 abed6f50f9da872a	18.5x2	【明娜 专用】仿照魔女携带的机关枪\n开发的武装。	m:weapon_message:a44afed5
 61a40130f5f2349a	12x1	试制奥迪尔·皮凯AMk2	m:weapon_message:a49eb25f
-351bd3e8d40c0e4a	19.5x3	【坂本美绪 专用】仿照魔女携带的\n机关枪开发的武装。\n为坂本进行了调整，重视操控性。	m:weapon_message:a50befc4
+351bd3e8d40c0e4a	19.5x3	【坂本美绪 专用】\n仿照魔女随身携带的机关枪开发的武装。\n为坂本进行了调整，重视操控性。	m:weapon_message:a50befc4
 bb5582937ee3bd2f	8.5x1	黑鲨ABs	m:weapon_message:a51a3e78
 e5c54c7934fa7f29	18.5x3	谐律者 花腔剧场版纪念武装。\n精巧再现了剧中登场的\n混响之刃 咏叹款。	m:weapon_message:a51cddd8
 4c92e9dee2fd0fca	23.5x1	由【AEGiS研究部门】开发的单手剑类武装。	m:weapon_message:a053edb6
@@ -3445,7 +3445,7 @@ b315361700f41989	10x1	光耀·棱镜	m:weapon_message:aaf06f3b
 e84aeba0d1c4cffb	11x1	天使打击者	m:weapon_message:ab2e5e2b
 dfeb31b609898b14	8x1	神器红桃β	m:weapon_message:ab3b3b35
 9c6582084b40d423	19x3	【村尾未罗 专用】让锁刃高速旋转进行\n切割的双手剑。切割时发出的复杂而\n尖锐的声音，仿佛临终的惨叫。	m:weapon_message:ab8d5e97
-c4733cf943020cd9	27x3	【爱彩 专用】\n为对VICE作战而准备的、适应了环境的杀戮礼装。\n稳定性高，无论何种姿态都能进行高精度射击。	m:weapon_message:ab19c49c
+c4733cf943020cd9	27x3	【爱彩 专用】为应对VICE战而调整至\n适应环境的杀戮礼装。稳定性高，\n无论何种姿态都能进行高精度射击。	m:weapon_message:ab19c49c
 c9ec09a3f975b27d	19.5x3	【短剑 专用】为不妨碍敏捷的身手\n而开发的加特林机枪。	m:weapon_message:ab40b201
 2fd878bd053b9569	12.5x1	欧律法厄萨之臂Mk2	m:weapon_message:ab76f64f
 2653fcfc43203f31	30x3	【神宫寺真理 专用】\n对方相当强烈地要求用初始军火制造的。指定得非常细致，\n下单时很轻松。不愧是身经百战的狙击手。	m:weapon_message:ab0153df
@@ -3461,18 +3461,18 @@ b0ec9ffa644d5fe4	5x1	飓风	m:weapon_message:abd77107
 cda7963bb65ca0b0	4.5x1	三二式SNs	m:weapon_message:abf85c24
 33bb4c957d3e3964	8x1	毕宿五G2x2	m:weapon_message:abfb107a
 68161247b70c9b0d	12.5x1	火箭炮动作测试3	m:weapon_message:ac5a258a
-aa7166d9e244e671	30x3	【王红花 专用】\n搭载了积蓄剩余能量的可更换小型单元的长枪。\n系统变得复杂，维护成本也随之上升。	m:weapon_message:ac8c4b2a
+aa7166d9e244e671	30x3	【王红花 专用】\n搭载了可更换式小型单元，用于储存剩余能量的长枪。\n系统趋于复杂，维护成本有所上升	m:weapon_message:ac8c4b2a
 a7c88d81bcbc8e6e	7.5x1	傀剑卡尔迪亚S	m:weapon_message:ac36fa68
 7b55807f1bd3f4b2	29x3	Crystal Quest Online中登场的剑。\n据说是传说中的霸王讨伐黑暗魔王时所用的高贵之剑。\nCQ2中可以被出售的漏洞也得到了再现，需要注意。	m:weapon_message:ac73aeab
 1fef9c0604750911	5x1	毒液KSsS	m:weapon_message:ac458c8a
 b4f8b5c3056ff72a	8x1	黑鲨G1	m:weapon_message:ac0975fd
 9416e45ec2e39a21	18.5x3	【成海遥香 专用】成子坂制作所在\n神树峰女子学园协助下开发的\n星守用武装。	m:weapon_message:ac17467c
 bfe669d790817da2	30x3	我们早已知道有「屋岛的武装保守又无趣」这种意见。\n这次工作人员都怀着一个念头：打破这层壳，\n做出不输其他公司、本公司独有的Only One。	m:weapon_message:ac17552a
-ea215dda7738563a	20x3	【小芦睦海 专用】装有大型锤头与\n加速推进器的标准结构锤。	m:weapon_message:aca5f99b
+ea215dda7738563a	20x3	【小芦睦海 专用】带有大型锤头和\n加速推进器，结构标准的锤。	m:weapon_message:aca5f99b
 10107d04a2dcfa62	9x1	吉尔什耶格尔	m:weapon_message:acb7f34d
 16403abe8e7a44fa	19.5x3	【天狐天 专用】针对挥舞式的用法\n进行了定制。为避免重心偏移，\n缩小了刀刃。	m:weapon_message:acb47c0e
 eeae3cdb59e86950	12.5x1	神器勿忘草·RIFβ	m:weapon_message:acb35496
-c58a5ffc6d395a7e	19x3	【红月卡莲 专用】受实验室委托进行测试的\n远程武器。据说与卡莲座机上\n搭载的武装很相似。	m:weapon_message:acc8dda2
+c58a5ffc6d395a7e	19x3	【红月卡莲 专用】受实验室委托\n进行测试的远程武器。据说与卡莲\n驾驶的机体上搭载的武装很相似。	m:weapon_message:acc8dda2
 7997b545d3481bbe	28x3	【琴村朱音 专用】\n配合使用者用柄殴打的习惯，在两端配置刀刃的长枪。\n以护手为原型。	m:weapon_message:accb6bbd
 696ffb8e67eb9507	8x1	安库夏SMk2	m:weapon_message:acd98fd8
 c411db7a8b0b303a	30x3	【佐士原七海 专用】\n追加了缓和打击冲击机构的齐柏林定制款。\n此外，通过大幅轻量化，操控性大为提升。	m:weapon_message:acd762d0
@@ -3783,7 +3783,7 @@ f87d98676b46818c	17x2	【苍滨麻驱理 专用】以高水准的平衡\n兼顾�
 02549066eadc08cb	7x1	支配者G2	m:weapon_message:bc8a4c59
 411852cfcb21bb71	7.5x1	观测者Mk3	m:weapon_message:bc8ff8c9
 751f0a31b2c71034	28x3	【高幡长闲 专用】\n由御成屋以屋岛制的〇七式大剑为基础改修而成。\n搭载了大量辅助功能，初学者也容易上手。	m:weapon_message:bc9d6ac8
-0f0373a90d9dec27	16.5x3	【蛙坂来弥 专用】生日时狠下心\n在都会流.net上买的忍具。\n20枚1套，售价￥6980（含税）。	m:weapon_message:bc9d350e
+0f0373a90d9dec27	16.5x3	【蛙坂来弥 专用】生日时在\n都会流.net狠心买下的忍具。\n20枚1套，售价￥6980（含税）。	m:weapon_message:bc9d350e
 03476b7319bb9cf3	9.5x1	黑鲨ABsG1	m:weapon_message:bc010f39
 91e13b223fd79828	20x3	【巴克霍隆 专用】仿照魔女随身携带的\n机关枪开发的武装。\n搭载了双联鞍形弹匣。	m:weapon_message:bc18d4b4
 76f5e125ca231b80	5.5x1	TR单手剑F	m:weapon_message:bc83dce2
@@ -3802,7 +3802,7 @@ c342452817ac3d28	28x2	为初学者开发的狙击枪。输出较为保守，\n�
 d856c256eb3c458c	10.5x1	战术刀Mk4	m:weapon_message:bce39287
 9af1d1fadd4be795	17.5x2	【游马勇 专用】将屋岛制造的天光\n换装为支持大容量能量包的规格。	m:weapon_message:bcf471fd
 4be008d3ea5498ca	30x3	与伊芙莉用的FSHB-001 DSW采用相同框架的单手剑。\n改用能量传导率较低的材料，调整得可长时间使用。\n与原版相比，输出偏低。	m:weapon_message:bd0c0410
-f0dd5db076f7d6ce	27x2	为初学者开发的步枪。输出较为保守，\n但搭载了多种辅助功能，设计令人安心。	m:weapon_message:bd1c36ad
+f0dd5db076f7d6ce	27x2	为初学者开发的步枪。输出虽然偏低，\n但搭载了多种辅助功能，设计令人放心。	m:weapon_message:bd1c36ad
 4d0b8ac7ea7e7a9d	30x3	【御茶水美里江 专用】\n提升了压碎机扭矩的定制款。能量消耗虽然增加，\n但重量平衡没有改变，不影响使用感受。	m:weapon_message:bd2f81ee
 0232f351cb280d1a	19.5x3	【琴村朱音 专用】将贵族山丘时代起\n便爱用的黑鲨的机关部，\n更换为屋岛制造的定制型。	m:weapon_message:bd3a0c8c
 0966ad349e4b7e55	30x3	【霞 专用】\n为形成反力场、使攻击能够触及VICE而开发的小型武装。\n设置为霞专用。	m:weapon_message:bd03e007
@@ -3843,7 +3843,7 @@ b514a36c3c2e5f34	28x3	【美纱希 专用】\n在神树峰女子学园协助下�
 2b3a05cbf8c35f24	13.5x3	将为初音未来设计的\n39扩音器/音色\n调整得人人都能使用的武装。	m:weapon_message:be421fc7
 402101bdafe57110	9x1	克劳斯弗洛S6fu	m:weapon_message:be43763c
 4b8041270e4fc44d	19x3	Crystal Quest Online中登场的法杖。\n有提高攻击魔法威力的效果，\n因此人气很高。	m:weapon_message:be55424a
-f45434bd4899dac1	20x2	【国枝诗穗 专用】星守的武器。\n已证实对VICE同样有效。	m:weapon_message:be99588f
+f45434bd4899dac1	20x2	【国枝诗穗 专用】星守的武器。\n已查明对VICE同样有效。	m:weapon_message:be99588f
 0417e8814ef14c94	9.5x1	毁灭者KMsG1	m:weapon_message:be401791
 dd4e9a1f5dbf33f0	18x2	将卡莲用的榴弹发射器初期型\n调整得人人都能使用的复制武装。	m:weapon_message:be826596
 7aabe994b81f0e77	7x1	神器银莲·花	m:weapon_message:bea4b8e9
@@ -4104,7 +4104,7 @@ db093544eb8cb1f1	8.5x1	傀枪泰克涅BAZ R	m:weapon_message:caf18bf9
 b6c171c9a845be4d	8x1	标枪MAsMk2	m:weapon_message:cb9fddc9
 7d8c1e9c2f5128c2	7.5x1	暮鹤A	m:weapon_message:cb21afdc
 44a55712b41ea093	9.5x1	试制ACT076_长枪极	m:weapon_message:cb72d8b4
-569f260b8fcfeb44	19.5x3	【雪莉 专用】将长枪管型的闪电\n换为重型枪管，并强化稳定功能的\n定制型。	m:weapon_message:cb80c51b
+569f260b8fcfeb44	19.5x3	【雪莉 专用】将长枪管型的闪电\n改为重型枪管，并强化了\n稳定功能的定制型。	m:weapon_message:cb80c51b
 f31578041e4289dc	11.5x1	阿卡纳·星座Mk2	m:weapon_message:cb88d8b5
 bfbe74e61b8fcf05	10.5x1	分发发射器Mk3	m:weapon_message:cb678e7e
 cd5430b055ce206b	29x2	构造特殊的漫步制机枪。装弹方式虽然有些特别，\n但威力很高。定制型号也很多。	m:weapon_message:cb746a19
@@ -4172,7 +4172,7 @@ fc543d6029865aa4	8.5x1	黑鲨KAs	m:weapon_message:ce9fe1b5
 177b229e4cb7e69d	8.5x1	C27塞莱斯特ASsSG5	m:weapon_message:ce60f5ac
 922093219157faa2	20x3	桑德斯制造的通用长枪。衍生型号之一，\n重量问题果然还是没有解决，\n使用手感不太行。	m:weapon_message:ce97d4a7
 f8986738bbc1f9a2	30x3	以搭载多种弹药切换系统的三型为基础，\n听取活跃在一线的狙击手的建议定制而成的型号。\n标准色采用了突出军武感的配色。	m:weapon_message:ce589b94
-5308c5267ad4a760	24x3	【山田 专用】\n为对VICE作战而准备的、适应了环境的杀戮礼装。\n小巧而易于操控，近距离也能运用自如。	m:weapon_message:ce1554ed
+5308c5267ad4a760	24x3	【山田 专用】为应对VICE战而调整至\n适应环境的杀戮礼装。\n小巧而易于操控，近距离也能运用自如。	m:weapon_message:ce1554ed
 ad65d596303b9423	30x3	【绀堂地卫理 专用】\n以已经停产的沙夫豪森星区厂商制步枪为基础，\n搭载了实验室开发的扩展系统。	m:weapon_message:ce30083e
 d209cc44cdf77ecc	8x1	二一式小剑SSsS乙	m:weapon_message:ce37142f
 5d963e5b5dc0bdc8	19x3	仿照竹蜻蜓发射器制作的复制武装。\n为了让人人都能使用，\n简化了控制器的操作。	m:weapon_message:ce409699
@@ -4357,7 +4357,7 @@ a9c45d1b095082d9	9x1	正中靶心	m:weapon_message:d841e591
 d548e5bf4babf203	5.5x1	芥末NSsV2	m:weapon_message:d866b603
 7bca6b1f0fac27b6	7.5x1	傀剑卡尔迪亚R	m:weapon_message:d932fe51
 027470ab60ce1166	4x1	狼D1	m:weapon_message:d977acb0
-26f7633e79032413	18x3	【蛙坂来弥 专用】以因难以操控而\n无人使用、沉睡在仓库中的库存\n为基础的定制款。	m:weapon_message:d980cccd
+26f7633e79032413	18x3	【蛙坂来弥 专用】以因难\n用而无人使用、沉睡在仓库\n里的库存为基础定制款。	m:weapon_message:d980cccd
 00773a2856faecd1	9x1	碎泥器改	m:weapon_message:d1886f9a
 ec9e8fe1409c3daf	8x1	高德隆NTsMk2	m:weapon_message:d1888cfa
 09474d7f8c62dc4a	17x2	将为长闲设计的雅纳Y6A\n调整得人人都能使用的武装。	m:weapon_message:d1952cb4
@@ -4378,7 +4378,7 @@ fe7f7f037e5a0a30	9x1	榴弹发射器初期型甲	m:weapon_message:d7709de3
 1cab1262f87dff4a	6.5x1	双枪测试4	m:weapon_message:d8659b61
 b14759aa5d7caba9	5.5x1	追傩S·朱	m:weapon_message:d8694f61
 e0d096eeca5bac04	20x3	桑德斯制的双手剑，试图以衍生型号\n解决难以操控的问题。\n性能最终落在同级别的普通水平。	m:weapon_message:d8729c3e
-a87cf089c4fcff75	18.5x2	【楠明日叶 专用】星守的武器。\n已查明对VICE同样有效。	m:weapon_message:d8899d35
+a87cf089c4fcff75	18.5x2	【楠明日叶 专用】星守的武器。\n已证实对VICE同样有效。	m:weapon_message:d8899d35
 184222e4bfcaffd3	7.5x1	齐柏林SYs	m:weapon_message:d8984c89
 4aee23bbb2936a40	5.5x1	TR双枪H	m:weapon_message:d009777c
 8811930d5d435f56	30x3	【游马勇 专用】\n在轻巧易挥的八一式上，搭载了以『让谁都能成为\n身经百战的Actress』为主题的新型防具联动系统的定制型号。	m:weapon_message:d9783e09
@@ -4447,7 +4447,7 @@ bb3dd99716f443bc	6.5x1	T发射器AS	m:weapon_message:db62a00d
 bbe21183097527f5	30x2	屋岛制的概念型号。因外观引发话题而公开发售。\n乍看形状像一把弓，性能本身却非常正统。	m:weapon_message:db3654e1
 573583b1f023f93d	10x1	试制二四式大口径炮乙	m:weapon_message:dbaacdb6
 d1ea41144ec23a83	11.5x1	茶壶·奉茶Mk2	m:weapon_message:dbaae038
-165ae8704e58be25	30x3	【法蒂玛 专用】\n装上千夜制造的能量包，似乎就能发挥出很高的输出，\n不过已用限制器调到符合东京限制的水平了呢。	m:weapon_message:dbe6bd7f
+165ae8704e58be25	30x3	【法蒂玛 专用】\n装上千夜制造的能量包，似乎就能发挥出很高的输出，\n不过已用限制器调到符合东京限制的水平了。	m:weapon_message:dbe6bd7f
 65b69ddc82410745	10.5x1	F式火箭炮GAs3	m:weapon_message:dbf21db8
 3aa642aa04d009b4	25x3	【宫藤芳佳 专用】\n仿照魔女随身携带的手枪开发的武装。\n重心靠前，因此能够精确射击。	m:weapon_message:dc0e8310
 3334c12f4ba9a765	6.5x1	神器满天星αV	m:weapon_message:dc3a298f
@@ -4689,7 +4689,7 @@ fd67ce108cba6c7c	27.5x3	与AIT用的LSHB-002 DUA采用相同框架的双枪。\n
 610f7b19a1154eee	8x1	光学圆盘手里剑改	m:weapon_message:e4158bf4
 4b2e6f8362593379	18x2	以桌面军队用天使射手为主题\n制作的武装。	m:weapon_message:e4272ffe
 25596caf8b8105ee	30x3	【C.C. 专用】\n可使用带钢索的桩型射出武器进行远距离攻击的武装。\n凭借长射程与精准的射击性能，发挥出强大的压制力。	m:weapon_message:e4287a11
-e1bdda71cc4fd9da	26x3	【天野望 专用】\n星守的武器。已查明对VICE同样有效。\n以稳定的威力和命中精度著称的远距离武器。	m:weapon_message:e5696b00
+e1bdda71cc4fd9da	26x3	【天野望 专用】星守的武器。\n已证实对VICE同样有效。以稳定的威力\n和命中精度著称的远距离武器。	m:weapon_message:e5696b00
 4fd4a0ae038d91b9	8.5x1	齐柏林NOV.H	m:weapon_message:e6411fec
 7a6434995eafa480	3x1	十束	m:weapon_message:e6734d25
 bb8b1f9bc86e2721	7.5x1	红龙掩月刀S·华	m:weapon_message:e7178d0f
@@ -4724,7 +4724,7 @@ aab03b4e034f2c32	5.5x1	TR-22NMsS改	m:weapon_message:e725169f
 029049a673df49c3	9x1	39扩音器/音色R	m:weapon_message:e1343222
 30c354efa6632398	29x3	【绀堂地卫理 专用】\n由使用者提供的手枪与小刀组合而成。\n与沙夫豪森星区的型号极为相似。	m:weapon_message:e1558109
 f6a43f43adf01ca8	10.5x1	F式火箭炮GAs4	m:weapon_message:e3017623
-1ff0846fdad6b92e	18x3	【一条绫香 专用】支持快速枪套系统的\n定制款，便于切换至近战。	m:weapon_message:e3279693
+1ff0846fdad6b92e	18x3	【一条绫香 专用】支持易于转入近战的\n快拔枪套系统\n定制款。	m:weapon_message:e3279693
 319119a0bdb18eda	19x3	屋岛制的限定定制型号。\n闪耀着工匠技艺的一品。\n使用严格挑选的零件组装而成。	m:weapon_message:e5696515
 9dc348114ad3d95c	11x1	格兰迪尔·原型	m:weapon_message:e6375141
 81605f13cfb89040	5x1	米斯特尔	m:weapon_message:e8261442
@@ -4818,7 +4818,7 @@ bcaa7e90ef119257	28x2	人气颇高的初始军火制左轮型双枪。左轮结�
 b16fd751514ab262	9x1	射刃连环枪	m:weapon_message:ee4a225f
 2e6f615defe41223	5x1	熊憩	m:weapon_message:ee5c59bc
 833825bde520ffa4	18x2	【尾长晶乃 专用】为试验而采购的\n屋岛美国制造的突击步枪。	m:weapon_message:ee5dc125
-db674394b1d4786a	19.5x3	【宫藤芳佳 专用】仿照魔女携带的手枪\n开发的武装。\n重心靠前，因此能够精确射击。	m:weapon_message:ee6effb2
+db674394b1d4786a	19.5x3	【宫藤芳佳 专用】\n仿照魔女随身携带的手枪开发的武装。\n重心靠前，因此能够精确射击。	m:weapon_message:ee6effb2
 c7529e06695a9676	9x1	商博良AMk3	m:weapon_message:ee7d6fd3
 4736dd7a88e65479	8x1	海象YMsMk2	m:weapon_message:ee24f808
 c5575964c065f05c	29x3	【圭 专用】\n圭爱用的、装有助推器的大型热能枪。\n与外观给人的印象相反，它便于携带，能应对各种状况。	m:weapon_message:ee34da10
@@ -4835,7 +4835,7 @@ dc8bddb66fe1a9b4	7x1	斯佩林NFsMk3	m:weapon_message:ee264811
 881448f181753883	7.5x1	MG42S改机关枪x2	m:weapon_message:eece3df0
 72e6a23c0b450963	19.5x3	【莉涅特 专用】仿照魔女携带的\n步枪开发的武装。\n具有很高的破坏力与贯穿力。	m:weapon_message:eee5f99c
 3f6b6f4f497aec1f	27x3	【源内苍 专用】\n跨越企业界限开发的大型双手剑。\n被称为鞘刃的剑还带有收纳另一把剑的功能。	m:weapon_message:eeeb41ce
-d52e90510d7ba36d	25x3	【C.C. 专用】\n受实验室委托进行测试的远程武器。\n据说与C.C.座机上搭载的武装很相似。	m:weapon_message:eeed7308
+d52e90510d7ba36d	25x3	【C.C. 专用】受实验室委托测试的\n远程武器。据说与C.C.的座机上\n搭载的武装十分相似。	m:weapon_message:eeed7308
 a9c657f28b9cdb02	7x1	祖母绿之剑	m:weapon_message:eeffe109
 c9247928a0f3dd51	12x1	动力链锯	m:weapon_message:ef0b334e
 e404c38ee41ac99c	7x1	浇水壶	m:weapon_message:ef0d4902
@@ -4931,7 +4931,7 @@ cc78e2ad652edb5c	4x1	狼D2	m:weapon_message:f25aff73
 97700afb6f053cf5	7x1	纳斯特隆德	m:weapon_message:f33be8ba
 804ee5c99062509a	5.5x1	芥末NSsV3	m:weapon_message:f34be5c0
 26f5772821afcbf9	30x2	漫步制造的标准长枪。能够发挥攻击距离的优势使出突刺。\n或许是因为减轻了尖端，威力不太行。	m:weapon_message:f34e8fa8
-e1cdfd125e313ea3	25x3	【雪莉 专用】\n将长枪管型的闪电换为重型枪管，\n并强化稳定功能的定制型。	m:weapon_message:f36a67a3
+e1cdfd125e313ea3	25x3	【雪莉 专用】将长枪管型的闪电\n改为重型枪管，并强化了\n稳定功能的定制型。	m:weapon_message:f36a67a3
 ed87d11d6986ebff	19x3	【波佐见利佳 专用】为稳定弹道而\n加长枪管，并搭载了自动瞄准器。	m:weapon_message:f42cb1e9
 29f2e35ef549dced	4.5x1	鸢尾R	m:weapon_message:f42dfe9c
 57807c7ed9ebe4dc	10.5x1	丘比特·突袭S	m:weapon_message:f44c909d
@@ -5062,13 +5062,13 @@ b1ccee61309a0bdb	8x1	高德隆NTsMk3	m:weapon_message:faa5df39
 729cb845de93c950	12x1	对角打击者	m:weapon_message:faa53c59
 9e3c5d26479b9e50	28.5x3	【二阶堂司 专用】\n为C鹰之前担当主力的步枪增设射击辅助单元。\n重量虽有增加，却大大有助于提升命中精度。	m:weapon_message:faae1ccc
 afc44a510b11d015	9.5x1	克鲁·德·夏Mk3	m:weapon_message:fab45aac
-7a16ab3214a09d8e	28x2	为你指引去露营地的路，还能联系朋友、搜索菜谱、\n拍摄风景等等，用途广泛的现代必需品。	m:weapon_message:fac60574
+7a16ab3214a09d8e	28x2	从前往营地的导航、与朋友联络，到搜索菜谱、\n拍摄风景等等，用途广泛的现代必需品。	m:weapon_message:fac60574
 26024043b1304954	7.5x1	齐柏林NKs	m:weapon_message:fae38949
 717262b15de1f0ae	18.5x3	【谭雅 专用】帝国军航空魔导师\n标准配备的半自动步枪。\n使用7mm魔导弹。	m:weapon_message:faef39a6
 084acceb32c75dad	19.5x3	【爱彩 专用】为应对VICE战而调整至\n适应环境的杀戮礼装。\n已根据在东京星区的战斗数据进行优化。	m:weapon_message:faf55712
 daf980f2d8d2e754	9.5x1	神器万寿菊·LANα	m:weapon_message:fb5d64b5
 a7ef92a6b069cf38	19x3	【维吉尼亚 专用】维吉尼亚参与\n基础设计的新一代突击步枪的试制型。\n保养简便。	m:weapon_message:fb06ea86
-259314823f56b88e	19.5x3	【二阶堂司 专用】为造价低廉的\n哥布林装上大型弹匣。\n重量虽有增加，压制力也得到提升。	m:weapon_message:fb7a183f
+259314823f56b88e	19.5x3	【二阶堂司 专用】为成本低廉的哥布林\n装上大型弹匣。重量虽有增加，\n压制力也得到提升。	m:weapon_message:fb7a183f
 a0457f20af202a62	9x1	秃鹰SSsMk3	m:weapon_message:fb78f7b6
 4499235c946c1895	6.5x1	满天星·BAZα	m:weapon_message:fb84cdad
 a2653858ea5fb29b	7.5x1	纯白花束S	m:weapon_message:fb527fe5

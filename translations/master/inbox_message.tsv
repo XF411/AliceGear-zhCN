@@ -32,7 +32,7 @@ df7f34fb77d91275	9x1	输入活动代码	m:inbox_message:a71f0eb2
 b3b216936bd192bf	10x1	道具已过有效期	m:inbox_message:b67a5ad0
 3a298b72f1453066	15x1	倒计时宣传活动奖励	m:inbox_message:bd331b57
 95c17d6c7e2216d4	18x1	因不明原因未能领取	m:inbox_message:be77cf35
-c7572ff32b1c45af	19x1	因未知原因，无法领取。	m:inbox_message:be77cf35
+c7572ff32b1c45af	19x1	因不明原因未能领取	m:inbox_message:be77cf35
 6e8931fa6d68f68c	{0} 17x1	有 {0} 个项目可领取	m:inbox_message:be9187dd
 1419993e8ff818dc	6x1	问答奖励	m:inbox_message:ca9aecac
 52deafc439e48004	22x1	超过显示期限的道具已自动转换	m:inbox_message:cb24e1e9
@@ -49,4 +49,4 @@ aafd33bf44778dc6	7x1	来源不明的发放	m:inbox_message:ee619737
 58753a6797c568e8	8x1	登录选拔点转送	m:inbox_message:f1ed9bb9
 f97e5e5377a402a1	7x1	无中弹奖励	m:inbox_message:f2f3a615
 25f056a80320a3f8	22x1	因已经持有，无法领取。	m:inbox_message:fcbdcab7
-5eb9f69170380f64	11x2	因已经持有，\n未能领取	m:inbox_message:fcbdcab7
+5eb9f69170380f64	11x2	因已经持有，无法领取。	m:inbox_message:fcbdcab7

@@ -49,7 +49,7 @@ d9844e86e94ac35a	11x1	伤害储存ver2.2	m:memoca_message:5e08d2e7
 117d1f08b8cb3298	9.5x1	最大HP上升20%	m:memoca_message:5face93e
 25ea1218443e8373	8x1	冷冻强化插件F2	m:memoca_message:6dace6de
 a8c0f36e9b66d289	7.5x1	基础防御强化+3%	m:memoca_message:6e04a1b2
-60fd5c8d9c3e77d8	18x2	用于扩展近战武器插件栏的\n工具	m:memoca_message:6f296ca6
+60fd5c8d9c3e77d8	18x2	近战武器的插件栏位扩展用工具	m:memoca_message:6f296ca6
 b76b73932d2acc13	15x2	用于拆下武装上所装插件的\n申请书	m:memoca_message:7a83d083
 62e1e523f92aaae6	7.5x1	强化插件EV/E2	m:memoca_message:7b9e1f0b
 65e002988326cf19	7.5x1	强化插件EV/H1	m:memoca_message:7bd4bae5
@@ -85,7 +85,7 @@ a9080447c438631b	4.5x1	#安里专用	m:memoca_message:35bc83ff
 4793eea81475692b	4x1	#☆3以下	m:memoca_message:41fdffe8
 fb40e1713a0bb615	8x1	B/射击技能缩短	m:memoca_message:48d7f857
 971646a56eb2c3b8	8x1	T/近战技能缩短	m:memoca_message:48fd8f86
-ec2fc95a1dce87b1	19x2	用于扩展远程武器插件栏的\n工具	m:memoca_message:49bdd339
+ec2fc95a1dce87b1	19x2	远程武器的插件栏位扩展用工具	m:memoca_message:49bdd339
 0c5994de5e1370c8	9x1	栏位扩展工具	m:memoca_message:53b12458
 1016b243f213e959	14x3	战斗中，移动到奇数区域时\n20秒内，冷冻攻击力上升8%\n不与同系统效果叠加	m:memoca_message:58c87b83
 79a71f3f7258aef9	8x1	基础防御强化+10%	m:memoca_message:59da5180
@@ -128,7 +128,7 @@ cbf4da1c4c40ba43	14x2	异常状态「速度下降」的耐性\n上升50%	m:memoc
 0eefeb509762c66a	10x1	使用者限制解除插件	m:memoca_message:786be9f7
 f6f86a3d256f1437	14x2	异常状态「近战下降」的耐性\n上升25%	m:memoca_message:802e729b
 2aa516e30428d5f4	4.5x1	#射击	m:memoca_message:813fd277
-b5470d6bc408df77	19x2	用于扩展上身武装插件栏的\n工具	m:memoca_message:821b6638
+b5470d6bc408df77	19x2	上身武装的插件栏位扩展用工具	m:memoca_message:821b6638
 93a5c3dbdf59ce8e	8.5x1	防御下降耐性保护A	m:memoca_message:843d2e52
 27b7690bd512cc10	8.5x1	近战强化插件BL3	m:memoca_message:846c4f5c
 2a0715c9fb24cd8a	2.5x1	防御1	m:memoca_message:0863db60
@@ -248,7 +248,7 @@ ab2b333741d4363a	7.5x1	#平衡·重装	m:memoca_message:cdabd9c4
 be3cc182033a0bd4	7.5x1	近战攻击强化+3%	m:memoca_message:cfc59a59
 68ec8d67d5f62855	3.5x1	#枫专用	m:memoca_message:d1c22600
 cd187c3d558e17ef	7.5x1	强化插件EV/H3	m:memoca_message:d1dd726e
-46afca11751c009a	19x2	用于扩展下身武装插件栏的\n工具	m:memoca_message:d2b9e6c1
+46afca11751c009a	19x2	下身武装的插件栏位扩展用工具	m:memoca_message:d2b9e6c1
 38385d921b404b7b	8x1	射击攻击强化+10%	m:memoca_message:d6b83673
 144c91a2cce8486c	6.5x2	防御1的说明文\n测试测试测试	m:memoca_message:d71c26e7
 04e14aaecf16f72b	14x2	异常状态「射击下降」的耐性\n上升50%	m:memoca_message:d97fcf99

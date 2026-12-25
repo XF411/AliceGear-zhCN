@@ -10,7 +10,7 @@ ea6b0c90a3ea11f7	13x3	一条 绫香的专用套装\n「贝尔贝特·奇顿」\n
 d7cdcdd5f4a0d40c	10.5x1	琴村 朱音的生日是？	m:quiz_00038_02_message:0beb1bc0
 2437febe828f0c74	4x1	鼓掌功能	m:quiz_00038_02_message:0c0cb354
 36c309c79e26bb5f	15.5x2	与琴村 天音的成套设计的\n琴村 朱音的专用套装名称是？	m:quiz_00038_02_message:0c86dfd9
-d7ea1fe7723ca7e4	5x1	红・蓝・黄	m:quiz_00038_02_message:0c97d390
+d7ea1fe7723ca7e4	5x1	红·蓝·黄	m:quiz_00038_02_message:0c97d390
 68f11da6981972e5	10x3	金潟 直美\n晚上和惠美子师父一起\n改良的食材是？	m:quiz_00038_02_message:0c233b62
 05f4a763c2fdb84c	6x1	签约金高	m:quiz_00038_02_message:0c348af8
 d614e2b508143061	12.5x2	小鸟游 怜送给奶奶的\n礼物是？	m:quiz_00038_02_message:0c6167f4
@@ -244,7 +244,7 @@ d848721bfb3e6c4b	4x1	皮埃尔	m:quiz_00038_02_message:9f929e10
 2410c951ada27cda	2x1	女帝	m:quiz_00038_02_message:12ad532f
 76030af1aa98014f	10x1	君主军官	m:quiz_00038_02_message:12e126c8
 825feabda06354e0	14x2	以下选项中，\n不在东京星区长大的人？	m:quiz_00038_02_message:12f02a81
-5f5f2cae57cb9128	9x1	粗纹锉刀	m:quiz_00038_02_message:13cadda3
+5f5f2cae57cb9128	9x1	BastardFile	m:quiz_00038_02_message:13cadda3
 31aa158186125acd	11.5x1	神宫寺 真理的生日是？	m:quiz_00038_02_message:13d5f89b
 68dec4d8dddb9c07	6x1	１２月１０日	m:quiz_00038_02_message:14a719ba
 6596837b2bc29679	10x1	东京星区造型大学	m:quiz_00038_02_message:14af8d18
@@ -394,7 +394,7 @@ d854526113eea62a	4.5x1	吾妻 繁赖	m:quiz_00038_02_message:243e543d
 0e26853f52074bd5	4x1	情报断层	m:quiz_00038_02_message:247c08ab
 d1f1c84227e88492	15x2	百科 文嘉想出的\n新偶像概念是？	m:quiz_00038_02_message:248abccf
 985fe9e4d0933e81	7x1	便利店打工	m:quiz_00038_02_message:251b8627
-9d203c3ca6daa4bf	5x1	蓝・黄・红	m:quiz_00038_02_message:255f6762
+9d203c3ca6daa4bf	5x1	蓝·黄·红	m:quiz_00038_02_message:255f6762
 b068f1b27dec1a46	12.5x2	宇佐元 杏奈的专用套装\n以什么为原型？	m:quiz_00038_02_message:268e5e00
 b8379a6f551205d1	13.5x2	万场 盟华担任制作人的\n男性品牌是？	m:quiz_00038_02_message:270e68a1
 5f2490e996e2660f	16x2	玉玉的标志性纸袋\n是哪家店的？	m:quiz_00038_02_message:274c3437
@@ -585,7 +585,7 @@ e2b19cc2aa5a75b9	6x1	芹原高中	m:quiz_00038_02_message:40529139
 8470387d3eb5289b	2x1	口香糖	m:quiz_00038_02_message:45053390
 537e7dcbb8f5469b	12x2	雪莉·欧珂莱的\n老家在哪里？	m:quiz_00038_02_message:49126976
 0a968c5fd771d246	11x2	须贺 乙莉爱吃的是\n纳豆和什么拌在一起？	m:quiz_00038_02_message:50095837
-59251bf45514245a	5x1	拉夫酱	m:quiz_00038_02_message:63356099
+59251bf45514245a	5x1	小花花	m:quiz_00038_02_message:63356099
 8269ef9d1503c9ed	15.5x1	四谷 裕美的专用套装名称是？	m:quiz_00038_02_message:64357020
 20f32c32042b080e	10x2	来州天顷 椎奈老家\n踢馆的是？	m:quiz_00038_02_message:66947654
 cd50136b370188a0	9x1	秋季世界游泳锦标赛	m:quiz_00038_02_message:70601174
@@ -602,7 +602,7 @@ ac1bc01dd36aead3	4x1	护士服	m:quiz_00038_02_message:99475504
 775511a926b78683	2x1	长门	m:quiz_00038_02_message:a1a417ee
 155f879a06d83c72	7x1	牛排馆	m:quiz_00038_02_message:a1eedfda
 543f19c2fa3e93f6	15x3	伊贺星区特产\n据说没有锤就敲不碎的\n点心是？	m:quiz_00038_02_message:a1f1fae2
-8aaccd3e6d7df44a	5x1	蓝・白・红	m:quiz_00038_02_message:a2ff4201
+8aaccd3e6d7df44a	5x1	蓝·白·红	m:quiz_00038_02_message:a2ff4201
 a026ba80e8cddc52	10x2	笼目 深沙希的\n专用套装名称是？	m:quiz_00038_02_message:a3b744bb
 4e75c58d1c46b8ce	3x1	热带鱼	m:quiz_00038_02_message:a4c5a59a
 f00546ca7ff63729	8x1	刚兰育英高中	m:quiz_00038_02_message:a4cb8ceb
@@ -654,7 +654,7 @@ e23225533ddcfbb9	5x1	算术练习册	m:quiz_00038_02_message:b2cfe27c
 dd05eaab6b3e90cb	3x1	深海鱼	m:quiz_00038_02_message:b3d209ca
 91d62bf92629bd0d	9x1	Vapor Albedo	m:quiz_00038_02_message:b4c3153a
 546391086198f152	8x1	废柴拉面	m:quiz_00038_02_message:b5a22665
-a31482bf448c5e78	5x1	黄・红・蓝	m:quiz_00038_02_message:b5e8ee51
+a31482bf448c5e78	5x1	黄·红·蓝	m:quiz_00038_02_message:b5e8ee51
 16987875631b8d59	2x1	花店	m:quiz_00038_02_message:b6f9738a
 28cf537ffd6935ec	9x1	老家寄来的	m:quiz_00038_02_message:b7ae5008
 5f62a87450aa3c32	15.5x1	万场 盟华的专用套装名称是？	m:quiz_00038_02_message:b7b17530

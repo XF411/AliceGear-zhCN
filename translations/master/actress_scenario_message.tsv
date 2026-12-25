@@ -107,7 +107,7 @@ fd395d0c615296c6	11x1	你尊敬的人是谁？	m:actress_scenario_message:3a44f9
 8056a2178266d3de	4x1	战斗少女	m:actress_scenario_message:3a939e1c
 649c791ce7abcf69	7x1	爱好悠然自得	m:actress_scenario_message:3ac2b469
 dad8965d06f9ae61	6x1	姐姐	m:actress_scenario_message:3ac49dcd
-aa8de2693bb22b3d	18x1	载着尾长，掀背车摇晃	m:actress_scenario_message:3b0ee9e4
+aa8de2693bb22b3d	18x1	　　载着尾长，掀背车摇摇晃晃	m:actress_scenario_message:3b0ee9e4
 ccb7123a9525fcdb	8x1	引见	m:actress_scenario_message:3b1c8770
 c557a03e1b486a46	10.5x1	都会流忍术 一之卷	m:actress_scenario_message:3b88a4be
 7c3ed9682c50210c	4x1	有为转变	m:actress_scenario_message:3b4360e8
@@ -460,7 +460,7 @@ dcdb9cbaa83377b9	7x1	被复制的过去	m:actress_scenario_message:57a6c95f
 f75026ecace56a6b	8x1	我的中华包子	m:actress_scenario_message:57ddc61f
 ee65b5db4e86637a	10x1	顶级偶像·花音	m:actress_scenario_message:58b4fd73
 bcfc6265b7918a64	5x1	深夜惠美子	m:actress_scenario_message:59afc7d1
-1ec0c87abb2fde0c	11x1	请多关照，队长！	m:actress_scenario_message:059c39cf
+1ec0c87abb2fde0c	11x1	请多关照，队长君！	m:actress_scenario_message:059c39cf
 8db570f984ce0305	12x1	反正随时都能上节目	m:actress_scenario_message:59d4c891
 69bd066370f2f988	7x1	天音老师～	m:actress_scenario_message:59f8c400
 1a3c173ae9d9abf7	5x1	朱音的时间	m:actress_scenario_message:60a4b64e
@@ -541,7 +541,7 @@ d047c661b63f8b86	5x1	重要的朋友	m:actress_scenario_message:94e3bff7
 5d7acc2fccbab946	7x1	心怦怦跳	m:actress_scenario_message:095de69a
 cb9f8c1d501441b6	5x1	飞向天空彼方	m:actress_scenario_message:95e20f88
 80f3d5f38b751531	5x1	丽塔的决断	m:actress_scenario_message:96df0b81
-ca3d5c07697449d6	8x1	队长，Namaste！	m:actress_scenario_message:97c76293
+ca3d5c07697449d6	8x1	队长，纳马斯特！	m:actress_scenario_message:97c76293
 104538833993268e	15x1	坚忍果决的修正	m:actress_scenario_message:98d89717
 9df0976294fbbbbc	6x1	州天顷家的早晨	m:actress_scenario_message:99b046bc
 ad212af4daa8d5d3	7x1	女神们的休憩	m:actress_scenario_message:99d1c321
@@ -632,7 +632,7 @@ e8e9b9a74974ac8f	7x1	正确的自我介绍	m:actress_scenario_message:677fcf10
 a7ced2a125812e3a	13.5x1	直播 万福Actress料理	m:actress_scenario_message:686dfb3c
 30bfb52648c9cc7d	5x1	允许的名字	m:actress_scenario_message:693d3ec3
 a11552bea505c069	7x1	魔女的队长	m:actress_scenario_message:698b8384
-6074a9d636cd2de1	10x1	动摇的和平缔造者	m:actress_scenario_message:709e6a85
+6074a9d636cd2de1	10x1	摇摆的和平缔造者	m:actress_scenario_message:709e6a85
 3aa4f04e590aa2d2	5x1	可归之处	m:actress_scenario_message:711fe1f1
 5e4203fdcf7aef3f	7x1	猫与蛙的游戏	m:actress_scenario_message:726f6cf4
 7fc47aac388aa008	5x1	拉特升天	m:actress_scenario_message:733fa90b
@@ -965,7 +965,7 @@ ec8cf4610ab07956	7x1	抛接	m:actress_scenario_message:aaa794f8
 f1c23adfbd5a1083	15x1	独家！宇佐元主播重返现役!?	m:actress_scenario_message:aab5fa6c
 69d674efcb456fe7	3x1	转校生	m:actress_scenario_message:ab02a8a1
 869a9ccac92ad87c	8x1	偶像的龙门	m:actress_scenario_message:ab4f7e58
-dcbcf4f0d74ee254	7x1	宽面的故事	m:actress_scenario_message:ab16ef91
+dcbcf4f0d74ee254	7x1	馎饦的故事	m:actress_scenario_message:ab16ef91
 01e73a6bfcf630f1	14x1	世界由奇迹般的相遇构成	m:actress_scenario_message:ab82cc5f
 fc7fe31b131f33f7	6x1	忒修斯之船	m:actress_scenario_message:ab84e5fb
 d0d9da9d10ff798b	8x1	目标是翱翔天际！	m:actress_scenario_message:ab048105
@@ -1142,7 +1142,7 @@ b385d96aaf613fb8	15x1	久违的休日　与妹妹们一起篇	m:actress_scenario
 e507e8597f5da052	12x1	课外活动「鸟之会」相遇	m:actress_scenario_message:ca189032
 83e7afc1c8b1a064	8x1	让我相信你，队长	m:actress_scenario_message:caad7ec5
 9bf0d25f4aa562b6	5x1	不折的羽翼	m:actress_scenario_message:cac9deb9
-5de8766bad602b22	13x1	已经不太孤独了呢	m:actress_scenario_message:cadbb02d
+5de8766bad602b22	13x1	已经不太孤独了	m:actress_scenario_message:cadbb02d
 049e46ac7912c057	8x1	彷徨的心与时间	m:actress_scenario_message:cae5d228
 c46a8186634eed07	13x1	大危机!!束手无策……	m:actress_scenario_message:cb6acb44
 811021028e9f54d0	5x1	分你一点	m:actress_scenario_message:cb78a5d0
@@ -1253,7 +1253,7 @@ addaea9aa5c505a6	16x1	杏奈的突击Actress采访	m:actress_scenario_message:dd
 692a03294a4738e3	8x1	面具与真容之间	m:actress_scenario_message:ddd66a86
 cc2b1f6fdce1c552	5x1	牛奶咖啡	m:actress_scenario_message:de3f05e5
 3782df0d44500802	10x1	快看快看，是星衣哦☆	m:actress_scenario_message:de9bd636
-beb485ec2dbbe3e7	11x1	母女来场说唱对决YO	m:actress_scenario_message:deb948bf
+beb485ec2dbbe3e7	11x1	母女Rap Battle YO	m:actress_scenario_message:deb948bf
 9d3f29a7739f59ec	8x1	海洋学真开心啊	m:actress_scenario_message:df14cf5a
 60d083ae335685a1	17x1	门槛？栏架？格调？好高	m:actress_scenario_message:df51a21f
 6605ebc0858f372f	13.5x1	第３夜 鸟之王与母爱的故事	m:actress_scenario_message:df754ac7

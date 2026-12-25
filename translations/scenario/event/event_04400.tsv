@@ -6,7 +6,7 @@ a068bd7c4f3f589c	\\@ 15x3	    那时候，等待着我们的，\\n是激动人�
 a8a3232334b74793	\\@ 10x2	    射击游戏什么的，土死了！\\@\\n    	s:event_044001:4
 7c252886d37e149e	\\@ 8x2	    还是RPG更好玩呢——！\\@\\n    	s:event_044001:5
 b5bdba4a7dbd439d	\\@ 10x3	    这就好像是在重新体验那段时光——\\@\\n    	s:event_044001:6
-ffddd7d7134e3c96	\\@ 12x2	    虽然令人怀念，却一定，\\n在某处又很新鲜——\\@\\n    	s:event_044001:7
+ffddd7d7134e3c96	\\@ 12x2	    虽然令人怀念，\\n却一定在某处又很新鲜——\\@\\n    	s:event_044001:7
 bd20175699ff361e	\\@ 7x1	    S　M的故事\\@\\n    	s:event_044001:8
 976662b83335e30a	</color> <color=#ffffffff> \\@ 8x2	    <color=#ffffffff>吾妻 枫，前来领教！</color>\\@\\n    	s:event_044001:9
 8499c842aa0135e9	</color> <color=#ffffffff> \\@ 6x1	    <color=#ffffffff>颤抖吧！</color>\\@\\n    	s:event_044001:10
@@ -61,14 +61,14 @@ cd701f98f99ec190	\\@ 5.5x3	    Massively\\nMultiplayer\\nOnline\\@\\n    	s:even
 4403f7285e4ae24b	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>你的这副身姿，\\n正是传说中勇者的证明</color>\\@\\n    	s:event_044001:63
 9e2d0f64690fd885	</color> <color=#ffffffff> \\@ 8x1	    <color=#ffffffff>这里就是酒馆吧</color>\\@\\n    	s:event_044002:0
 e4b1c3200231056c	</color> <color=#ffffffff> \\@ 9x2	    <color=#ffffffff>来～了，欢迎光临——</color>\\@\\n    	s:event_044002:1
-a4841d3f771bbb4d	</color> <color=#ffffffff> \\@ 13x3	    <color=#ffffffff>这里是Nirvana酒馆，\\n冒险者们聚集的，\\n相遇与离别的酒馆哦</color>\\@\\n    	s:event_044002:2
+a4841d3f771bbb4d	</color> <color=#ffffffff> \\@ 13x3	    <color=#ffffffff>这里是Nirvana酒馆，\\n冒险者们聚集的相遇与离别的酒馆哦</color>\\@\\n    	s:event_044002:2
 c13fcf4a1cab8c86	</color> <color=#ffffffff> \\@ 8x3	    <color=#ffffffff>听说这里有一位\\n本领高强的女孩？</color>\\@\\n    	s:event_044002:3
 a6d98d028b099d75	</color> <color=#ffffffff> \\@ 8x3	    <color=#ffffffff>哎～呀，不愧是勇者大人，\\n真有眼光呢</color>\\@\\n    	s:event_044002:4
 df25198524609d2a	</color> <color=#ffffffff> \\@ 11x2	    <color=#ffffffff>蜜桃酱～，\\n勇者大人点你啦——！</color>\\@\\n    	s:event_044002:5
 9236ee8098775a26	</color> <color=#ffffffff> \\@ 9x2	    <color=#ffffffff>来——了，欢迎光临～</color>\\@\\n    	s:event_044002:6
 9ad3e9e7a146262c	</color> <color=#ffffffff> \\@ 14x3	    <color=#ffffffff>今天呀——，\\n您点了蜜桃酱，\\n真是太感谢啦～☆</color>\\@\\n    	s:event_044002:7
 05c23caa5dff8425	</color> <color=#ffffffff> \\@ 7x2	    <color=#ffffffff>你就是那位\\n本领高强的女孩吧</color>\\@\\n    	s:event_044002:8
-6bb318ed017126ff	</color> <color=#ffffffff> \\@ 8x2	    <color=#ffffffff>一起出发，去冒险吧</color>\\@\\n    	s:event_044002:9
+6bb318ed017126ff	</color> <color=#ffffffff> \\@ 8x2	    <color=#ffffffff>一起出发去冒险吧</color>\\@\\n    	s:event_044002:9
 afd0f649ff5f3cd0	</color> <color=#ffffffff> \\@ 11x2	    <color=#ffffffff>诶～～，\\n人家才刚见到您呢——</color>\\@\\n    	s:event_044002:10
 2c3a757eec999cb5	</color> <color=#ffffffff> \\@ 9x3	    <color=#ffffffff>突然就这样——，\\n勇者大人真是～，\\n太——</color>\\@\\n    	s:event_044002:11
 5697cae065fe37df	</color> <color=#ffffffff> \\@ 11x1	    <color=#ffffffff>大·胆·啦♥</color>\\@\\n    	s:event_044002:12
@@ -108,7 +108,7 @@ a06d2e021d1198f2	</color> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>来，
 d7ea23c15d5ae882	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>勇者大人，对不起哦，\\n那孩子是我们店的\\n头号高手嘛</color>\\@\\n    	s:event_044002:51
 2fc0fd715ed7a65c	</color> <color=#ffffffff> \\@ 9x3	    <color=#ffffffff>所以，来顶替的是\\n喵酱——</color>\\@\\n    	s:event_044002:52
 686cb836561c4ce8	</color> <color=#ffffffff> \\@ 7x3	    <color=#ffffffff>芹菜，\\n原来你在这种地方</color>\\@\\n    	s:event_044002:53
-e5d39ed5d43c5dad	</color> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>美里江酱，\\n游戏里的我，\\n叫做「喵」哦</color>\\@\\n    	s:event_044002:54
+e5d39ed5d43c5dad	</color> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>美里江酱，游戏里的我叫做「喵」哦</color>\\@\\n    	s:event_044002:54
 96a9cab15ec708f6	</color> <color=#ffffffff> \\@ 6x2	    <color=#ffffffff>是这样啊，了解</color>\\@\\n    	s:event_044002:55
 f7a87e7f528d1003	</color> <color=#ffffffff> \\@ 14x3	    <color=#ffffffff>那么，喵，\\n你在酒馆做什么呢？</color>\\@\\n    	s:event_044002:56
 25ddb7a2469c228b	</color> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>呵呵，说到收集情报，\\n基本都是从酒馆开始的嘛</color>\\@\\n    	s:event_044002:57
@@ -126,7 +126,7 @@ cf2260933675224f	</color> <color=#ffffffff> \\@ 12x2	    <color=#ffffffff>据情
 a00d087555fbfbe0	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>而且镇上的人说，\\n这座山的暴风雪，\\n会渐渐夺走体力</color>\\@\\n    	s:event_044003:4
 25a15f61fe02af83	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>是的，\\n要是能备齐装备和道具\\n就好了……</color>\\@\\n    	s:event_044003:5
 20d625392e4feaa0	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>在Nirvana酒馆，\\n失去的金币\\n超出了预期……</color>\\@\\n    	s:event_044003:6
-f63459cdcc8072b4	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>果然还是该在城堡附近，\\n先攒些金币比较好吧？</color>\\@\\n    	s:event_044003:7
+f63459cdcc8072b4	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>果然还是该在城堡附近\\n先攒些金币比较好吧？</color>\\@\\n    	s:event_044003:7
 035760c878c3ae43	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>不，就在此刻，\\n邪恶魔王的军团，\\n也在一步步侵略世界</color>\\@\\n    	s:event_044003:8
 2bb92d7867eb00f5	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>说得对，\\n事态紧迫，\\n我们赶紧上路吧</color>\\@\\n    	s:event_044003:9
 b28fde149d9f1b36	</color> <color=#ffffffff> \\@ 14x3	    <color=#ffffffff>是的，\\n我们的目的，\\n是为世界带来和平</color>\\@\\n    	s:event_044003:10
@@ -157,7 +157,7 @@ aebd0eb118fdde5b	</color> <color=#ffffffff> \\@ 13x2	    <color=#ffffffff>但是
 4726bde0efeaa3dc	</color> <color=#ffffffff> \\@ 10x2	    <color=#ffffffff>这样下去，\\n说不定会全灭……</color>\\@\\n    	s:event_044003:39
 951905e89df8afbe	</color> <color=#ffffffff> \\@ 10x1	    <color=#ffffffff>请交给我吧！</color>\\@\\n    	s:event_044003:40
 13e26b8614530b85	</color> <color=#ffffffff> \\@ 12x1	    <color=#ffffffff>贤者出现了</color>\\@\\n    	s:event_044003:41
-ebce74824eeadcb8	</color> <color=#ffffffff> \\@ 18x1	    <color=#ffffffff>贤者咏唱了炎乔诺</color>\\@\\n    	s:event_044003:42
+ebce74824eeadcb8	</color> <color=#ffffffff> \\@ 18x1	    <color=#ffffffff>贤者咏唱了恩乔尔诺</color>\\@\\n    	s:event_044003:42
 538ced54f56c1878	</color> <color=#ffffffff> \\@ 16.5x3	    <color=#ffffffff>对哥布工兵A造成２０点伤害！\\n对大王花造成２０点伤害！\\n对哥布工兵B造成２０点伤害！</color>\\@\\n    	s:event_044003:43
 4c30b9fbc712d53d	</color> <color=#ffffffff> \\@ \\@ 13.5x3	    <color=#ffffffff>打倒了哥布工兵A！\\n打倒了大王花！\\n打倒了哥布工兵B！\\@</color>\\@\\n    	s:event_044003:44
 5191010b8dc14700	</color> <color=#ffffffff> \\@ 16x3	    <color=#ffffffff>美里江的等级提升了！\\n力量提升了３！\\n体力提升了２！</color>\\@\\n    	s:event_044003:45
@@ -193,7 +193,7 @@ c19cf3055aa7e381	</color> <color=#ffffffff> \\@ 12x1	    <color=#ffffffff>文文
 7c635a441ae6a62e	</color> <color=#ffffffff> \\@ 11x1	    <color=#ffffffff>所、所以说我叫，文——</color>\\@\\n    	s:event_044003:75
 38c652a1970154cc	</color> <color=#ffffffff> \\@ 7x1	    <color=#ffffffff>我叫文文！</color>\\@\\n    	s:event_044003:76
 8ccc86ff05fb8374	</color> <color=#ffffffff> \\@ 9x2	    <color=#ffffffff>文文\\n成为了伙伴</color>\\@\\n    	s:event_044003:77
-63eb5aa869c10393	</color> </color> </color> <color=#00000000> <color=#00000000> <color=#ffffffff> \\@ 14x3	    <color=#ffffffff>（早知道就不该让<color=#00000000>\\n☆</color>星那家伙陪我<color=#00000000>\\n☆</color>过新手教程的……）</color>\\@\\n    	s:event_044003:78
+63eb5aa869c10393	</color> </color> </color> <color=#00000000> <color=#00000000> <color=#ffffffff> \\@ 14x3	    <color=#ffffffff>（早知道就不该让<color=#00000000>☆\\n</color>星那家伙陪我<color=#00000000>☆\\n</color>过新手教程的……）</color>\\@\\n    	s:event_044003:78
 1167f5cd88f1354b	</color> <color=#ffffffff> \\@ 10x3	<color=#ffffffff>很遗憾，\\n冒险记录１\\n已经消失了</color>\\@\\n    	s:event_044004:0
 3b5672ffef4cfaa2	</color> <color=#ffffffff> \\@ 4x1	<color=#ffffffff>诶诶!?</color>\\@\\n    	s:event_044004:1
 eb2f63beefe00252	</color> <color=#ffffffff> \\@ 12x3	<color=#ffffffff>还以为存档数据\\n真的没了，\\n吓了一跳呢</color>\\@\\n    	s:event_044004:2
@@ -268,8 +268,8 @@ a39b5859ea47f92d	</color> <color=#ffffffff> \\@ 11x3	<color=#ffffffff>遮那假�
 f3b36a65dac16a55	</color> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>多么不祥的气息，\\n必须打起精神\\n来应对呢</color>\\@\\n    	s:event_044005:1
 b5606dac83154615	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>是的，\\n预计将会是\\n非常严酷的战斗</color>\\@\\n    	s:event_044005:2
 8035560c268b07bb	</color> <color=#ffffffff> \\@ 8x2	    <color=#ffffffff>嗯，要小心应战</color>\\@\\n    	s:event_044005:3
-5397c83c618ececf	</color> </color> </color> </color> </color> <color=#00000000> <color=#00000000> <color=#ffffffff> <color=#ffffffff> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>（唉，我还以为</color><color=#00000000>\\n☆</color><color=#ffffffff>政府机关和企业</color><color=#00000000>\\n☆</color><color=#ffffffff>有什么勾结呢……）</color>\\@\\n    	s:event_044005:5
-a78efc2133f90fd7	</color> </color> </color> </color> </color> <color=#00000000> <color=#00000000> <color=#ffffffff> <color=#ffffffff> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>（结果什么也没有，</color><color=#00000000>\\n☆</color><color=#ffffffff>就只是普通地</color><color=#00000000>\\n☆</color><color=#ffffffff>玩了一场游戏呢）</color>\\@\\n    	s:event_044005:6
+5397c83c618ececf	</color> </color> </color> </color> </color> <color=#00000000> <color=#00000000> <color=#ffffffff> <color=#ffffffff> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>（唉，我还以为</color><color=#00000000>☆\\n</color><color=#ffffffff>政府机关和企业</color><color=#00000000>☆\\n</color><color=#ffffffff>有什么勾结呢……）</color>\\@\\n    	s:event_044005:5
+a78efc2133f90fd7	</color> </color> </color> </color> </color> <color=#00000000> <color=#00000000> <color=#ffffffff> <color=#ffffffff> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>（结果什么也没有，</color><color=#00000000>☆\\n</color><color=#ffffffff>就只是普通地</color><color=#00000000>☆\\n</color><color=#ffffffff>玩了一场游戏呢）</color>\\@\\n    	s:event_044005:6
 4f0bbbc2c511e35e	</color> <color=#ffffffff> \\@ 10x2	    <color=#ffffffff>喵，你怎么了吗？</color>\\@\\n    	s:event_044005:7
 a46b6386d2b7805c	</color> <color=#ffffffff> \\@ 10x2	    <color=#ffffffff>啊，没有，\\n没什么哦</color>\\@\\n    	s:event_044005:8
 9be746f8d49d7705	</color> <color=#ffffffff> \\@ 12x2	    <color=#ffffffff>来，美里江酱，\\n请打开地狱之门吧</color>\\@\\n    	s:event_044005:9
@@ -350,10 +350,10 @@ fdd322bc69093059	</color> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>难道
 d3fe43f33b22ea4a	</color> <color=#ffffffff> \\@ 9x2	    <color=#ffffffff>无论善人还是恶人，\\n这一点应该都是一样的</color>\\@\\n    	s:event_044006:24
 df8e8e471a94aba5	</color> <color=#ffffffff> \\@ 9x2	    <color=#ffffffff>枫、枫，你怎么了？</color>\\@\\n    	s:event_044006:25
 0d31eeeff32854df	</color> <color=#ffffffff> \\@ 13x3	    <color=#ffffffff>可它却凭着那种牵强又拙劣的理由，\\n让这个世界的人们受苦……\\n</color>\\@\\n    	s:event_044006:26
-15f39b1ba671560d	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>甚至还对那么有魅力的面具，\\n施下了诅咒……</color>\\@\\n    	s:event_044006:27
-96b8fdbf9459ffff	</color> <color=#ffffffff> \\@ 14x3	    <color=#ffffffff>害得我不得不打破，自己定下的「游戏\\n１天只玩１小时」的规矩……\\n</color>\\@\\n    	s:event_044006:28
+15f39b1ba671560d	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>甚至还对那么有魅力的\\n面具施下了诅咒……</color>\\@\\n    	s:event_044006:27
+96b8fdbf9459ffff	</color> <color=#ffffffff> \\@ 14x3	    <color=#ffffffff>害得我不得不打破自己定下的\\n「游戏１天只玩１小时」的规矩……</color>\\@\\n    	s:event_044006:28
 ecbef9c599c39f7c	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>我绝对不能放过暗黑蜘蛛</color>\\@\\n    	s:event_044006:29
-8746662d44236f07	</color> <color=#ffffffff> \\@ 12x2	    <color=#ffffffff>就由我代替勇者美里江，降下天诛！</color>\\@\\n    	s:event_044006:30
+8746662d44236f07	</color> <color=#ffffffff> \\@ 12x2	    <color=#ffffffff>就由我代替勇者美里江降下天诛！</color>\\@\\n    	s:event_044006:30
 8cfeb87fed47954e	</color> <color=#ffffffff> \\@ 8x3	    <color=#ffffffff>暗黑蜘蛛迟迟没有出现呢</color>\\@\\n    	s:event_044006:31
 183247ad3bf881fc	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>说起来，暗黑蜘蛛的出现时间，\\n好像是固定的……</color>\\@\\n    	s:event_044006:32
 47d6e03363ff1dc5	</color> <color=#ffffffff> \\@ 8x1	    <color=#ffffffff>是这样吗？</color>\\@\\n    	s:event_044006:33
@@ -366,7 +366,7 @@ b8c3c4d3d7bd2099	</color> <color=#ffffffff> \\@ 13x3	    <color=#ffffffff>就、
 16f666f978a4ab1f	</color> <color=#ffffffff> \\@ 15x3	    <color=#ffffffff>游戏１天只玩１小时，这是我自己\\n立下的誓言，不能再打破了</color>\\@\\n    	s:event_044006:41
 17f21f60094dbb17	</color> <color=#ffffffff> \\@ 13x3	    <color=#ffffffff>说到底，作为武士道的精髓，\\n被视为至高德目之一的「诚」——</color>\\@\\n    	s:event_044006:42
 e054c721520684cf	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>正如这个字的字形所示，\\n乃是「言出必成」</color>\\@\\n    	s:event_044006:43
-18e8825af1b69752	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>是将言出必行的行为准则，\\n追求到极致的崇高精神！\\n</color>\\@\\n    	s:event_044006:44
+18e8825af1b69752	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>是将言出必行的行为准则\\n追求到极致的崇高精神！</color>\\@\\n    	s:event_044006:44
 45f9951f231754b6	</color> <color=#ffffffff> \\@ 4x2	    <color=#ffffffff>那么，各位</color>\\@\\n    	s:event_044006:46
 da3ee3d7c38d3b3e	</color> <color=#ffffffff> \\@ 6x1	    <color=#ffffffff>祝武运昌隆！</color>\\@\\n    	s:event_044006:47
 77a78f553ce48471	</color> <color=#ffffffff> \\@ 9x2	    <color=#ffffffff>不、不愧是小枫呢……</color>\\@\\n    	s:event_044006:48
@@ -410,10 +410,10 @@ b1bd996a45473ba6	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>诶～
 141b595a27bb4955	</color> <color=#ffffffff> \\@ 13x3	    <color=#ffffffff>是的。我听星说过，\\n要拿到传说霸王的高贵之剑——</color>\\@\\n    	s:event_044007:41
 34b7043c22d155e4	</color> <color=#ffffffff> \\@ 14x3	    <color=#ffffffff>首先得坐船前往神秘大陆，在它的深处，\\n有一种２４小时只现身１次的</color>\\@\\n    	s:event_044007:42
 2a4be9100fc60173	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>逆转半人马，要让它以0.3％\\n的概率，掉落奥利哈钢</color>\\@\\n    	s:event_044007:43
-18f67534a7736aaa	</color> <color=#ffffffff> \\@ 9x3	    <color=#ffffffff>再把１天只能采１个的无常果实，\\n攒够７０个，交给摩伊拉姐妹</color>\\@\\n    	s:event_044007:44
-61d040a62fcf4a43	</color> <color=#ffffffff> \\@ 14x3	    <color=#ffffffff>接着在冥界的夜晚时段，把随机出现\\n的三头犬讨伐任务，完成３次</color>\\@\\n    	s:event_044007:45
+18f67534a7736aaa	</color> <color=#ffffffff> \\@ 9x3	    <color=#ffffffff>再把１天只能采１个的无常果实\\n攒够７０个，交给摩伊拉姐妹</color>\\@\\n    	s:event_044007:44
+61d040a62fcf4a43	</color> <color=#ffffffff> \\@ 14x3	    <color=#ffffffff>接着在冥界的夜晚时段，\\n把随机出现的三头犬讨伐任务完成３次</color>\\@\\n    	s:event_044007:45
 feb11c9f7bf52d92	</color> <color=#ffffffff> \\@ 13x3	    <color=#ffffffff>把报酬「夜之瞳」给摩伊拉姐妹看，\\n就能换到吃剩的果实，然后拿着它</color>\\@\\n    	s:event_044007:46
-b66d53283857ccd2	</color> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>去找藏在起始之镇枯井里的，\\n传说中的铁匠，让他闻一闻</color>\\@\\n    	s:event_044007:47
+b66d53283857ccd2	</color> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>去找藏在起始之镇枯井里的\\n传说中的铁匠，让他闻一闻</color>\\@\\n    	s:event_044007:47
 14cbe0d3095d882f	</color> <color=#ffffffff> \\@ 12x2	    <color=#ffffffff>作为谢礼，他帮忙锻造出来的，\\n就是传说霸王的高贵之剑</color>\\@\\n    	s:event_044007:48
 b21d9bac21ad4f4d	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>所以据说光是收集素材，就要花上３个月</color>\\@\\n    	s:event_044007:49
 42fc1fd663c552b0	</color> <color=#ffffffff> \\@ 13x3	    <color=#ffffffff>我白天要上班，可花不起那么多时间</color>\\@\\n    	s:event_044007:50
@@ -425,7 +425,7 @@ f4b96d08a7c056a1	</color> <color=#ffffffff> \\@ 9x2	    <color=#ffffffff>问我�
 d8a6f901fe929736	</color> <color=#ffffffff> \\@ 15x3	    <color=#ffffffff>哦哦～不愧是老爷子，\\n办事还是这么一流！\\n</color>\\@\\n    	s:event_044007:57
 23190d3f8d4123e2	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>真的呢～老爷子是位非常出色的管家呢～</color>\\@\\n    	s:event_044007:58
 2c4c5cf4db8edf49	</color> <color=#ffffffff> \\@ 8x3	    <color=#ffffffff>那当然，他可是侍奉一条家的管家</color>\\@\\n    	s:event_044007:59
-ab7d437fb5af69a3	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>那咱们就三两下，把暗黑蜘蛛干掉吧～</color>\\@\\n    	s:event_044007:60
+ab7d437fb5af69a3	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>那咱们就三两下把暗黑蜘蛛干掉吧～</color>\\@\\n    	s:event_044007:60
 5d8448fc668a4f8b	</color> <color=#ffffffff> \\@ 3x1	    <color=#ffffffff>好！</color>\\@\\n    	s:event_044007:61
 55312d38cde4c2e1	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>哦哦，竟然全军覆没，真是没出息……</color>\\@\\n    	s:event_044007:62
 1abab5dd741e9725	</color> <color=#ffffffff> \\@ 10x2	    <color=#ffffffff>气死我了！为什么赢不了啊！</color>\\@\\n    	s:event_044007:63
@@ -459,7 +459,7 @@ c74065dc9da4ae3b	</color> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>袭击
 e185c02312c30c97	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>还能拯救村子，很有勇者的感觉\\n吧？你们俩觉得怎么样？\\n</color>\\@\\n    	s:event_044008:27
 6fc43f4a5b4b6e8a	</color> <color=#ffffffff> \\@ 11x2	    <color=#ffffffff>好呀～我觉得非常棒～</color>\\@\\n    	s:event_044008:28
 0fedf846b7527eb0	</color> <color=#ffffffff> \\@ 12x1	    <color=#ffffffff>对吧～绫香大人酱～</color>\\@\\n    	s:event_044008:29
-079f31bdf78d8c29	</color> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>嗯，不是挺好的嘛，帮助平民，\\n是高贵之人的义务</color>\\@\\n    	s:event_044008:30
+079f31bdf78d8c29	</color> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>嗯，不是挺好的嘛，\\n帮助平民是高贵之人的义务</color>\\@\\n    	s:event_044008:30
 a1460c4f585e0abe	</color> <color=#ffffffff> \\@ 9x3	    <color=#ffffffff>OK，那咱们这就去洞窟看看吧～</color>\\@\\n    	s:event_044008:31
 b79bc35353ab0fc1	</color> <color=#ffffffff> \\@ 9x3	    <color=#ffffffff>这里的魔物怎么回事啊，\\n居然用异常状态这种卑鄙的手段！\\n</color>\\@\\n    	s:event_044008:32
 9940c408303ad936	</color> <color=#ffffffff> \\@ 8x3	    <color=#ffffffff>高贵的本小姐居然会中毒，简直不可能！</color>\\@\\n    	s:event_044008:33
@@ -472,7 +472,7 @@ a2a6d9534ba40052	</color> <color=#ffffffff> \\@ 9x1	    <color=#ffffffff>谢、�
 776e650b086bca0b	</color> <color=#ffffffff> \\@ 8x3	    <color=#ffffffff>我也～在刚才的战斗里～魔法～</color>\\@\\n    	s:event_044008:40
 36a3cac33007c0bf	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>啊～啊～啊～明日翔亲，\\n你这不是沉默状态嘛</color>\\@\\n    	s:event_044008:41
 9b231119542e3999	</color> <color=#ffffffff> \\@ 13x3	    <color=#ffffffff>这种时候就用这个！\\n都会流牌的漱口水～\\n这样就能念咒语啦</color>\\@\\n    	s:event_044008:42
-c435c099ef07768c	</color> <color=#ffffffff> \\@ 11x2	    <color=#ffffffff>谢谢你～帮了大忙呢～</color>\\@\\n    	s:event_044008:43
+c435c099ef07768c	</color> <color=#ffffffff> \\@ 11x2	    <color=#ffffffff>谢谢你～多亏有你～</color>\\@\\n    	s:event_044008:43
 0da6f4673d7e511d	</color> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>呵呵，多亏有来弥～可以安心战斗了呢～</color>\\@\\n    	s:event_044008:44
 5209cc6a0fe19278	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>你这个人，还真是各方面都\\n挺方便的，这一点我就承认吧</color>\\@\\n    	s:event_044008:45
 1830510f5928b2e6	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>哎呀～能帮上忙，我也很开心哦～</color>\\@\\n    	s:event_044008:46
@@ -495,8 +495,8 @@ a4f0f05e4290acc9	</color> <color=#ffffffff> \\@ 13x3	    <color=#ffffffff>当然
 a0dbc1af68c961c2	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>吵、吵死了，我、我才没有依靠你呢</color>\\@\\n    	s:event_044008:63
 2f1302bbf3e1e976	</color> <color=#ffffffff> \\@ 10x2	    <color=#ffffffff>好、好了，赶紧往前走吧</color>\\@\\n    	s:event_044008:64
 dee477cb063f5824	</color> <color=#ffffffff> \\@ 9x3	    <color=#ffffffff>呵呵，绫香大人酱～等等我呀～</color>\\@\\n    	s:event_044008:65
-c36ef36be0249a7f	</color> </color> </color> </color> </color> <color=#00000000> <color=#00000000> <color=#ffffffff> <color=#ffffffff> <color=#ffffffff> \\@ 13x3	    <color=#ffffffff>（不过，也因为这样，这个月</color><color=#00000000>\\n☆</color><color=#ffffffff>又要</color><color=#00000000>\\n☆</color><color=#ffffffff>靠豆芽度日了呀～）</color>\\@\\n    	s:event_044008:67
-58a083246db8c790	</color> </color> </color> </color> </color> <color=#00000000> <color=#00000000> <color=#ffffffff> <color=#ffffffff> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>（就算在游戏世界里</color><color=#00000000>\\n☆</color><color=#ffffffff>忍者之路</color><color=#00000000>\\n☆</color><color=#ffffffff>也很艰险啊……）</color>\\@\\n    	s:event_044008:68
+c36ef36be0249a7f	</color> </color> </color> </color> </color> <color=#00000000> <color=#00000000> <color=#ffffffff> <color=#ffffffff> <color=#ffffffff> \\@ 13x3	    <color=#ffffffff>（不过，也因为这样，这个月</color><color=#00000000>☆\\n</color><color=#ffffffff>又要</color><color=#00000000>☆\\n</color><color=#ffffffff>靠豆芽度日了呀～）</color>\\@\\n    	s:event_044008:67
+58a083246db8c790	</color> </color> </color> </color> </color> <color=#00000000> <color=#00000000> <color=#ffffffff> <color=#ffffffff> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>（就算在游戏世界里</color><color=#00000000>☆\\n</color><color=#ffffffff>忍者之路</color><color=#00000000>☆\\n</color><color=#ffffffff>也很艰险啊……）</color>\\@\\n    	s:event_044008:68
 c32e35c2100ac272	</color> <color=#ffffffff> \\@ 10x2	    <color=#ffffffff>使用都会.net，请量力而行！</color>\\@\\n    	s:event_044008:69
 9b8db93d2827f36a	</color> <color=#ffffffff> \\@ 9x3	<color=#ffffffff>这里的魔物，也已经不是我们的对手了呢</color>\\@\\n    	s:event_044009:0
 5a2d96f55988ac79	</color> <color=#ffffffff> \\@ 9x3	<color=#ffffffff>是呀～我们也完成了不少任务了呢～</color>\\@\\n    	s:event_044009:1

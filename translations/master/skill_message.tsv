@@ -94,7 +94,7 @@ b02cb18fc70b1007	8.5x1	双重冲击1	m:skill_message:0c544fec
 7cc09941c8cb0688	27.5x4	专用★4上身主动技能「火炎T爆裂S」发动时，\n进行追加斩击攻击\n使8m范围内的敌弹追踪性能以及高速移动的\n推进器消耗无效化 持续8秒	m:skill_message:0c3468d5
 416437bc2b901aff	26.5x3	专用★4下身主动技能「霸重蹴击【龙尾】」的\n使用次数增加2次，战斗开始时填充30%的SP\n各效果每次出击只能发动1次	m:skill_message:0c58507c
 954a6f9ca6ec4326	7x1	颊窝	m:skill_message:0c369393
-9d0f0786d74d4c68	26x3	专用★4下身主动技能「妮娅MULTI炸弹S」的\n使用次数增加1次，战斗开始时填充25%的SP\n各效果每次出击只能发动1次	m:skill_message:0ca1c278
+9d0f0786d74d4c68	26x3	专用★4下身主动技能「准MULTI炸弹S」的\n使用次数增加1次，战斗开始时填充25%的SP\n各效果每次出击只能发动1次	m:skill_message:0ca1c278
 81c2e663cf7274a6	8x1	天赋：火箭炮	m:skill_message:0cc7bd6e
 85143c7d2c8a166e	8x1	无懈可击	m:skill_message:0cc8f638
 20623c34aef2b7b0	8.5x1	疾驰感【单手剑】3	m:skill_message:0cc42142
@@ -351,7 +351,7 @@ a4f78b23f312365e	10x1	霰弹枪突击	m:skill_message:1d721530
 2aa6c12d5aaa226c	7x1	加速器	m:skill_message:1da64742
 780e06d4c95186a1	26x2	全体Actress的电击攻击力上升，并恢复HP\n使自身15m范围内的敌弹追踪性能无效化 持续15秒	m:skill_message:01dacc37
 7c7b0a3c488d67f4	4x1	超大重力	m:skill_message:1dafe14c
-94e68a171f7bdbab	9x1	妮娅MULTI射击R	m:skill_message:1db03c34
+94e68a171f7bdbab	9x1	准MULTI射击R	m:skill_message:1db03c34
 46b54dc320d1000d	25.5x2	使用者的冷冻耐性上升，推进器消耗减少，\n并恢复同场地内的Actress的HP，持续15秒	m:skill_message:1db843cd
 09e8ebe04d838113	28.5x3	受到伤害后0.6秒内不会被任何攻击命中，\n填充10%的SP槽，SP槽获得量上升\n持续15秒，再次发动需要90秒冷却时间	m:skill_message:1dc314fd
 2cfd34740c3ff777	25x3	射击动作中下滑，可进入射击强化状态\n强化后15秒内，蓄力射击追加激光，\n所有射击的伤害上升7%，射程延长4m	m:skill_message:1dcd1bfc
@@ -374,7 +374,7 @@ c155beb2ee1abe5f	26x3	射出停留在原地并进行扫射的炮塔飞鸠\n射�
 71b2561bf7875d65	10x1	绽放蓟花	m:skill_message:1e029ec2
 61458e426a6b0f64	27x2	发射粉色飓风所采用的蝴蝶导弹\n性能虽有差异，但华丽程度不逊于本家	m:skill_message:1e39edd1
 a5d4204d7035c43f	27.5x4	专用★4上身主动技能「火炎T爆裂S」发动时，\n进行追加斩击攻击\n使10m范围内的敌弹追踪性能以及高速移动的\n推进器消耗无效化 持续9秒	m:skill_message:1e81c73b
-7dd2edb3712c1976	26x3	专用★4下身主动技能「妮娅MULTI炸弹S」的\n使用次数增加1次，战斗开始时填充20%的SP\n各效果每次出击只能发动1次	m:skill_message:1e146d96
+7dd2edb3712c1976	26x3	专用★4下身主动技能「准MULTI炸弹S」的\n使用次数增加1次，战斗开始时填充20%的SP\n各效果每次出击只能发动1次	m:skill_message:1e146d96
 2e00b7352c91fae8	26.5x6	1.专用★4下身主动技能「回溯伤痕【骸】」\n的使用次数增加1次\n2.使用该主动技能时填充10%的SP，\n全体Actress的HP恢复10%\n生成具有部分敌弹消除功能的单元，持续12秒\n「2」的效果满足条件时可再次发动	m:skill_message:1e400c4a
 ae9ca57a26bc5729	26x6	专用★4双手剑·神器大丁草系列及\n神器绽放·大丁草系列的\n站立攻击第3段命中时，SP获得量增加，\n闪避时的推进器消耗减少40%，受到的伤害减少30%，\n使后仰、击飞、麻痹、昏厥无效化\n持续20秒，再次发动需要60秒冷却时间	m:skill_message:1e570e13
 2f7aa6450e0c8d23	7x1	DEF飞鸠/PE	m:skill_message:1e781bee
@@ -733,7 +733,7 @@ cb1a26337ebfef68	22.5x2	下身主动技能的射击攻击力上升20%，\n电击
 81392a09fca6c8b1	8x1	苍穹主宰	m:skill_message:3bca5774
 7a1e755aaad63318	25x2	耐性：冷冻/极大幅升　燃烧/极大幅减　重力/中幅减\n　冷冻攻击力上升96%，但防御力下降20%	m:skill_message:3be6aa80
 c29454cd767260c9	23x2	同场地内的Actress的HP持续微量恢复\n重新调校后持续时间增加 持续30秒	m:skill_message:3bf34a19
-bab36168b8295ee9	5x1	FIXED妮娅4	m:skill_message:3bf58092
+bab36168b8295ee9	5x1	FIXED准爆裂4	m:skill_message:3bf58092
 8b54a4a0ff5fadc2	28x5	1.专用★4下身主动技能「利刃暴动S」\n的使用次数增加4次，伤害上升12%\n2.每次移动到偶数区域时，每秒填充1.6%的SP，\n 使15m范围内的敌弹追踪性能无效化 效果时间10秒\n 「2」的效果满足条件时可再次发动	m:skill_message:3c00cbd6
 80ae7db6decc19a0	10x1	鲜活之光	m:skill_message:3c0e2fae
 729952b27276ad6f	8x1	本能	m:skill_message:3c2a9cc8
@@ -794,10 +794,10 @@ c275ef0ca8f5f3fb	26.5x3	专用★4下身主动技能「狱焰LAWS」的\n使用�
 cec17656d248afaf	18.5x2	双枪的弹速特大幅加快\n站立射击时有效 此效果不可叠加	m:skill_message:3d794f0c
 83fb381b58399cc9	18.5x2	步枪的弹速特大幅加快\n站立射击时有效 此效果不可叠加	m:skill_message:3d1345d5
 266ef1a28f011764	9x1	斗争刺击	m:skill_message:3d1715d5
-c0ee79db68841750	24x3	将小型化的控制部件分离合体并设置在前方\n连续照射冷冻效果的妮娅爆裂\n分离后6秒内，速度性能上升	m:skill_message:3d72312c
+c0ee79db68841750	24x3	将小型化的控制部件分离合体并设置在前方\n连续照射冷冻效果的准爆裂\n分离后6秒内，速度性能上升	m:skill_message:3d72312c
 5ccc1d03ab0f602d	24x2	将高度压缩的魔力四散释放、降下雷击的极大魔法\n所有敌人都将化为焦炭	m:skill_message:3da08d23
 c563bbc9d0471ffe	{0} 17.5x1	垫步时消耗的推进器减少{0}%	m:skill_message:03dad68f
-46fdb599a32a0593	21.5x4	1.上身主动技能「FIXED妮娅2S」发动时，\n进行追加射击\n2.战斗开始时填充25%的SP\n「2」的效果每次出击只能发动1次	m:skill_message:03dbaf28
+46fdb599a32a0593	21.5x4	1.上身主动技能「FIXED准爆裂2S」发动时，\n进行追加射击\n2.战斗开始时填充25%的SP\n「2」的效果每次出击只能发动1次	m:skill_message:03dbaf28
 069f2bf39a38fefc	4.5x1	初动防卫2	m:skill_message:3dbc6437
 e4d52d0f969dd741	26x6	释放支持连续释放形式的治疗放大器，\n在规定的射出阶段恢复全体Actress的HP，\n使最大15m范围内的敌弹追踪性能无效化 持续6秒\n影响范围随射出阶段扩大\n在规定时间内连续输入，即可以高输出释放\n最大射出时，除恢复外还治疗所有异常状态	m:skill_message:3dbf32e7
 aecbf7aa187e4bfa	26.5x4	1.下身主动技能「妖精呼唤R」的\n　使用次数增加1次，伤害上升12%\n2.使用下身主动技能「妖精呼唤R」时，\n　5秒内使伤害无效化	m:skill_message:3dcb045c
@@ -898,7 +898,7 @@ da4e37719f02e047	11.5x1	近战攻击力上升50%	m:skill_message:4a05cc43
 b0bbbe81ab37f2d5	8x1	花语	m:skill_message:4a6aa19d
 a08e79e5dcb3d779	26x3	专用★4下身主动技能「旋回射击：疾风」的\n使用次数增加1次，战斗开始时填充20%的SP\n各效果每次出击只能发动1次	m:skill_message:4a9de6c2
 b036fa140234c14a	9x1	弹速强化/双枪蓄射3	m:skill_message:4a37f055
-1570b45814c42b27	5x1	FIXED妮娅R	m:skill_message:4a53c661
+1570b45814c42b27	5x1	FIXED准爆裂R	m:skill_message:4a53c661
 235cb1f000941c5f	25x5	1.下身主动技能「少女冲刺GIG」的\n使用次数增加1次\n2.特定大型VICE登场时，高速移动的推进器消耗\n减少30%，使8m范围内的敌弹追踪性能无效化\n持续15秒 「2」满足条件时可再次发动	m:skill_message:4a59b439
 f2ff46fbc05872d7	6x1	鲜活之影UP1	m:skill_message:4a79b3ee
 a830b59a74b5e2c3	25.5x2	DPS测量试验用：如发现本效果请向负责人报告\n　恢复25%的HP 推进器消耗无效	m:skill_message:4a98dee0
@@ -951,7 +951,7 @@ a9009c300ccdd105	10.5x1	防卫射线S	m:skill_message:4b284296
 7d667a29f7515bde	6x1	十字架二	m:skill_message:4baa75db
 1b4e9a7fa6411b8c	7x1	坚毅果敢	m:skill_message:4bb5e9d6
 17e97828d6985de3	19x2	HP降至40%以下时恢复自身20%的HP\n此效果每次出击只能发动1次	m:skill_message:4bb6acf0
-e5b1daecaf6a8941	21.5x2	使用者的电击耐性上升，并微量恢复，\n高速移动不再消耗推进器 持续25秒	m:skill_message:4bbe3737
+e5b1daecaf6a8941	21.5x2	使用者的电击耐性上升，微量恢复HP，\n高速移动不再消耗推进器 持续25秒	m:skill_message:4bbe3737
 c2e17a0412d734f8	6.5x1	强烈的危机感3	m:skill_message:4bc1f9dd
 187a71dc3271747c	20x1	装备长枪时，近战攻击力上升25%	m:skill_message:4bc4eccf
 9218e3c0f46024ba	23x2	HP降低一定数值时，射击攻击力中幅上升\n持续20秒 此效果每次出击只能发动1次	m:skill_message:4bd3a888
@@ -1062,7 +1062,7 @@ a957f2d48a85bc7f	9x1	冲击电路	m:skill_message:4e3ed723
 bae09d0d3fc36be4	J2,2 16.5x1	[['次数','∞'],['时间','12秒']]	m:skill_message:4e4c8756
 55953ee2f2fbec44	7.5x1	甜蜜果酱R	m:skill_message:4e5b8ff1
 3232d8aa28e69ae9	9.5x1	防线D	m:skill_message:4e5dbfb5
-7f4630f17b8f69b4	25.5x5	1.上身主动技能「FIXED妮娅3S」发动时，\n进行制导爆破的追加射击\n2.特定大型VICE登场时，高速移动的推进器消耗\n减少30%，使8m范围内的敌弹追踪性能无效化\n持续15秒，「2」的效果满足条件时可再次发动	m:skill_message:4e5f7236
+7f4630f17b8f69b4	25.5x5	1.上身主动技能「FIXED准爆裂3S」发动时，\n进行制导爆破的追加射击\n2.特定大型VICE登场时，高速移动的推进器消耗\n减少30%，使8m范围内的敌弹追踪性能无效化\n持续15秒，「2」的效果满足条件时可再次发动	m:skill_message:4e5f7236
 e0bab52ca8c8986b	28.5x5	1.专用★4下身主动技能「侧影力」的\n使用次数增加1次\n2.该主动技能生效期间，射击攻击力上升10%\n3.战斗开始时填充25%的SP\n「2」的效果满足条件时可再次发动	m:skill_message:4e8a171b
 3934db488b7ba183	5.5x1	C输出强化H2	m:skill_message:04e8c038
 cef4fada6430cae3	2x1	轩昂	m:skill_message:4e9f71a0
@@ -1241,7 +1241,7 @@ cb22e71540bb2353	6.5x1	奥罗拉Ze.	m:skill_message:5cb66381
 9aef2d86898d8060	9x1	甜蜜导弹v2	m:skill_message:5cd338c0
 e965f8328b2c499c	5.5x1	S输出强化F3	m:skill_message:5cdad236
 1dae46f505d31940	6x1	敏捷的同调E3	m:skill_message:5cddca1f
-b757b11f57f795d0	25.5x5	1.上身主动技能「FIXED妮娅3S」发动时，\n进行制导爆破的追加射击\n2.特定大型VICE登场时，高速移动的推进器消耗\n减少40%，使10m范围内的敌弹追踪性能无效化\n持续15秒，「2」的效果满足条件时可再次发动	m:skill_message:5ceaddd8
+b757b11f57f795d0	25.5x5	1.上身主动技能「FIXED准爆裂3S」发动时，\n进行制导爆破的追加射击\n2.特定大型VICE登场时，高速移动的推进器消耗\n减少40%，使10m范围内的敌弹追踪性能无效化\n持续15秒，「2」的效果满足条件时可再次发动	m:skill_message:5ceaddd8
 7a44f3d610de270c	24.5x3	展开炮塔飞鸠\n速度性能上升，使自身10m范围内的敌弹追踪性能\n无效化 持续5秒	m:skill_message:5ced7ddf
 490d9a175ff58f6e	5x1	对焦线UP2	m:skill_message:5cf3dd2f
 447c5e0d507afd1a	4x1	武士	m:skill_message:5d0c8d8e
@@ -1265,7 +1265,7 @@ ae916af93d4f7522	7x1	自夸说唱	m:skill_message:5d11b5de
 b3fb0f9121611d9b	7x1	星辰吞噬者	m:skill_message:05d77ca4
 c7a246a21fa2395a	26.5x4	专用★4步枪·水武装系列蓄力射击时，\n生成可消除部分敌弹的单元，持续1.5秒\n速度性能上升30%，受到的伤害减少25%，\n使后仰、击飞、麻痹、昏厥无效化 持续5秒	m:skill_message:5d80eaa5
 7460695d46a71e18	8.5x1	攻性防壁【青碧】3	m:skill_message:5d267ccc
-96af68d63838664f	24x3	将小型化的控制部件分离合体并设置在上空\n连续照射燃烧效果的妮娅爆裂\n分离后6秒内，速度性能上升	m:skill_message:05d285a7
+96af68d63838664f	24x3	将小型化的控制部件分离合体并设置在上空\n连续照射燃烧效果的准爆裂\n分离后6秒内，速度性能上升	m:skill_message:05d285a7
 a4636c24264c8437	27.5x5	1.专用★4上身主动技能「迅猛铃兰」的\n使用次数增加1次，伤害上升5%\n2.该主动技能生效期间，近战攻击力上升10%\n3.战斗开始时填充15%的SP\n 「2」的效果满足条件时可再次发动	m:skill_message:5d926b2e
 b325bd10e17cec09	8.5x1	捉迷藏UP1	m:skill_message:5d1724f2
 4ae09576db6ab9fb	9x1	飞鸠母巢	m:skill_message:5d267442
@@ -1377,7 +1377,7 @@ a9a29dd1676f008a	7x1	女巫一击	m:skill_message:5fe2c2fa
 772a013963001e63	7.5x1	挑战者【拒弹】1	m:skill_message:5fe00970
 12f561a24e9a61b0	20x2	燃烧耐性小幅上升，但冷冻耐性小幅减少\n移动速度上升，但最大HP减少	m:skill_message:5ff6311d
 6f289da80a62a2b2	3x1	翔劲脉	m:skill_message:5ffaa9f2
-268c3a27a68778ef	7x1	妮娅MULTI炸弹S	m:skill_message:6a0bc9d9
+268c3a27a68778ef	7x1	准MULTI炸弹S	m:skill_message:6a0bc9d9
 eccc59cdd99469e1	4.5x1	狙击术式R	m:skill_message:6a0da9c8
 920cf0ca19f66219	22x2	释放积蓄能量的特殊技能\n以巨大的破坏者加农炮狙击敌人	m:skill_message:6a1acfde
 800aa60e3efbe650	6.5x1	唤起者3	m:skill_message:6a1bf36f
@@ -1469,7 +1469,7 @@ bec18bd78bb314bb	10x1	冰霜攻击α	m:skill_message:6c9193bf
 66fab8a5709f8067	26x3	以主炮炮击，并全方位展开具有部分敌弹消除\n功能的护盾 护盾消除敌弹时，\n通过能量转换进行最多3次射击 持续3秒	m:skill_message:6c210944
 f0176de6ef8b127e	28x4	召唤搭载共鸣机构的等离子粒子炮的SP技能\n先以首击抢攻，随后转入强化状态\n梦幻闪耀的球体飞舞空中，弹开一切困难\n内部结构已为伙伴链接时的运用全面更新	m:skill_message:6c480906
 61543e1a34b9d9e0	8x1	光弹输出强化AIs4	m:skill_message:6c947803
-e47beab51e2f9f4e	9x1	妮娅MULTI射击S	m:skill_message:6ca8a131
+e47beab51e2f9f4e	9x1	准MULTI射击S	m:skill_message:6ca8a131
 657eac72fdc65f9c	8x1	光弹输出强化KSs4	m:skill_message:6cb61af4
 673359e6258e2688	25.5x4	1.专用★4下身主动技能「夜蝠」的\n使用次数增加1次，伤害上升12%\n2.战斗开始时填充30%的SP\n各效果每次出击只能发动1次	m:skill_message:6cb99dd1
 f060d50a8f73f2e7	8x1	为了花朵	m:skill_message:6cb526f6
@@ -1534,7 +1534,7 @@ ad7f902b96879dff	20x2	上身武装的防御力上升12%，\n主动技能的近�
 8631b444c8c3f9e8	8x1	防御冷却强化T/H1	m:skill_message:06e9dc23
 2de0d263058604b4	6.5x1	基础防御辅助2	m:skill_message:6e9f2bc5
 77c4f4d9473db6c7	20x2	电击耐性中幅上升，但重力耐性中幅减少\n移动速度上升，但最大HP减少	m:skill_message:6e9f801a
-f27fdf73d0cc68ab	5.5x1	FIXED妮娅3S	m:skill_message:6e15c14e
+f27fdf73d0cc68ab	5.5x1	FIXED准爆裂3S	m:skill_message:6e15c14e
 08e724a2ab5a62ef	25.5x3	展开对目标一齐扫射的OFE飞鸠\n使10m范围内的敌弹追踪性能无效化，速度性能上升\n持续5秒	m:skill_message:06e16eec
 6fd22e532a2f677c	28.5x3	专用★4上身主动技能「炼狱爆裂」的\n使用次数增加2次，战斗开始时填充30%的SP\n各效果每次出击只能发动1次	m:skill_message:6e51a88a
 05fcfbe96c08ae6d	6.5x1	奥罗拉De.	m:skill_message:6e54e93d
@@ -1688,13 +1688,13 @@ c4f96f8c6fff97c2	26.5x5	1.专用★4上身主动技能「夜叉车【八式】�
 a58f5a48a53a8989	11x1	压制射击	m:skill_message:7c252898
 fd45a8a723ea7196	9.5x1	加速加农炮H/U	m:skill_message:7c403245
 9a0af008abbebd30	6.5x1	特鲁弗3	m:skill_message:7c428349
-705b86121cc915ef	23x3	中弹时的伤害以最大HP的20%为上限，\n在0.5秒的受理时间内暂缓，之后每秒恢复1%\n异常状态造成的持续伤害不在此列	m:skill_message:7cb348e0
+705b86121cc915ef	23x3	保留中弹时的伤害，上限为最大HP的20%，\n经0.5秒判定时间后，每秒恢复1%\n异常状态造成的持续伤害不在此列	m:skill_message:7cb348e0
 0bd584b4eb92a437	8x1	圣杯王后	m:skill_message:7cbd322f
 0ffa665a55c8bfd6	26x2	重力属性的近战攻击主动技能使用次数上升\n适用于上身的武装技能	m:skill_message:7cc34414
 a14dba3bdfbf63dc	9x1	雾幻五月雨·缲火罗	m:skill_message:7ccaaf5a
 d30ce871b1d761a8	5.5x1	S属性强化G2	m:skill_message:7cd03806
 835912c1e24f046c	23.5x3	特定大型VICE登场时，射击攻击力上升20%，\nSP获得量增加，持续15秒\n此效果满足条件时可再次发动	m:skill_message:007cde3c
-997a07760e282976	6.5x1	FIXED妮娅4UP3	m:skill_message:7ce06c38
+997a07760e282976	6.5x1	FIXED准爆裂4UP3	m:skill_message:7ce06c38
 04e29ab61d8fa2bf	6.5x1	打破僵局的勇气2	m:skill_message:7cea9835
 078f5f71c4c7caaa	8.5x1	贯彻初衷【射击】2	m:skill_message:7cf9e192
 00ab7db341da01c1	{0} 14.5x1	前后垫步的无敌时间缩短{0}%	m:skill_message:07d0c86c
@@ -1900,7 +1900,7 @@ f7a06b5a8f83176f	18.5x3	使用SP技能时，近战攻击力上升10%，\n速度�
 37c31bbb4201ce7d	4.5x1	真剑拔击3	m:skill_message:8d3003db
 88108bfa18b47126	10.5x1	超越过去'	m:skill_message:8d168090
 5ffef7cc62e6a8ef	23.5x3	特定大型VICE登场时，重力攻击力上升40%，\nSP获得量增加，持续15秒\n此效果满足条件时可再次发动	m:skill_message:8d736425
-78d9bee38599ac28	5.5x1	FIXED妮娅2S	m:skill_message:8d851383
+78d9bee38599ac28	5.5x1	FIXED准爆裂2S	m:skill_message:8d851383
 933eae49af1c899d	28x2	召唤装有小型重力控制单元的双手剑的SP技能\n攻击动作中下滑可放出连续发射重力波的突刺	m:skill_message:8d873918
 33fc722c368cc0db	16x2	使异常状态「速度下降」无效化\n此效果不可叠加	m:skill_message:8d877180
 482f9a350a8bcba4	25x2	齐射多重冷冻光束的同时接近敌人，\n高举银莲·花，以浑身之力砸下	m:skill_message:8da6cfe0
@@ -1998,8 +1998,8 @@ d406ed93f8ff1959	4.5x1	瞄准大猎物3	m:skill_message:9a1a7232
 a242c91db6ddc044	25x2	耐性：燃烧/特大幅升　冷冻/特大幅减　电击/小幅减\n　燃烧攻击力上升90%，但防御力下降10%	m:skill_message:9a2bb686
 6191c2d29b422268	23.5x6	专用★4锤·闪耀花束系列及\n浇水壶系列的站立攻击第3段命中时，\nSP获得量增加，受到的伤害减少30%，\n使后仰、击飞、麻痹、昏厥无效化，\n逐渐恢复全体Actress的HP\n持续20秒 再次发动需要60秒冷却时间	m:skill_message:9a3e9395
 3cd2de87f925e05a	9x1	复原王牌	m:skill_message:9a5d977c
-1a3e0249ff7c9af2	7x1	妮娅MULTI炸弹R	m:skill_message:9a6be5a5
-0185ab532966188b	5.5x1	FIXED妮娅4R	m:skill_message:9a6cd97e
+1a3e0249ff7c9af2	7x1	准MULTI炸弹R	m:skill_message:9a6be5a5
+0185ab532966188b	5.5x1	FIXED准爆裂4R	m:skill_message:9a6cd97e
 be50f478228db892	22.5x3	将蓄力射击换装为可消除敌弹的特殊武装\n此攻击射出 4次 后，以相同动作重新装填\n站立射击的伤害上升7%	m:skill_message:9a6d3e9f
 ff4f5d1ebc936166	4.5x1	徒手心眼2	m:skill_message:9a6ed105
 20256498e5a1eaae	6.5x1	旋回射击：轰炸	m:skill_message:9a8ddb73
@@ -2021,7 +2021,7 @@ eab9385867c81cee	5x1	超枪的守护	m:skill_message:9aa105a2
 6371e0f1dec1247c	7x1	末日审判	m:skill_message:9ab4d4d1
 6689fa6ab32b0f99	6x1	自动修复	m:skill_message:9ac64587
 87ee6a00e70e80f0	24x3	站立射击的伤害上升15%，\n蓄力射击发射后3秒内获得15%伤害耐性\n适用于使用实弹的步枪	m:skill_message:9acef0d8
-6568448653c319b1	26x3	专用★4上身主动技能「FIXED妮娅4S」的\n使用次数增加1次，战斗开始时填充20%的SP\n各效果每次出击只能发动1次	m:skill_message:9ada45e5
+6568448653c319b1	26x3	专用★4上身主动技能「FIXED准爆裂4S」的\n使用次数增加1次，战斗开始时填充20%的SP\n各效果每次出击只能发动1次	m:skill_message:9ada45e5
 e5ccc2e3a6845567	24.5x2	装备长枪且HP在80%以上时，\n减少受到的伤害 满足条件时可再次发动	m:skill_message:9ae3b8a4
 23969942bcd86621	26x5	专用双手剑·叠刃、叠刃猎系列的\n站立攻击第3段命中时，SP获得量增加，\n闪避时的推进器消耗减少40%，受到的伤害减少30%，\n使后仰、击飞、麻痹、昏厥无效化\n持续20秒 再次发动需要60秒冷却时间	m:skill_message:9af1c0b1
 a7755676758badbe	28.5x3	专用★4下身主动技能「愚者群集之狂乱【鏖】」的\n使用次数增加2次，战斗开始时填充30%的SP\n各效果每次出击只能发动1次	m:skill_message:9af2d88f
@@ -2498,7 +2498,7 @@ e4ca2fdd3bb11101	28x2	相传委身于永见思稳之流便能超越物理法则�
 6d97adacc7cb4c30	28x3	展开可射击并消除部分敌弹的护盾单元\n全体Actress的SP获得值上升，每秒恢复1%的HP\n持续20秒	m:skill_message:30b88490
 dab9a5d32bf0e470	25x2	向正面展开速射压缩装填的微型导弹\n发射弹数增加	m:skill_message:30c10d11
 281fcc3facd11153	22.5x3	中弹致HP降至0时保留1点HP，3秒内屏蔽伤害，\n15秒内重力攻击力上升\n此效果每次出击只能发动1次	m:skill_message:30cb1c8e
-e3529f9e2d8d9287	26x3	专用★4上身主动技能「FIXED妮娅4S」的\n使用次数增加2次，战斗开始时填充30%的SP\n各效果每次出击只能发动1次	m:skill_message:30d38d6e
+e3529f9e2d8d9287	26x3	专用★4上身主动技能「FIXED准爆裂4S」的\n使用次数增加2次，战斗开始时填充30%的SP\n各效果每次出击只能发动1次	m:skill_message:30d38d6e
 62244b39fdf96ac2	17.5x2	使用实弹时射击攻击力中幅上升\n此效果仅 巽 龙子 可发挥	m:skill_message:30d448db
 345661f2ed9be02c	19.5x2	使用实弹时射击攻击力中幅上升\n此效果仅 比良坂 夜露 可发挥	m:skill_message:30f62a2c
 89e346b90e2133d4	7x1	B类星体UP3	m:skill_message:30f329ef
@@ -2775,7 +2775,7 @@ d6ec355636c1f446	7.5x1	刚性射击强化B/2	m:skill_message:50ca7f7f
 38b06cea07cf09be	10.5x1	冷冻耐性上升10%	m:skill_message:50d62ab6
 b88cec98efc9722e	7x1	套牛索UP3	m:skill_message:050dc88a
 0f67014db701e86f	26x1	远程武器的射击攻击力上升6%，电击攻击力上升3%	m:skill_message:50dfbcbc
-79c1465594cbfaf6	5.5x1	FIXED妮娅3R	m:skill_message:50e1fcbf
+79c1465594cbfaf6	5.5x1	FIXED准爆裂3R	m:skill_message:50e1fcbf
 53f25a6936e60c22	4x1	防御术式	m:skill_message:50e79cae
 caacd254a1f878f0	26.5x3	射出冷冻多重光束\n每次发动SP最多可使用2次\n随Actress上限解放，使用次数最多增至3次	m:skill_message:50ebe569
 82ca898393179a73	26x2	下身主动技能的使用次数增加1次，\n下身主动技能的冷却时间缩短5%	m:skill_message:50ecd81f
@@ -2945,7 +2945,7 @@ d164d4ef6916a55e	22.5x3	中弹致HP降至0时保留1点HP，3秒内屏蔽伤害�
 e41bae13ce5a306b	8x1	光弹输出强化SRs4	m:skill_message:61c0df9c
 c1321e71a8ee3e0a	4.5x1	九死一生3	m:skill_message:61c9c9c6
 2bd69bbad6947473	29x5	1.专用★4上身主动技能「绯红飞鸠」\n的使用次数增加1次\n2.特定大型VICE登场时，使后仰、击飞、麻痹、昏厥\n无效化，受到的伤害减少50%\n持续15秒，「2」的效果满足条件时可再次发动	m:skill_message:061c204c
-31a915e13aed4fb0	25.5x5	1.上身主动技能「FIXED妮娅S」发动时，\n进行追加射击\n2.特定大型VICE登场时，高速移动的推进器消耗\n减少30%，使8m范围内的敌弹追踪性能无效化\n持续15秒，「2」的效果满足条件时可再次发动	m:skill_message:61c777ae
+31a915e13aed4fb0	25.5x5	1.上身主动技能「FIXED准爆裂S」发动时，\n进行追加射击\n2.特定大型VICE登场时，高速移动的推进器消耗\n减少30%，使8m范围内的敌弹追踪性能无效化\n持续15秒，「2」的效果满足条件时可再次发动	m:skill_message:61c777ae
 34acd21f42fa848b	26x4	1.下身主动技能「暖心照护」的\n使用次数增加1次\n2.每次移动到偶数区域时，填充15%的SP\n「2」的效果满足条件时可再次发动	m:skill_message:61c81704
 d3c129a2c2f4870b	6x1	慈心的同调H1	m:skill_message:61cbe631
 80458ff4a99a4405	23x1	以具备变形机构的自立型飞鸠进行实弹攻击	m:skill_message:61d995c5
@@ -3109,7 +3109,7 @@ a2dc1f0363d4bdd8	27x3	每次移动到奇数区域时，填充50%的SP槽，\n每
 b608d07936507390	8.5x1	闪耀星星R	m:skill_message:73f0bb66
 dc3f50d6fa3e6261	7x1	黄泉津大神	m:skill_message:73f721ca
 ebe6740d3307ab49	8x1	枪骑兵SG	m:skill_message:73f83828
-ffc7b3cc5872dfe2	5x1	FIXED妮娅S	m:skill_message:74a7fb90
+ffc7b3cc5872dfe2	5x1	FIXED准爆裂S	m:skill_message:74a7fb90
 f0c0de4bb4914e69	9x1	爆破切割者	m:skill_message:74acf949
 8255949f82ce638b	10.5x1	可爱奇迹S	m:skill_message:74b1ba97
 bfb4b23ccd94425d	24x4	1.专用★4上身主动技能「一齐射击S」的\n使用次数增加1次，伤害上升12%\n2.战斗开始时填充30%的SP\n各效果每次出击只能发动1次	m:skill_message:74b1d00b
@@ -3453,7 +3453,7 @@ ff66e771ee8d381d	8x1	实弹输出强化IAs4	m:skill_message:0115cc9a
 e08c5adb05dfbb57	24x5	1.专用★4上身主动技能「机动滑膛炮S」\n的使用次数增加1次，伤害上升5%\n2.每次移动到偶数区域时，每秒填充1.4%的SP，\n 使12m范围内的敌弹追踪性能无效化 效果时间10秒\n 「2」的效果满足条件时可再次发动	m:skill_message:0115d395
 f014b1c4ddd08882	7.5x1	步枪·妨碍思考2	m:skill_message:116c1507
 df3f33672ec6a764	8x1	马鞭草绽放	m:skill_message:116de490
-dec8809bfe509225	21.5x4	1.上身主动技能「FIXED妮娅2S」发动时，\n进行追加射击\n2.战斗开始时填充20%的SP\n「2」的效果每次出击只能发动1次	m:skill_message:116e00c6
+dec8809bfe509225	21.5x4	1.上身主动技能「FIXED准爆裂2S」发动时，\n进行追加射击\n2.战斗开始时填充20%的SP\n「2」的效果每次出击只能发动1次	m:skill_message:116e00c6
 cb735449a9ddfdcb	5.5x1	最大HP强化1	m:skill_message:118b2702
 2c2cde6e57ae2ad7	23.5x3	特定大型VICE登场时，射击攻击力上升10%，\n高速移动的推进器消耗减半，持续15秒\n此效果满足条件时可再次发动	m:skill_message:119c1333
 20cee13df023c36d	8x1	光弹输出强化ABs4	m:skill_message:119c3789
@@ -4056,7 +4056,7 @@ ebb09103892b0df4	6x1	冷冻耐性治疗	m:skill_message:882dab8d
 15aaedb9ae0eee06	20.5x2	使用实弹时射击攻击力中幅上升\n此效果仅 兼志谷 星 可发挥	m:skill_message:884a4d49
 e7e78308b5c10760	7x1	B类星体UP2	m:skill_message:884f4e8a
 e58dddbd759b8cc6	8x1	防御冷却强化B/E4	m:skill_message:885e4caf
-e0afea5beadbec9b	26x3	专用★4上身主动技能「FIXED妮娅4S」的\n使用次数增加1次，战斗开始时填充25%的SP\n各效果每次出击只能发动1次	m:skill_message:886fea0b
+e0afea5beadbec9b	26x3	专用★4上身主动技能「FIXED准爆裂4S」的\n使用次数增加1次，战斗开始时填充25%的SP\n各效果每次出击只能发动1次	m:skill_message:886fea0b
 66ce1f8d1df190d2	28x4	1.专用★4上身主动技能「爆裂导弹S」的\n使用次数增加1次，伤害上升12%\n2.战斗开始时填充30%的SP\n「2」的效果每次出击只能发动1次	m:skill_message:892b4df7
 4cf88cbc252ec128	8x1	刚性冷却强化B/F3	m:skill_message:893a8c93
 c2b3e05f0b26c4b1	7x1	盖尔丝科格尔	m:skill_message:894a099a
@@ -4481,7 +4481,7 @@ f55e54abe38fdce6	8x1	刚性冷却强化B/G1	m:skill_message:7252b165
 55c0126d17f71450	21.5x2	使用者的重力攻击力和速度性能上升，\n高速移动的推进器消耗减少 持续20秒	m:skill_message:7293fdb0
 3fe6a16b22a0d5e8	26x1	远程武器的射击攻击力上升6%，燃烧攻击力上升3%	m:skill_message:7303a255
 bb7b4df18aba56c9	2x1	白银	m:skill_message:7345a85a
-402d3873a3f41d85	25.5x5	1.上身主动技能「FIXED妮娅S」发动时，\n进行追加射击\n2.特定大型VICE登场时，高速移动的推进器消耗\n减少40%，使10m范围内的敌弹追踪性能无效化\n持续15秒，「2」的效果满足条件时可再次发动	m:skill_message:7372d840
+402d3873a3f41d85	25.5x5	1.上身主动技能「FIXED准爆裂S」发动时，\n进行追加射击\n2.特定大型VICE登场时，高速移动的推进器消耗\n减少40%，使10m范围内的敌弹追踪性能无效化\n持续15秒，「2」的效果满足条件时可再次发动	m:skill_message:7372d840
 d455d88eec16e086	24.5x3	使全体队员10m范围内的敌弹追踪性能无效化，\n自身的燃烧攻击力和速度性能上升 持续10秒\n以终结动作投掷榴弹	m:skill_message:7445a760
 5dd12277fbe4de8e	27x2	召唤装备于双臂的Ex-Arm加农炮的SP技能\n将连击中分散产生的能量收束并射出	m:skill_message:07449baa
 dda01f8bfc58d832	7.5x1	狙击·妨碍思考3	m:skill_message:7552adf4
@@ -4630,7 +4630,7 @@ b9823ddfafc605bb	8x1	防御冷却强化B/G4	m:skill_message:9960d8fa
 10cf94aa6cfa3e44	20x1	装备双手剑时，近战攻击力上升15%	m:skill_message:9982d4fe
 8b00909360f6c2c8	21x2	蓄力射击变为放射光束\n射出后2.5秒内获得25%伤害耐性	m:skill_message:10122ba5
 798229f245e4f42f	‰ 28.5x4	1.专用★4下身主动技能「‰带来辉光者」\n发动时，进行追加的斩击攻击\n2.SP槽达到100%时，恢复全体Actress最大HP的5%\n各效果满足条件时可再次发动	m:skill_message:10167c95
-672f5e2caa462528	5x1	FIXED妮娅2	m:skill_message:10522b3a
+672f5e2caa462528	5x1	FIXED准爆裂2	m:skill_message:10522b3a
 d3e225ce670d268b	21x2	使用能量弹时射击攻击力中幅上升\n此效果仅 须贺 乙莉 可发挥	m:skill_message:10693de7
 496e1e06706379af	10.5x1	电击耐性上升10%	m:skill_message:10894b9e
 eb00a73f75842847	5x1	苟且偷生的猪	m:skill_message:10959d60
@@ -4794,7 +4794,7 @@ d78ad0cc1867f9d3	27.5x2	请求炮击进行支援射击，附加重力耐性下�
 9c22fb315dc21cac	8x1	实弹输出强化RMs4	m:skill_message:62508fd3
 ebeecf6eb737c7ee	7x1	追线者UP2	m:skill_message:63692afd
 c1b1c3195e05f56e	24x2	星守之力与武装融合，化作全新光芒的SP技能\n清净之剑连续放出的剑闪讨伐敌人	m:skill_message:63987c54
-56e7dcd8b4844c10	9x1	妮娅爆裂光束	m:skill_message:64615bc8
+56e7dcd8b4844c10	9x1	准爆裂光束	m:skill_message:64615bc8
 4d5e41187aa30a38	8.5x1	重装作业3	m:skill_message:64720dc5
 953631050fc1c44f	‰ 29x5	1.下身主动技能「‰爱上兔兔」的\n使用次数增加1次\n2.特定大型VICE登场时，使后仰、击飞、麻痹、昏厥\n无效化，受到的伤害减少50%\n持续15秒，「2」的效果满足条件时可再次发动	m:skill_message:64729b50
 e9c05c735866d063	5.5x1	SP转换效率2	m:skill_message:64825d97
@@ -5668,7 +5668,7 @@ c759537d97174b9c	25x2	打出震脚的波状攻击，使用者的速度性能上�
 d8f24625b68090af	9.5x1	指令：突击扫射R	m:skill_message:a613dc1f
 11419562864684f1	27.5x2	为普通射击附加冷冻耐性下降效果，SP获得量增加\n机动力上升，减少高速移动的推进器消耗，持续20秒	m:skill_message:a614d8d5
 43a92b89dfbbc27d	9x1	焰陀螺【送往净土】	m:skill_message:a615bc0e
-37037ff06c25b628	5.5x1	FIXED妮娅4S	m:skill_message:a622b82b
+37037ff06c25b628	5.5x1	FIXED准爆裂4S	m:skill_message:a622b82b
 5f80c46833dadf2e	27.5x3	专用★4下身主动技能「支援&武装S」的\n使用次数增加1次，战斗开始时填充20%的SP\n各效果每次出击只能发动1次	m:skill_message:a636db1d
 287cceeef8331aee	8x1	射击形态变更AAs4	m:skill_message:a679eda0
 182ea6889a1b2270	26x5	释放支持连续释放形式的治疗放大器，\n在规定的射出阶段恢复全体Actress的HP，\n使最大12m范围内的敌弹追踪性能无效化 持续6秒\n影响范围随射出阶段扩大\n在规定时间内连续输入，即可以高输出释放	m:skill_message:a0680a5e
@@ -5953,7 +5953,7 @@ fa6899a3d630ad71	22.5x2	上身主动技能的射击攻击力上升15%，\n电击
 9fa9f83a58969a01	9.5x1	幻影之刃1	m:skill_message:b1b12f80
 b972799a1fe9a41e	9x1	燃烧装甲追加【速】	m:skill_message:b1bccfc6
 9504f5afe34540fd	26.5x4	1.SP槽达到100%时，全体Actress的电击攻击力上升，\n持续10秒\n2.特定大型VICE登场时，填充20%的SP槽\n各效果满足条件时可再次发动	m:skill_message:b1bddf62
-1aa6d40c8311cf0a	5.5x1	FIXED妮娅2R	m:skill_message:b1cb72d6
+1aa6d40c8311cf0a	5.5x1	FIXED准爆裂2R	m:skill_message:b1cb72d6
 d5681e47ceae13dc	9x1	加速装备追加/B	m:skill_message:b1d0cfa1
 d0825b3badc7ef86	6x1	狂澜之心F1	m:skill_message:b1d6bb55
 407a4a760a0e1089	5.5x1	强蓄力一击2	m:skill_message:b1d8a2bc
@@ -6089,7 +6089,7 @@ a3de45a5095520e1	16x2	6连射冷冻实弹导弹\n经过升级，破坏力有所�
 727c7a6a83660b62	8.5x1	F组件追加/T	m:skill_message:b36de103
 8ee46a87772c8136	5.5x1	C属性强化E1	m:skill_message:b37c6b7f
 1e7c17dfad148c34	26.5x4	HP在50%以下时，生成具有部分敌弹消除功能的\n环绕单元，使10m范围内的追踪性能无效化，\nHP恢复20% 持续30秒\n再次发动需要60秒冷却时间	m:skill_message:b38b6200
-d537e7d0aeb8456c	26x3	专用★4下身主动技能「妮娅MULTI炸弹S」的\n使用次数增加2次，战斗开始时填充30%的SP\n各效果每次出击只能发动1次	m:skill_message:b41da51d
+d537e7d0aeb8456c	26x3	专用★4下身主动技能「准MULTI炸弹S」的\n使用次数增加2次，战斗开始时填充30%的SP\n各效果每次出击只能发动1次	m:skill_message:b41da51d
 97cfd7b09c6cc6a8	10x1	力量臂【贯手】	m:skill_message:b41f5110
 65b3b79edd6c7f45	26x6	专用★4双手剑·神器大丁草系列及\n神器绽放·大丁草系列的\n站立攻击第3段命中时，SP获得量增加，\n闪避时的推进器消耗减少40%，受到的伤害减少10%，\n使后仰、击飞、麻痹、昏厥无效化\n持续20秒，再次发动需要90秒冷却时间	m:skill_message:b45ec698
 4fb7300fbfc9081a	5x1	强子炮	m:skill_message:b48aa2d4
@@ -6243,7 +6243,7 @@ a62b6309eefdf0d7	7.5x1	PH双枪强化2	m:skill_message:b0210008
 c141b3c3287f63be	8x1	深层	m:skill_message:b445034d
 08158dd1213d1a51	5.5x1	S输出强化G2	m:skill_message:b507402e
 6e949a78a8243381	17.5x2	使用实弹时射击攻击力中幅上升\n此效果仅 莉莉·S 可发挥	m:skill_message:b508060e
-9b1043eafae1a430	26x2	照射压缩妮娅爆裂的SP技能\n对准敌人的坐标位置，以高压缩能量进行空间爆破	m:skill_message:b677685e
+9b1043eafae1a430	26x2	照射压缩准爆裂的SP技能\n对准敌人的坐标位置，以高压缩能量进行空间爆破	m:skill_message:b677685e
 ff2a3cf1797a5d3e	8x1	射击输出强化B/E3	m:skill_message:b851232b
 fc1fe2fb229d241d	6x1	首演	m:skill_message:b1463849
 aa43611e96e12e14	7x1	双手剑强化AKs2	m:skill_message:b2204239
@@ -6326,7 +6326,7 @@ f2fd22f130060ead	4.5x1	延迟发动1	m:skill_message:bb36f6ca
 4e0fa3fb325a0ac6	8x1	恢复支援特化UAs1	m:skill_message:bb37a8ea
 11779104dfef5845	6.5x1	慈悲一闪1	m:skill_message:bb44f532
 e6137bce2246d429	7x1	快速作业	m:skill_message:bb61bda6
-b0c5b4fb092424c7	21.5x4	1.上身主动技能「FIXED妮娅2S」发动时，\n进行追加射击\n2.战斗开始时填充30%的SP\n「2」的效果每次出击只能发动1次	m:skill_message:bb67c84d
+b0c5b4fb092424c7	21.5x4	1.上身主动技能「FIXED准爆裂2S」发动时，\n进行追加射击\n2.战斗开始时填充30%的SP\n「2」的效果每次出击只能发动1次	m:skill_message:bb67c84d
 5fbf4a35b5af4c81	5.5x1	最大HP强化3	m:skill_message:bb82ef89
 e34b0f3e8461b817	23.5x3	特定大型VICE登场时，射击攻击力上升20%，\n高速移动的推进器消耗减半，持续15秒\n此效果满足条件时可再次发动	m:skill_message:bb95dbb8
 ed75409d5cd56ff6	29x3	召唤搭载共鸣机构的打桩单元的SP技能\n无尽释放的无数新星爆炸将驱逐一切恶意\n内部结构已为伙伴链接时的运用全面更新	m:skill_message:bb498e07
@@ -6655,13 +6655,13 @@ f8e5527a8ebe3360	22.5x3	每次移动到偶数区域时填充15%的SP槽，\n近�
 6c68d5a594f8bcba	6x1	未开放技能	m:skill_message:c40f2f85
 17b92fd4467de32b	28x3	以联动型加农炮单元自动扫射\n狙击枪的后坐力减少，使后仰·击飞·昏厥·麻痹\n无效化，受到的伤害减少 持续9秒	m:skill_message:c42d4ee9
 b5cfef1a1131d74f	28x5	专用★4狙击枪·神器飞廉及\n神器飞廉αV系列进行装填时，\n展开具有部分敌弹消除功能的护盾，\n蓄力射击的伤害上升10% 持续5秒\n此效果在垫步衍生的特殊装填中不会发动	m:skill_message:c44ce7a0
-cae438975242d807	6.5x1	FIXED妮娅4UP2	m:skill_message:c45c0b5d
+cae438975242d807	6.5x1	FIXED准爆裂4UP2	m:skill_message:c45c0b5d
 5fd3081da6c9a2bc	10x1	热力快车	m:skill_message:c46a9e66
 c63f637f2da93b43	7x1	娃娃脸	m:skill_message:c46bebe4
 b05580b338302b28	5.5x1	S属性强化G3	m:skill_message:c46c5f63
 e226a2b9b67adec6	6x1	南十字星	m:skill_message:c50cced4
 898c63e41e2e15f7	7.5x1	手部导弹R	m:skill_message:c50e781c
-fa00982354f970f2	10x1	压缩妮娅	m:skill_message:c52eac23
+fa00982354f970f2	10x1	压缩准爆裂	m:skill_message:c52eac23
 d02e66f6091034b1	8x1	小队防护支援VGs2	m:skill_message:c53d03c2
 c7cdba366be69b22	7.5x1	动力滑移3	m:skill_message:c53f3dbc
 0b33b16f3bc646a3	7.5x1	夜蝠UP1	m:skill_message:c53ffa4c
@@ -6788,7 +6788,7 @@ f8da6aa9ccd9d3c8	9x1	EX推进器2 DESC	m:skill_message:c8921a5a
 57af6a171ab7f1e7	28x5	专用★4下身主动技能「雷霆一击S」发动时，\n进行追加射击\n自身的速度性能上升30%，高速移动的推进器消耗\n减少80%，减少中弹时的伤害\n追加效果的时间取决于该主动技能	m:skill_message:c9134ddc
 1710b695e3b5ec21	8.5x1	E组件追加/B	m:skill_message:c9257cd0
 780bf00d599e16ea	5.5x1	暮色鹤翼3	m:skill_message:c14802d0
-f655dc5e8f13ebe0	28x4	1.每次移动到奇数区域时，填充40%的SP槽，\n　受到最大HP5%的伤害\n2.HP在40%以下时，近战攻击力上升15%\n　HP恢复后效果消失 「2」的效果满足条件时可再次发动	m:skill_message:c17762d8
+f655dc5e8f13ebe0	28x4	1.每次移动到奇数区域时，填充40%的SP槽，\n但会受到最大HP5%的伤害\n2.HP在40%以下时，近战攻击力上升15%\nHP恢复后效果消失 「2」的效果满足条件时可再次发动	m:skill_message:c17762d8
 afeba740a56768eb	5.5x1	S输出辅助G2	m:skill_message:c20070b8
 a9d30c0ac80cf01d	8.5x1	猛攻者/B+	m:skill_message:c022267e
 c6e56f8cfe69aff8	8x1	冰霜穿刺β	m:skill_message:c26450c0
@@ -6873,7 +6873,7 @@ a3eb75eb48edda90	7.5x1	挑战者【气息】2	m:skill_message:cb94fcc4
 17d08fca32a73b6f	20x2	下身武装的最大HP上升9%，\n主动技能的近战攻击力上升3%	m:skill_message:cb267e5b
 35940f9bd9d2b244	9x1	双手大剑HV	m:skill_message:cb445f4d
 1957d1df163836a5	8.5x1	打击定制强化2	m:skill_message:cb000456
-8d1062ff55e0ebd7	25.5x4	1.每次移动到奇数区域时，填充50%的SP槽，\n但会受到最大HP5%的伤害\n2.特定大型VICE登场时，冷冻攻击力上升\n持续20秒 各效果满足条件时可再次发动	m:skill_message:cb520c97
+8d1062ff55e0ebd7	25.5x4	1.每次移动到奇数区域时，填充50%的SP槽，\n　受到最大HP5%的伤害\n2.特定大型VICE登场时，冷冻攻击力上升\n持续20秒 各效果满足条件时可再次发动	m:skill_message:cb520c97
 d1c4c56e4732704f	4.5x1	防炎重槌2	m:skill_message:cb613e6d
 a7f2d19c15f2e028	7x1	双枪射手	m:skill_message:cb628dc7
 05defe773b9bc308	5.5x1	C输出辅助H3	m:skill_message:cb5397cb
@@ -6885,7 +6885,7 @@ c1fd35a092e35597	9x1	妖夜慌踪	m:skill_message:cb692458
 19682957b84611ce	4.5x1	九死一生1	m:skill_message:cbc0014d
 6a7fa1030f33e548	6x1	慈心的同调H3	m:skill_message:cbc22eba
 94e524742e8d6026	9.5x1	爆裂射手Fα	m:skill_message:cbccfcab
-d1eed88ea8b1d887	25.5x5	1.上身主动技能「FIXED妮娅S」发动时，\n进行追加射击\n2.特定大型VICE登场时，高速移动的推进器消耗\n减少50%，使12m范围内的敌弹追踪性能无效化\n持续15秒，「2」的效果满足条件时可再次发动	m:skill_message:cbcebf25
+d1eed88ea8b1d887	25.5x5	1.上身主动技能「FIXED准爆裂S」发动时，\n进行追加射击\n2.特定大型VICE登场时，高速移动的推进器消耗\n减少50%，使12m范围内的敌弹追踪性能无效化\n持续15秒，「2」的效果满足条件时可再次发动	m:skill_message:cbcebf25
 819490e5776dc89c	16.5x2	射出重力多重光束\n射出后5秒内，速度性能上升	m:skill_message:cbcefc7b
 55d4be4f4c6a44cb	28.5x2	发射装备于肩部的滑膛炮 命中时以爆风波及敌人\n炮弹附加燃烧耐性下降效果 效果率上升	m:skill_message:cbd1ed3b
 ffb09ac2d07b6d35	16.5x1	麻痹状态中受到的伤害减少10%	m:skill_message:cbd35c93
@@ -7094,7 +7094,7 @@ c62a28ea92b54913	26.5x3	1.每次移动到奇数区域时，填充40%的SP槽\n2.
 8fbacb1bde521775	7x1	网斗士	m:skill_message:d6b5e776
 f87e2e6b0756d9cd	4.5x1	防卫本能2	m:skill_message:d6c02078
 51a29b9e6107fcdc	7x1	棱镜爆闪	m:skill_message:d06df50d
-abd9f9f18345a85b	6.5x1	FIXED妮娅4UP1	m:skill_message:d6e9a4b3
+abd9f9f18345a85b	6.5x1	FIXED准爆裂4UP1	m:skill_message:d6e9a4b3
 0d4ee2ee76150610	20x2	上身武装的防御力上升9%，\n主动技能的近战攻击力上升3%	m:skill_message:d6e65c6f
 e9a7c47752f252f9	28.5x3	专用★4上身主动技能「炼狱爆裂」的\n使用次数增加1次，战斗开始时填充25%的SP\n各效果每次出击只能发动1次	m:skill_message:d6edcfef
 ea5fe38140d5dd04	28x5	专用★4狙击枪·神器飞廉及\n神器飞廉αV系列进行装填时，\n展开具有部分敌弹消除功能的护盾，\n蓄力射击的伤害上升15% 持续5秒\n此效果在垫步衍生的特殊装填中不会发动	m:skill_message:d6f9484e
@@ -7779,7 +7779,7 @@ b40eef1ecdc99e10	21x3	将蓄力射击变更为以白刃突袭的形态，\n射�
 482419501d3aa4eb	25x3	星守之力与武装融合，引向更强光芒的SP技能\n超越容器的彼岸花之力以主人的热情灭除黑暗\n可随时压缩剩余能量并一齐释放	m:skill_message:e340df97
 e2b182073ffc22af	24x2	展开防御型飞鸠，大幅减少伤害\n也可用单元本体攻击 持续19秒	m:skill_message:e381eb5b
 93d72b19d808b1d6	25x1	向正面展开速射压缩装填的微型导弹	m:skill_message:e386cd78
-0144feb4db74268c	25.5x5	1.上身主动技能「FIXED妮娅3S」发动时，\n进行制导爆破的追加射击\n2.特定大型VICE登场时，高速移动的推进器消耗\n减少50%，使12m范围内的敌弹追踪性能无效化\n持续15秒  「2」的效果满足条件时可再次发动	m:skill_message:e456babd
+0144feb4db74268c	25.5x5	1.上身主动技能「FIXED准爆裂3S」发动时，\n进行制导爆破的追加射击\n2.特定大型VICE登场时，高速移动的推进器消耗\n减少50%，使12m范围内的敌弹追踪性能无效化\n持续15秒  「2」的效果满足条件时可再次发动	m:skill_message:e456babd
 8eb7f1f3500008e8	6x1	敏捷的同调E2	m:skill_message:e461ad7a
 1066ee47edabbc4f	5.5x1	S输出强化F2	m:skill_message:e466b553
 dbfd851570dd5d6e	25x1	以换装特殊弹仓的专用步枪进行高输出射击	m:skill_message:e0467ff8
@@ -7810,7 +7810,7 @@ d5e1170cb2815343	25x1	以蓄力型激光加农炮单元进行一齐扫射	m:skil
 77bbce2069cc35f6	20x1	连续发射会扩散为多枚的收束导弹	m:skill_message:e904fbfd
 51790a8230c8d184	9x1	明亮类星体	m:skill_message:e915c1d3
 97cf9111cbbd9f7a	26x3	专用★4下身主动技能「旋回射击：疾风」的\n使用次数增加2次，战斗开始时填充30%的SP\n各效果每次出击只能发动1次	m:skill_message:e0942e49
-53753c8365407900	4.5x1	FIXED妮娅	m:skill_message:e970c329
+53753c8365407900	4.5x1	FIXED准爆裂	m:skill_message:e970c329
 fd6ad333df604dcb	26.5x3	受到会使HP归0的攻击时保留1点HP，2秒内屏蔽伤害，\n速度性能上升30%，高速移动的推进器消耗无效化\n持续10秒，此效果每次出击只能发动1次	m:skill_message:e973e27d
 20ee1217da52822f	9x1	坍缩刃/U	m:skill_message:e1970afc
 301b157df22eebd6	28x2	中弹后0.7秒内，使受到的伤害无效化\n每次出击发动1次 效果生效中的中弹不计为完全回避失败	m:skill_message:e2129cdf
@@ -7846,7 +7846,7 @@ a4d5213a6521de91	6.5x1	自律恢复功能4	m:skill_message:e42941f0
 b433c0a83881db0c	25x1	向正面一齐发射多门激光炮与螺旋状光束	m:skill_message:e54477fb
 c8a82306b76231b4	28x2	召唤尖端采用最高硬度钢的重型长枪的SP技能\n挟重量刺出的这杆枪，世间无物不可贯穿	m:skill_message:e70248f5
 b93dfe8f54b0d931	19.5x3	每次移动到奇数区域时SP获得量增加25%\n效果时间20秒　不与相同效果叠加\n满足条件时可再次发动	m:skill_message:e76305c6
-e7a0d1c78708a441	24x2	将小型化的控制部件分离合体并设置在前方\n连续照射冷冻效果的妮娅爆裂	m:skill_message:e78449a4
+e7a0d1c78708a441	24x2	将小型化的控制部件分离合体并设置在前方\n连续照射冷冻效果的准爆裂	m:skill_message:e78449a4
 45d9311d5bb4cbec	26x3	下身主动技能「海豚回声」的\n使用次数增加1次，战斗开始时填充20%的SP\n各效果每次出击只能发动1次	m:skill_message:e79258cc
 8bb17e3eee986e9b	6x1	电击输出变性	m:skill_message:e79489e4
 20b32ebe35f666f9	18.5x2	火箭炮的弹道射程延长3m\n站立射击时有效 此效果不可叠加	m:skill_message:e82944a6
@@ -8143,7 +8143,7 @@ f5e45056491e5932	22.5x2	上身主动技能的近战攻击力上升15%，\n燃烧
 0bd2190f5c849f61	8x1	彩虹弹	m:skill_message:f3a79791
 4506899588765897	21x1	装备步枪时，射击攻击力上升25%	m:skill_message:f3aba042
 8e8af475895ba241	19x1	HP全满时，近战攻击力上升5%	m:skill_message:f03b4f7d
-3c32b590b81d2f56	5x1	FIXED妮娅3	m:skill_message:f3c2f9f7
+3c32b590b81d2f56	5x1	FIXED准爆裂3	m:skill_message:f3c2f9f7
 a8fad7e3b3940ff4	7x1	OFE飞鸠/LS	m:skill_message:f3d9e7ea
 e9ddd531f06e14d7	27.5x3	专用★4上身主动技能「火山炸裂UG」的\n使用次数增加1次，战斗开始时填充25%的SP\n各效果每次出击只能发动1次	m:skill_message:f3d36adf
 658055640d7bdf8f	7x1	野兽咆哮	m:skill_message:f3d4904b
@@ -8215,7 +8215,7 @@ cea8e515f899c46c	8.5x1	近战助推器1	m:skill_message:f7caf244
 59a02db2c373f27b	10.5x1	碎片闪光'	m:skill_message:f7d6d3f0
 e6d2361d3e5ce8dc	18x2	ENIG-ORG-1 DESC\n如发现本技能请向负责人报告	m:skill_message:f7d17d91
 63915d9333970514	8x1	机斗重炮【辉阳】	m:skill_message:f7db1361
-87af1e824dde3dc6	6.5x1	妮娅MULTI炸弹	m:skill_message:f7dcf160
+87af1e824dde3dc6	6.5x1	准MULTI炸弹	m:skill_message:f7dcf160
 6bd940848ce0f46a	18x2	ENIG-FAC-2 DESC\n如发现本技能请向负责人报告	m:skill_message:f7ecedfc
 66f0a82dd9315352	29x2	重现外传机所用崩坏兵装的炸弹\n爆风附带攻击力和冷冻耐性下降效果，但效果值较低	m:skill_message:f7f82836
 02b5bc63bfd80000	26x3	特定大型VICE登场时，射击攻击力上升10%，\n使自身10m范围内的敌弹追踪性能无效化，持续15秒\n此效果满足条件时可再次发动	m:skill_message:f8a1a55a
@@ -8249,7 +8249,7 @@ df2c0fd13662b58b	21x2	使用能量弹时射击攻击力中幅上升\n此效果�
 aaf3b5718b395e9e	11x1	手枪专精	m:skill_message:f11dd951
 6a85db83d58b3016	4.5x1	术弹扫射R	m:skill_message:f14efdbc
 7f5fb87d4fa85d62	6x1	露拂【神鸣】	m:skill_message:f15dc264
-61fb95254d88450d	8.5x1	妮娅MULTI射击	m:skill_message:f17f9988
+61fb95254d88450d	8.5x1	准MULTI射击	m:skill_message:f17f9988
 81d9577eda113c3e	24.5x3	SP槽达到100%时，使全体队员的后仰·击飞·昏厥\n与麻痹无效化，并大幅减少受到的伤害\n持续15秒 可再次发动	m:skill_message:f19d9d0a
 024a671fc3bf8619	9x1	弄蛇人	m:skill_message:f19ee0f0
 fdf62d3f5274798f	7x1	N眷属UP3	m:skill_message:f22a217c
@@ -8493,7 +8493,7 @@ c59bb1e2b022dbd3	26x3	下身主动技能「毁灭者SAD」的\n使用次数增�
 fd7db0e958c1de17	7x1	耐重力场	m:skill_message:fa3502d8
 da4c4052f31225c5	8x1	刚性冷却强化T/G2	m:skill_message:fa5260dc
 17ae835aec30ad85	10x1	甜蜜而克己	m:skill_message:fa45954f
-fb3f494854fb3c95	24x2	将小型化的控制部件分离合体并设置在上空\n连续照射燃烧效果的妮娅爆裂	m:skill_message:faa4e4ce
+fb3f494854fb3c95	24x2	将小型化的控制部件分离合体并设置在上空\n连续照射燃烧效果的准爆裂	m:skill_message:faa4e4ce
 37ab036433de70ad	29.5x2	召唤射击单元的SP技能，其原型为\n「哥特式魔法少女 ～缔结契约～」中登场的射击	m:skill_message:fabb320f
 a3028544bf9e294f	26x1	远程武器的射击攻击力上升2%，电击攻击力上升1%	m:skill_message:fad67437
 6f17476a9b85f430	26.5x2	下身主动技能的使用次数增加1次，\n下身主动技能的冷却时间缩短15%	m:skill_message:fae51094
@@ -8580,7 +8580,7 @@ c24abb468bb754f4	2x1	春雷	m:skill_message:fd3e66fd
 07f40b19e3be4d0d	6.5x1	射击攻击强化1	m:skill_message:fd96bd74
 b61fedd92f368202	‰ 26x3	上身主动技能「‰蔓藤打击」的\n使用次数增加2次，战斗开始时填充30%的SP\n各效果每次出击只能发动1次	m:skill_message:fd206ddd
 b12386db6dc1c6d9	7x1	冷冻弹仓追加/T	m:skill_message:fd267f34
-377bd26b31fb4a18	9.5x1	妮娅爆裂光束'	m:skill_message:fd680a72
+377bd26b31fb4a18	9.5x1	准爆裂光束'	m:skill_message:fd680a72
 cb4dc4791793e774	7.5x1	饥渴精神3	m:skill_message:fd714b98
 9b643fa01cf2cbc0	6.5x1	生存防卫机构3	m:skill_message:fd2222e3
 4f54bc7d33d0b4e9	21x2	狙击步枪的射击伤害增加\n此效果不可叠加	m:skill_message:fd034199

@@ -15,7 +15,7 @@ RUBY = re.compile(r"\s*<rt>.*?</rt>\s*|</?(?:ruby|rb)>", re.S)
 TOKEN = re.compile(
     PLACEHOLDER + r"|<var>.*?</var>|</?(?:color|size|b|i|material|quad|FORCE_ENDLINE_OR_MARK)\b[^<>]*>|\\@|\\!|\\t|[‰¤§℡¶∂]", re.S)
 NO_LINE_START = "，。、；：！？）］｝〉》」』】〕,.!?;:)]}％%"
-NO_BREAK_BEFORE = NO_LINE_START + "…—～·・ー"      # 自动断行时更严一点；译者自己这样开头是允许的
+NO_BREAK_BEFORE = NO_LINE_START + "…—～·・ー☆♪♥"      # 自动断行时更严一点；译者自己这样开头是允许的
 NO_LINE_END = "（［｛〈《「『【〔([{"
 PARTICLES = set("的了吗呢吧啊呀哦啦嘛么着过地得们")          # 单独成词时尽量不落行首
 WORD_COST = 30                                     # 把词拆开的代价

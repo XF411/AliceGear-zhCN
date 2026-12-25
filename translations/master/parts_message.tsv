@@ -582,7 +582,7 @@ e1e23414a3bcafe5	7.5x2	【妮可尔 专用】\n服装_69	m:parts_message:1d5dfde
 dace6fb63f91e2e0	28x3	【高町奈叶 专用】\n扎实稳固的下身武装。平时的机动力不算高，\n但瞬间输出很高，可在一瞬间拉近距离。	m:parts_message:1d6ad470
 bb544f55b1675fcc	9.5x1	键琴·音色S/B	m:parts_message:1d6b00f9
 eb1fa922306e08da	9.5x2	【州天顷椎奈 专用】\n服装_63	m:parts_message:1d7aa00a
-43dbc80f7bb297c1	19x3	体验用户外活动武装的复制型号。\n搭载背包单元，\n装载量和扩展性大幅上升。	m:parts_message:1d7f9cd5
+43dbc80f7bb297c1	19x3	体验用户外活动武装的复制型号。\n搭载背包单元，装载量和扩展性大幅提升。	m:parts_message:1d7f9cd5
 a41d44c77b997a9f	17x3	【佐伯律花 专用】以「六角机牙」\n以闪刃脉冲为原型\n设计的下身武装。	m:parts_message:1d9e28ba
 f9c4fc0f2cab64b5	9.5x1	七七式重装型RHsA1/T	m:parts_message:1d9e3847
 9adff8723074f48b	20x5	【薇丝珀 专用】\n将创下高收视率的传奇节目服装全新改版。\n以播出期间呼声很高的白色为基调，\n保留攻击力十足的设计，并备齐各种尺码。	m:parts_message:1d17aab4
@@ -1290,7 +1290,7 @@ d00fa88879b52b80	20x5	【女天狗 专用】\n吸引周围目光、令人移不�
 47b9569a35167e23	29.5x3	【AIT 专用】\n使用传奇部件的下身武装。AEGiS技术部门不眠不休\n准备的得意之作。由于优先考虑稳定性，输出偏低。	m:parts_message:3c16eac8
 111c210b76cfadff	19x5	【大关小结 专用】\n尽情享受南国星区的经典道具。\n总算勉勉强强塞进了\n轻飘飘的荷边款上身。\n希望能就这样维持住体型。	m:parts_message:3c18b4f6
 057e4861de972a56	8x1	绯红朋克	m:parts_message:3c27da03
-aef67a1a00af6343	10x1	纱奈尔界限泳衣	m:parts_message:3c29c835
+aef67a1a00af6343	10x1	夏诺艾尔界限泳衣	m:parts_message:3c29c835
 b550206a9c630d17	4x1	采女MW	m:parts_message:3c33f563
 c71a1f6218368e49	7.5x1	服装_66	m:parts_message:3c39f6fc
 cef1684229b6a168	8.5x2	【一条绫香 专用】\n边境服装	m:parts_message:3c77d1da
@@ -1492,7 +1492,7 @@ fb626f4582b9a886	20x5	【波佐见利佳 专用】\n庆祝特别日子的礼服�
 e0e420414c2acaa5	9.5x1	服装_73_001	m:parts_message:3f85aa29
 abc22766c5fc64fe	19x5	【艾拉 专用】\n庆祝特别日子的礼服。\n运用特殊技术，可读取外部存储卡\n来变更礼服的颜色。\n许多人会根据当天的心情更换。	m:parts_message:3f89a9b1
 618aa54c96237995	9.5x1	服装_98_001	m:parts_message:3f93f538
-8c0fcad2aec263cd	28x3	【AIT 专用】\n凭借AIT的高运算能力，无需辅助系统即可\n控制妮娅爆裂，能做出精密的动作。	m:parts_message:3f99a188
+8c0fcad2aec263cd	28x3	【AIT 专用】\n凭借AIT的高运算能力，无需辅助系统即可\n控制准爆裂，能做出精密的动作。	m:parts_message:3f99a188
 f74a2f7ad24da627	20x5	【兼志谷星 专用】\n运动品牌REACH为宣传推广发售的泳装。\n保持基本性能不变，\n追求吸睛的华丽感，是特殊的配色款式。	m:parts_message:3f194fee
 fd1219cba4837463	20x5	【藤野弥生 专用】\n经文嘉办理外观设计注册后\n得以使用的啦啦队制服。\n第二份订单来自帝国中野。\n也有过华丽的金色方案，最终定为现在这样。	m:parts_message:3f0372b8
 ad2d89419ac0fc10	7x1	疑似魔法回路/E	m:parts_message:3f489dce
@@ -2209,7 +2209,7 @@ b631fba7316ff8b7	7.5x2	【彗圣紬 专用】\n暴食	m:parts_message:5ebb0905
 3658cee898aa3634	20x4	【各务原抚子 专用】\n成子坂整备部指定的工作服。\n以结实的合成树脂纤维制成，不易被刀刃划破。\n在成子坂，整备时必须穿着。	m:parts_message:5ecc4296
 e7352c4b69fcd070	29x3	【新谷芹菜 专用】\n试验性导入放射取消器、重视低可探测性的武装。\n推进器也采用了专门开发的引擎。	m:parts_message:5eccbee8
 41729684774a899a	7.5x1	服装_07	m:parts_message:5ed4718d
-f2c656f1304fde07	31x2	桑德斯的旗舰型号。稳定器的数量很有特色，\n拥有高运动性能，但并不容易驾驭。	m:parts_message:5edd0c33
+f2c656f1304fde07	31x2	桑德斯的旗舰型号。特征是稳定器数量多，\n运动性能高，但并不容易驾驭。	m:parts_message:5edd0c33
 328fcb2ab58f2400	20x5	【须贺乙莉 专用】\n起初在毛衣下穿的是T恤，\n在唯的建议下换成了衬衫。\n看着两人接连拿出各式各样的衬衫，\n她只是愣愣地望着。	m:parts_message:5ee1e8f3
 0be1ada9078c1a70	9.5x2	【雪莉 专用】\n极光	m:parts_message:5ee3a74c
 6769e8848e6d2f2d	29x3	【小鸟游怜 专用】\n也请小星给了建议，仔细打磨了射击控制系统的设定。\n在发挥武装本身素质的同时，应该能实现更广泛的运用。	m:parts_message:5ee7acac
@@ -2559,7 +2559,7 @@ a2872ce6f24c88a7	20x3	【SOL 猛禽 专用】为SOL系列开发的\n单元。在
 5364873e2deb2a8e	20x5	【宇佐元杏奈 专用】\n运动品牌REACH的泳装。\n弹性高，不易给身体造成负担。\n采用前拉链，穿脱方便。	m:parts_message:6e9f0ed6
 6970afaed9da8a95	28x3	【SOL 猛禽 专用】\n进一步提升了飞行单元2上增设的4座多重导弹火力的\n定制型号。	m:parts_message:6e11c291
 d733b59e12e5c7cf	8.5x2	【四谷裕美 专用】\n88年式套装	m:parts_message:06e12b51
-c53c145725042d2d	17.5x3	【桑蒂 专用】据说是桑蒂自幼\n一直使用的游隼的\n定制款。	m:parts_message:6e22a016
+c53c145725042d2d	17.5x3	【桑蒂 专用】据说是桑蒂自幼\n一直使用的游隼定制款。	m:parts_message:6e22a016
 73e87955bc8bf911	6.5x1	EXCEEDS活动服	m:parts_message:6e36e7a4
 6362404347b18381	5x1	翁布拉章	m:parts_message:6e48d260
 8433160f2e35eb74	6x1	海神之子/T	m:parts_message:6e56d770
@@ -2991,7 +2991,7 @@ ab8f15b9f193a8af	17x5	【王红花 专用】\nAEGiS正式采用的运动衫。\n
 bdd352996a21897a	7x1	福神风车小袖/B	m:parts_message:7ee11076
 d8c281a0e62e3251	8x1	初期型轰雷装甲/T	m:parts_message:07ef2d73
 544b3d2bf2a8a19d	10x3	【新谷芹菜 专用】\n在萨埃夫之地成为祭品的\n巫女所穿的圣衣	m:parts_message:7ef7c859
-a2d2d43fc0aa6970	24x2	R.U.D.R.A./T的量产型号。\n耐久方面有所下降，但任何人都能使用的通用性很有魅力。	m:parts_message:7ef11d79
+a2d2d43fc0aa6970	24x2	R.U.D.R.A./T的量产型号。耐久虽有下降，\n但人人可用的通用性是其魅力。	m:parts_message:7ef11d79
 2bba1bf79a19e9e9	10x3	【绀堂地卫理 专用】\n帝政卡尔斯兰的\n军服	m:parts_message:7ef54c3c
 e6983afbfb2ded84	8x1	服装_803	m:parts_message:7ef13963
 b258f1ab9df5a876	7.5x3	【天狐天 专用】\n神树峰女子学园\n高中部的制服	m:parts_message:7efbe1d8
@@ -3225,7 +3225,7 @@ d02adb867d3b31b1	9.5x2	【下落合桃歌 专用】\nAEGiS第1种夏服	m:parts_
 6dd385b5161c1d31	9.5x2	【宫南光 专用】\n【炎剑】拉南	m:parts_message:8d4f5d1d
 686d2b50f8150508	20x5	【在贺奈奈 专用】\n为幡谷女子协会队加油的啦啦队制服。\n据说亮点在于臂套勾勒出的轮廓，\n以及若隐若现的乳沟和大腿。	m:parts_message:8d04f346
 7c6e737768340a5b	8.5x2	【韭井加奈 专用】\n反照兔女郎	m:parts_message:8d5a7f62
-b588e2043ef5e69c	24x2	R.U.D.R.A./B的量产型号。\n调整得更易驾驭，但机动性有所下降。	m:parts_message:8d5ad292
+b588e2043ef5e69c	24x2	R.U.D.R.A./B的量产型号。\n降低了机动性，换来更易上手的操控。	m:parts_message:8d5ad292
 5e5ac0fa9af09a5a	9.5x1	格林布鲁斯蒂A/B	m:parts_message:8d6e7942
 d4f776421f66ce1a	7.5x2	【巽龙子 专用】\n暴怒	m:parts_message:8d6f9820
 962e99aea4bab9cb	9x2	【山野薰子 专用】\n数码迷幻	m:parts_message:8d7db3b9
@@ -3515,7 +3515,7 @@ d2f0c77465c6763a	19x5	【妮娜 专用】\n群马星区宣传用服装。用传�
 7bc64c05088a5790	10x3	【阿万音铃羽 专用】\n咖啡馆五月喵的\n制服	m:parts_message:9b572f06
 f9d2b8a152732349	9.5x2	【华符丸美 专用】\nAEGiS职员的制服	m:parts_message:9b766f4b
 6ab82056dea1de9d	27x3	【四谷裕美 专用】\n以兼顾机动力与防御力为目标调校的型号。\n或许是太贪心了，性能没有多大提升。	m:parts_message:9b807b76
-6528740ab2f36760	27x2	可使用魔法之一「射击弹道稳定能力」的拟似回路。\n能够提高发射速度、延长射程。	m:parts_message:9b6111e6
+6528740ab2f36760	27x2	可使用魔法之一「射击弹道稳定能力」的拟似回路。\n能够提升发射速度、延长射程。	m:parts_message:9b6111e6
 7592078dd4e29c0f	10x3	【艾拉 专用】\n俄罗斯女仆咖啡馆\n红场制服	m:parts_message:9b7072e8
 c44d85830697fb2c	8.5x2	【相河爱花 专用】\n服装_67	m:parts_message:9b66321a
 7b31d121258c4d50	19.5x5	【驹添绘传 专用】\nREACH提供的Actress套装。\n采用易于穿脱的两件式结构。外装\n分割细致，设计上可以\n自由组合配色样式。	m:parts_message:9b95273a
@@ -3898,7 +3898,7 @@ a6afcfaae0c8414d	6.5x2	【专用】\n服装F	m:parts_message:14b8d824
 6ae75bec312b904a	8.5x1	卡马多夫Evo/T	m:parts_message:14b757f0
 1d4bdd2ecd85c38e	10.5x5	【兼志谷星 专用】\n父亲牧场\n吉祥物\n妞妞的\n玩偶服	m:parts_message:14b2907d
 86ce522c2faf5bc8	9.5x3	【藤野弥生 专用】\n周年纪念\n套装SDS	m:parts_message:14ba5c41
-a1ae1f5e6a251cdb	20x3	【藤野弥生 专用】改造了控制系统，\n使副臂单元更易操控。经过调整，\n展开时的动作迅速而流畅。	m:parts_message:14ba209e
+a1ae1f5e6a251cdb	20x3	【藤野弥生 专用】\n改修了控制系统，使副臂单元更容易操控。\n调整后，展开时的动作快速而流畅。	m:parts_message:14ba209e
 62e2f44129290538	8.5x2	【叶屋宁里 专用】\n内里亚实验室工作服	m:parts_message:14bc3d99
 56cfcb70a9212f10	10x1	芙罗拉单元ε/T	m:parts_message:14bd1531
 d98a04b88b90d67e	6x1	己亥/B	m:parts_message:14bde0a9
@@ -3971,7 +3971,7 @@ b9e2c6cae0aa4f5a	10x2	【仁纪藤奏 专用】\n梭织夹克·白梅	m:parts_me
 aa0764782ab2ddbb	20x5	【春日丘萌 专用】\n为幡谷女子协会队加油的啦啦队制服。\n据说亮点在于臂套勾勒出的轮廓，\n以及若隐若现的乳沟和大腿。	m:parts_message:17ce14d4
 6157c30a4899e84e	20x5	【莉莉 专用】\n将创下高收视率的传奇节目服装全新改版。\n以播出期间呼声很高的白色为基调，\n保留攻击力十足的设计，并备齐各种尺码。	m:parts_message:17d2a3ad
 50c3725e5a1c6324	7.5x1	服装_18	m:parts_message:17d835f9
-e437ff910b66b8c0	17.5x3	【绵木蜜雪儿 专用】在神树峰女子学园的\n协助下，由成子坂制作所开发的\n星守用武装。	m:parts_message:17d2519c
+e437ff910b66b8c0	17.5x3	【绵木蜜雪儿 专用】在神树峰女子学园\n协助下，由成子坂制作所开发的\n星守用武装。	m:parts_message:17d2519c
 dc5372f2042a0f7d	7.5x1	AGNIRAGER/T	m:parts_message:17df8549
 fceaec1cf8f3c2ea	31x3	【明娜 专用】\n增幅空间把握能力这一魔法的回路。\n能够立体地感知、识别一定距离内的所有目标。	m:parts_message:17e3a51a
 38a2d858c4930414	18x4	【寿武希子 专用】\n为Master与FA Girl的联合试验\n开发的套装。以短剑的\n战斗数据为基础设计。	m:parts_message:17e3beb1
@@ -4107,7 +4107,7 @@ ea6448852b640fd4	9x1	初期型轰雷改装甲/T	m:parts_message:23c9c93a
 1a276618b54f3a1f	21x5	【春日丘萌 专用】\n令人联想到暗夜的深紫色梦幻礼服。\n及膝的蓬松裙摆，\n配以缎带、胸针等装饰，\n呈现古典风格。	m:parts_message:23c61113
 a4b8810f53e75c06	20x5	【薇丝珀 专用】\n初始军火制的新型套装。\n运动与传导性能较以往型号大幅提升。\n选项也很丰富，\n可通过组合实现多种搭配。	m:parts_message:23cbdfd1
 859dac7f33e28ca1	20x4	【维吉尼亚 专用】\n不列颠尼亚联邦的空军制服。\n经魔法纤维加工，防御力高，\n不易弄脏。	m:parts_message:23d38d15
-60d1f30fbe657fcc	31x2	屋岛制的旧式炮击战用武装。经过反复改良，\n已获得不逊于现役型号的炮战能力。有点机油味。	m:parts_message:23d543b9
+60d1f30fbe657fcc	31x2	屋岛制的旧式炮击战用武装。历经多次改良，获得了与现行型号\n无异的炮战能力。稍微有点机油味。	m:parts_message:23d543b9
 1cb9b74653817e1c	20x5	【巽龙子 专用】\n翡翠色的外套勾勒出利落的腰线，\n衬托出大胆展开的裙摆的蓬松感。\n特征是将甜美的荷叶边\n收束得优雅的轮廓。	m:parts_message:23d03279
 84c7c6a3363c2ae8	9x2	【黑部四水 专用】\n梭织夹克·藤	m:parts_message:23d8803b
 c26da54905f58bb3	11x2	【Actress116 专用】\n梭织夹克·常磐	m:parts_message:23d66619
@@ -4676,7 +4676,7 @@ b65dbfaaeb7defe0	11x2	【Actress105 专用】\n梭织夹克·藤	m:parts_message
 852d60a6c4deac40	10.5x2	【兼志谷星 专用】\n星辰道袍	m:parts_message:47c35d1b
 bf6b9bb9a2131b68	9.5x2	【苍滨麻驱理 专用】\n服装_18	m:parts_message:47c93d1c
 d4f431d75d8e5720	19x5	【薇丝珀 专用】\nAEGiS职员穿着的第1种夏装。\n使用特殊纤维，轻便且拥有\n很高的防弹性能。形状与冬装相似，\n但配色和面料厚度有所不同。	m:parts_message:47cf37f3
-e6c2b6f3757a4acb	18x3	增幅攻击系魔法的魔法压的\n拟似回路。能够高效释放魔法力。	m:parts_message:47dad6bd
+e6c2b6f3757a4acb	18x3	增幅攻击系魔法的魔法压的拟似回路。\n能够高效地释放魔法力。	m:parts_message:47dad6bd
 403650e495803131	10x3	【州天顷椎奈 专用】\n可在服装兑换所\n兑换的特别服装	m:parts_message:47dfea62
 c69744a2aa2294fb	19.5x5	【二子玉舞 专用】\nAEGiS职员日常穿着的简易夹克。\n便于活动，穿脱方便，\n因此也常在外部活动中\n用作工作人员服。	m:parts_message:47e6782b
 2d4273eb1f4a631c	8.5x2	【乐华明瑠 专用】\n服装_28	m:parts_message:47e64739
@@ -4695,7 +4695,7 @@ c281508643931541	29x3	【二子玉舞 专用】\n测试运用了漫步提议的�
 36e4d926d14d35f0	8.5x2	【日向琳 专用】\n【暗刀】罗莎莉	m:parts_message:48a96762
 7d7e0fed5cc6c114	26x3	将专为苍制作的G装甲GEN-NAI/B\n调整为人人可用的复制型号。\n调整得更易驾驭，但机动性有所下降。	m:parts_message:48aa3f93
 89730dda2a5554ee	9.5x2	【佐士原七海 专用】\n专用套装	m:parts_message:48aaf1fb
-59a5a6b0be774cb5	16.5x5	【须贺乙莉 专用】仿佛在说只要\n\n能站直就行，施加了极端校正的\n\n下身武装。	m:parts_message:48aafaed
+59a5a6b0be774cb5	16.5x5	【须贺乙莉 专用】\n施加了极端校正的下身武装，\n仿佛在说只要能站直就行。	m:parts_message:48aafaed
 b6a1220360540d2a	9x2	【仁纪藤奏 专用】\n【光弓】普露梅莉亚	m:parts_message:48b1a22a
 ccd64a71d65e2a04	24x3	将为奈叶设计的圣洁面纱/B\n调整为人人可用的武装。降低了机动性，\n换来更易上手的操控。	m:parts_message:48b8cef9
 5d6bc908536894b2	6.5x2	【雪 专用】\n杀戮人偶	m:parts_message:48b234b3
@@ -5601,7 +5601,7 @@ db2b5e5e65b6d130	20x5	【艾莉卡 专用】\nAEGiS正式采用的体操服。�
 069b1ed2c0dea87f	8.5x2	【勘崎两子 专用】\n圣诞服装	m:parts_message:88c2ad13
 6c752221d781b57b	8.5x2	【万场盟华 专用】\n网球服	m:parts_message:88c3fe70
 8c8389b7eb91bfdb	19x3	【雪莉 专用】内置只有德克萨斯星区\n才有的金臂勾单元的上身。	m:parts_message:88c6c7d1
-fcc1212355a2e2c8	24x3	【维夏 专用】\n在帝国星区配备给航空魔导师的防具。\n可在高高度进行作战行动。	m:parts_message:88c8bda9
+fcc1212355a2e2c8	24x3	【维夏 专用】帝国星区中\n配发给航空魔导师的防具。\n可在高高度进行作战行动。	m:parts_message:88c8bda9
 22a32caaecc5e9e9	9.5x2	【绀堂地卫理 专用】\n专用套装	m:parts_message:88c9b629
 fa067e9f9afdca43	10x3	【艾莉卡 专用】\n帝政卡尔斯兰的\n军服	m:parts_message:88c12e30
 1d06982ef907497c	10x1	布丽姬AMk2/T	m:parts_message:88c435a5
@@ -6341,7 +6341,7 @@ f1b9012e9492f698	18x4	【御剑风兰 专用】\n神树祭的现场演出服装�
 16630613f36eb118	20x5	【尾长晶乃 专用】\n由笼目针织开发的服装。市面上有带\nActress套装功能的款式和复制品，\n在某些时期还能起到伪装效果。	m:parts_message:384ce3f3
 1d9ee467a15b1eaf	30x3	【御藏座梓希 专用】\n装载了飞鸠容器和控制装置的MN404定制款。\n采用反向电流阻断率高的新型控制装置。	m:parts_message:384fdb91
 80efb9fb641e6290	19x4	【伊芙莉 专用】\n带有绿色线条的简约比基尼。\n将伊芙莉的好身材\n展现得淋漓尽致。	m:parts_message:385c292e
-c39afa76724efd5f	20x5	【村尾未罗 专用】\n谐律者悲歌的套装。雾江米拉是个苦学生。\n每天忙于HakobEats的工作，并作为谐律者\n收集神之乐谱的碎片。\n没错，一切都是为了学费——	m:parts_message:385ef96e
+c39afa76724efd5f	20x5	【村尾未罗 专用】\n谐律者悲歌的套装。雾江米拉是个苦学生。\n每天忙于HakobEats的工作，并作为谐律者\n收集神之谱的碎片。\n没错，一切都是为了学费——	m:parts_message:385ef96e
 f0c4cb2eb6b1697c	20x5	【小鸟游怜 专用】\n翡翠色的外套勾勒出利落的腰线，\n衬托出大胆展开的裙摆的蓬松感。\n特征是将甜美的荷叶边\n收束得优雅的轮廓。	m:parts_message:00386ab8
 40c49496cab3f453	9.5x1	格物COS/星	m:parts_message:386f85ad
 e8871faad9841f14	9x1	猎刃装甲/T	m:parts_message:386f3664
@@ -6667,7 +6667,7 @@ a269844f5f2b2a6e	10x2	【我龙绘美 专用】\n梭织夹克·常磐	m:parts_me
 05ad6e49cfa804fb	19x4	【春日丘萌 专用】\n与海咲喜爱的泳装同款。\n星星图案的连帽衫能保护女孩的肌肤\n不受强烈的阳光伤害。	m:parts_message:601e25c5
 ed744843bf36b90f	9.5x2	【伊户仓音绪 专用】\n梭织夹克·藤	m:parts_message:601ef976
 20dae2fc8090aaec	19x5	【佩琳 专用】\n比现行设计老一代的Actress套装。\n成子坂制作所遵从整备长「完成度比\n00年式更高」的金言，一直沿用至今。	m:parts_message:0602f4ac
-03a71b6dd5e1c4c0	19x3	【AIT 专用】凭借高运算能力，\n无需辅助系统即可控制妮娅爆裂，\n能做出精密的动作。	m:parts_message:604c836c
+03a71b6dd5e1c4c0	19x3	【AIT 专用】凭借高运算能力，\n无需辅助系统即可控制准爆裂，\n能做出精密的动作。	m:parts_message:604c836c
 beab14f607d100a7	9.5x1	【绀堂地卫理 专用】	m:parts_message:604c2051
 3800d16c2798816b	10x1	格莱哈密特G3/B	m:parts_message:604dd63c
 ccf50ad59bc69224	10x3	【琴村朱音 专用】\n俄罗斯女仆咖啡馆\n红场制服	m:parts_message:605adf71
@@ -7059,7 +7059,7 @@ eab7cd99f4747602	20x5	【游马勇 专用】\n令人联想到天空的蓝色，�
 720d3bbbd777f910	19x5	【宫南光 专用】\n现行设计的套装，使用广泛。\n不仅实用，也注重外观。为便于调整设计，\n各项功能正逐步单元化。	m:parts_message:868ca0fb
 6f4eafd655e1005e	11x2	【Actress117 专用】\n梭织夹克·藤	m:parts_message:868dae4a
 9b936cc3a364c5b3	11x2	【Actress120 专用】\n梭织夹克·铅白	m:parts_message:869b8d20
-daef7faee3858e5a	29x3	【伊芙莉 专用】\n将AIT的备用武装改造为伊芙莉用，并根据个人测试\n进一步优化。无需辅助系统即可控制妮娅爆裂。	m:parts_message:871d6aa3
+daef7faee3858e5a	29x3	【伊芙莉 专用】\n将AIT的备用武装改造为伊芙莉用，并根据个人测试\n进一步优化。无需辅助系统即可控制准爆裂。	m:parts_message:871d6aa3
 dec1ba462b4497ce	9.5x2	【宫南光 专用】\n酉市帮工法被	m:parts_message:872abdbb
 b8c9ba246b4501e8	8.5x2	【依城惠理 专用】\n商务套装	m:parts_message:872e5806
 f2236190c002bcfa	7.5x2	【吾妻京 专用】\n女学生	m:parts_message:872eb3f1
@@ -7408,7 +7408,7 @@ f3dac7e26694bb3b	10.5x2	【浮立娜裘娅 专用】\n反照兔女郎	m:parts_me
 97802261497258c2	9x2	【AIT 专用】\n和煦西风	m:parts_message:2394ebb3
 1e558edd6520dbac	17x2	G55半人马的试制品。\n仅搭载了最低限度的功能。	m:parts_message:02409ea9
 88176af451da8d6f	20x5	【须贺乙莉 专用】\n为赛车场增添光彩的服装。\n配合饮料口味推出了多种配色，\n这款是柑橘色。\n赞助商：阿尔坎福斯	m:parts_message:2421bb93
-fe145d5d887653c4	25x2	可使用魔法之一「大气操作能力」的拟似回路。\n可用于特殊的空战机动、防御、攻击和扰乱。	m:parts_message:2451af87
+fe145d5d887653c4	25x2	可使用魔法之一「大气操作能力」的拟似回路。\n可用于特殊空战机动、防御、攻击和扰乱。	m:parts_message:2451af87
 65dc650ec4552866	10.5x1	双子塔SR2/B	m:parts_message:2453cf6d
 848d712fd8b18abd	29x3	【蛙坂来弥 专用】\n为最大限度发挥使用者本人的素质而调整的上身。\n尽可能不妨碍动作的臂部结构，其特性大放异彩。	m:parts_message:2456c7a6
 61e15df9eebf8d38	9.5x2	【的场葵 专用】\n泳装	m:parts_message:2471d195
@@ -7537,7 +7537,7 @@ ca1351dac15a8e51	7.5x2	【妮可尔 专用】\n便服	m:parts_message:3394da48
 6f7e9cb5b8cf6457	30x3	桑德斯东京参考英格兰式教导队规格打造的定制武装。\n只是类似品，并非政府型号。\n锡纸烤松茸最好配酢橘酱油享用。	m:parts_message:3405a3ad
 8153292107701393	10x2	【比良坂夜露 专用】\n梭织夹克·常磐	m:parts_message:3417ee22
 3555090d545891e9	18x5	【爱彩 专用】\n人偶之家配发的制服。\n短款夹克的胸前别着DOLLS\n标志徽章。苏格兰格纹裙\n尽显偶像风采。	m:parts_message:3422a9a8
-2cfc08f3a5dba794	20x5	【宇佐元杏奈 专用】\n以七宗罪为主题的套装。\n尚未反映个人识别信息，称为原初模式。\n还能自动诊断吗？呵呵，\n我的欲望要被队长看穿了呢！	m:parts_message:3428b5d4
+2cfc08f3a5dba794	20x5	【宇佐元杏奈 专用】\n以七宗罪为主题的套装。\n尚未反映个人识别信息，称为原初模式。\n还能自动诊断吗？呵呵，\n我的欲望要被队长看穿啦！	m:parts_message:3428b5d4
 89aadee597ba29b5	8.5x2	【相河爱花 专用】\n边境服装	m:parts_message:3443deb2
 2857fca4ff898332	28x3	【久濑诗奈 专用】\n为对抗VICE开发的特殊武装。装有转用「红莲」之火的\n特殊机构，并搭载多个推进器，可进行高速机动。	m:parts_message:3451c1f3
 7b0654ab4e90d0ba	19x3	【雪莉 专用】将一〇式G型的光束单元\n换装为导弹单元。据说她很喜欢\n膝部护板的设计。	m:parts_message:3452c865
@@ -7576,7 +7576,7 @@ c536f43daa7fd79d	9x2	【妮可尔 专用】\n数码迷幻	m:parts_message:3808c3
 058da62dfb839e89	8.5x2	【韭井加奈 专用】\n服装_80	m:parts_message:3810ebb2
 279b02ca28d88a8c	10.5x2	【希尔菲II 专用】\n希尔菲套装B	m:parts_message:3810f451
 1cb7d07b4f69552a	24x3	【圭 专用】\n为能在宇宙空间活动而开发的特殊兵装。\n搭载蓄力型激光加农炮单元。	m:parts_message:3811ce2b
-1f8df52d2833b1fa	31x2	比起输出更重视姿势稳定性的型号。装甲也较厚，\n因此常用于高级训练。特征是稳定器的数量。	m:parts_message:03814a13
+1f8df52d2833b1fa	31x2	比起输出更重视姿态稳定性的型号。装甲也较厚，常用于\n高级训练。特征是稳定器数量多。	m:parts_message:03814a13
 fa76efbeb23bbb7e	9.5x2	【笼目深沙希 专用】\n边境服装	m:parts_message:3839bb89
 94d9b838a8bb2da3	20x5	【乐华明瑠 专用】\nAEGiS为圣诞节宣传活动\n开发的特别战斗套装。\n以圣诞老人为主题，凭借最新技术，\n只穿一双裤袜，脚下也不会冷。	m:parts_message:3844ec66
 e042f8a9dd6f21b6	19x5	【二子玉舞 专用】\nAEGiS法国寄来的特殊套装。\n功能接近王牌套装。运输箱的收件栏上\n有疑似千夜星区的文字。	m:parts_message:3854b137
@@ -9083,7 +9083,7 @@ c79c046feb7908a4	20x4	【红月卡莲 专用】\n来弥送的礼物，一件棒�
 b3ace878028d28ed	8.5x2	【仁纪藤奏 专用】\nAEGiS第1种夏服	m:parts_message:02566904
 b2f5d1ec54e28cdd	20x5	【波佐见利佳 专用】\n波佐见维护的工作装。设计自创立以来\n从未改变。为了弄脏后能马上换，\n公司里备用工作装堆积如山，\n还设有带烘干机的洗衣机。	m:parts_message:2568048a
 f84c01d0bfdc8534	8.5x3	【百科文嘉 专用】\n私立 若叶女子\n高中的制服	m:parts_message:2583436e
-b5fbd1abae3b715e	16x5	【波佐见利佳 专用】\n庆祝特别日子的礼服。\n致你身旁的Actress…\n这个……嘛……也行吧……\n谢谢……适合吗，我穿这个	m:parts_message:02675542
+b5fbd1abae3b715e	16x5	【波佐见利佳 专用】\n庆祝特别日子的礼服。\n致你身旁的Actress…\n这个……算了……也行吧……\n谢谢……适合吗，我穿这个	m:parts_message:02675542
 cf6d3120c023bf64	10x3	【波佐见利佳 专用】\n为赛车场增添\n光彩的服装	m:parts_message:2772451f
 b0ce8de1e3e29f9d	11x2	【Actress078 专用】\n梭织夹克·常磐	m:parts_message:2784120c
 f7d9042894cc8e48	12x2	【形象大使416 专用】\n梭织夹克·白梅	m:parts_message:2841993b
@@ -10102,7 +10102,7 @@ f2fb928e02fc547b	9.5x2	【高幡长闲 专用】\n傲慢	m:parts_message:a008461
 85c34de781acef96	7x1	热唇	m:parts_message:a91216f6
 dbb2fd017b529c8f	9x1	桃学制服/衬衫	m:parts_message:a92779db
 68f54c23934c7ae0	20x5	【东云千惠 专用】\n格兰玛提卡故事中，在萨埃夫之地成为祭品的\n巫女所穿的圣衣。由玩家代为献祭的剧情\n大获好评，圣衣实物也因此推出了商品。	m:parts_message:a93556bc
-8c4be3253f35edfe	19x3	体验用户外活动武装的复制型号。\n搭载侧包单元，\n装载量和扩展性大幅上升。	m:parts_message:a97429ee
+8c4be3253f35edfe	19x3	体验用户外活动武装的复制型号。\n搭载侧包单元，装载量和扩展性大幅提升。	m:parts_message:a97429ee
 20acfb560b801b04	29x3	【天狐天 专用】\n搭载实弹式自立型炮塔飞鸠。曾与同时期开发的另一条产品线的\n武装，以易用性为理念展开竞争。	m:parts_message:a97711dd
 18a5156542164d75	7.5x2	【妮可尔 专用】\n极光	m:parts_message:a101920e
 4a3228e095aa0bf0	7x1	帝国军魔导具/B	m:parts_message:a104205a
@@ -10138,7 +10138,7 @@ ee6fa3eaacd76695	3x1	鸦改/T	m:parts_message:a1714685
 e9d356e3f8bcc37a	8.5x2	【万场盟华 专用】\n服装_65	m:parts_message:a1726076
 5b57b72cd36888e3	8.5x2	【桑蒂 专用】\n暴食	m:parts_message:a2779524
 84e00ff06a377596	19x3	AEGiS为促销准备的情人节防具。\n为搭配情人节专用套装而设计。	m:parts_message:a3085341
-61e221aac944224f	16.5x2	【桑蒂 专用】将各单元换装到\n其他框架上的改造型号。	m:parts_message:a3203727
+61e221aac944224f	16.5x2	【桑蒂 专用】将各单元移装到\n其他框架上的改装型号。	m:parts_message:a3203727
 2e235f35018c5e97	8.5x2	【初音未来 专用】\n初音未来	m:parts_message:a3343641
 a8ade218f00b775a	20x5	【游马勇 专用】\nPANEM的高品质速干梭织夹克。\n反响热烈，许多人希望推出更多颜色。\n这款是其中呼声特别高的\n传统绿色。	m:parts_message:a3343713
 1148c12fa3da8565	9x2	【四谷裕美 专用】\n【光弓】普露梅莉亚	m:parts_message:a3861929
@@ -10178,7 +10178,7 @@ fbb04cde9282aa6a	18x3	【相河爱花 专用】以轻量化为中心，\n对MN20
 4ff7aaf54a203ec1	9.5x2	【法蒂玛 专用】\n暗夜蝰蛇	m:parts_message:aa3e1f23
 b745d901052b5c9d	9.5x3	【维吉尼亚 专用】\n神树峰女子学园\n高中部的制服	m:parts_message:aa4ddc5f
 f8f62951212117d0	9.5x2	【宫南光 专用】\n服装_69	m:parts_message:aa5fc6c2
-c335f86d7da4d8fc	19.5x2	【桑蒂 专用】重新审视能量效率，\n可更长时间运作的改造型。	m:parts_message:aa6a757e
+c335f86d7da4d8fc	19.5x2	【桑蒂 专用】重新审视能量效率，\n使更长时间的运转成为可能的改修型。	m:parts_message:aa6a757e
 eb7fe2a11f0b5141	9x2	【吾妻京 专用】\n【光弓】普露梅莉亚	m:parts_message:aa6db953
 f2c095338d22629e	7.5x3	【吾妻枫 专用】\n星条高中学园祭\n问答大赛服装	m:parts_message:aa6e640c
 6c517ab428006b8d	10x2	【鲁基尼 专用】\n周年纪念礼服	m:parts_message:aa6e3029
@@ -10633,7 +10633,7 @@ ec13193d7d2acc1c	8.5x2	【在贺奈奈 专用】\n【风锤】舒芙蕾	m:parts_
 5c82066ab1d2716a	9.5x2	【绀堂地卫理 专用】\n便服	m:parts_message:b5a99f99
 d6839bc3df6f4141	8.5x2	【艾莉卡 专用】\n88年式套装	m:parts_message:b5a10780
 645a7ae14727e5da	8.5x2	【新谷芹菜 专用】\n贪婪	m:parts_message:b5ab1bfc
-71970db80e6c2414	26x2	体验用户外活动武装的复制型号。\n搭载了让露营更有乐趣的各种功能。	m:parts_message:b5adcedc
+71970db80e6c2414	26x2	体验用户外活动武装的复制型号。\n搭载多种功能，让露营更加有趣。	m:parts_message:b5adcedc
 19159784751e9d2f	9.5x2	【法蒂玛 专用】\n服装_63	m:parts_message:b5b1cd5d
 7905c9dc20a7730f	10.5x1	试验用服装Y型一二/B	m:parts_message:b5b6d8d9
 c2baaa820cdbe14b	10.5x2	【SOL 猛禽 专用】\n水色棱镜	m:parts_message:b5bcb60f
@@ -10943,7 +10943,7 @@ bd4bd7917a401c8d	20x5	【麻野爱 专用】\nPANEM的高品质速干梭织夹�
 aeaaf9a5e080043e	8.5x3	【千岛美幸 专用】\n周年纪念\n夹克	m:parts_message:b441dbc3
 60f63ab3340cb6c5	20x5	【州天顷椎奈 专用】\n经文嘉办理外观设计注册后\n得以使用的啦啦队制服。\n第一份订单来自圣阿玛尔忒娅女子学院。\n是价格更高的原创标志版。	m:parts_message:b0450d37
 36cc127654d3123c	20x5	【我龙绘美 专用】\nPANEM的高品质速干梭织夹克。\n追求高吸汗速干性、防紫外线和防泼水功能。\n透气性也很优异，能充分排出热气和闷气，\n时刻保持舒适的穿着感。	m:parts_message:b457e618
-896e214350f99f4e	20x3	【小芦睦海 专用】\n基于「延迟即是恶」的概念，\n进行了提高反应速度的定制。	m:parts_message:b472b34c
+896e214350f99f4e	20x3	【小芦睦海 专用】基于「延迟即是恶」的\n理念，进行了提高反应速度的定制。	m:parts_message:b472b34c
 b839e0eadd4235c9	8.5x2	【二阶堂司 专用】\nAEGiS第1种夏服	m:parts_message:b490bb5b
 96f679e59849c344	9.5x2	【金潟直美 专用】\n服装_69	m:parts_message:b510dde9
 d71ba460dd0bea11	8.5x2	【须贺乙莉 专用】\nAEGiS夹克	m:parts_message:b0511cee
@@ -11514,7 +11514,7 @@ a6504aa631757f54	9.5x2	【常磐胡桃 专用】\n星衣芙罗拉	m:parts_messag
 0226f00968efd03e	8.5x2	【日向琳 专用】\n嫉妒	m:parts_message:c2da3a59
 cee4397012aad63e	9.5x2	【雪莉 专用】\n啦啦队服	m:parts_message:c2dad1ae
 bfc3d044cc806254	10x2	【九炉铁悠都 专用】\n周年纪念礼服	m:parts_message:c2dedfe4
-33b691f9a2b9aeaf	30x3	【九炉铁悠都 专用】\n这是大量使用九炉铁制铁所产合金的防具哦。\n多年炼铁积累下来的开发能力派上用场了呢！	m:parts_message:c2df8259
+33b691f9a2b9aeaf	30x3	【九炉铁悠都 专用】\n这是大量使用九炉铁制铁所产合金的防具哦。\n多年炼铁积累下来的开发能力派上用场啦！	m:parts_message:c2df8259
 2b07380ba19a94df	9.5x3	【波佐见利佳 专用】\n神树祭的演唱会\n舞台服装	m:parts_message:c2e7b116
 73ded461116deef8	9.5x2	【御藏座梓希 专用】\n反照兔女郎	m:parts_message:c2e13b39
 a50927a5eb241945	10.5x2	【兼志谷星 专用】\n阿什弗德制服	m:parts_message:c2eb7360
@@ -11768,7 +11768,7 @@ df953b63d39d4eca	10x3	【鲁基尼 专用】\n俄罗斯女仆咖啡馆\n红场�
 fc0c0da5cb356a4d	18.5x2	【四谷裕美 专用】机动性保持不变，\n不花成本就成功实现了轻量化！	m:parts_message:c47c3297
 1eec5dff3253dff6	20x5	【东云千惠 专用】\n梓希挑选的泳装。千惠试穿的时候，\n她也不断拿来新的，说着「还有这件！」\n递过去。过了一会儿，\n就见梓希露出了心满意足的表情。	m:parts_message:c48a1fd5
 813c0ac7a8451651	31x2	为安全进行Actress对VICE战斗训练而开发的武装。\n使用者会被各种传感器识别为斧级。	m:parts_message:c48ca99a
-34dbad66b5a9c765	20x5	【伊户仓音绪 专用】\n庆祝特别日子的礼服。\n致你身旁的Actress…\n和别人穿一样的衣服，素材差距就出来了……\n嘛，那个，我放空心思了	m:parts_message:c48e119f
+34dbad66b5a9c765	20x5	【伊户仓音绪 专用】\n庆祝特别日子的礼服。\n致你身旁的Actress…\n和别人穿一样的衣服，素材差距就出来了……\n反正，那个，我放空心思了	m:parts_message:c48e119f
 7fb707e75e39220f	11.5x1	R冲刺单元2改R/B	m:parts_message:c48f63b4
 f2d9cf1da6bc39a0	8.5x2	【村尾未罗 专用】\n暗夜蝰蛇	m:parts_message:c49a7bf3
 37ba51325a0fbcca	8.5x2	【万场盟华 专用】\n商务套装	m:parts_message:c50b5f7b
@@ -12804,7 +12804,7 @@ cc68e5eb2cb4a8e1	20x5	【米娅 专用】\nAEGiS为圣诞宣传开发的特别�
 59e3248b9a805a9f	9.5x2	【佐伯律花 专用】\n数码迷幻	m:parts_message:d74a9beb
 d2e799f59d2c8c47	10x1	游隼KYsSM3/B	m:parts_message:d74bc909
 549ee9b67b1d4861	8.5x2	【一条绫香 专用】\n哈巴博纳R	m:parts_message:d74e1b77
-7f02b212363f015f	31x2	以屋岛制一〇式为基础的次世代装备实验机。\n融入了新材料和新机构。多功能容器改为内置型。	m:parts_message:d75bec7a
+7f02b212363f015f	31x2	以屋岛制一〇式为基础的次世代装备试验机。融入新材料、\n新机构的型号。多功能集装箱改为内置式。	m:parts_message:d75bec7a
 b95688701eee86f1	9.5x2	【下落合桃歌 专用】\n服装_68	m:parts_message:d76da324
 8e08b7c2aa222b6d	10x4	【须贺乙莉 专用】\n蒸汽朋克之城的\n经典服装	m:parts_message:d77fb9b9
 7d0b010f117ce765	20x5	【兼志谷星 专用】\n为幡谷女子协会队加油用的\n啦啦队制服。星受托设计了它，\n但似乎没想到\n最后会是自己来穿。	m:parts_message:d79cd996
@@ -12862,7 +12862,7 @@ b8bc8a8bc312ebf9	8.5x2	【安藤阳子 专用】\n服装_602	m:parts_message:d22
 05a82f93619a9142	10x2	【彗圣紬 专用】\n庆祝兔年的服装	m:parts_message:d247a070
 4a712a2e2ddeb605	8.5x3	【小芦睦海 专用】\n周年纪念\n夹克	m:parts_message:d257fd21
 0597eb59725cae13	24x3	【艾莉卡 专用】\n增幅大气操作能力这一魔法的回路。\n可用于特殊的空战机动、防御、攻击和扰乱。	m:parts_message:d0259c87
-eb78b30bba6bac57	29x2	增幅魔法之一「光热能量操作能力」的拟似回路。\n能将能量集中于1点，发挥出高攻击力。	m:parts_message:d268ad04
+eb78b30bba6bac57	29x2	增幅魔法之一「光热能量操作能力」的拟似回路。\n可将能量集中于1点，发挥出高攻击力。	m:parts_message:d268ad04
 e2f9f062be00a8d1	9.5x3	【法蒂玛 专用】\n尽情享受大海的\n经典道具	m:parts_message:d274ae85
 fe47f257cd00e2f9	9.5x2	【佐伯律花 专用】\n胜利核心	m:parts_message:d0275ff2
 a3e4e1099cf744c1	20x5	【宇佐元杏奈 专用】\n翡翠色的外套勾勒出利落的腰线，\n衬托出大胆展开的裙摆的蓬松感。\n特征是将甜美的荷叶边\n收束得优雅的轮廓。	m:parts_message:d282ed7e
@@ -13550,7 +13550,7 @@ b30bae096f27030d	20x5	【万场盟华 专用】\n格兰玛提卡故事中，在�
 ba8562b9ab79c5a0	18x5	【大关小结 专用】\n庆祝特别日子的礼服。\n致你身旁的Actress…\n要不要去之前说过的\n那家有着装要求的店呢……就我们俩～	m:parts_message:e03b7d5a
 7ff0ed0cbb10b0a0	11x1	试制绵羊歌AMk2/B	m:parts_message:e3be1875
 1c4fa038a95d9fa1	9x1	白兔Mk-IIS/T	m:parts_message:e3c56944
-b6ec2095265e66cf	28x2	为初学者开发的防具。输出较为保守，但搭载了\n大量辅助功能，设计令人安心。	m:parts_message:e3ca0412
+b6ec2095265e66cf	28x2	为初学者开发的防具。输出虽然偏低，\n但搭载了多种辅助功能，设计令人放心。	m:parts_message:e3ca0412
 6c93436d86007c88	9.5x2	【下落合桃歌 专用】\n暴怒	m:parts_message:e3cbfcf0
 02ad6ac113c86835	20x5	【伊户仓音绪 专用】\n套装中寄托着粉丝的心声：不仅在音乐上，\n也期待她作为Actress的表现。\n右臂装备了可靠的辅助单元。	m:parts_message:e03d1c82
 52ddd9aa1418d996	9.5x2	【宇佐元蓝奈 专用】\n服装_98_007	m:parts_message:e3d9d769
@@ -13815,7 +13815,7 @@ bcf3673cf3093011	30x3	【小芦睦海 专用】\n提高反应速度是有极限�
 9dc416ac71f2d84b	10x3	【天野望 专用】\n俄罗斯女仆咖啡馆\n红场制服	m:parts_message:e72cf5f9
 7931a00402ab921d	10x3	【百科文嘉 专用】\n帝政卡尔斯兰的\n军服	m:parts_message:e073ae6f
 e32f668ed37b61a1	9x1	TAG01C-7福柏/B	m:parts_message:e73ecf35
-d90afbb1d12806e4	20x5	【诺艾尔 专用】\n以七宗罪为主题的套装。\n尚未反映个人识别信息，称为原初模式。\nTres bien～！\n我是不是离大人更近一点了？	m:parts_message:e74be33b
+d90afbb1d12806e4	20x5	【诺艾尔 专用】\n以七宗罪为主题的套装。\n尚未反映个人识别信息，称为原初模式。\nTrès bien～！\n我是不是离大人更近一点了？	m:parts_message:e74be33b
 2106b0c2ef09e42b	28x3	【雪莉 专用】\n在扩展性很高的一〇式上，内置从德克萨斯星区订购的\n独特单元的定制款。	m:parts_message:e74cf716
 5c1284b1c502d6fa	20x5	【君影唯 专用】\n可披在战斗套装外的屋岛制\n高性能软壳夹克「先锋」\n我当过这件夹克的模特哦～\n不过现在，只给队长一个人看！	m:parts_message:e74f0686
 d965421514839083	18x3	【文岛明日翔 专用】开发了攻防兼备的\n独自规格飞鸠。控制它需要\n强大的精神力。	m:parts_message:e77acdfb
@@ -14112,7 +14112,7 @@ ab6166101b6d09b2	8.5x1	游隼IAs/B	m:parts_message:ea77064f
 08d65cad247ab33b	8.5x3	【依城惠理 专用】\n周年纪念\n∞套装	m:parts_message:ea91116f
 342f99265bcde37e	16.5x3	【叶屋宁里 专用】小唯用多用途\n单元的残骸得到了再利用。\n操作性也很不错♪	m:parts_message:ea94724d
 7585a3551c358796	9x2	【游马勇 专用】\n幡谷女子协会体操服	m:parts_message:ea366003
-38fa835bbb2a048c	29x2	屋岛制的夜间迷彩涂装型。不只是配色，部分结构也经过改良，\n规格有所提升。也有说法称是供特种部队使用。	m:parts_message:ea401551
+38fa835bbb2a048c	29x2	屋岛制的夜间迷彩涂装型。不只是颜色，部分结构也经过改良，\n性能有所提升。也有人说是特种部队用。	m:parts_message:ea401551
 c1431a7eafd687af	18x5	【源内苍 专用】\nAEGiS正式采用的运动衫。\n伸缩性和透气性高，非常结实。\n也面向民间销售，\n不是Actress也能穿。	m:parts_message:ea571719
 cdfd68fec80a9b62	17.5x3	【兼志谷星 专用】经过堪称\n据点攻略专用的调整的重装型装备。\n拥有长续航距离与高持续作战能力。	m:parts_message:eaa68dfb
 e0bfd6b76b2c97f5	9.5x1	日绯色金S·天穗日/T	m:parts_message:eaa5502f
@@ -14444,7 +14444,7 @@ dcb92aac23ba7175	19x5	【宇佐元杏奈 专用】\n以长裙为特征的服装�
 87e601984341fcd9	18x5	【安藤阳子 专用】\n为神树祭演唱会舞台\n嘉宾演出制作的服装。\n尾部轻盈摇曳，\n让舞台上的动作更具动感。	m:parts_message:efeb1ba5
 64e13003b20d1fba	8x1	上野艺术大学白衣	m:parts_message:efeb8e6e
 d73c1fc84919547f	21x5	【村尾未罗 专用】\n令人联想到暗夜的深紫色梦幻礼服。\n及膝的蓬松裙摆，\n配以缎带、胸针等装饰，\n呈现古典风格。	m:parts_message:efec22ec
-feb324be83b6f515	19x5	【佐士原七海 专用】\n融入最新潮流的REACH套装。\n作为运动服也性能出色。\n这样掉进水里也没关系了！\n颜色嘛～，就让队长来选吧！	m:parts_message:efef7677
+feb324be83b6f515	19x5	【佐士原七海 专用】\n融入最新潮流的REACH套装。\n作为运动服也性能出色。\n这样掉进水里也没关系了！\n颜色嘛～，就让队长君来选吧！	m:parts_message:efef7677
 09b46e32f068e5a0	20x5	【维吉尼亚 专用】\n令人联想到天空的蓝色，由柔和的奶油色\n温柔包裹。宽阔展开的裙摆厚重，\n与之相对，大胆敞开的肩部和背部线条\n则衬托出清雅与柔弱之美。	m:parts_message:eff4e7a4
 00524efb6d85152e	20x5	【仁纪藤奏 专用】\n以七宗罪为主题的套装。\n尚未反映个人识别信息，称为原初模式。\n有这么多款式，真有意思！\n很想问问队长的喜好呢～	m:parts_message:eff9a109
 8b45434d90526427	20x5	【小芦睦海 专用】\n翡翠色的外套勾勒出利落的腰线，\n衬托出大胆展开的裙摆的蓬松感。\n特征是将甜美的荷叶边\n收束得优雅的轮廓。	m:parts_message:effa0186
@@ -14471,7 +14471,7 @@ b050f818f77d0838	9.5x2	【佐士原七海 专用】\n服装_26	m:parts_message:f
 2bae09b9ce667e44	9x1	阿兹尔霍克改/T	m:parts_message:f0edc352
 94738c486be666be	10x2	【韭井加奈 专用】\n庆祝兔年的服装	m:parts_message:f0f064c2
 d07d36c82027e405	9.5x2	【维吉尼亚 专用】\n傲慢	m:parts_message:f0fa675d
-589bb6acd1f50455	30x2	概念定制型号的一般销售版。原本性能尖锐难驯，\n发售时改成了温和的设定。	m:parts_message:f0fcac69
+589bb6acd1f50455	30x2	概念定制型号的公开发售版。原本性能极端，\n为了发售改成了较为温和的调校。	m:parts_message:f0fcac69
 8ffcc3799c6c9ba5	10x3	【吾妻京 专用】\n在萨埃夫之地成为祭品的\n巫女所穿的圣衣	m:parts_message:f0fe82e0
 d6f8cc9d66648003	8.5x2	【依城惠理 专用】\n边境服装	m:parts_message:f0fe6917
 f64083db98ddf4a9	10x1	游隼KMsMk3/T	m:parts_message:f1a0adc2

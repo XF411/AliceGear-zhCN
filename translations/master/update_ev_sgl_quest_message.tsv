@@ -240,7 +240,7 @@ f903eeb94d76817f	6.5x1	问答：第7题	m:update_ev_sgl_quest_message:3fa03824
 00ce9abf92943e6f	9x1	挑战任务	m:update_ev_sgl_quest_message:4a051c19
 6225bc566728fa45	10x1	宣传拍摄 5	m:update_ev_sgl_quest_message:4a72d60a
 21dd9be9da886415	16x1	初音未来 Over the Future Encore	m:update_ev_sgl_quest_message:4a211c79
-e1a9e7cd44f9faf0	17.5x1	　神树祭！穿搭服装大赛！	m:update_ev_sgl_quest_message:4a330e6a
+e1a9e7cd44f9faf0	17.5x1	　神树祭！服装穿搭大赛！	m:update_ev_sgl_quest_message:4a330e6a
 189546e629a8b140	4x1	蠢动的业火	m:update_ev_sgl_quest_message:4a6306cf
 d07d8f61c298bde6	11x1	特别周回任务：O型 HARD	m:update_ev_sgl_quest_message:4ad9dc89
 d99521552a63b0e3	10x1	人家看不见呢？	m:update_ev_sgl_quest_message:4ad19e43
@@ -434,7 +434,7 @@ a5e8cb894f8808e7	8x1	问答：摩武驮致	m:update_ev_sgl_quest_message:7afefd2
 bea4bf82a55395ed	3x1	转移者	m:update_ev_sgl_quest_message:7b531a7e
 0ca23e6c0b3d80ab	8x1	特别任务：第13项	m:update_ev_sgl_quest_message:7b849dbe
 71df7e49f4ba3aa6	12.5x1	挑战VTR：第4条　A部分	m:update_ev_sgl_quest_message:7b5128ac
-a36dd1215950f6cf	11x1	圣诞快乐哟～♪	m:update_ev_sgl_quest_message:7b863732
+a36dd1215950f6cf	11x1	啾哩～圣诞快乐♪	m:update_ev_sgl_quest_message:7b863732
 6569218dbe199648	6.5x1	代理队长 薰子	m:update_ev_sgl_quest_message:7bb7aaf5
 b2ab536e964cd57a	8.5x1	体验授课：第2节课	m:update_ev_sgl_quest_message:7bb9a8e5
 05a9d4cd39706d0e	14x1	百家聪鸣　～执着的前方～	m:update_ev_sgl_quest_message:7bb996e4
@@ -1299,7 +1299,7 @@ ab36b58f8caca4f8	5x1	收集甜品EX	m:update_ev_sgl_quest_message:35684c4d
 b78db2505c5c7bcd	16x1	体验任务：小岩科学篇	m:update_ev_sgl_quest_message:35807dd6
 a78156d4c1df12b3	9.5x1	年初扫荡战：第3项	m:update_ev_sgl_quest_message:36574dd5
 a6f057b6ce0f4fd4	21x1	一条 绫香 羁绊剧情　「第一个朋友」	m:update_ev_sgl_quest_message:39055b8a
-b882c47809648b3c	11x1	江户川TV杯：准决赛	m:update_ev_sgl_quest_message:40589fb5
+b882c47809648b3c	11x1	江户川TV杯：半决赛	m:update_ev_sgl_quest_message:40589fb5
 1c0ee22198595b9f	9.5x1	年初扫荡战：第2项	m:update_ev_sgl_quest_message:41507d43
 8b21a5bf8316e131	11.5x1	御剑 风兰　羁绊剧情	m:update_ev_sgl_quest_message:47131cff
 eed79558cab29df9	2.5x1	题目2	m:update_ev_sgl_quest_message:47272c3d
@@ -1885,7 +1885,7 @@ f15dd3a5d1a07add	14.5x1	体验任务：Factor唯篇	m:update_ev_sgl_quest_messag
 93d79e07d129166a	7x1	战鼓运用试验	m:update_ev_sgl_quest_message:cd22f64c
 184a1bf521423965	14x1	试验项目：实战环境下　NORMAL	m:update_ev_sgl_quest_message:cd34a002
 f1d77854c16051ed	21.5x1	女神装置「兼志谷 星」预约开始纪念	m:update_ev_sgl_quest_message:cd38e46d
-73a2706f9d2825e6	22x1	原创原声集vol.2 发售纪念任务	m:update_ev_sgl_quest_message:cd0979aa
+73a2706f9d2825e6	22x1	原声音乐集vol.2 发售纪念任务	m:update_ev_sgl_quest_message:cd0979aa
 dfaa16c55183f780	12x1	平安夜前的最后冲刺！	m:update_ev_sgl_quest_message:cd796792
 31ab8492fda536ef	4x1	广告·枫	m:update_ev_sgl_quest_message:cdc98d82
 069650b977026398	4x1	收集机壳	m:update_ev_sgl_quest_message:ce2be175
@@ -2200,7 +2200,7 @@ c6909db1c9890cb6	10.5x1	素材任务：第1件	m:update_ev_sgl_quest_message:ee0
 e4b7bb5665d417ca	17x1	阿德莱德【瑞花】体验任务	m:update_ev_sgl_quest_message:ee52e80f
 124ec02c7811f97e	13x1	唯【现场】体验任务	m:update_ev_sgl_quest_message:eea688a1
 0ef620cd711cd279	7.5x1	特别任务：2局上	m:update_ev_sgl_quest_message:eead0547
-524d2cb1a1828875	5x1	神圣的愿望	m:update_ev_sgl_quest_message:eed79eff
+524d2cb1a1828875	5x1	神圣的心愿	m:update_ev_sgl_quest_message:eed79eff
 c0364defb6181d75	9x1	小结累坏了	m:update_ev_sgl_quest_message:eee9f355
 54c37b9e8f137cfa	14.5x1	体验任务：Stellar文嘉篇	m:update_ev_sgl_quest_message:eee521b1
 6e03765e411a5f60	12x1	击破蝎之型特异型	m:update_ev_sgl_quest_message:ef6cb34c
