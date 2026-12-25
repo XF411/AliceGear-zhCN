@@ -21,13 +21,13 @@ e25b669bbc1225c2	{0} {2} {3} 8x2	限制时间：{0}分\n击败{2}只【{3}】	m:
 4e11520aa9778414	8x1	SP技能自动恢复	m:battle_message:7e058961
 2fb26cb393faa08b	18x2	双点（指）拖动＝移动镜头\n双指捏合/张开＝缩放镜头	m:battle_message:7f0edcd1
 db6b151da8388bfb	5x1	重新开始	m:battle_message:8d3f4fdf
-10b043fbe10aa3f8	10x1	已比通常难度减半	m:battle_message:8d6c6931
+10b043fbe10aa3f8	10x1	难度已减半	m:battle_message:8d6c6931
 5535bd54f8245f79	14x1	击破【蛇神/TTG】	m:battle_message:8e569ba9
 27198628dd674a38	16x4	选择「重新开始」后\n将失去目前已获得的道具，\n并从最初的区域重新开始\n确定吗？	m:battle_message:8f7e925b
 84b412fcbd0ff0b2	14x1	进行回避，不要被子弹击中	m:battle_message:9dedc0ae
 192d33c4c563add5	{2} {3} {4} 8x2	在{4}内\n击败{2}只【{3}】	m:battle_message:9ec2b12f
 be67df77e5ee5ecb	16x1	击破【剧毒蛾之型/TTG】	m:battle_message:12ad350e
-a0277fee560a57fc	7x1	继续	m:battle_message:18f8d71e
+a0277fee560a57fc	7x1	续关	m:battle_message:18f8d71e
 77540029cad6bdf2	13.5x1	【特别奖励（松）】GET！	m:battle_message:21a020be
 c54341c5443ebefa	9x1	发动必杀技	m:battle_message:22aa0371
 12b8d86c828a6c45	{1} 9x1	任务时间：剩余{1}秒	m:battle_message:22d38400
@@ -67,7 +67,7 @@ a6b4ea1ce267a4b9	{4} 11x2	在{4}内\n全歼全部区域的敌人	m:battle_messag
 ff79aab7de8953e6	{0} 14x1	战斗{0}分钟并前往目标点	m:battle_message:191872f0
 915b8eeb2fee9582	8.5x1	【道具】GET！	m:battle_message:791218f1
 41bb03e93e0599ce	12x1	是否结束熟练训练？	m:battle_message:3353011a
-04b7cf02d8b6f725	23x1	继续所需的克拉不足	m:battle_message:22481010
+04b7cf02d8b6f725	23x1	续关所需的克拉不足	m:battle_message:22481010
 5b95cb70795fa389	10x1	发动技能	m:battle_message:31601447
 a59f5a0701f6a504	10x1	转向画面外的敌人	m:battle_message:42176896
 fb003c9c0eb5d03c	{0} 9x1	达成{0}次完全回避！	m:battle_message:a0a94de5
@@ -104,5 +104,5 @@ ac0def69797af72d	12x1	接受好友的援护	m:battle_message:f66c9a9f
 adc0e5122549239b	15x2	选择「放弃」或「重新开始」后\n将失去下列已获得的道具	m:battle_message:f417d81e
 d2ff9a7225f664a8	{4} 9x1	在{4}内回避攻击	m:battle_message:f496c8c9
 ddc741815c9ad682	13x2	是否使用克拉\n立即重返战斗？	m:battle_message:f17231c6
-38a9611d215aad94	{0} 15x2	是否消耗克拉×{0}\n继续战斗？	m:battle_message:f39077a9
+38a9611d215aad94	{0} 15x2	是否消耗克拉×{0}\n续关？	m:battle_message:f39077a9
 29c2672f3ac576bc	3x1	贝壳	m:battle_message:fd4c21f5
