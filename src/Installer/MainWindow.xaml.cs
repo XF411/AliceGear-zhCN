@@ -1,0 +1,132 @@
+using System;
+using System.Diagnostics;
+using System.IO;
+using System.Threading.Tasks;
+using System.Windows;
+using System.Windows.Media;
+using Microsoft.Win32;
+
+namespace AliceGearZhCN.Setup
+{
+    public partial class MainWindow : Window
+    {
+        enum Tone { Plain, Good, Bad }
+
+        string dir;
+        bool working;
+
+        /// <summary>resume 是以管理员身份重开后要接着做的事。</summary>
+        public MainWindow(string dir, string resume)
+        {
+            InitializeComponent();
+            version.Text = "版本 " + Setup.Version;
+            this.dir = dir;
+            Look();
+            if (resume == "install") Loaded += async (s, e) => await Do("install");
+            else if (resume == "uninstall") Loaded += async (s, e) => await Do("uninstall");
+            // 关掉游戏后切回来，状态要跟着变
+            Activated += (s, e) => { if (!working && !said) Look(); };
+            // 装到一半关窗口会把文件丢在半路
+            Closing += (s, e) => { if (working) { e.Cancel = true; Say("正在处理，几秒钟就好，请等它做完再关。", Tone.Plain); } };
+        }
+
+        /// <summary>刚说完结果，别被刷新冲掉。</summary>
+        bool said;
+
+        void Say(string text, Tone tone)
+        {
+            status.Text = text;
+            string back = tone == Tone.Good ? "#E3F4E8" : tone == Tone.Bad ? "#FCE8E6" : "#E6EEF7", fore = tone == Tone.Good ? "#14532D" : tone == Tone.Bad ? "#8C1D18" : "#1D2733";
+            panel.Background = (Brush)new BrushConverter().ConvertFromString(back);
+            status.Foreground = (Brush)new BrushConverter().ConvertFromString(fore);
+        }
+
+        /// <summary>看一眼现在的情况，更新文字和按钮。</summary>
+        void Look(bool keepText = false)
+        {
+            folder.Text = dir ?? "没有自动找到，请点右边的“更改”";
+            folder.ToolTip = dir;
+            string installed = null;
+            LoaderState loader = LoaderState.None;
+            string problem = null;
+            var health = Health.Unknown;
+            bool logged = false, complete = true;
+            if (dir != null)
+                try
+                {
+                    var setup = new Setup(dir);
+                    installed = setup.Installed;
+                    loader = setup.Loader(out problem);
+                    health = setup.LastRun();
+                    complete = installed == null || setup.Complete;
+                    logged = File.Exists(setup.LogFile) && new FileInfo(setup.LogFile).Length > 0;
+                }
+                catch (Exception e) when (e is SetupError || e is IOException || e is UnauthorizedAccessException) { problem = e.Message; loader = LoaderState.Conflict; }
+
+            install.Content = installed == null ? "安装汉化" : installed == Setup.Version ? "重新安装" : "更新汉化";
+            install.IsEnabled = !working && dir != null && loader != LoaderState.Conflict;
+            uninstall.IsEnabled = !working && installed != null;
+            log.IsEnabled = dir != null && GameDir.IsGame(dir);
+            log.Content = logged ? "打开日志位置" : "打开游戏文件夹";
+            browse.IsEnabled = !working;
+            if (keepText) return;
+
+            if (dir == null) Say("没有找到游戏。这是汉化补丁，要先从 DMM 装好原版游戏。\n已经装了的话：在 DMM 里启动游戏，再重新打开本程序，就能自动找到；或者点“更改”，选中游戏文件夹里的 alice_main.exe。", Tone.Bad);
+            else if (loader == LoaderState.Conflict) Say(problem, Tone.Bad);
+            else if (installed == null) Say("找到游戏了，可以安装。需要的东西都在本程序里，不用另外下载。", Tone.Plain);
+            else if (loader == LoaderState.Broken || !complete) Say("汉化缺了文件，可能被杀毒软件删了。点“" + install.Content + "”补上，并把游戏文件夹加进信任区。", Tone.Bad);
+            else if (health == Health.Partial) Say("已安装 " + installed + "，但和现在的游戏版本对不上，只有一部分是中文。请等新的安装包，或者点“打开日志位置”，把 LogOutput.log 发给给你安装包的人。", Tone.Bad);
+            else if (health == Health.Dead) Say("已安装 " + installed + "，但上次启动游戏时没有生效。先重新安装一次；还不行就把日志发给给你安装包的人。", Tone.Bad);
+            else if (installed != Setup.Version) Say("现在装的是 " + installed + "，可以更新到 " + Setup.Version + "。", Tone.Plain);
+            else if (health == Health.Works) Say("已安装 " + installed + "，上次启动游戏时已生效。", Tone.Good);
+            else Say("已安装 " + installed + "。从 DMM 启动游戏就是中文。\n启动过了还是日文的话，多半是杀毒软件拦了：把游戏文件夹加进信任区，再点“重新安装”。", Tone.Good);
+        }
+
+        void Browse(object sender, RoutedEventArgs e)
+        {
+            var dialog = new OpenFileDialog { Title = "选中游戏文件夹里的 alice_main.exe", Filter = "游戏程序|alice_main.exe", InitialDirectory = dir ?? "" };
+            if (dialog.ShowDialog(this) != true) return;
+            dir = Path.GetDirectoryName(dialog.FileName);
+            said = false;
+            Look();
+        }
+
+        async void Install(object sender, RoutedEventArgs e) => await Do("install");
+
+        async void Uninstall(object sender, RoutedEventArgs e)
+        {
+            if (MessageBox.Show(this, "卸载后游戏恢复成日文，存档和账号不受影响。要卸载吗？", "卸载汉化", MessageBoxButton.YesNo, MessageBoxImage.Question, MessageBoxResult.No) == MessageBoxResult.Yes) await Do("uninstall");
+        }
+
+        async Task Do(string action)
+        {
+            var target = dir;
+            if (working || target == null) return;
+            working = true;
+            Look(true);
+            busy.Visibility = Visibility.Visible;
+            Say(action == "install" ? "正在安装…" : "正在卸载…", Tone.Plain);
+            try
+            {
+                var result = await Task.Run(() => action == "install" ? new Setup(target).Install(Program.IsAdmin) : new Setup(target).Uninstall());
+                Say(result + "。", Tone.Good);
+            }
+            catch (SetupError e) { Say(e.Message + "。", Tone.Bad); }
+            catch (NeedAdmin) when (Program.IsAdmin) { Say("写不进游戏文件夹，用管理员身份也不行。请看看是不是被杀毒软件拦住了。", Tone.Bad); }
+            catch (NeedAdmin)
+            {
+                if (Program.RestartAsAdmin(action, target)) { Close(); return; }
+                Say("游戏装在受保护的文件夹里，要在弹出的窗口点“是”才能继续。请再点一次。", Tone.Bad);
+            }
+            finally { working = false; busy.Visibility = Visibility.Hidden; }
+            said = true;
+            Look(true);
+        }
+
+        void ShowLog(object sender, RoutedEventArgs e)
+        {
+            var file = Path.Combine(dir, @"BepInEx\LogOutput.log");
+            Process.Start("explorer.exe", "/select,\"" + (File.Exists(file) ? file : Path.Combine(dir, "alice_main.exe")) + "\"")?.Dispose();
+        }
+    }
+}

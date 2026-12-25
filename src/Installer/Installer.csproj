@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- 由 tools/build_installer.py 调用；payload.zip 由它生成。用 .NET Framework 4.7.2，Win10 以上自带，不用装运行库 -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>AliceGearZhCN-Setup</AssemblyName>
+    <RootNamespace>AliceGearZhCN.Setup</RootNamespace>
+    <StartupObject>AliceGearZhCN.Setup.Program</StartupObject>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version Condition="'$(Version)' == ''">0.0.0-dev</Version>
+    <Payload Condition="'$(Payload)' == ''">$(MSBuildProjectDirectory)\obj\payload.zip</Payload>
+    <DebugType>none</DebugType>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <PathMap>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\..\..'))=/src</PathMap>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.IO.Compression" />
+    <!-- 界面编译器要能找到 System.Web，否则报 MC1000 -->
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <EmbeddedResource Include="$(Payload)" LogicalName="payload.zip" />
+  </ItemGroup>
+</Project>
