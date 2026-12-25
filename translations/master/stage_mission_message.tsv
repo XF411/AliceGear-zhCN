@@ -265,6 +265,7 @@ f688c63d02896875	12x1	角色界限突破数09	m:stage_mission_message:107ad86d
 c739baa2eae250c7	7x1	武装合成次数10	m:stage_mission_message:112acf09
 5a65448e9a079373	9x1	遗物鉴定次数05	m:stage_mission_message:117e9214
 f4e617a40400fd49	9x1	累计登录天数01	m:stage_mission_message:144dede9
+709a927e790bcf14	9x1	玩家Rank03	m:stage_mission_message:153d61ba
 de0558f387ae8d6e	11.5x1	角色等级MAX07	m:stage_mission_message:161a46e0
 fd5f1c51836ee141	9x1	玩家等级02	m:stage_mission_message:165c2068
 d0de38f0e1e04aba	14x1	队伍中有山野薰子并通关	m:stage_mission_message:173a53ab
@@ -313,6 +314,7 @@ ad8ab446c9ee440c	9x1	玩家等级12	m:stage_mission_message:591db6af
 006d0c3d6f61ebb6	11.5x1	角色等级MAX09	m:stage_mission_message:595bd027
 af1a7f94aacca366	10x1	★2角色等级MAX06	m:stage_mission_message:599a5deb
 ba13c57d54d35755	15x1	以有藤野弥生的队伍通关	m:stage_mission_message:608cc5a3
+8745db82da918d51	9x1	玩家Rank02	m:stage_mission_message:623a512c
 7969251819c83d60	1x1	司	m:stage_mission_message:629f61a6
 2657f7734a3127b3	12x1	使用双枪武装吧！	m:stage_mission_message:631bdd53
 8dc57950a01df95b	7x1	武装合成次数11	m:stage_mission_message:662dff9f

@@ -1,0 +1,16 @@
+h	sig	zh	ctx
+13ee1bded6efa712	\\@ 12x1	    前方有多架敌机正在接近\\@\\n    	s:invation_event_00368:0
+1475b0191336e6c2	\\@ 9x1	    请避开内部构造物\\@\\n    	s:invation_event_00593:6
+344b2ae8cdae59b8	\\@ \\@ 8x2	    扫荡\\@\\n残存的VICE\\@\\n    	s:invation_event_00593:7
+725a49386ebb9a5e	\\@ \\@ 13x2	    接触，对接完成，\\@\\n各部遥测无异常\\@\\n    	s:invation_event_00790:0
+271eda71d6e8a5d9	\\@ \\@ 13x2	    装备推进器单元时，\\@\\n无法使用普通武装\\@\\n    	s:invation_event_00790:1
+c67843786aa3fe94	\\@ \\@ 16x2	    突击推进器搭载的\\@\\n光束炮及导弹可使用\\@\\n    	s:invation_event_00790:2
+568acc359cd2f43b	\\@ \\@ 14x2	    转入交战流程，\\@\\n开始采集射击数据\\@\\n    	s:invation_event_00790:3
+a2b74ad50554c505	\\@ \\@ 14x2	    咦～？加纯～，\\@\\n总觉得，是不是有点不对劲？\\@\\n    	s:invation_event_00790:4
+9913fe528438ae83	\\@ \\@ 12x2	    嗯……？你们那边，\\@\\n有观测到什么变化吗？\\@\\n    	s:invation_event_00790:5
+4a8b8fd44f4c01d6	\\@ \\@ 13x2	    确认放射负荷上升，\\@\\n仍在规定阈值内\\@\\n    	s:invation_event_00790:6
+11f0b665026c2891	\\@ \\@ 10x2	    各控制系统也一样，\\@\\n在运用容许范围内\\@\\n    	s:invation_event_00790:7
+c16c4fe3739c6383	\\@ \\@ 16.5x2	    为确保安全余量，抛离ABU，\\@\\n继续收集数据\\@\\n    	s:invation_event_00790:8
+a1baca0afdb365e3	\\@ \\@ 13x2	    了解，\\@\\n抛离突击推进器\\@\\n    	s:invation_event_00790:9
+b6753fc67dbb3d67	\\@ \\@ 15x2	    哦，\\@\\n这种像脱滑雪靴的感觉，我喜欢～\\@\\n    	s:invation_event_00790:10
+bd75a5cef7fd9d28	\\@ 11x1	    即将到达目标区域\\@\\n    	s:invation_event_0059302:6

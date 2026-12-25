@@ -73,6 +73,8 @@ ec277bb98ccf869d	\\@ 11x2	    为了能帮上大家的忙，\\n我还会继续�
 82616bc5b8bc2a84	\\@ 12x3	    队长，辛苦了，新套装到\\n了，我就穿上试试\\@\\n    	s:another_hitokoe_41201:0
 14be81829b729719	\\@ 11x4	    穿上新套装，忍不住就觉得，\\n什么样的VICE都能打倒……\\@\\n    	s:another_hitokoe_41201:1
 5fc37aa51480ba61	\\@ 12x3	    为了能真正说出这句话，\\n今后我也会努力的\\@\\n    	s:another_hitokoe_41201:2
+5d790bedd695e759	\\@ 8x1	        杏奈的问答\\@\\n        	s:define_event:0
+4f514a0862fde195	\\@ 8.5x1	        蹦！蹦！\\@\\n        	s:define_event:1
 9a6067157d17e0ce	\\@ 15.5x2	    本节目由「Made by \\nYASHIMA」，信赖的证明。\\@\\n    	s:define_event:3
 b4b57b180a2603d0	\\@ 13x2	    屋岛重工株式会社赞助播出。\\@\\n    	s:define_event:4
 38db907de0638e7f	\\@ 9.5x2	WitchesSummonsLight 登录有误哦！\\@	s:define_event:5
@@ -116,6 +118,7 @@ f1665a5c9ce2cd52	\\@ 9x2	        哒啊～！结、结束了结束了～！\\@\\
 7b5f8a9d03726e46	\\@ 10x3	        感觉怪怪的……眼睛该往哪儿看才好呢？\\@\\n        	s:define_event_00021:24
 4e8485eda5ec3f7b	\\@ 16x2	        呵呵，总觉得想起从前了呢～！\\@\\n        	s:define_event_00021:25
 664aa839ae2cc2cf	\\@ 13x2	        在我说可以之前，请不要停下来哦……\\@\\n        	s:define_event_00021:26
+1688fc4aaa31d27c	\\@ 16x2	        啊哈哈！有点痒啦～！\\@\\n        	s:define_event_00021:27
 7a49604c92602f4d	\\@ 10x1	        好暖和啊……\\@\\n        	s:define_event_00021:28
 5f66c58834c7d40f	\\@ 15x2	        真想每天都这样……呵呵……\\@\\n        	s:define_event_00021:29
 7a3a1945e7a427b1	\\@ 10x2	        光是被你夸奖，我就很开心了……\\@\\n        	s:define_event_00021:30
@@ -184,6 +187,12 @@ d8823c0344d23c3e	\\@ 8x3	        干、干嘛啊，痒死了，够了啦\\@\\n  
 b454488e35a00aec	\\@ 13x2	        这种事，跟我一点都不搭啊……\\@\\n        	s:define_event_00021:93
 294a5bb7b54724e5	\\@ 15x2	        光是摸摸头……我可不会就\\n这么消气哦？……\\@\\n        	s:define_event_00021:94
 e3cf12ac4549e0fd	\\@ 15x2	        算了，至少我知道你的手\\n比想的要大了……\\@\\n        	s:define_event_00021:95
+2c91bd4a4b165615	\\@ 9x1	        爱与正义的经线——\\@\\n        	s:define_event_00041:0
+e4d6174a49239a6d	\\@ 10x1	        莉莉安·布艺!!\\@\\n        	s:define_event_00041:1
+29d44fe831c64fa6	\\@ 10x1	        智慧与勇气的纬线——\\@\\n        	s:define_event_00041:2
+8d2de7aa72ddbd7a	\\@ 10x1	        莉莉安·丝绸!!\\@\\n        	s:define_event_00041:3
+5c840e2a09298f7f	\\@ 9x1	        编出温柔的未来\\@\\n        	s:define_event_00041:4
+de57f3a08b21f4db	\\@ 7x2	        为心灵纺出幸福！\\@\\n        	s:define_event_00041:5
 f3cf04fe4903a639	10x1	看准时机按下！	s:define_event_00138:0
 867a175624a35591	9x1	在时限内连打！	s:define_event_00138:1
 dd5ab539d3614c04	10x1	做出假动作！	s:define_event_00138:2
@@ -194,6 +203,7 @@ afbdd3f4eda39655	</color> <color=#FFFFFFFF> \\@ 15x2	    <color=#FFFFFFFF>我们
 a428e848c7d0cc91	</color> <color=#FFFFFFFF> \\@ 15x2	    <color=#FFFFFFFF>这也是命运石之门的选择吗……</color>\\@\\n    	s:define_event_00261:3
 4ac7769982cf5169	</color> <color=#FFFFFFFF> \\@ 12x2	    <color=#FFFFFFFF>请火速支援！El Psy Kongroo</color>\\@\\n    	s:define_event_00261:4
 43a03263a1428438	\\@ 3.5x1	        Connect\\@\\n        	s:define_event_00338:0
+77d45c77c689fd4f	\\@ 4.5x1	        Connect!!\\@\\n        	s:define_event_00338:1
 5088bc56d9a883f4	\\@ 6x1	    啪、啪啪！\\@\\n    	s:define_event_00359:0
 f9fb43a3da54db91	\\@ 8x1	    啪、啪啪、啪！\\@\\n    	s:define_event_00359:2
 0ad8730bcf4aaa11	\\@ 12x1	次数指定有误哦！\\@	s:define_event_00359:3
@@ -236,6 +246,7 @@ b91f2e46baa17d79	5x1	商务区	s:define_script:38
 4353ab1aea71245b	3x1	住宅区	s:define_script:40
 bd0aff654422c576	4x1	·病房内	s:define_script:42
 046a4989e1e18bb1	7x1	普通病房·室内	s:define_script:43
+f22fb4b1cddc0df2	11x1	成子坂制作所·事务所前	s:define_script:46
 2912d12ab380e2d1	4x1	内·走廊	s:define_script:47
 0a8ccae0ced96a7c	6x1	学校内·走廊	s:define_script:48
 d65269670a4c151a	4x1	·河滩	s:define_script:49
@@ -277,6 +288,7 @@ c727e7a34e4616d1	\\@ 13x3	    似乎还能为没有属性的坚硬指\\n挥官�
 8ca07f095635c154	\\@ 11x2	指挥官似乎有时会呼叫增援\\@	s:frontier_2:38
 cf836c4713eb5b95	\\@ 13x3	另外，即使没有击破所有指挥官，\\n也可以前往下一片宙域\\@	s:frontier_2:39
 7e2a6932de08c0ba	\\@ 11x4	预计之后的宙域会出现更强大\\n的指挥官，请多加注意\\@	s:frontier_2:40
+3a9e4515cbb5e594	\\@ 7x2	    这样一来，成子坂也能高枕无忧啦\\@\\n    	s:frontier_bgn001:16
 e6014d90e3d2eeef	\\@ 8x3	    这样一来，委托的区域就都调查完了\\@\\n    	s:frontier_bgn002:0
 70eb643a9d4d841e	\\@ 6x2	    比想的要轻松呢\\@\\n    	s:frontier_bgn002:1
 5617b1e328a130b5	\\@ 8x3	    还没到需要我拿出真本事的程度嘛\\@\\n    	s:frontier_bgn002:2
@@ -375,8 +387,10 @@ ec18d95211ac9de7	\\@ 15.5x1	            那么，我们来做3分钟吧\\@\\n   
 0094fbf63fa66507	\\@ 6x1	                还有２分钟\\@\\n            	s:goout_workroom_minigame_0004:8
 da41f34eb079238b	\\@ 10x1	                已经到折返点了哦～\\@\\n            	s:goout_workroom_minigame_0004:9
 1d1e667dc710cc09	\\@ 6x1	                还有１分钟\\@\\n            	s:goout_workroom_minigame_0004:10
+a8bc6415539f743a	\\@ 8x1	                最后冲刺！\\@\\n            	s:goout_workroom_minigame_0004:11
 02e58cf20c9f99f9	\\@ 8x1	            辛苦了\\@\\n        	s:goout_workroom_minigame_0004:12
 491c30eced211a76	\\@ 5x1	        下次见～\\@\\n    	s:goout_workroom_minigame_0005:0
+343d7ff7aa03e20b	\\@ 4x1	            谢啦～\\@\\n        	s:goout_workroom_minigame_0005:1
 bcd25f4ce8e71da9	\\@ 17x1	            今天也加油练起来吧\\@\\n        	s:goout_workroom_minigame_0005:2
 a26c8163016b30c8	\\@ 15x1	            这次想稍微来点强度高的\\@\\n        	s:goout_workroom_minigame_0005:3
 a58bbe4322f713e9	\\@ 10x1	            那么，开干吧\\@\\n        	s:goout_workroom_minigame_0005:4

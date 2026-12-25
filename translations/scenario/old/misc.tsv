@@ -7,6 +7,7 @@ adfa404a473448ce	\\@ 4x1	只有绫香\\@	s:dialogue_TestSample:1
 9f2133a419358b29	\\@ 3x1	爱花和\\@	s:dialogue_TestSample:2
 819034ca8cae061d	\\@ 5x1	绫香连续\\@	s:dialogue_TestSample:3
 45bbea31d3880db8	\\@ 5x1	绫香同时\\@	s:dialogue_TestSample:5
+3703b07cb4d3b0af	\\@ 15x5	    烦恼其８７\\n无色界道谛戒见取见\\n不信正确之事，不肯远离过错\\@\\n    	s:dialogue_event032:176
 7a1d6bad775cd2e8	\\@ 8x1	            UI好碍事啊～\\@\\n            	s:festa_test_orgin:0
 7aa7cab8459b240d	<var>POINT</var> \\@ 15.5x1	            现在的点数是<var>POINT</var>P\\@\\n            	s:festa_test_orgin:1
 4e6861e6c7e8abb5	\\@ 18x1	            第一个活动会是什么呢？\\@\\n            	s:festa_test_orgin:2
@@ -38,6 +39,7 @@ cf34eba592348813	\\@ 13x2	                唯有拥有真正勇气之人\\n从�
 1e8dde0649bf8448	\\@ 15x2	                永不断绝的熊熊火光\\n也温暖着人们的心\\@\\n                	s:homemain_mainold:5
 12ac4829aa080dbf	\\@ 16x2	                完成的圣诞树绽放耀眼光芒\\n成子坂一带洋溢着幸福\\@\\n                	s:homemain_mainold:6
 17d903fd40bdf7e4	\\@ 7x1	        体感时间游戏\\@\\n    	s:minigame_BiologicalClock:0
+2a359f35731ac001	\\@ 9x1	            点击开始\\@\\n        	s:minigame_BiologicalClock:1
 52a57d6344201bdb	\\@ 3x1	        结束\\@\\n    	s:minigame_BiologicalClock:8
 a12ad41ee54e7673	6x1	副标题	s:minigame_BreakingTiles:0
 08ebce34c180a227	6x1	选择关卡	s:minigame_BreakingTiles:9
@@ -67,6 +69,7 @@ d1279c9facb53c5c	4x1	普通的牛	s:minigame_Milking:1
 eef05c064108e7fc	5x1	不易出奶的牛	s:minigame_Milking:3
 b37c575ce6ba363f	4x1	柔软的牛	s:minigame_Milking:4
 c532694fc0dbcc2c	4x1	偏硬的牛	s:minigame_Milking:5
+b9b430be30a43930	\\@ 9x1	            做得很好～♪\\@\\n        	s:minigame_Milking:14
 a249bc13a2ec8c27	\\@ 13x1	            真是浓郁的牛奶呢♪\\@\\n        	s:minigame_Milking:15
 7396ddcbc0ba7a78	\\@ 10x1	            挤出了好多呢♪\\@\\n        	s:minigame_Milking:17
 b6649bb2d83612a9	\\@ 12x2	            收集到了好多看起来很美味的牛奶呢♪\\@\\n        	s:minigame_Milking:19
@@ -81,6 +84,7 @@ aa13ab643f95db88	\\@ 19x1	    摸摸头部附近，她就会高兴\\@\\n    	s:m
 224f7ae6327cd61b	\\@ 14x1	    谢谢你摸摸我\\@\\n    	s:minigame_Nadenade:2
 721ab9f326bbf139	\\@ 3x1	    结束\\@\\n    	s:minigame_Nadenade:3
 a6ebb52d5eab9788	\\@ 6x1	        拼图游戏\\@\\n    	s:minigame_PuzzleArrange:0
+5251af294273c566	\\@ 8x1	        点击开始\\@\\n    	s:minigame_PuzzleArrange:7
 97bf5a588bdb6b64	\\@ 3.5x1	        通关!\\@\\n    	s:minigame_PuzzleArrange:8
 7cdb2008cf1ff551	\\@ 12x1	        虚假爱情故事\\@\\n    	s:minigame_TRStory:0
 f90a58cba4e731b5	9x1	远打小游戏	s:minigame_Timing:0
@@ -95,8 +99,11 @@ c53914cdcc37d81f	\\@ 6x1	        开场演出\\@\\n    	s:minigame_Volleyball2:0
 8800c2c151d16a8a	9x1	观看指定场景	s:minigame_Volleyball2:5
 3001d69ac3c39087	7.5x1	观看指定QTE	s:minigame_Volleyball2:6
 6d07550667142f8e	\\@ 10x3	        哦～！凤选手强烈的一记进攻～！\\@\\n    	s:minigame_Volleyball2:7
+9598b55da96fc49e	\\@ 6x2	        怎么办，四谷选手！\\@\\n    	s:minigame_Volleyball2:8
 fc0b588a6fb93408	\\@ 10x2	        使出浑身解数的接球，漂亮地成功了～！\\@\\n    	s:minigame_Volleyball2:9
 4b4b4791da7aceff	\\@ 6x2	        好毅力！四谷选手！\\@\\n    	s:minigame_Volleyball2:10
+62f9561cd3b1e984	\\@ 12x2	        幡谷女子协会，完美发挥\\n出了特训的成果！\\@\\n    	s:minigame_Volleyball2:11
+c95fd75621a8753e	\\@ 12x2	        那么，请各位继续欣赏\\@\\n    	s:minigame_Volleyball2:12
 963d55a66dbec86f	8x1	观看友军场景	s:minigame_Volleyball2:13
 e7ea1e4411cc7b85	8x1	观看对手场景	s:minigame_Volleyball2:14
 0c27a6321af85c0c	10x1	观看特殊场景	s:minigame_Volleyball2:15

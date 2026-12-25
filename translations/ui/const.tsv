@@ -5,7 +5,10 @@ aa69e65997b5464f	6x1	江古田商店街	c:actress_016001
 9bd2396d369719d2	16x1	帝国中野·训练健身房	c:actress_016003
 3f553f4fb4278991	9x1	津轻星区·雪山	c:actress_017003
 fa37b1ef59428aa5	19x1	江东区·东京星区宙域保险·城东分社	c:actress_018003
+1d8e77a9a69ccf40	14x1	东京星区地下第２层·某处	c:actress_018004
 d2d3fa34a5a1beed	16x1	银座·俱乐部『上层星区』	c:actress_018004
+1aef24ce679ebe45	12x1	地下第２层·小巷·黑市	c:actress_018005
+c96a1131e05999e9	15x1	地下第２层·宇宙港·港湾仓库街	c:actress_018005
 aa027e2af3d8fa77	14x1	桃荫学园综合高中·校舍内	c:actress_020001
 57551afc84f6d4f2	13x1	桃荫学园综合高中·教室	c:actress_020004
 22dcc77e2da897bc	10x1	Actress考试会场前	c:actress_020005
@@ -15,6 +18,7 @@ ca6b5257cce41576	12x1	阿玛尔忒娅女子学院·校舍内	c:actress_022001
 757f1b7cc04026f5	17x1	阿玛尔忒娅女子学院·训练健身房	c:actress_023002
 7acb6a54ece85ee0	11x1	阿玛尔忒娅女子学院·教室	c:actress_023002
 3b4ee8b4da812f41	14x1	阿玛尔忒娅女子学院·作战指示所	c:actress_023005
+b56f75aa0c4777cd	18x1	医疗法人财团 君不会 丰饶医疗中心	c:actress_024002
 bf66c53abb329ac0	9.5x1	丰饶医疗中心B４	c:actress_024002
 8b8790dae3cde00e	14x1	桃荫学园综合高中·图书馆	c:actress_024004
 e37673ad51ef1a9f	15x1	拉斯克尔·会议空间	c:actress_025001
@@ -208,6 +212,8 @@ c57b7831fb275f50	15x1	漫画集市·COSPLAY广场	c:event_00016_03
 151216e96769491a	</color> <color=#efefddff> \\@ 10x1	<color=#efefddff>留下一夏的回忆——\\@</color>	c:event_00016_07
 91a9a6aadc11e159	7x1	摸摸头测试	c:event_00021_minigame_d3
 acb25e98f185295e	11x1	神树峰女子学园·保健室	c:event_00025_02
+83f67d863d4058cb	</color> </color> <color=#ffffffff> <color=#ffffffff> 17x3	<color=#ffffffff>与男体山</color><color=#ffffffff>之神（栃木代表），\\n在战场原（栃木县）激烈交战，\\n却负伤败下阵来……</color>	c:event_00026_01
+b62c0ce342e820cf	</color> </color> <color=#ffffffff> <color=#ffffffff> 10x2	<color=#ffffffff>世界</color><color=#ffffffff>啊，拭目以待吧！\\n这正是——</color>	c:event_00026_05
 fb40c81a6afec68d	18x1	沟之口星区·TAITO STATION	c:event_00032_01
 52a44f23c1560b71	11x1	丰岛区急救医疗中心	c:event_00038_05
 10d7e7b1fe332933	</color> <color=#efefddff> 18x3	<color=#efefddff>　在崇尚传统的这个国度，近代化也在\\n推进。资本的浪潮让城市与人，\\n一步又一步地切实改变着。</color>	c:event_00048_02
@@ -225,6 +231,7 @@ e8061596c54a7a7b	</color> </color> </color> <color=#efefddff> <color=#efefddff> 
 079a97d04bc7e27a	15x1	卡梅莉娅餐厅·有明店	c:event_00048_03
 a6dbae4590d3fa8f	</color> <color=#efefddff> 15x3	<color=#efefddff>２０２０年\\n也请继续多多关照\\n机甲爱丽丝</color>	c:event_00049_02
 58c354f412cb17af	16.5x1	马鞭草CD 发售纪念现场舞台	c:event_00050_01
+7c26d78404656d01	</color> <color=#efefddff> 8.5x1	<color=#efefddff>协力：鸟山 Torio</color>	c:event_00058_05
 91f4e95ab0326ce2	13x1	帝国中野·事务所附近	c:event_00061_02
 1de77ff5c0745e36	</color> <color=#efefddff> 13x2	<color=#efefddff>今后也\\n请多多关照</color>	c:event_00061_06
 fd9c9487415376e0	</color> <color=#efefddff> 11x3	<color=#efefddff>机甲爱丽丝\\n感谢各位２周年来的\\n支持与厚爱</color>	c:event_00061_06
@@ -245,6 +252,7 @@ ea1ce1a05243c72f	9x1	用爱花蹦蹦跳	c:event_00114_minigame_02
 14b808d3837c3a32	</color> <color=#efefddff> \\@ 14x1	<color=#efefddff>让身心都为之战栗……\\@</color>	c:event_00117_01
 1b72d12bc0abcae9	</color> <color=#efefddff> \\@ 10x1	<color=#efefddff>奏响的排气声\\@</color>	c:event_00117_01
 86542bbbdd55fdfd	</color> <color=#efefddff> \\@ 13x2	<color=#efefddff>最后一个弯道之后\\n迎来方格旗的会是——\\@</color>	c:event_00117_01
+7306855e2bbc8806	10x1	TAITO STATION	c:event_00124_01
 13e6b8c8c3f4d834	</color> <color=#fffffdff> 5x1	<color=#fffffdff>无人捡拾</color>	c:event_00132_01
 5a0126ed4626ebeb	</color> <color=#fffffdff> 6x1	<color=#fffffdff>神社的香火钱</color>	c:event_00132_01
 b08b73d14d5cbe36	15.5x1	西伯利亚快车 14号车厢	c:event_00153_02
@@ -347,6 +355,7 @@ c0ed0d55dd81aa03	</color> <color=#fffffdff> 6.5x1	<color=#fffffdff>兼志谷 星
 9f5d451c11effe2b	11x1	夏威夷星区·沙滩	c:event_038001
 efce17871a419b60	13x1	台场夏威夷乐园·沙滩	c:event_038004
 6d777c0b27bda50b	12.5x1	特报！下次活动决定!!	c:event_039007
+889026d76ec5f31a	</color> <color=#ffffffff> 3x1	<color=#ffffffff>待续</color>	c:event_044006
 5863e5dd6733c8c7	15x1	千夜星区城内·书库	c:event_re00024_00
 a561902e958dda0d	</color> <color=#efefddff> \\@ 13x1	<color=#efefddff>将无可替代的回忆——\\@</color>	c:event_re00039_07
 43ca952c19a421c3	8x1	钟月小学·教室	c:event_re00046_01
@@ -379,6 +388,7 @@ d74a8a85577daa9f	9x1	可派遣Actress	c:goout_amusement_minigame_0004
 88caed47c682b9ca	11x1	星区可航行宙域边界内	c:story_004021002AN
 8106ac25fe3a3b6a	15.5x1	AEGiS Actress强袭登陆舰·舰内	c:story_004021004CN
 b8585e795aa348ee	12x1	VICE媒质·上空	c:story_004025004AN
+8cfeb88f53c4ba6e	4x1	　下集预告　	c:story_005002007N
 ac1a1a6aa9c64324	15.5x1	东京星区 地下第２层·共同沟	c:story_005004004N
 12696d9da6b5ae2e	17x1	千夜星区首都·帕尔萨	c:story_005005006N
 db3b86f0204009b9	9x1	帕尔萨·集市	c:story_005005007N
