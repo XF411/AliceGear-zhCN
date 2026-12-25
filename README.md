@@ -38,7 +38,7 @@
 
 ## 卸载
 
-关掉游戏，打开安装器点“卸载”。BepInEx 如果是安装器装的，又没有别的插件在用，会一起删掉。
+关掉游戏，打开安装器点“卸载”。BepInEx 如果是安装器装的，又没有别的插件在用，会一起删掉；和日常助手一起装的，由最后卸载的那个删。
 
 手动装的：删除 `BepInEx\plugins\AliceGearZhCN` 文件夹；不再用任何 BepInEx 插件的话，把游戏目录里的 `BepInEx` 文件夹、`winhttp.dll`、`doorstop_config.ini`、`.doorstop_version`、`changelog.txt` 也删掉，就和没装过一样。
 

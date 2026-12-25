@@ -280,6 +280,7 @@ namespace AliceGearZhCN.Setup
             // 这两个最后删：中途出错还认得出装过，能再卸一次
             delete.Add(PluginDll);
             delete.Add(Record);
+            if (others) HandOver(record);
             Guard(() =>
             {
                 foreach (var f in delete.Distinct(StringComparer.OrdinalIgnoreCase).Where(Inside))
@@ -294,6 +295,24 @@ namespace AliceGearZhCN.Setup
                     if (Directory.Exists(At(d)) && !Directory.EnumerateFileSystemEntries(At(d)).Any()) Directory.Delete(At(d));
             }, "卸载");
             return "汉化已卸载，游戏恢复成日文" + (!whole ? "。BepInEx 不是汉化装的，留着没动" : others ? "。还有别的插件在用 BepInEx，留着没动" : "");
+        }
+
+        /// <summary>BepInEx 是汉化装的，但日常助手（AliceGearAssistant）还在用：把清单并进它的安装记录，由最后卸载的那个收尾。</summary>
+        void HandOver(InstallRecord record)
+        {
+            const string theirs = @"BepInEx\plugins\AliceGearAssistant\installed.json";
+            if (record.Loader.Count == 0 && record.Backup.Count == 0 || !Has(theirs)) return;
+            Guard(() =>
+            {
+                Dictionary<string, object> o;
+                try { o = new JavaScriptSerializer().DeserializeObject(File.ReadAllText(At(theirs))) as Dictionary<string, object>; }
+                catch (Exception e) when (e is ArgumentException || e is InvalidOperationException) { return; }
+                if (o == null) return;
+                string[] Merge(string key, List<string> mine) => (o.TryGetValue(key, out var v) && v is object[] a ? a.OfType<string>() : new string[0]).Concat(mine).Distinct(StringComparer.OrdinalIgnoreCase).ToArray();
+                o["loader"] = Merge("loader", record.Loader);
+                o["backup"] = Merge("backup", record.Backup);
+                File.WriteAllText(At(theirs), new JavaScriptSerializer().Serialize(o), new UTF8Encoding(false));
+            }, "卸载");
         }
 
         bool OtherPlugins()

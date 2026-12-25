@@ -129,6 +129,21 @@ class Installer(unittest.TestCase):
         self.assertTrue(other.exists() and (self.game / "winhttp.dll").exists() and (self.game / "BepInEx/core/BepInEx.dll").exists())
         self.assertFalse((self.game / PLUGIN).exists())
 
+    def test_loader_is_handed_over_to_assistant(self):
+        """日常助手还在用 BepInEx：清单并进它的安装记录，由它最后收尾。"""
+        self.install()
+        theirs = self.game / "BepInEx/plugins/AliceGearAssistant"
+        theirs.mkdir(parents=True)
+        (theirs / "AliceGearAssistant.dll").write_bytes(b"x")
+        record = theirs / "installed.json"
+        record.write_text('{"version":"1","plugin":["p"],"loader":["own.txt"],"backup":[]}', encoding="utf-8")
+        self.uninstall()
+        after = json.loads(record.read_text(encoding="utf-8"))
+        self.assertIn("winhttp.dll", after["loader"])
+        self.assertIn("own.txt", after["loader"])
+        self.assertEqual((after["version"], after["plugin"]), ("1", ["p"]))
+        self.assertTrue((self.game / "winhttp.dll").exists())
+
     def test_players_own_files_survive_uninstall(self):
         self.install()
         mine = self.game / "BepInEx/config/other.cfg"
