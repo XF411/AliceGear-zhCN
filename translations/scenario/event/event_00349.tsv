@@ -1,9 +1,9 @@
 h	sig	zh	ctx
-4acf8f1798806bed	</color> <color=#ffffffff> \\@ 17x3	    <color=#ffffffff>２１世纪末，人类突然遭到神秘机械生\\n命体VICE的袭击，被迫逃离地球。\\n</color>\\@\\n    	s:event_00349_01:2
-8659369ca5268706	</color> <color=#ffffffff> \\@ 17x2	    <color=#ffffffff>人们乘上分割月球而成的宇宙飞船月球\\n星区，在银河中逃亡了半个世纪——</color>\\@\\n    	s:event_00349_01:3
+4acf8f1798806bed	</color> <color=#ffffffff> \\@ 17x3	    <color=#ffffffff>２１世纪末，人类突然遭到神秘机械\\n生命体VICE的袭击，被迫逃离地球。</color>\\@\\n    	s:event_00349_01:2
+8659369ca5268706	</color> <color=#ffffffff> \\@ 17x2	    <color=#ffffffff>人们乘上分割月球而成的宇宙飞船\\n月球星区，在银河中逃亡了半个世纪——</color>\\@\\n    	s:event_00349_01:3
 a2d6910e423e0a20	</color> <color=#ffffffff> \\@ 11.5x2	    <color=#ffffffff>这时，全能人工智能【ALICE】\\n发现了放射。</color>\\@\\n    	s:event_00349_01:4
 a050c1c6977afc17	</color> <color=#ffffffff> \\@ 18x2	    <color=#ffffffff>利用放射所获得的高次元能量的武装——</color>\\@\\n    	s:event_00349_01:5
-607d04c40be1a18d	</color> <color=#ffffffff> \\@ 17x3	    <color=#ffffffff>以及拥有放射能力、被称为Actress的少\\n女们，令对抗VICE的战局为之一变。\\n</color>\\@\\n    	s:event_00349_01:6
+607d04c40be1a18d	</color> <color=#ffffffff> \\@ 17x3	    <color=#ffffffff>以及拥有放射能力、被称为Actress的\\n少女们，令对抗VICE的战局为之一变。</color>\\@\\n    	s:event_00349_01:6
 b9b915954eb1745e	</color> <color=#ffffffff> \\@ 10x2	    <color=#ffffffff>双方战力相持不下，和平由此到来。</color>\\@\\n    	s:event_00349_01:7
 f216d40938639e38	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>此后又过了３个世纪。负责东京星区\\n防卫的AEGiS逐步民营化——</color>\\@\\n    	s:event_00349_01:8
 520b8a4a53899427	</color> <color=#ffffffff> \\@ 16x2	    <color=#ffffffff>众多私营企业参与其中，\\nActress产业蓬勃发展。\\n</color>\\@\\n    	s:event_00349_01:9
@@ -18,8 +18,8 @@ ab481d67d9141830	\\@ 7x2	    格斗游戏……我说你啊\\@\\n    	s:event_00
 a18334ce77910a31	\\@ 11x3	    是３人一队的模拟战——战斗模拟系统吧\\@\\n    	s:event_00349_01:19
 4cd51d90a87055cd	\\@ 13x3	    所～以～说，总之就是AEGiS兵器开发局\\n做的，类似格斗游戏的东西嘛～\\@\\n    	s:event_00349_01:20
 97bbb134aa3a501d	\\@ 9x3	    啊哈哈……大概的感觉我懂了\\@\\n    	s:event_00349_01:21
-3701a5aaad15a127	\\@ 14x3	    我们要参加的，就是兼作试\\n运行的锦标赛对吧\\@\\n    	s:event_00349_01:22
-b87e6fdb15a9e968	\\@ 9x3	    是CS预演赛，听说将来打\\n算发展成正式竞技\\@\\n    	s:event_00349_01:23
+3701a5aaad15a127	\\@ 14x3	    我们要参加的，\\n就是兼作试运行的锦标赛对吧\\@\\n    	s:event_00349_01:22
+b87e6fdb15a9e968	\\@ 9x3	    是CS预演赛，听说将来\\n打算发展成正式竞技\\@\\n    	s:event_00349_01:23
 6c14ab9bb959385d	\\@ 10x3	    冠军队伍可以优先配备\\nAEGiS开发的新型武装！\\@\\n    	s:event_00349_01:24
 c86397921b4bb781	\\@ 7x2	    还有奖金哗啦哗啦地来～\\@\\n    	s:event_00349_01:25
 74c404294d78017e	\\@ 9x1	    哪有不参加的道理！\\@\\n    	s:event_00349_01:26
@@ -45,7 +45,7 @@ bc75602a886467ed	\\@ 9x3	    我们的目标是CS预演赛的冠军！\\@\\n    
 ac2852661bd167fb	\\@ 14x3	    我稍～微玩了一下，单人模式\\n的战斗真是干脆爽快！\\@\\n    	s:event_00349_01:51
 4543b5118efcec43	\\@ 10x2	    一路猛攻压过去，感觉超痛快的！\\@\\n    	s:event_00349_01:52
 0acb9dc135211f69	\\@ 9x2	    组队战就很有挑战性了\\@\\n    	s:event_00349_01:53
-2925374baa5d75b6	\\@ 11x3	    因为可以替换Actress、恢\\n复HP，没那么简单呢\\@\\n    	s:event_00349_01:54
+2925374baa5d75b6	\\@ 11x3	    因为可以替换Actress、\\n恢复HP，没那么简单呢\\@\\n    	s:event_00349_01:54
 7a05e4430d2d8995	\\@ 11x3	    听说在平衡方面，花了不少心思哦\\@\\n    	s:event_00349_01:55
 cdd8a8e73a80cd42	\\@ 13x3	    我还以为主要是对战，没想到一个\\n人也有很多玩法，挺不错的\\@\\n    	s:event_00349_01:56
 717e2e456faf6c5e	\\@ 10x3	    因为每位Actress都有故事模式嘛\\@\\n    	s:event_00349_01:57

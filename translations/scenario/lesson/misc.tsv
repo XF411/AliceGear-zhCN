@@ -12,9 +12,9 @@ b7b476c03e7ed019	\\@ 12x1	    标签调用测试啾\\@\\n    	s:dialogue_Templat
 4c0b00a83a5dd17a	\\@ 10x1	    能正常显示吗？\\@\\n    	s:dialogue_Template:8
 9c741a20ffeb88c2	\\@ 3x1	    皮皮\\@\\n    	s:dialogue_Template:9
 c3e43f5cb9bb998d	\\@ 3x1	    第２次\\@\\n    	s:dialogue_Template:10
-e8672adbdc7aff8b	\\@ 9x3	            传递测试字符串\\n一二三四五\\n六七八九十\\@\\n            	s:dialogue_Template:11
+e8672adbdc7aff8b	\\@ 9x3	            传递测试字符串一二三四五六七八九十\\@\\n            	s:dialogue_Template:11
 8f7774bf986a8617	\\@ 9x1	            ２名角色同时结束\\@\\n            	s:dialogue_Template:12
-30bc3a51decf2bc3	\\@ 9x3	            传递测试字符串\\n一二三四五\\n六七八九十\\@	s:dialogue_Template:13
+30bc3a51decf2bc3	\\@ 9x3	            传递测试字符串一二三四五六七八九十\\@	s:dialogue_Template:13
 3a8f39dffe1888f0	\\@ 8x1	            第２名角色的台词\\@\\n            	s:dialogue_Template:14
 2cd5750e718e042f	\\@ 9x1	            ３名角色同时结束\\@\\n            	s:dialogue_Template:15
 062918ef0c029db6	\\@ 7x1	    标签２测试\\@\\n    	s:dialogue_Template:16
@@ -40,11 +40,11 @@ b3a6fcd27e5e13f9	\\@ 11x2	    再这样下去，连逃都逃不掉\\@\\n    	s:d
 342e328091a10f87	\\@ 7x2	    上吧，莉涅酱！\\@\\n    	s:dialogue_event030a:11
 61b04f2544c69997	\\@ 14x3	    这是怎么回事啊!?东京星区里面，\\n居然突然冒出VICE……\\@\\n    	s:dialogue_event030a:12
 f88a12837f075163	\\@ 11x2	    是不是出故障了啊～AEGiS的VICE警戒网\\@\\n    	s:dialogue_event030a:13
-adae5f338f27c643	\\@ 11x3	    不可能吧……好几套巡逻系\\n统，怎么会同时坏掉\\@\\n    	s:dialogue_event030a:14
+adae5f338f27c643	\\@ 11x3	    不可能吧……\\n好几套巡逻系统，\\n怎么会同时坏掉\\@\\n    	s:dialogue_event030a:14
 4e7d37afd3de54b8	\\@ 12.5x2	    那就是～SIN的恐怖袭击！太可怕啦～～\\@\\n    	s:dialogue_event030a:15
 c376ed4661a0e473	\\@ 12x2	    如果是那样，AEGiS应该\\n会来联络才对……\\@\\n    	s:dialogue_event030a:16
 fb9e3c19e2cc6770	\\@ 9x3	    道理先放一边，现在先打倒VICE吧！\\@\\n    	s:dialogue_event030a:17
-929c54199be5b0e6	\\@ 10x3	    再这样下去，新宿和成子坂\\n制作所都会被毁掉的\\@\\n    	s:dialogue_event030a:18
+929c54199be5b0e6	\\@ 10x3	    再这样下去，新宿和\\n成子坂制作所都会被毁掉的\\@\\n    	s:dialogue_event030a:18
 25032fb63519bef4	\\@ 8x1	    还挺轻松的呢\\@\\n    	s:dialogue_event030a:19
 619b9e55c53c38d8	\\@ 13x1	    好～啦，继续下一个！\\@\\n    	s:dialogue_event030a:20
 25f6992ce777a23c	\\@ 13x3	    被入侵的程度比想象中严重，\\n趁还没造成损失，赶快解决吧\\@\\n    	s:dialogue_event030a:21
@@ -80,7 +80,7 @@ b39a367998648ae7	\\@ 13x2	    你啊……怎么说得那么开心\\@\\n    	s:d
 70857c460b9d6f04	\\@ 10x2	    不想点开心的事，会害怕的嘛\\@\\n    	s:dialogue_event030a:53
 86ff7005eb7aa319	\\@ 11x1	    看来这里也有VICE呢\\@\\n    	s:dialogue_event030a:54
 8dfa09f8e5e3287e	\\@ 9x2	    那只大型VICE不在这里哦？\\@\\n    	s:dialogue_event030a:55
-215d32656d9f08d0	\\@ 8x3	    如果它和我们一起被传送过\\n来，应该就在附近\\@\\n    	s:dialogue_event030a:56
+215d32656d9f08d0	\\@ 8x3	    如果它和我们一起被\\n传送过来，应该就在附近\\@\\n    	s:dialogue_event030a:56
 13269b35d72eb625	\\@ 10x2	    那就～去找它吧～\\@\\n    	s:dialogue_event030a:57
 f91b1f5ab0cddcfa	\\@ 9x2	    没有找到目标VICE呢\\@\\n    	s:dialogue_event030a:58
 7a3f9572fc9628e8	\\@ 10x1	    好，去下一处吧\\@\\n    	s:dialogue_event030a:59
@@ -88,7 +88,7 @@ f91b1f5ab0cddcfa	\\@ 9x2	    没有找到目标VICE呢\\@\\n    	s:dialogue_even
 9d0ffffa1bd2e98f	\\@ 8x2	    怎么啦，夜露酱，突然这么正经……\\@\\n    	s:dialogue_event030a:61
 132aa18e24297fc2	\\@ 12x2	    我们的武装，能飞到什么时候呀？\\@\\n    	s:dialogue_event030a:62
 de9e51c02b5bfd4f	\\@ 9x2	    燃料不会用完吗？\\@\\n    	s:dialogue_event030a:63
-e68b6a1aabe40053	\\@ 11x3	    那个不用担心，理论上可以无\\n限飞行！能永远飞下去\\@\\n    	s:dialogue_event030a:64
+e68b6a1aabe40053	\\@ 11x3	    那个不用担心，理论上可以\\n无限飞行！能永远飞下去\\@\\n    	s:dialogue_event030a:64
 a227c3846358d1f9	\\@ 12x3	    我们的身体可撑不住啊，尽早回去吧\\@\\n    	s:dialogue_event030a:65
 9daa9b60c9215e66	\\@ 11x2	    找到了！就是那只大型VICE！\\@\\n    	s:dialogue_event030a:66
 9daa61b44e9a3614	\\@ 10x2	    好～嘞！赶紧讨伐，讨伐！\\@\\n    	s:dialogue_event030a:67
@@ -109,14 +109,14 @@ fbd7656fbd234941	\\@ 12x2	    ……咦？是我眼睛出问题了吗？\\@\\n  
 5c8ac8c57f7bffa9	\\@ 9x2	    被涅洛伊动了什么手脚……？\\@\\n    	s:dialogue_event030a:82
 1e7925d16170a0f3	\\@ 12x2	    怎么会……怎么办，莉涅酱\\@\\n    	s:dialogue_event030a:83
 78d0779f3c7cb63b	\\@ 7x2	    你问我怎么办，我也……\\@\\n    	s:dialogue_event030a:84
-dc2a720181fdc9ed	\\@ 11x3	    不好了，芳佳酱！１２点钟方\\n向，有大型涅洛伊！\\@\\n    	s:dialogue_event030a:85
+dc2a720181fdc9ed	\\@ 11x3	    不好了，芳佳酱！\\n１２点钟方向，有大型涅洛伊！\\@\\n    	s:dialogue_event030a:85
 5bdfb187ae3f3f41	\\@ 10x3	    那是……我们没能解决掉的涅洛伊\\@\\n    	s:dialogue_event030a:86
 8d0070cb01775886	\\@ 11x1	    怎么办，芳佳酱？\\@\\n    	s:dialogue_event030a:87
 c9abd05611d624ae	\\@ 8x3	    上吧！这次一定要打倒它……！\\@\\n    	s:dialogue_event030a:88
 9e3e4a5e7deb72aa	\\@ 12x2	    太好了……她们好好跟上来了\\@\\n    	s:dialogue_event030a:89
 348ae5edc86236f4	\\@ 9x2	    通信接不通，我还有点着急……\\@\\n    	s:dialogue_event030a:90
 1d3a391c27f4106e	\\@ 13x2	    多亏夜露朝她们挥手，帮大忙了\\@\\n    	s:dialogue_event030a:91
-7e5c6cfea08e0bd8	\\@ 11x3	    只要有想传达的心意，就算语言\\n不通，也总会有办法的！\\@\\n    	s:dialogue_event030a:92
+7e5c6cfea08e0bd8	\\@ 11x3	    只要有想传达的心意，\\n就算语言不通，也总会有办法的！\\@\\n    	s:dialogue_event030a:92
 c3a0cf086d3baa49	\\@ 10x3	    那些人先打倒了涅洛伊，\\n在为我们引路……\\@\\n    	s:dialogue_event030a:93
 d23ff52e1e40ece5	\\@ 11x3	    我们的战斗脚也不太稳定……\\n真是帮大忙了\\@\\n    	s:dialogue_event030a:94
 700f46b97bca8300	\\@ 12x1	    不过，她们要去哪里呢？\\@\\n    	s:dialogue_event030a:95
@@ -138,7 +138,7 @@ e9c27fbcad82ea30	\\@ 15x3	    话说回来，跟过来的那些\\nActress，武�
 357bf97ef7e8143e	\\@ 10x2	    是没穿上身吗～？\\@\\n    	s:dialogue_event030a:111
 772a9e0c412dbd93	\\@ 12x2	    防御力场也是第一次见到的类型\\@\\n    	s:dialogue_event030a:112
 9004a6261863feee	\\@ 11x2	    难不成……那是最新的武装？\\@\\n    	s:dialogue_event030a:113
-2a59cbb53bd41921	\\@ 10x3	    那么在意的话，待会儿问问她\\n们？马上就到成子坂了\\@\\n    	s:dialogue_event030a:114
+2a59cbb53bd41921	\\@ 10x3	    那么在意的话，\\n待会儿问问她们？\\n马上就到成子坂了\\@\\n    	s:dialogue_event030a:114
 b27c1cf4c4f9ce21	\\@ 10x3	    那么，芳佳酱，我们赶紧去找VICE吧！\\@\\n    	s:dialogue_event030a:115
 98d25777a7033716	\\@ 10x2	    好的！请多关照\\@\\n    	s:dialogue_event030a:116
 ac9395c9cbad9bd4	\\@ 12x2	    莉涅酱，武装的状态怎么样呀～？\\@\\n    	s:dialogue_event030a:117
@@ -156,7 +156,7 @@ cf6b17fd44d2a477	\\@ 9x1	    赶快去找吧\\@\\n    	s:dialogue_event030a:127
 d40ec3e541ccce81	\\@ 13x2	    是！这样说不定就能回去了\\@\\n    	s:dialogue_event030a:129
 c711a9d7189df205	\\@ 11x3	    那个……战斗脚修好了吗？\\@\\n    	s:dialogue_event030a:130
 fa385dc937569cf2	\\@ 5x1	    还没……\\@\\n    	s:dialogue_event030a:131
-d0f5a32a076e950d	\\@ 12x4	    怎么这样……那芳佳酱她们回到原\\n来的世界后，不就麻烦了吗\\@\\n    	s:dialogue_event030a:132
+d0f5a32a076e950d	\\@ 12x4	    怎么这样……那芳佳酱她们回到\\n原来的世界后，不就麻烦了吗\\@\\n    	s:dialogue_event030a:132
 5ac90bb5d96ee369	\\@ 10x2	    还不知道能不能用Alice Gear飞呢……\\@\\n    	s:dialogue_event030a:133
 ec77e2e7272c4305	\\@ 13x3	    真没办法，虽然离完美还差得远，\\n坏掉的零件倒是换好了\\@\\n    	s:dialogue_event030a:134
 7116f4e16d004e3f	\\@ 12x2	    我还想试飞几次，再调整一下的……\\@\\n    	s:dialogue_event030a:135
@@ -188,7 +188,7 @@ c71835d41a09b8ac	\\@ 7x2	    诶～我想去外面～\\@\\n    	s:dialogue_event
 d806a6070affefec	\\@ 8x3	    要是就这样回不去了，该怎么办……\\@\\n    	s:dialogue_event030a:162
 0a3863cd95ef868a	\\@ 10x2	    要是再也见不到妈妈和爸爸……\\@\\n    	s:dialogue_event030a:163
 000f20de2af7842a	\\@ 11x2	    别哭哭啼啼的！到时候再说到时候的事\\@\\n    	s:dialogue_event030a:164
-1682791f5fccf788	\\@ 12x3	    本小姐会把这个世界，变成不输\\n给东京星区的最棒的地方\\@\\n    	s:dialogue_event030a:165
+1682791f5fccf788	\\@ 12x3	    本小姐会把这个世界，\\n变成不输给东京星区的最棒的地方\\@\\n    	s:dialogue_event030a:165
 db16ebb772519514	\\@ 8x2	    那，快点建个游戏厅吧\\@\\n    	s:dialogue_event030a:166
 c8428a6dbb3786d1	\\@ 9x2	    只有网络对战的话，手会生的\\@\\n    	s:dialogue_event030a:167
 6faba78f8ec8f486	\\@ 12x2	    ……什么时候才能回到原来的世界呢？\\@\\n    	s:dialogue_event030a:168
@@ -200,7 +200,7 @@ bbe2ece82c66908e	\\@ 12x4	    不用上学也不用工作，和合得来的朋�
 44a68725014ca64b	\\@ 9x1	    那样可不行！\\@\\n    	s:dialogue_event030a:174
 ceadf1b141846afd	\\@ 12x2	    不能把自己关在只有自己人的世界里\\@\\n    	s:dialogue_event030a:175
 244105ff777cf75d	\\@ 9x2	    人是没办法独自活下去的\\@\\n    	s:dialogue_event030a:176
-c01cd757df7f43e5	\\@ 15x2	    必须和素未谋面的某人（的新刊）相\\n遇，打开新世界的大门才行\\@\\n    	s:dialogue_event030a:177
+c01cd757df7f43e5	\\@ 15x2	    必须和素未谋面的某人（的新刊）相遇，\\n打开新世界的大门才行\\@\\n    	s:dialogue_event030a:177
 e27f0dbd056ef9fc	\\@ 12x2	    啊啊……嗯，也是呢，\\n太有道理了，我没法反驳\\@\\n    	s:dialogue_event030a:178
 3fb92f85cb4723c6	\\@ 13x2	    皮皮酱，要乖乖待在房间里哦～\\@\\n    	s:dialogue_event030a:180
 773c19b69abf05fb	\\@ 12x2	    对小鸟来说，这个世界说不定很危险呢～\\@\\n    	s:dialogue_event030a:181
@@ -229,12 +229,12 @@ ee5a17ed58ced179	\\@ 13x4	    我知道啦～话说……战斗脚的\\n状态�
 a2fa816f9f37b9c6	\\@ 11x2	    是我们交战过的那只吗？那就不能放跑它\\@\\n    	s:dialogue_event031a:14
 9c1904535c067b76	\\@ 10x2	    嗯～谁知道呢？打一场就知道了\\@\\n    	s:dialogue_event031a:15
 a93e3d8db43b76d2	\\@ 8x1	    好，突击！\\@\\n    	s:dialogue_event031a:16
-61137a9fa1ad0ea2	\\@ 9x4	    我刚才看到了，新来的两位好\\n像身经百战，好厉害啊\\@\\n    	s:dialogue_event031a:17
+61137a9fa1ad0ea2	\\@ 9x4	    我刚才看到了，新来的两位\\n好像身经百战，好厉害啊\\@\\n    	s:dialogue_event031a:17
 bb2f181563226338	\\@ 12x3	    那当然啦，她们在我们的世界，\\n可是王牌中的王牌\\@\\n    	s:dialogue_event031a:18
 e4b6d1e52b7d624e	\\@ 9x2	    哇！那可真让人放心呢\\@\\n    	s:dialogue_event031a:19
 2351ba57325dad82	\\@ 15x3	    嗯嗯～有两大魔女王牌在，就安心啦\\@\\n    	s:dialogue_event031a:20
 59379cd5e245a383	\\@ 14x2	    不过，战斗脚需要修理和调整吧\\@\\n    	s:dialogue_event031a:21
-d941d61ccc9e0c1f	\\@ 11x4	    ……是的，听说我们的战斗\\n脚也必须重新调整\\@\\n    	s:dialogue_event031a:22
+d941d61ccc9e0c1f	\\@ 11x4	    ……是的，听说我们的\\n战斗脚也必须重新调整\\@\\n    	s:dialogue_event031a:22
 60f77c765c0b526f	\\@ 11x3	    要是巴克霍隆小姐她们也能用\\nAlice Gear就好了……\\@\\n    	s:dialogue_event031a:23
 4a6f0fd2632989c3	\\@ 10x3	    怎么样？修好了吗？战斗脚\\@\\n    	s:dialogue_event031a:24
 9afb6c0580ed98f8	\\@ 10x3	    ……诶？不，我才刚开始动手……\\@\\n    	s:dialogue_event031a:25
@@ -245,7 +245,7 @@ d941d61ccc9e0c1f	\\@ 11x4	    ……是的，听说我们的战斗\\n脚也必�
 b4bd03f81e5571ca	\\@ 11x2	    就是成为Actress、操纵武装的能力\\@\\n    	s:dialogue_event031a:30
 cad4b228bb56da99	\\@ 14x3	    芳佳酱和莉涅酱都有，\\n说不定魔女全都具备呢\\@\\n    	s:dialogue_event031a:31
 27baf4d5f04cc9e9	\\@ 10x3	    有那种适性，就能使用\\nActress的武器了吗\\@\\n    	s:dialogue_event031a:32
-be64cf35bdb67dab	\\@ 13x3	    宫藤她们都有的话，我们应该也轻\\n轻松松吧？总之先测测看嘛\\@\\n    	s:dialogue_event031a:33
+be64cf35bdb67dab	\\@ 13x3	    宫藤她们都有的话，\\n我们应该也轻轻松松吧？总之先测测看嘛\\@\\n    	s:dialogue_event031a:33
 2441c19a54fd44d7	\\@ 6x1	    OK，交给我\\@\\n    	s:dialogue_event031a:34
 66cc7bd0f61d7086	\\@ 9x2	    找到了！就是那只VICE\\@\\n    	s:dialogue_event031a:35
 786872e8ec4ac134	\\@ 14x2	    没错，得想办法别让它逃掉……\\@\\n    	s:dialogue_event031a:36
@@ -273,7 +273,7 @@ f432220f0289194e	\\@ 8x1	    是叫赤城……来着？\\@\\n    	s:dialogue_ev
 73f91821167a0e46	\\@ 10x3	    好像是被我们牵连，\\n才来到这个世界的……\\@\\n    	s:dialogue_event031a:58
 c7b2c58ec9033ede	\\@ 10x2	    上面没有任何人，一个都没有……\\@\\n    	s:dialogue_event031a:59
 ad8ca8500185f3ec	\\@ 8x2	    没有船员？真奇怪\\@\\n    	s:dialogue_event031a:60
-db816fcb6a546f79	\\@ 11x3	    夜露她们的成子坂制作所明\\n明都来到这个世界了\\@\\n    	s:dialogue_event031a:61
+db816fcb6a546f79	\\@ 11x3	    夜露她们的成子坂制作所\\n明明都来到这个世界了\\@\\n    	s:dialogue_event031a:61
 91f005814bc42ba9	\\@ 8x2	    赤城上的人却都消失了……\\@\\n    	s:dialogue_event031a:62
 16e8870ca8e47fa8	\\@ 9x2	    不只是这样哦，芳佳酱\\@\\n    	s:dialogue_event031a:63
 fe385c8c685678b5	\\@ 10x1	    那艘赤城很奇怪\\@\\n    	s:dialogue_event031a:64
@@ -359,11 +359,11 @@ e62f6f22bb30a9dc	\\@ 10x2	    啊……不，并不是那样……\\@\\n    	s:d
 7d3920383f18e5bf	\\@ 10x3	    对不起，也许是我记错了\\@\\n    	s:dialogue_event031a:144
 6ca181e4f1fe174e	\\@ 12x3	    枫不用道歉，那段记忆一定\\n是和我的回忆啦！\\@\\n    	s:dialogue_event031a:145
 09afe5f18323c39c	\\@ 11x3	    以后也一起开开心心地训练吧！\\@\\n    	s:dialogue_event031a:146
-f7d8f8e73656f5d4	\\@ 11x3	    ……说得也是，和伙伴一起迈\\n向未来，或许也不错呢\\@\\n    	s:dialogue_event031a:147
+f7d8f8e73656f5d4	\\@ 11x3	    ……说得也是，和伙伴一起\\n迈向未来，或许也不错呢\\@\\n    	s:dialogue_event031a:147
 26ac3504b5bb4917	\\@ 11x2	    是！请多关照！\\@\\n    	s:dialogue_event031a:148
 f443da346701be2a	\\@ 7x2	    怜，我肚子饿了～\\@\\n    	s:dialogue_event031a:149
 2a2b18597438215e	\\@ 14x2	    又饿了？不是刚刚才吃过吗？\\@\\n    	s:dialogue_event031a:150
-3c11246702831414	\\@ 8x3	    完全不够嘛，我可是刚去异世\\n界的无人岛探险回来\\@\\n    	s:dialogue_event031a:151
+3c11246702831414	\\@ 8x3	    完全不够嘛，我可是刚去\\n异世界的无人岛探险回来\\@\\n    	s:dialogue_event031a:151
 51b98b11daab4ec9	\\@ 10x1	    什么啊，那是什么时候的事？\\@\\n    	s:dialogue_event031a:152
 1dd4e5d3af0ef11f	\\@ 5x2	    就刚才，在梦里\\@\\n    	s:dialogue_event031a:153
 faa8f01b35b8e2b9	\\@ 8x2	    在梦里冒险也会肚子饿啊\\@\\n    	s:dialogue_event031a:154
@@ -389,7 +389,7 @@ dd235cdf76085d3f	\\@ 12x2	    从今天起，就是随便添饭的大米节啦�
 d27dabb39a4b0d6a	\\@ 10x3	    舞，怎么啦？唉声叹气的，\\n是钱包丢了吗？\\@\\n    	s:dialogue_event031a:176
 c136fa03c6bab7c0	\\@ 11x2	    我弄丢的，是更重要的东西……吧\\@\\n    	s:dialogue_event031a:177
 c1d1475c44f8b506	\\@ 11x3	    比钱包更重要的东西？嗯……难道是爱？\\@\\n    	s:dialogue_event031a:178
-7dbe64d4037667cb	\\@ 13x3	    ……对！就是那个！我个人今\\n年第一名的本命CP……\\@\\n    	s:dialogue_event031a:179
+7dbe64d4037667cb	\\@ 13x3	    ……对！就是那个！\\n我个人今年第一名的本命CP……\\@\\n    	s:dialogue_event031a:179
 2f44a7d0d5b9cd9c	\\@ 11x3	    嗯……就是你老说的文×星、\\n吉×星什么的……\\@\\n    	s:dialogue_event031a:180
 d097a04e222ee9ac	\\@ 11x3	    不是那种……不对，\\n那些当然也是殿堂级的……\\@\\n    	s:dialogue_event031a:181
 a5f0aaa89ed950a2	\\@ 13x4	    我明明觉得，自己想到了一对次元完全\\n不同、前所未有的Actress组合……\\@\\n    	s:dialogue_event031a:182
@@ -407,10 +407,10 @@ d38e34d85c5608bd	\\@ 8x3	    最近每天都喝红茶呢，有什么缘故吗？
 a2c1caca78af3ea4	\\@ 10x4	    绫香酱也是？我最近也总有种想喝\\n红茶的心情，为什么呢？\\@\\n    	s:dialogue_event031a:194
 be8fd6c02cc929c9	\\@ 11x3	    谁知道？庶民的喜好，\\n本小姐怎么可能清楚\\@\\n    	s:dialogue_event031a:195
 f3acbe52b78b5676	\\@ 9x2	    只是喝腻日本茶了吧？\\@\\n    	s:dialogue_event031a:196
-c5058a5cbeb97358	\\@ 13x3	    诶～没有那回事啦，我也还是想喝日\\n本茶的呀，真不可思议呢～\\@\\n    	s:dialogue_event031a:197
+c5058a5cbeb97358	\\@ 13x3	    诶～没有那回事啦，我也还是想\\n喝日本茶的呀，真不可思议呢～\\@\\n    	s:dialogue_event031a:197
 ada91e4e85ffdace	\\@ 9x2	    爱花，我也能来杯红茶吗？\\@\\n    	s:dialogue_event031a:198
 d328cf148044b246	\\@ 12x1	    嗯，我马上重新泡哦\\@\\n    	s:dialogue_event031a:199
-b77ce98834ab8a60	\\@ 11x3	    睦海……你不是在和小星她\\n们开游戏大赛吗？\\@\\n    	s:dialogue_event031a:200
+b77ce98834ab8a60	\\@ 11x3	    睦海……你不是在和\\n小星她们开游戏大赛吗？\\@\\n    	s:dialogue_event031a:200
 0f2796843ad4be8b	\\@ 10x2	    中途溜出来了，总觉得不过瘾\\@\\n    	s:dialogue_event031a:201
 72fa673920e6a99c	\\@ 11x4	    想来一场更让人兴奋的对战……\\n哪里有天才级的强者呢……\\@\\n    	s:dialogue_event031a:202
 91452ce1f03d8832	\\@ 10x3	    哼哼～……你这一点，我倒不讨厌\\@\\n    	s:dialogue_event031a:203
@@ -421,18 +421,18 @@ fabbc64406fac577	\\@ 14x2	    说不定会受伤的，我们就在房间里玩�
 0ad80ad5f5d068de	\\@ 13x3	    就这么想在天上飞吗？\\n我是不是有点太爱操心了呢～\\@\\n    	s:dialogue_event031a:211
 381b7c7bdb401026	\\@ 10x3	    万一有什么事，也能用魔法治\\n好，所以没关系的呢～\\@\\n    	s:dialogue_event031a:212
 198a4867f3608c21	\\@ 14x4	    皮皮酱，说什么魔法，\\n很奇怪吗？嗯……也许是吧……\\@\\n    	s:dialogue_event031a:214
-b7f2035faaa5d1cf	\\@ 13x3	    要是会用魔法……还能靠它在天\\n上飞，那该有多幸福呀\\@\\n    	s:dialogue_event031a:215
+b7f2035faaa5d1cf	\\@ 13x3	    要是会用魔法……\\n还能靠它在天上飞，\\n那该有多幸福呀\\@\\n    	s:dialogue_event031a:215
 95d1ec67e533fddf	\\@ 7x2	    你不觉得吗？皮皮酱？\\@\\n    	s:dialogue_event031a:216
 6457ac818dd97094	\\@ 8x2	    喂～队长，你听我说嘛\\@\\n    	s:dialogue_event031a:218
 4544a0fd679a83c9	\\@ 9x4	    我最……宝贝的东西……\\n被人夺走了……呜呜呜……\\n呜咽\\@\\n    	s:dialogue_event031a:219
-340d4476a41fea3f	\\@ 13x3	    ……喂，等等，等一下，别一脸无语地\\n走掉啊～我真的要哭出来啦～\\@\\n    	s:dialogue_event031a:220
+340d4476a41fea3f	\\@ 13x3	    ……喂，等等，等一下，\\n别一脸无语地走掉啊～\\n我真的要哭出来啦～\\@\\n    	s:dialogue_event031a:220
 627c6ed1bb3e4979	\\@ 13x4	    话说话说，就最近，叫什么来着？\\n不是应该有个新人Actress进来了吗？\\@\\n    	s:dialogue_event031a:221
 fd384ddacb3fd90e	\\@ 12x4	    叫什么酱来着？名字想不起来，\\n长相嘛……呃，也想不起来就是了～\\@\\n    	s:dialogue_event031a:222
 d5709286f9948a72	\\@ 10x4	    可是可是，是个超绝美少女这\\n一点，绝对错不了～\\@\\n    	s:dialogue_event031a:223
 4a9b237b1b47e17c	\\@ 11x3	    只有这一点，深深地刻在了我的心里！\\@\\n    	s:dialogue_event031a:224
 be5765047d2a474e	\\@ 12x4	    就算我忘了，队长总该记得吧？\\n能不能稍～微把名字什么的告诉我呀～\\@\\n    	s:dialogue_event031a:225
 d35ace90c13f9515	\\@ 10x3	    不知道？哎呀哎呀，又来了～还装傻呢～\\@\\n    	s:dialogue_event031a:226
-c59825965fc5e42b	\\@ 11x4	    没有那种数据？不不不～我可是亲\\n眼看到的！照片也拍了！\\@\\n    	s:dialogue_event031a:227
+c59825965fc5e42b	\\@ 11x4	    没有那种数据？不不不～\\n我可是亲眼看到的！照片也拍了！\\@\\n    	s:dialogue_event031a:227
 23de81fbaec761f3	\\@ 12x3	    图像数据？那个嘛……\\n不知怎么搞的，没留下来……\\@\\n    	s:dialogue_event031a:228
 8ddaed60a9655f30	\\@ 14x4	    诶诶——!?是我的妄想!?不不不，\\n怎么会……就算是我……也不至于吧？\\@\\n    	s:dialogue_event031a:229
 91eadf3e24bd9972	\\@ 13x4	    等、等一下，别用看变态的眼神看\\n我啊，我说的是真的啦！\\@\\n    	s:dialogue_event031a:230
@@ -441,7 +441,7 @@ c66c6b1348265277	\\@ 13x2	    诶——难不成真的是妄想出来\\n的美�
 32d8a6db5a5fc144	\\@ 11x3	    明明应该有几位身怀神秘力量\\n的可爱妹子才对啊……\\@\\n    	s:dialogue_event031a:233
 305ba99077694d2c	\\@ 11x2	    呜呜呜……呜咽，这可有点难受……\\@\\n    	s:dialogue_event031a:234
 0f5cdc54cea30632	\\@ \\@ 11x3	    一言ID好像还没登记啊，可别忘了\\@\\@\\n    	s:dialogue_event034:0
-189e6a5eac1a22ec	\\@ 15x4	    除夕钟是跨年时举行的传统活\\n动之一，即在大晦日深夜0时前\\n后，敲响寺院的梵钟\\@\\n    	s:dialogue_event034:1
+189e6a5eac1a22ec	\\@ 15x4	    除夕钟是跨年时举行的传统活动之一，即\\n在大晦日深夜0时前后，敲响寺院的梵钟\\@\\n    	s:dialogue_event034:1
 10f3211f52f70d5f	\\@ 14x4	    许多寺院的除夕钟会敲108下，\\n108代表烦恼的数量，敲钟正是为了祓除\\n烦恼\\@\\n    	s:dialogue_event034:2
 83b8005f85f5c7f6	\\@ 12x2	    来吧，敲响除夕钟，击退今年的烦恼！\\@\\n    	s:dialogue_event034:3
 62a3d87e4a28fed0	\\@ 10x4	    烦恼其１\\n苦谛贪\\n对特定事物执念过深\\@\\n    	s:dialogue_event034:4
@@ -457,7 +457,7 @@ f061a2773183d383	\\@ 10x3	    烦恼其３\\n苦谛慢\\n态度高慢\\@\\n    	
 dcf4153e0c8a1cca	\\@ 15x3	    烦恼其６\\n苦谛有身见\\n对身体执念过深\\@\\n    	s:dialogue_event034:14
 913e5ccb2ef5fd71	\\@ 13x4	    海苔盐味的薯片是好吃，不过舀布丁吃\\n的话，还是淡盐味吧～……为了健康！\\@\\n    	s:dialogue_event034:15
 cd86200434805de0	\\@ 16x4	    烦恼其７\\n苦谛边执见\\n想法极度偏离普通常识\\@\\n    	s:dialogue_event034:16
-e077d568e7c50aaf	\\@ 14x4	    对了！只要全世界都拜倒在本小\\n姐脚下，所有问题就都解决了！\\n明天就投到意见箱里去\\@\\n    	s:dialogue_event034:17
+e077d568e7c50aaf	\\@ 14x4	    对了！只要全世界都拜倒在本小姐脚下，\\n所有问题就都解决了！\\n明天就投到意见箱里去\\@\\n    	s:dialogue_event034:17
 19a37b5831217c39	\\@ 15x4	    烦恼其８\\n苦谛邪见\\n不知今日之果乃过去所为之报\\@\\n    	s:dialogue_event034:18
 93a60b5632a383f1	\\@ 13x3	    今年可遭了大罪，不过明年也想\\n为了老婆子去采松茸啊～\\@\\n    	s:dialogue_event034:19
 b5aa7f556ed15244	\\@ 16x4	    烦恼其９\\n苦谛见取见\\n把不正确的事物认定为正确\\@\\n    	s:dialogue_event034:20
@@ -465,7 +465,7 @@ f11b7bd5d55f7ade	\\@ 11x3	    听说队长是一位非常绅士的\\n人，我�
 3acd25315c996eb6	\\@ 14x5	    烦恼其１０\\n苦谛戒禁取见\\n对不恰当的想法深信不疑\\@\\n    	s:dialogue_event034:22
 0e0ffe341a1d383b	\\@ 14x2	    小星绝对在右位！不接受反驳……\\@\\n    	s:dialogue_event034:23
 1b46fd2f8ef692ea	\\@ 14x4	    烦恼其１１\\n集谛贪\\n感到不足，并渴望将其填满的心\\@\\n    	s:dialogue_event034:24
-312b1b95920b92db	\\@ 14x3	    能让我嫁入豪门的人肯定就在某\\n处……事到如今队长也行，\\n有没有兴趣当我的豪门？\\@\\n    	s:dialogue_event034:25
+312b1b95920b92db	\\@ 14x3	    能让我嫁入豪门的人肯定就在某处……\\n事到如今队长也行，\\n有没有兴趣当我的豪门？\\@\\n    	s:dialogue_event034:25
 e6643d10c44cb71b	\\@ 14x4	    烦恼其１２\\n集谛嗔\\n觉得自己被轻视，仿佛不存在\\@\\n    	s:dialogue_event034:26
 7ebaaf9b857ca5b8	\\@ 15x3	    老头子总说是为了我……\\n可他那人，不过是痴迷松茸罢了\\@\\n    	s:dialogue_event034:27
 3d6ddfa9cd94cfb5	\\@ 14x3	    烦恼其１４\\n集谛无明\\n做出恶行\\@\\n    	s:dialogue_event034:28
@@ -490,7 +490,7 @@ b604fb1d650c81b7	\\@ 15x4	    老头子，你身子不得劲咋的？\\n说多�
 9a319be04d729d92	\\@ 15x4	    烦恼其２３\\n灭谛邪见\\n不承认事物之间存在因果关系\\@\\n    	s:dialogue_event034:48
 1e90b3ecb4089ffe	\\@ 11x3	    UMA是存在的！真的真的，我听\\nActress体育报的记者说的，\\n超～真\\@\\n    	s:dialogue_event034:49
 051a72b7324d7c8a	\\@ 16x4	    烦恼其２４\\n灭谛见取见\\n对错误的看法或评价深信不疑\\@\\n    	s:dialogue_event034:50
-6e2d474ff0a06ddc	\\@ 14x3	    芦之湖里有伊西水怪？那可真了不\\n得……大家一起去看吧！\\@\\n    	s:dialogue_event034:51
+6e2d474ff0a06ddc	\\@ 14x3	    芦之湖里有伊西水怪？\\n那可真了不得……大家一起去看吧！\\@\\n    	s:dialogue_event034:51
 23c13cd593e61302	\\@ 11x4	    烦恼其２５\\n道谛贪\\n想要得到某样东西的心情\\@\\n    	s:dialogue_event034:52
 247a8b982539a90e	\\@ 13x4	    哎呀妈……跟动物倒是能唠个没完，\\n咋一跟东京星区的人就不行了呢……\\@\\n    	s:dialogue_event034:53
 8979ba30d0c9dc79	\\@ 11x4	    烦恼其２６\\n道谛嗔\\n因愤怒而心神不宁\\@\\n    	s:dialogue_event034:54
@@ -498,7 +498,7 @@ c98ff36c172619fd	\\@ 9x1	    嘎啊啊啊啊啊!!\\@\\n    	s:dialogue_event034:
 6edf1bd13be87a63	\\@ 14x4	    烦恼其２８\\n道谛无明\\n思虑不足却有意为之的行为\\@\\n    	s:dialogue_event034:56
 3297d9f2b0f6e2b5	\\@ 15x3	    就因为跟乌鸦唠嗑，叫咖啡店给开了\\n呗，队长也得加点小心才行啊\\@\\n    	s:dialogue_event034:57
 564e657089a4e4f1	\\@ 14x4	    烦恼其２７\\n道谛慢\\n想夸耀自己或亲近之物的心情\\@\\n    	s:dialogue_event034:58
-644b2308936def9a	\\@ 13x4	    俺家惠理可招人稀罕了，真真是俺引\\n以为傲的孙女。嗯哪，在东京当阿雷\\n克……老婆子，叫啥来着？\\@\\n    	s:dialogue_event034:59
+644b2308936def9a	\\@ 13x4	    俺家惠理可招人稀罕了，\\n真真是俺引以为傲的孙女。嗯哪，\\n在东京当阿雷克……老婆子，叫啥来着？\\@\\n    	s:dialogue_event034:59
 bd21711880b42701	\\@ 14x4	    烦恼其２９\\n道谛疑\\n无法相信毫无虚饰的真相，心存怀疑\\@\\n    	s:dialogue_event034:60
 d321061497691afe	\\@ 13x4	    怎么可能！我的女神竟然输给了女儿的\\n女神!?难道我的模型力还不如小学生吗!?\\@\\n    	s:dialogue_event034:61
 eb156b16f6cacbd9	\\@ 14x4	    烦恼其３０\\n道谛邪见\\n认为自己的所作所为不会有报应\\@\\n    	s:dialogue_event034:62
@@ -526,7 +526,7 @@ b1db0faa5e0427cd	\\@ 11x3	    我肯定烦恼，因为它正是人类的原动�
 c30e0174f7f8a302	\\@ 25x4	    烦恼其４１\\n色界苦谛戒禁取见\\n误把错误当成正确之事\\@\\n    	s:dialogue_event034:84
 6554f3ee0f0047c2	\\@ 14x4	    诶？用圆木求婚？不不，就算是婚礼，\\n也不是所有卡塞尔星区的人都要锯圆木\\n的\\@\\n    	s:dialogue_event034:85
 37bd27feea461531	\\@ 16x4	    烦恼其４２\\n色界集谛贪\\n超出必要限度的渴求\\@\\n    	s:dialogue_event034:86
-74cd10e147b32915	\\@ 14x3	    那件武装我能动动吗？加装几个推进\\n器，把性能再往上提一提吧\\@\\n    	s:dialogue_event034:87
+74cd10e147b32915	\\@ 14x3	    那件武装我能动动吗？\\n加装几个推进器，把性能再往上提一提吧\\@\\n    	s:dialogue_event034:87
 befe92882c2f2f37	\\@ 15x4	    烦恼其４４\\n色界集谛无明\\n思虑不足的行为\\@\\n    	s:dialogue_event034:88
 749730b05a5c7827	\\@ 13x2	    不是，我们只是……想吓夜露姐一跳\\@\\n    	s:dialogue_event034:89
 75ec4a1880277307	\\@ 16x4	    烦恼其４３\\n色界集谛慢\\n想向他人炫耀自己得意的心情\\@\\n    	s:dialogue_event034:90
@@ -536,7 +536,7 @@ dab5038ab6fbf470	\\@ 15x4	    夜露姐在成子坂是新人？才怪！\\n在Ac
 04c9ec6ddecf5efc	\\@ 15x5	    烦恼其４６\\n色界集谛邪见\\n不承认世间善恶会在今生得报\\@\\n    	s:dialogue_event034:94
 5e59c043e005387f	\\@ 12x4	    和补习班老师一起度过的平安夜……\\n明明只是补课，为什么会心动呢？\\@\\n    	s:dialogue_event034:95
 153ebd2c1965d952	\\@ 23x4	    烦恼其４７\\n色界集谛见取见\\n认为自己没错，不对的是别人\\@\\n    	s:dialogue_event034:96
-7d6b9164228c26c7	\\@ 14x4	    都会流忍术乃Outland公认、源\\n远流长的现代忍术是也！\\n现正开放免费会员注册！\\@\\n    	s:dialogue_event034:97
+7d6b9164228c26c7	\\@ 14x4	    都会流忍术乃Outland公认、源远流长的\\n现代忍术是也！现正开放免费会员注册！\\@\\n    	s:dialogue_event034:97
 1724b6e2362e3279	\\@ 16x3	    烦恼其４８\\n色界灭谛贪\\n产生想要得到的情感\\@\\n    	s:dialogue_event034:98
 6aed244f4410ccd1	\\@ 13x3	    看着都会流.net啊，不知不觉就\\n什么忍具都想要了呢～\\@\\n    	s:dialogue_event034:99
 3d0ae9c923cc0f4b	\\@ 15x5	    烦恼其５０\\n色界灭谛无明\\n愚蠢荒唐的行为\\@\\n    	s:dialogue_event034:100
@@ -544,11 +544,11 @@ cdfc114f7c631074	\\@ 12x4	    呵呵呵……这松茸正是我野心的\\n集�
 f7666007a382cd6c	\\@ 16x4	    烦恼其４９\\n色界灭谛慢\\n自认优于他人而生的自我肯定感\\@\\n    	s:dialogue_event034:102
 7667b4a0ed738788	\\@ 13x3	    呵、呵、呵，役使青蛙，\\n才是蛙坂家源远流长的忍术！\\@\\n    	s:dialogue_event034:103
 15790a8041f9fdf3	\\@ 16x3	    烦恼其５１\\n色界灭谛疑\\n什么都不信以为真\\@\\n    	s:dialogue_event034:104
-a9d6d7fae0e9b8ac	\\@ 11x3	    这世上没有什么正义，也没有正\\n义的伙伴，所以，我……\\@\\n    	s:dialogue_event034:105
+a9d6d7fae0e9b8ac	\\@ 11x3	    这世上没有什么正义，\\n也没有正义的伙伴，所以，我……\\@\\n    	s:dialogue_event034:105
 bdad08c3391f5310	\\@ 15x5	    烦恼其５２\\n色界灭谛邪见\\n不承认今日之果乃过去所为之报\\@\\n    	s:dialogue_event034:106
 008936d2eb2cdc01	\\@ 14x2	    黑猫怪盗夏诺艾尔！\\n正义的盗窃就交给我喵！\\@\\n    	s:dialogue_event034:107
 21b77ac2372e36b0	\\@ 23x3	    烦恼其５３\\n色界灭谛见取见\\n对错误的教诲深信不疑\\@\\n    	s:dialogue_event034:108
-146a2ad4192e1a61	\\@ 12x3	    不愧是殿下！我皮尔茨誓死追\\n随，无论天涯海角！\\@\\n    	s:dialogue_event034:109
+146a2ad4192e1a61	\\@ 12x3	    不愧是殿下！\\n我皮尔茨誓死追随，\\n无论天涯海角！\\@\\n    	s:dialogue_event034:109
 21b4aa314b854dff	\\@ 16x3	    烦恼其５４\\n色界道谛贪\\n精神上的强烈渴求\\@\\n    	s:dialogue_event034:110
 7e8f0fba085a859e	\\@ 10x1	    啊啊……夫君……\\@\\n    	s:dialogue_event034:111
 80799d3d02224a3f	\\@ 15x4	    烦恼其５６\\n色界道谛无明\\n不好的想法\\@\\n    	s:dialogue_event034:112
@@ -598,13 +598,13 @@ cc259641fca5b8c1	\\@ 15x4	    屋岛即国家，屋岛才是日本。\\n丛云�
 a800519741d784b0	\\@ 17.5x5	    烦恼其７８\\n无色界灭谛无明\\n不知正确的道理\\@\\n    	s:dialogue_event034:156
 10346fa7dc32d9ac	\\@ 10x3	    只要有Actress在，星区防卫不\\n就是件简单的工作吗？\\@\\n    	s:dialogue_event034:157
 f1b88cd330e42b35	\\@ 19x4	    烦恼其７７\\n无色界灭谛慢\\n想向他人炫耀自身的不同凡响\\@\\n    	s:dialogue_event034:158
-aa7942a8ec3e9ab0	\\@ 13x3	    安里绝不妥协，也绝不偷工减料。\\n倾注爱与热情，才能做出打动人心的作\\n品\\@\\n    	s:dialogue_event034:159
+aa7942a8ec3e9ab0	\\@ 13x3	    安里绝不妥协，也绝不偷工减料。\\n倾注爱与热情，才能做出打动人心的作品\\@\\n    	s:dialogue_event034:159
 15f0d94eb56359f3	\\@ 18x4	    烦恼其７９\\n无色界灭谛疑\\n怀疑正确的教诲并不正确\\@\\n    	s:dialogue_event034:160
 c2103e58113a32cc	\\@ 15x4	    你知道吗？以前可是不用３D就做出立体\\n造型的哦，手工果然很浪漫对吧\\@\\n    	s:dialogue_event034:161
 03f64b8164af659d	\\@ 13x5	    烦恼其８０\\n无色界灭谛邪见\\n不信罪孽与道德会有报应\\@\\n    	s:dialogue_event034:162
 a629b43dc6523e57	\\@ 10x2	    这种事小孩子怎么可能懂嘛～\\@\\n    	s:dialogue_event034:163
 597bd5075262aafb	\\@ 14x5	    烦恼其８１\\n无色界灭谛见取见\\n把不正确的事物认定为正确\\@\\n    	s:dialogue_event034:164
-2bf158a98c63fc36	\\@ 13x4	    没错，妮娜，这全部都是为了祖国。\\n没关系，如果是你，无论什么事都能完\\n成\\@\\n    	s:dialogue_event034:165
+2bf158a98c63fc36	\\@ 13x4	    没错，妮娜，这全部都是为了祖国。\\n没关系，如果是你，无论什么事都能完成\\@\\n    	s:dialogue_event034:165
 9bf536f6436cce0c	\\@ 19x3	    烦恼其８２\\n无色界道谛贪\\n强烈地渴求\\@\\n    	s:dialogue_event034:166
 63ed4781923470c2	\\@ 12x2	    哈拉少！不愧是卡莉宁娜同志！\\@\\n    	s:dialogue_event034:167
 a182530e7c0b2860	\\@ 13x4	    烦恼其８４\\n无色界道谛无明\\n恶劣的行为\\@\\n    	s:dialogue_event034:168
@@ -612,7 +612,7 @@ a4299e3f9cd505af	\\@ 13x4	    Actress反正就是给人看的，\\n干脆别穿�
 f17dceac811d6486	\\@ 19x4	    烦恼其８３\\n无色界道谛慢\\n对他人或事物抱有的恶感\\@\\n    	s:dialogue_event034:170
 3f183ead0a0d4884	\\@ 11x2	    啧……除夕钟什么的，真没劲\\@\\n    	s:dialogue_event034:171
 646cfae3d42e80f6	\\@ 18x3	    烦恼其８５\\n无色界道谛疑\\n怀疑之心\\@\\n    	s:dialogue_event034:172
-a4d1c29751d7a15b	\\@ 14x4	    格林贝蕾小姐究竟是在为全美联合\\n政府行动吗？还是说……\\@\\n    	s:dialogue_event034:173
+a4d1c29751d7a15b	\\@ 14x4	    格林贝蕾小姐究竟是在为\\n全美联合政府行动吗？还是说……\\@\\n    	s:dialogue_event034:173
 9eae08d9168b5dd2	\\@ 14x5	    烦恼其８６\\n无色界道谛邪见\\n不知不良行为会报应到自己身上\\@\\n    	s:dialogue_event034:174
 ec0cf6513c2516de	\\@ 14x4	    白米饭的话，添多少碗都吃得下呢～诶～\\n吃太多了？只要运动就没问题哦～\\@\\n    	s:dialogue_event034:175
 dc2fe1649222b370	\\@ 14x5	    烦恼其８７\\n无色界道谛见取见\\n不信正确之事，不肯远离过错\\@\\n    	s:dialogue_event034:176
@@ -620,11 +620,11 @@ dc2fe1649222b370	\\@ 14x5	    烦恼其８７\\n无色界道谛见取见\\n不�
 cef5a337a3712640	\\@ 15.5x4	    烦恼其８８\\n无色界道谛戒禁取见\\n胡乱轻信\\@\\n    	s:dialogue_event034:178
 9b0e6ef7c473d667	\\@ 7x3	    嗯！不愧是大关，美味！\\@\\n    	s:dialogue_event034:179
 ed17f972c56fdbca	\\@ 16x4	    烦恼其８９\\n修惑欲界贪\\n与生俱来的欲求\\@\\n    	s:dialogue_event034:180
-43371bbd863484e1	\\@ 14x3	    我们支援与VICE殖民地作战的东\\n京星区——为了全人类\\@\\n    	s:dialogue_event034:181
+43371bbd863484e1	\\@ 14x3	    我们支援与VICE殖民地作战的\\n东京星区——为了全人类\\@\\n    	s:dialogue_event034:181
 d5979644c3f414c1	\\@ 16x4	    烦恼其９０\\n修惑欲界嗔\\n与生俱来的愤怒\\@\\n    	s:dialogue_event034:182
-3181e6a1970449fc	\\@ 15x3	    VICE殖民地是资源的宝库，\\n不能让东京星区独占——这是我们的共\\n识\\@\\n    	s:dialogue_event034:183
+3181e6a1970449fc	\\@ 15x3	    VICE殖民地是资源的宝库，\\n不能让东京星区独占——这是我们的共识\\@\\n    	s:dialogue_event034:183
 c06dccad71f343f6	\\@ 15x5	    烦恼其９２\\n修惑欲界无明\\n与生俱来的恶行\\@\\n    	s:dialogue_event034:184
-35515e0bc74ffaf6	\\@ 13x4	    若拒绝我们的协助，就只能判定东京星\\n区是人类之敌——已倒戈投向SIN……\\@\\n    	s:dialogue_event034:185
+35515e0bc74ffaf6	\\@ 13x4	    若拒绝我们的协助，就只能判定东京星区\\n是人类之敌——已倒戈投向SIN……\\@\\n    	s:dialogue_event034:185
 7261a2211eba662c	\\@ 16x4	    烦恼其９１\\n修惑欲界慢\\n与生俱来的傲慢\\@\\n    	s:dialogue_event034:186
 0fd5672f77a6c66a	\\@ 15x4	    对已拥有Alice Gear和Actress的人类\\n来说，VICE不再是敌人——不过是会动\\n的矿物资源、研究材料罢了\\@\\n    	s:dialogue_event034:187
 947ff5a16f633814	\\@ 16x3	    烦恼其９３\\n修惑色界贪\\n无法克制的欲望\\@\\n    	s:dialogue_event034:188
@@ -646,7 +646,7 @@ bacf8613379a2abc	\\@ 11x3	    呵呵呵……我一点都没错……呵呵呵\\
 145b7cf6ba0c8705	\\@ 12x3	    烦恼其１０１\\n十缠嫉\\n羡慕他人\\@\\n    	s:dialogue_event034:204
 551f3f80b020069a	\\@ 13x4	    搞什么嘛～又撇下桃歌酱，\\n自己上电视……真是……可怕的孩子……\\@\\n    	s:dialogue_event034:205
 4669efa6a6b86934	\\@ 13x3	    烦恼其１０２\\n十缠悭\\n对物品执着不放\\@\\n    	s:dialogue_event034:206
-055cd44d81065ec9	\\@ 11x3	    不不，在仪容打扮上花冤\\n枉钱，纯属浪费嘛\\@\\n    	s:dialogue_event034:207
+055cd44d81065ec9	\\@ 11x3	    不不，在仪容打扮上\\n花冤枉钱，纯属浪费嘛\\@\\n    	s:dialogue_event034:207
 1c2b19169250accb	\\@ 13x4	    烦恼其１０３\\n十缠悔\\n对已经发生的事懊悔不已\\@\\n    	s:dialogue_event034:208
 68b0a1e6f852a13b	\\@ 11x3	    早知道就不该让明日翔去\\n当什么Actress……\\@\\n    	s:dialogue_event034:209
 02edbfa192acc283	\\@ 14x3	    烦恼其１０４\\n十缠眠\\n身体不听使唤\\@\\n    	s:dialogue_event034:210
@@ -677,7 +677,7 @@ bb63939002168295	\\@ 5x1	        是乌帕～\\@\\n        	s:dialogue_gachabox9
 5f15ab04bff38e86	\\@ 15x2	    金、金属的，是金属乌帕！\\n这个超级稀有哦！\\@\\n    	s:dialogue_gachabox902:3
 77b5e31f54c9e9af	\\@ 11x2	    真不错～非常适合你哦～\\@\\n    	s:dialogue_gachabox902:4
 65cf83319c30e7a7	\\@ 14x4	    新闻时间到！东京星区AEGiS本部宣布，\\n已于２３日开始对VICE殖民地发动攻击\\@\\n    	s:dialogue_story004020:1
-99939642fe6536e8	\\@ 15x4	    目标是在报丧女妖宙域发现的VICE大\\n规模殖民地，以AEGiS快速反应部队\\n为中心的Actress正在进攻\\@\\n    	s:dialogue_story004020:2
+99939642fe6536e8	\\@ 15x4	    目标是在报丧女妖宙域发现的VICE\\n大规模殖民地，以AEGiS快速反应部队\\n为中心的Actress正在进攻\\@\\n    	s:dialogue_story004020:2
 b3597d22d232144f	\\@ 12x4	    东京星区对VICE殖民地发动总攻，\\n时隔约１００年，为史上第３次……\\@\\n    	s:dialogue_story004020:3
 09d9047009d1cad3	\\@ 12x3	    如果战斗长期化，我们的生活\\n说不定也会受到影响\\@\\n    	s:dialogue_story004020:4
 07e3636a3ba3bcdf	\\@ 13x2	    希望能早日解决呢，那么，\\n接下来是下一条新闻……\\@\\n    	s:dialogue_story004020:5
@@ -699,7 +699,7 @@ bd8e2ee96b0d7e4d	\\@ 14x2	    让孙辈们背上债务，这像什么话……\\
 5a7da8ae1429b69c	\\@ 14x3	    唉……学生会的姐姐大人们，\\n最近在校内完全见不到呢……\\@\\n    	s:dialogue_story004020:21
 0eb0d5f9be8de30d	\\@ 12x4	    哎呀，你不知道吗？听说那三位正以\\nActress的身份，执行重要的工作呢\\@\\n    	s:dialogue_story004020:22
 336242964df248b7	\\@ 10x3	    哎呀，想必正在天空中华丽地飞舞吧\\@\\n    	s:dialogue_story004020:23
-d0fad48f961b0f01	\\@ 14x4	    可是……我请家里帮我录了电视转\\n播，听说她们不怎么出场呢\\@\\n    	s:dialogue_story004020:24
+d0fad48f961b0f01	\\@ 14x4	    可是……我请家里帮我录了电视转播，\\n听说她们不怎么出场呢\\@\\n    	s:dialogue_story004020:24
 af5cd46d5e461b2a	\\@ 10x2	    那真是遗憾……会不会是学院的方针呢\\@\\n    	s:dialogue_story004020:25
 310194c42ebf4d6b	\\@ 13x3	    同班的怜不怎么上电视，\\n也是因为这个吗？\\@\\n    	s:dialogue_story004020:26
 0e3e4f5d601c11b8	\\@ 13x4	    啊……不过听说初中部的一条 绫香同学\\n最近很活跃，经常出现在转播里……\\@\\n    	s:dialogue_story004020:27
@@ -707,7 +707,7 @@ fcb2bebdbc858f20	\\@ 14x3	    我明白了！学生会的三位\\n一定是在�
 ce7046bf91ccf45e	\\@ 13x2	    啊呜……小星完全不上电视……\\@\\n    	s:dialogue_story004020:29
 b1595eab4e378eed	\\@ 14x2	    三连星☆的活跃也变少了，\\n已经不行了……好想死……\\@\\n    	s:dialogue_story004020:30
 b9b9edbb0f752f18	\\@ 14x3	    『东京Actress新闻』时间到，\\n由宇佐元 杏奈为您播报\\@\\n    	s:dialogue_story004020:31
-306a8b2f0e0f8db9	\\@ 11x4	    近来人气急速上升的，绫香酱、爱花\\n酱、睦海酱的队伍马鞭草……\\@\\n    	s:dialogue_story004020:32
+306a8b2f0e0f8db9	\\@ 11x4	    近来人气急速上升的，绫香酱、\\n爱花酱、睦海酱的队伍马鞭草……\\@\\n    	s:dialogue_story004020:32
 b358cddca2ebcc0b	\\@ 15x3	    今天也击退了大量VICE！\\n登上队伍排行榜榜首\\@\\n    	s:dialogue_story004020:33
 bb82e8743a00dd2e	\\@ 15x4	    此外，帝国中野也取得了惊人的好成绩，\\n超过缺阵中的三连星☆，直逼马鞭草！\\@\\n    	s:dialogue_story004020:34
 1d8a247c14698f0d	\\@ 9x3	    本赛季后半段，刚一开幕\\n就掀起了大波澜！\\@\\n    	s:dialogue_story004020:35

@@ -27,7 +27,7 @@ fe6bb282fe4ef2af	</color> <color=#ffffffff> \\@ 7x2	    <color=#ffffffff>你就�
 b39afef7985818bf	</color> <color=#ffffffff> \\@ 9x3	    <color=#ffffffff>这个嘛，您看，我们几乎身无分文</color>\\@\\n    	s:event_re00033_03:57
 639ce5ce3d554c7a	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>就是呀，所以才靠我的「开溜」，\\n一路来到了这里</color>\\@\\n    	s:event_re00033_03:60
 fb5e63d2e81e8ade	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>嗯，难道说，\\n文嘉就是贤者吗？</color>\\@\\n    	s:event_re00033_03:67
-2cc13a075cbc07c8	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>文嘉，事不宜迟，我们一\\n起踏上冒险之旅吧</color>\\@\\n    	s:event_re00033_03:70
+2cc13a075cbc07c8	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>文嘉，事不宜迟，\\n我们一起踏上冒险之旅吧</color>\\@\\n    	s:event_re00033_03:70
 605b6f6928aa61de	</color> <color=#ffffffff> \\@ 12x3	    <color=#ffffffff>早知道，就不该让星陪我\\n过新手教程的……</color>\\@\\n    	s:event_re00033_03:79
 8c65fe35340cfbe9	9x1	起始　的　森林	s:event_re00033_04:3
 c1333768a5e5524c	</color> <color=#ffffffff> \\@ 14x3	<color=#ffffffff>话说回来，我们装备齐全了，\\n等级也提升了不少呢</color>\\@\\n    	s:event_re00033_04:7
@@ -39,9 +39,9 @@ c1eef915ca0b9f29	</color> <color=#ffffffff> \\@ 6x2	<color=#ffffffff>诶诶诶�
 e428d8bba8efd112	</color> <color=#ffffffff> \\@ 11x3	<color=#ffffffff>和被诅咒的枫一起战斗，\\n实在太危险了……</color>\\@\\n    	s:event_re00033_04:67
 ac0f261a7d94a484	</color> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>各位，这就是通往魔王城的地狱之门</color>\\@\\n    	s:event_re00033_05:1
 f218836e7d337a84	</color> <color=#ffffffff> \\@ 11x3	    <color=#ffffffff>唉，本来还以为，会有官商勾结呢……</color>\\@\\n    	s:event_re00033_05:6
-4e142f60bec4e4a5	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>结果什么都没有，只是普普\\n通通地玩了场游戏</color>\\@\\n    	s:event_re00033_05:7
+4e142f60bec4e4a5	</color> <color=#ffffffff> \\@ 10x3	    <color=#ffffffff>结果什么都没有，\\n只是普普通通地玩了场游戏</color>\\@\\n    	s:event_re00033_05:7
 f28932cb863f4513	8x1	魔王　的　城堡	s:event_re00033_05:12
-993ad53782baa1cb	</color> <color=#ffffffff> \\@ 16x3	    <color=#ffffffff>只是难得玩个游戏，中途却越来\\n越觉得，世道艰难……\\n</color>\\@\\n    	s:event_re00033_06:9
+993ad53782baa1cb	</color> <color=#ffffffff> \\@ 16x3	    <color=#ffffffff>只是难得玩个游戏，\\n中途却越来越觉得，世道艰难……</color>\\@\\n    	s:event_re00033_06:9
 d12fe50c1bbbba4d	</color> <color=#ffffffff> \\@ 13x3	    <color=#ffffffff>那个，美里江，说起来，\\n暗黑蜘蛛究竟是怎样的存在呢？\\n</color>\\@\\n    	s:event_re00033_06:11
 b88dcbfa8656778a	</color> <color=#ffffffff> \\@ 11x2	    <color=#ffffffff>不、不愧是枫……</color>\\@\\n    	s:event_re00033_06:49
 06938e3c8cf4f715	</color> <color=#ffffffff> \\@ 8x2	    <color=#ffffffff>这里就交给我吧！</color>\\@\\n    	s:event_re00033_06:62

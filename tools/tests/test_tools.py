@@ -73,6 +73,7 @@ class Text(unittest.TestCase):
             self.assertLessEqual(width(x), 18)
             self.assertNotIn(x[0], "，。")
         self.assertEqual(wrap("短句\n停顿"), "短句\n停顿")
+        self.assertEqual(wrap("啊，队长，让你特地跑一\n趟，真是不好意思"), "啊，队长，让你特地\n跑一趟，真是不好意思")      # 不拆词
         self.assertIn("<var>名字</var>", wrap("啊" * 17 + "<var>名字</var>" + "哦" * 10))
 
 

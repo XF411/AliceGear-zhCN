@@ -17,6 +17,8 @@ TOKEN = re.compile(
 NO_LINE_START = "，。、；：！？）］｝〉》」』】〕,.!?;:)]}％%"
 NO_BREAK_BEFORE = NO_LINE_START + "…—～·・ー"      # 自动断行时更严一点；译者自己这样开头是允许的
 NO_LINE_END = "（［｛〈《「『【〔([{"
+PARTICLES = set("的了吗呢吧啊呀哦啦嘛么着过地得们")          # 单独成词时尽量不落行首
+WORD_COST = 30                                     # 把词拆开的代价
 
 
 def xxh(s):
@@ -90,26 +92,109 @@ def split_sig(v):
     return head, float(w), int(n)
 
 
+_words = None
+
+
+def words(s):
+    """分词，断行时不拆开。角色名和术语表里的译名整体算一个词。"""
+    global _words
+    if _words is None:
+        import csv
+        import logging
+        from pathlib import Path
+        import jieba
+        jieba.setLogLevel(logging.WARNING)
+        _words = jieba.Tokenizer()
+        root = Path(__file__).resolve().parents[2] / "translations"
+        for name in ("glossary.tsv", "characters.tsv"):
+            with open(root / name, encoding="utf-8", newline="") as f:
+                for r in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE):
+                    for part in re.split(r"[\s·・]+", r["zh"] or ""):
+                        if 2 <= len(part) <= 8 and re.fullmatch(r"[\u4e00-\u9fff]+", part):
+                            _words.add_word(part, 20000)
+    return _words.lcut(s, HMM=False)
+
+
+def _units(flat):
+    """[(文字, 在它前面断行的代价)]，代价 None 表示不能断。"""
+    out = []
+    for u in re.findall(r"<var>.*?</var>|<[^<>]*>|" + PLACEHOLDER + r"|\\.|[\x21-\x7e]+|[\u4e00-\u9fff]+|.", flat, re.S):
+        if not re.fullmatch(r"[\u4e00-\u9fff]+", u):
+            out.append((u, 3))
+            continue
+        for w in words(u):
+            out += [(c, WORD_COST if i else 7 if w in PARTICLES else 3) for i, c in enumerate(w)]
+    for i, (u, cost) in enumerate(out):
+        before = out[i - 1][0] if i else ""
+        if not before or u[0] in NO_BREAK_BEFORE or before[-1] in NO_LINE_END or u.startswith("</"):
+            cost = None
+        elif before in "，。！？；…～" or before in "」』》】）" and i > 1 and out[i - 2][0] in "，。！？；…～":
+            cost = 0
+        elif before == "、":
+            cost = 1
+        out[i] = u, cost
+    return out
+
+
 def wrap(s, max_width=18, max_lines=3):
-    """给剧情译文断行：本来就合格的不动，否则去掉换行按宽度重排，标点不落行首。"""
+    """给剧情译文断行：断法本来就好的不动，否则去掉换行重排。不拆词，优先断在标点后，各行尽量均匀，标点不落行首。"""
     ls = s.split("\n")
-    if len(ls) <= max_lines and all(width(x) <= max_width for x in ls) and not any(x[:1] in NO_LINE_START for x in ls[1:] if x):
-        return s
     flat = re.sub(r"(?<=[\x21-\x7e])\n(?=[\x21-\x7e])", " ", s).replace("\n", "")
-    units = re.findall(r"<var>.*?</var>|<[^<>]*>|" + PLACEHOLDER + r"|\\.|[\x21-\x7e]+|.", flat, re.S)
-    total, limit = width(flat), max_width - 0.5
-    # 行数定了以后尽量均匀，避免最后一行只剩一两个字
-    count = max(1, min(max_lines, -int(-total // limit)))
-    limit = max(min(limit, total / count + 2), total / max_lines)
+    units = _units(flat)
+    if len(ls) <= max_lines and all(width(x) <= max_width for x in ls) and not any(x[:1] in NO_LINE_START for x in ls[1:] if x):
+        cuts, at = set(), 0
+        for x in ls[:-1]:
+            at += len(x)
+            cuts.add(at)
+        at = 0
+        for u, cost in units:       # 断在词中间的才要重排
+            if at in cuts and cost == WORD_COST:
+                break
+            at += len(u)
+        else:
+            return s
+    total = width(flat)
+    if total <= max_width - 0.5:
+        return flat
+    best = None
+    for count in range(-int(-total // max_width), max_lines + 1):
+        plan = _fit(units, count, max_width, total / count)
+        if plan and (best is None or plan[0] + count * 2 < best[0]):
+            best = plan[0] + count * 2, plan[1]
+    if best:
+        return "\n".join(best[1])
+    # 太长，排不进规定的行数：按宽度硬断，交给检查去报
     out, cur = [], ""
-    for i, u in enumerate(units):
-        nxt = units[i + 1] if i + 1 < len(units) else ""
-        if cur and width(cur + u) > limit and u[0] not in NO_BREAK_BEFORE and cur[-1] not in NO_LINE_END and not u.startswith("</"):
+    for u, cost in units:
+        if cur and cost is not None and width(cur + u) > max_width - 0.5:
             out.append(cur)
             cur = ""
         cur += u
-        # 离行尾不远又正好是句读，就在这里断开
-        if u in "，。！？；…" and nxt and nxt[0] not in NO_BREAK_BEFORE and width(cur) >= limit * 0.7:
-            out.append(cur)
-            cur = ""
-    return "\n".join(out + [cur] if cur else out)
+    return "\n".join(out + [cur])
+
+
+def _fit(units, count, max_width, target):
+    """正好断成 count 行时代价最小的断法：(代价, 各行)。排不下返回 None。"""
+    n = len(units)
+    sizes = [0]
+    for u, _ in units:
+        sizes.append(sizes[-1] + width(u))
+    best = {0: (0, [])}
+    for line in range(count):
+        step = {}
+        for start, (cost, cuts) in best.items():
+            for end in range(start + 1, n + 1):
+                w = sizes[end] - sizes[start]
+                if w > max_width:
+                    break
+                if (end == n) != (line == count - 1) or end < n and units[end][1] is None:
+                    continue
+                c = cost + (units[end][1] if end < n else 0) + ((w - target) / max(target, 1)) ** 2 * 12 + (8 if w <= 2 else 0)
+                if end not in step or c < step[end][0]:
+                    step[end] = c, cuts + [end]
+        best = step
+    if n not in best:
+        return None
+    cost, cuts = best[n]
+    text = [u for u, _ in units]
+    return cost, ["".join(text[a:b]) for a, b in zip([0] + cuts, cuts)]
