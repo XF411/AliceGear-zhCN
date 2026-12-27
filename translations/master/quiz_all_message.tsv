@@ -138,7 +138,7 @@ b8cb29a05072441e	9.5x1	冲浪的别名是？	m:quiz_all_message:0b476ab8
 e883c14433765af9	4x1	日光汤元	m:quiz_all_message:0b675de2
 452918a1a65731e7	14x4	滑冰比赛中的\n短道速滑，\n所用赛道一圈的长度\n是下列哪一项？	m:quiz_all_message:00b798ca
 ef6e6f454b185948	5x1	惯性定律	m:quiz_all_message:0b1649c1
-e17c73ba544701c1	11x4	北野武执导的\n《座头市》中，\n饰演主角阿市的\n是下列哪一位？	m:quiz_all_message:00b04043
+e17c73ba544701c1	11x4	2003年上映的电影\n《座头市》中，\n饰演主角阿市的\n是下列哪一位？	m:quiz_all_message:00b04043
 9da0ba0ae037793a	4x1	运否天赋	m:quiz_all_message:0b4932a1
 6a6bf7407022f78e	4x1	明先之见	m:quiz_all_message:0b5025fa
 3fd1f10ee3ee2959	5x1	分离定律	m:quiz_all_message:00b6474a
@@ -319,7 +319,7 @@ ed694c7ff31afa0f	8x1	露娜玛丽亚·霍克	m:quiz_all_message:0d44a0bd
 ec50970a0cec59a5	13.5x2	以下哪部是「绫辻行人」\n所著的小说？	m:quiz_all_message:0d54cd80
 f6d893bfc71e3a08	4x1	圆满具足	m:quiz_all_message:0d82f04a
 e7ad10c02502c2f6	16x1	「反」是用来计量什么的单位？	m:quiz_all_message:0d84e4ed
-3b8343802d23f133	15.5x1	棒球选手铃木一朗的本名是？	m:quiz_all_message:0d85f9a7
+3b8343802d23f133	15.5x1	棒球选手「Ichiro」的本名是？	m:quiz_all_message:0d85f9a7
 a1183f8a4e78b7bf	4x1	山中井野	m:quiz_all_message:0d251b69
 d697cbe41b4ccdc5	3x1	第80	m:quiz_all_message:0d383c9f
 825e1075bdc0bf9c	13x1	宠物店男孩	m:quiz_all_message:0d445a4b
@@ -900,7 +900,7 @@ fc393515285ca763	11x2	以下谁没有主持过\n《Suporuto》？	m:quiz_all_mes
 ef2bd3707fd8a4a2	9x1	漂泊刑警旅情篇	m:quiz_all_message:1de83a6b
 ef84633e9ca08ef7	3x1	暖かい	m:quiz_all_message:1de283bb
 2f1226ddddbd8e90	16x3	让睫毛看起来更浓、更长\n或更卷翘的化妆品\n叫什么？	m:quiz_all_message:001de846
-c13db4ce45c351ab	15.5x1	下列哪个是「真涡虫」的别名？	m:quiz_all_message:1de1400d
+c13db4ce45c351ab	15.5x1	下列哪个是「Planaria」的别名？	m:quiz_all_message:1de1400d
 9dba0c6988a57c99	3x1	革命派	m:quiz_all_message:1dec0ac6
 998147e1025f17b1	8x2	香川县的旧国名是\n以下哪一个?	m:quiz_all_message:1defc970
 26ac349cf4ba9068	8x1	间距光线	m:quiz_all_message:1df0ca8c
@@ -969,7 +969,7 @@ e008617a03d6c264	8x1	日本传讲动馆柔道	m:quiz_all_message:1ea2f24c
 c48701837e5cf8c2	2.5x1	3边形	m:quiz_all_message:1ea5c39d
 95d3cf0f9c7c0e75	3x1	鹿沼市	m:quiz_all_message:1ea52ac5
 651c4d2326dc5612	8x1	越野机车	m:quiz_all_message:1ea00722
-edcd2478f3fce7b1	9.5x2	广岛东洋鲤鱼队的\n「Carp」指的是什么？	m:quiz_all_message:1ea50157
+edcd2478f3fce7b1	9.5x2	广岛东洋Carp队的\n「Carp」指的是什么？	m:quiz_all_message:1ea50157
 88f90ceac1958aa8	6x1	野餐酸	m:quiz_all_message:1eaabef2
 fc561d5c05dc525f	12x1	深红之王的传说	m:quiz_all_message:1eab4ae0
 9be0db905916bd99	6x1	香蕉船	m:quiz_all_message:1eac9269
@@ -1091,7 +1091,7 @@ e0626a5437895ad2	2x1	30卷	m:quiz_all_message:1fecd8a4
 ba701a682ac5f424	9x1	视频采集卡	m:quiz_all_message:1ff3f0ca
 8bffd0fa75212ffb	4x1	Dolce	m:quiz_all_message:1ff4d2b5
 a00800a45a4b57b4	3x1	栃木站	m:quiz_all_message:1ff018ee
-1a8933e135ef9776	12.5x1	「海栗」的正确读法是？	m:quiz_all_message:1ff403d1
+1a8933e135ef9776	12.5x1	「海栗」在日语里的正确读法是？	m:quiz_all_message:1ff403d1
 054f966bf2689555	8x1	加压训练	m:quiz_all_message:1ffa5bc8
 713185cb72ac0265	2x1	尼可	m:quiz_all_message:01ffa685
 2f8a3b2456f737f1	12x2	普兰巴南是哪个国家的\n世界遗产？	m:quiz_all_message:1ffd5225
@@ -1641,7 +1641,7 @@ bbbd8a6ee7c318b8	12.5x4	1980年斯坦利·\n库布里克执导的电影\n《闪�
 0e8e45fa66372ced	4x1	山本Mona	m:quiz_all_message:3a7a5f3d
 48a62b775d909cca	3x1	坎普	m:quiz_all_message:03a7d70e
 2ae76fb86d76c267	4x1	中村仁美	m:quiz_all_message:3a7f882c
-07e9d6cf93f620e1	12.5x3	漫画《火影忍者》中，\n主人公漩涡鸣人\n的目标是成为什么的首领？	m:quiz_all_message:03a7fc9c
+07e9d6cf93f620e1	12.5x3	漫画《NARUTO》中，\n主人公漩涡鸣人的目标\n是成为什么的首领？	m:quiz_all_message:03a7fc9c
 d850bb4433da720b	4x1	Gon中山	m:quiz_all_message:3a8f54d1
 2c970d78dee73b3e	5x1	阿格拉巴	m:quiz_all_message:03a9a485
 41368d01f79b8f5a	7x1	东芝电气科学馆	m:quiz_all_message:3a9de710
@@ -2040,7 +2040,7 @@ a6eb1055ea7efc66	3x1	人科	m:quiz_all_message:3ed52371
 1f4e03755960fd3a	3x1	1000条	m:quiz_all_message:3eea0479
 dc381b8e21cff884	3x1	ゴボウ	m:quiz_all_message:3eeb0a9d
 d88e4e0b0ba14e0e	10x1	堂本光一（KinKi Kids）	m:quiz_all_message:3ef2f49e
-dc002204cd9e606a	14x2	「ビーフン」用汉字书写时，\n正确的是哪个？	m:quiz_all_message:3ef4e039
+dc002204cd9e606a	14x2	食物「ビーフン」（Bihun）的\n正确汉字写法是？	m:quiz_all_message:3ef4e039
 92dbdb87332977cc	12x2	电影《死亡前线》的\n舞台是哪里？	m:quiz_all_message:3ef5fd73
 da2bc1ca9554bc43	4x1	完全无缺	m:quiz_all_message:3ef52c17
 2dd7b9ad0e882494	6x1	电视网球	m:quiz_all_message:3ef7238f
@@ -4254,7 +4254,7 @@ a3b151a4f6ba0266	5x1	罗汉抚龙图	m:quiz_all_message:7f86f944
 36eafdfc87f85ec0	3x1	超魔术	m:quiz_all_message:7f95ad39
 efaa792f6c268f14	13x2	算术中的「乘法」\n是指下列哪一个？	m:quiz_all_message:7f222b27
 1f7fc0584a9fb848	15.5x1	以下哪个和正月无关？	m:quiz_all_message:7f338a34
-6b0be9cb0dd9f2cf	14x2	汉字「不死鸟」的\n正确含义是以下哪个？	m:quiz_all_message:7f419f6b
+6b0be9cb0dd9f2cf	14x2	汉字「不死鸟」的意思，\n对应下列哪个词？	m:quiz_all_message:7f419f6b
 7a156f787fdda7a6	13.5x1	保龄球用英语怎么拼写？	m:quiz_all_message:7f475aa8
 2c9b05c9acb60bf4	11x2	漫画《足球小将》的\n作者是谁？	m:quiz_all_message:7f760e2b
 e9cbb344e6a35871	12x4	格莱美奖的四大主要奖项是\n年度制作奖、\n年度专辑奖、\n年度歌曲奖和什么？	m:quiz_all_message:7f810a5f
@@ -4328,7 +4328,7 @@ c7e287302e3db637	4x1	平家物语	m:quiz_all_message:8a7b5751
 91580165c2630baa	4x1	上恭之介	m:quiz_all_message:8a7c8fd8
 b652a2390f1f9354	16x2	小众运动「桑搏」\n是什么样的运动？	m:quiz_all_message:08a7d213
 a28b35cb50769c8a	10x4	让髋关节从身体中心\n向外打开的\n芭蕾技法\n叫什么？	m:quiz_all_message:8a7e5124
-660288bf2ba3181d	13x3	企业欧姆龙的名称\n源于仁和寺\n所在地的地名，是哪里？	m:quiz_all_message:8a7f4c6e
+660288bf2ba3181d	13x3	企业欧姆龙（OMRON）的名称\n源于仁和寺所在地的地名，\n是哪里？	m:quiz_all_message:8a7f4c6e
 b4a5a5624112618f	3x1	日进市	m:quiz_all_message:8a9cef7c
 ab0095e021bfc10d	8x1	缎带魔法姬	m:quiz_all_message:8a9ee0e4
 953bf9073955c4f3	15x2	在物理学中，构成物质的\n最小单位叫什么？	m:quiz_all_message:8a9f2cca
@@ -6870,7 +6870,7 @@ f56a3c4a658d24e2	6x1	德沃夏克	m:quiz_all_message:55c2442e
 0ed73e07c2a99305	4x1	诹访赖水	m:quiz_all_message:55ced165
 0dbd2ccea7e94b60	9.5x1	早安！生鸡蛋	m:quiz_all_message:55d2f877
 71fea7c229e65613	13x4	职业摔角手\n「The Great Sasuke」\n转为反派时的\n擂台名是	m:quiz_all_message:055d6af4
-8cda6423d83669f9	14.5x1	《海贼王》主角一行是做什么的？	m:quiz_all_message:55db6b49
+8cda6423d83669f9	14.5x1	《ONE PIECE》主角一行是做什么的？	m:quiz_all_message:55db6b49
 14063e810c323fdc	13x1	Big Comic Superior	m:quiz_all_message:55dc9852
 87befc4a57e0c3b4	3x1	集英社	m:quiz_all_message:55e3bf5a
 fef2411fcb467cd8	5x1	哈罗德公司	m:quiz_all_message:55e258e6
@@ -7328,7 +7328,7 @@ f3ada4d73654af7e	4x1	费米	m:quiz_all_message:69d522eb
 517ef5cfe79b4788	8x1	硫磺岛家书	m:quiz_all_message:69df61cd
 0977c2950dd931e2	4x1	多田爱佳	m:quiz_all_message:69e0bc33
 a1b74acbb3ab7a5f	3x1	听神经	m:quiz_all_message:69e1b2d7
-9fd9c3050e93ba0f	13x2	松浦亚弥的歌曲「风信子」。\n那么它的读音是？	m:quiz_all_message:69e7b5de
+9fd9c3050e93ba0f	13x2	松浦亚弥的歌曲「风信子」。\n歌名在日语里怎么读？	m:quiz_all_message:69e7b5de
 55fdd0eb8965ff90	5x1	保护	m:quiz_all_message:69e66a5e
 7f40215fb2f1cddf	15x3	为测量电子电荷(基本电荷)\n而进行油滴实验的\n是谁?	m:quiz_all_message:69e821e9
 3f62460f8b84776e	2x1	冲绳	m:quiz_all_message:69ee354e
@@ -7393,7 +7393,7 @@ e2ec6c43fc4ae951	3x1	孙悟空	m:quiz_all_message:71d70e9c
 771806060096812d	10x2	莎士比亚的作品：\n《罗密欧与「什么」》？	m:quiz_all_message:71e153f2
 497e1da016ebbbf3	9x1	布鲁斯·威利斯	m:quiz_all_message:71e18296
 61f2ecd0f9e741ea	10x1	威廉·冯特	m:quiz_all_message:71e29044
-9e4dce7666e2e65d	15x2	「さざんか」写成汉字时，\n正确的是哪个？	m:quiz_all_message:71e80206
+9e4dce7666e2e65d	15x2	「さざんか」（Sasanqua）的\n正确汉字写法是？	m:quiz_all_message:71e80206
 d1eeccc7befc63f8	7x1	龙珠	m:quiz_all_message:71e82994
 95194c7e4495e000	5x1	Hamlins	m:quiz_all_message:71ec1939
 e047a8a06eff58e7	14x4	漫画《巨人之星》中，\n与星飞雄马、伴宙太\n一起参加巨人军\n入团测试的是谁？	m:quiz_all_message:71efda8f
@@ -7523,7 +7523,7 @@ d61491262ffeefa5	13x1	玛丽·简·沃森	m:quiz_all_message:75c91a9f
 b24e72fc46710008	11x1	乔纳森·斯威夫特	m:quiz_all_message:75de7e4f
 10be41edac868a27	12.5x3	1961年12月安装微波炉\n进行试运行的餐车\n是以下哪节车厢？	m:quiz_all_message:75dfb261
 9991505ee39dafe6	5x1	克拉克值	m:quiz_all_message:75e0befb
-1f3d88a5a8e07b2f	16x2	「ベトナム」（越南）的\n正确汉字写法是？	m:quiz_all_message:75e6aa5c
+1f3d88a5a8e07b2f	16x2	「ベトナム」（Vietnam）的\n正确汉字写法是？	m:quiz_all_message:75e6aa5c
 d276e59553ffbf22	6x1	撞人犯规	m:quiz_all_message:75ed2554
 c9a54f592c28c969	8x1	郭在容	m:quiz_all_message:75ef2acc
 4c243bb21cf9a1b6	3x1	太平洋	m:quiz_all_message:75ef3962
@@ -7652,7 +7652,7 @@ dc4cad32eacde96d	4x1	罗莎莉	m:quiz_all_message:79de531e
 6367be1c5ea38f6d	16x2	琴光喜、普天王、高见盛\n出身于哪所大学的相扑部？	m:quiz_all_message:79e8f486
 04e48479671d3d0e	6x1	埃吉潘	m:quiz_all_message:79e37b8e
 f33b303909ccf25b	10x1	抓举（つかみあげ）	m:quiz_all_message:79e167b8
-46581f77f954c0a7	14.5x1	以下哪个字读作「マグロ」？	m:quiz_all_message:79e760b1
+46581f77f954c0a7	14.5x1	以下哪个字读作「マグロ」（金枪鱼）？	m:quiz_all_message:79e760b1
 afd3dd241c38700b	14x2	以下哪个不包含在\n十二生肖之中？	m:quiz_all_message:79ee3145
 f493ea1ca1ebdc4c	8x1	阿布辛贝神庙	m:quiz_all_message:79f1dbe1
 f26977ea07ef1fdc	11x2	江户川属于下列中\n哪条河流的水系？	m:quiz_all_message:79f848df
@@ -7899,7 +7899,7 @@ c5442319bac3c70e	4x1	佐佐木君	m:quiz_all_message:87aba3f6
 3eb47b7032f88821	2x1	铂	m:quiz_all_message:87ad8f6d
 48d30121b02a8c90	4x1	Safari	m:quiz_all_message:87b1a67f
 673622b50e99aea9	3x1	巴赫	m:quiz_all_message:87b56c24
-98e9813d09828a04	15.5x1	青之驱魔师中\n「祓魔师」的日语读音是？	m:quiz_all_message:87b265c9
+98e9813d09828a04	15.5x1	《青之驱魔师》的日文名中，\n「祓魔师」怎么读？	m:quiz_all_message:87b265c9
 deaea3640eeeca09	7x1	吊索技巧	m:quiz_all_message:87b763bc
 d53a554fc12ce7cf	4x1	凸多面体	m:quiz_all_message:87baf813
 85fd7e3f1c308c0b	7x1	大概时间	m:quiz_all_message:87bb1faf
@@ -8128,7 +8128,7 @@ eb4a12fd0e962c48	3x1	巴拉斯	m:quiz_all_message:94a3e228
 2943a78a39406407	1.5x1	8个	m:quiz_all_message:94ac761f
 afefa0f93bf26a1f	5x1	坎东贝	m:quiz_all_message:94ad820d
 a327f7592fdb9fe9	10x1	莎士比亚的戏剧	m:quiz_all_message:94b3a487
-32f7b7f3575ae79c	14x3	「他就像神的「ケシン」」\n括号内写成汉字时，\n正确的是哪个？	m:quiz_all_message:94b375e3
+32f7b7f3575ae79c	14x3	「他就像神的ケシン」，\n其中「ケシン」写成汉字时，\n正确的是哪个？	m:quiz_all_message:94b375e3
 5d09913fda8ed8e3	15x2	日语「狐烧」一词的\n正确含义是哪个？	m:quiz_all_message:94ba2417
 177f777da14a5a3b	8x1	箱根八里的半次郎	m:quiz_all_message:94baf573
 4dcbf1e165b1cb77	4x1	国民新党	m:quiz_all_message:094bef5b
@@ -8329,7 +8329,7 @@ b2c8e3ca5843fae2	7x1	孟加拉国	m:quiz_all_message:103ad2fa
 8f9863732d997585	4x1	铃木光司	m:quiz_all_message:0108a2f1
 00a3a6fd5d7a3ad1	15.5x2	去理发，变得更伶俐。\n这是哪家的广告语？	m:quiz_all_message:109ff48b
 d85303c256cea72f	2x1	Moco	m:quiz_all_message:110da08f
-e32ee743ddc6be6f	14x4	漫画《火影忍者》中，\n主角鸣人所属的\n木叶隐村的首领\n被称为什么？	m:quiz_all_message:110e6339
+e32ee743ddc6be6f	14x4	漫画《NARUTO》中，\n主角鸣人所属的\n木叶隐村的首领\n被称为什么？	m:quiz_all_message:110e6339
 fe1d6575fb76bfa8	6.5x1	1万÷105×100	m:quiz_all_message:110faf17
 84838a17c4d625bb	3x1	审拍数	m:quiz_all_message:111ef4f2
 ead79fca571e6e00	4x1	さんかゆ	m:quiz_all_message:111f00e0
@@ -8401,7 +8401,7 @@ cc3e8aaa75a3c844	5x1	13米	m:quiz_all_message:143cdf46
 f6cb0b8cbcd2b0ad	15x3	京都岚山名胜「渡月桥」的\n北侧是「右京区」，\n那么南侧是什么区？	m:quiz_all_message:143de99e
 672c2796e7293f9f	4x1	草薙美子	m:quiz_all_message:143e2a28
 1d17bbc01a61c712	4x1	每日新闻	m:quiz_all_message:144d223d
-e7a1e51f17242657	13x2	「そば」（荞麦）写成汉字时，\n正确的是哪个？	m:quiz_all_message:144ffcc1
+e7a1e51f17242657	13x2	面食「そば」（Soba）\n写成汉字时，正确的是哪个？	m:quiz_all_message:144ffcc1
 ab19dcd79c34c315	4x1	Chrome	m:quiz_all_message:145e7640
 65c4b2d2bd1e4314	5x1	樋口可南子	m:quiz_all_message:145f91fc
 6a050d208e6c2f7c	12x1	阿尔冯斯·艾尔利克	m:quiz_all_message:147c76be
@@ -9301,7 +9301,7 @@ c0f206abce985f26	4x1	大岛优子	m:quiz_all_message:0572da37
 81691a3431c9703d	8x1	Accelerando	m:quiz_all_message:00573aa4
 9caebb318c5c9bbe	4x1	因式定理	m:quiz_all_message:0573d4d3
 fe2ab35fec123f4b	5x1	补身汤	m:quiz_all_message:573e250c
-b5980fcb9a8e74c1	9x3	「バルバドス」\n（巴巴多斯）的\n正确汉字写法是？	m:quiz_all_message:573fe922
+b5980fcb9a8e74c1	9x3	「バルバドス」\n（Barbados）的\n正确汉字写法是？	m:quiz_all_message:573fe922
 f4fceefe0b7584e6	3x1	觉醒器官	m:quiz_all_message:574ae63e
 d65bfbdb705cde9c	5x1	富士彩色	m:quiz_all_message:575a49c9
 110029ed6787e518	14x3	被吉尼斯认定为\n「世界最大镜饼」的年糕，\n重量大约是多少？	m:quiz_all_message:575b85e7
@@ -10716,7 +10716,7 @@ ce4320188ed49409	12.5x1	《格列佛游记》的作者是谁？	m:quiz_all_messa
 c6de52b07f21c2ae	3x1	除法	m:quiz_all_message:5276eb00
 98ddf02e530d0e3d	4x1	萨奇莫	m:quiz_all_message:05296b0c
 b563d888adf83261	8x1	亨利·摩尔	m:quiz_all_message:05307c57
-617b0c0e8b375669	15x4	职业棒球选手「铃木一朗」\n（イチロー）的本名\n「スズキイチロウ」的\n正确写法是哪个？	m:quiz_all_message:5307cd72
+617b0c0e8b375669	15x4	职业棒球选手\n「イチロー」（Ichiro）的本名\n「Suzuki Ichiro」，\n正确写法是哪个？	m:quiz_all_message:5307cd72
 1145c3eb7ecf6446	13x3	《金色琴弦》的登场人物\n日野香穗子演奏的\n乐器是？	m:quiz_all_message:5310a9a2
 95c27ed42cfc33c9	14x2	漫画《随时都是好天气》的\n作者是下列哪一位？	m:quiz_all_message:5352f534
 a214559785f2c303	11x2	下列哪种生物\n不进行光合作用	m:quiz_all_message:5362bcfd
@@ -11180,7 +11180,7 @@ f2812333f7b98f06	12x1	世界上最温柔的音乐	m:quiz_all_message:9082d123
 88e25057f750bcb6	2x1	流川	m:quiz_all_message:9095a65d
 5c4b938fa1892f73	6x1	Dualis	m:quiz_all_message:9096a721
 b485680a0535fdbe	3x1	1974年	m:quiz_all_message:9102f42c
-5b8d3569b237c7c2	14x4	利口酒\n「Kahana Royale」\n是用哪里出产的\n夏威夷果酿制的？	m:quiz_all_message:9122c376
+5b8d3569b237c7c2	14x4	利口酒\n「Kahana Royale」\n是用哪里出产的\n马卡达姆坚果酿制的？	m:quiz_all_message:9122c376
 a89a6ddae9ac423b	8x1	Quiz Monster	m:quiz_all_message:9124d7d1
 3a6aeae5e6e76e9d	4x1	断崖壁绝	m:quiz_all_message:9126d849
 4be2ff48d2417c27	4x1	花泽德卫	m:quiz_all_message:9133a0af
@@ -11400,7 +11400,7 @@ bba0e8b8947c384d	15x3	以下谁是吉卜力电影\n在《借东西的小人阿�
 674cf377b9993db9	4x1	萝拉公主	m:quiz_all_message:18852c10
 b04810ecdefbb10d	7x1	公正交易委员会	m:quiz_all_message:18980be6
 66dfdffc026f8b7c	9x1	锶元素光线	m:quiz_all_message:19051ab1
-4f6d8ba0ef4eb49e	14.5x2	下列哪项运动\n是互相击打羽毛球的？	m:quiz_all_message:19094d30
+4f6d8ba0ef4eb49e	14.5x2	下列哪项运动对打的是\n「Shuttlecock」（锥形球）？	m:quiz_all_message:19094d30
 e7a3846a25510112	3x1	Doala	m:quiz_all_message:19288e78
 842f4c1f7dd02ea9	8x1	合身脸	m:quiz_all_message:19297a6a
 510ab4914ea02d0f	3x1	昴星团	m:quiz_all_message:19409eae
@@ -12027,7 +12027,7 @@ c07478ed96079d30	9x1	差投（さしなげ）	m:quiz_all_message:96230c86
 1bdb8640f675b640	12x4	以下哪项不属于\n现代通常视为\n音乐活动基础的\n三个方面？	m:quiz_all_message:096260ad
 4efdb829194c8566	13.5x2	分子大于或等于\n分母的分数叫什么？	m:quiz_all_message:96418e12
 89c088a1108a20c6	4x1	塞纳河	m:quiz_all_message:96424da4
-a76d59689f94b369	16x2	「苏丹」国名写成汉字时，\n正确的是哪个？	m:quiz_all_message:96597ef5
+a76d59689f94b369	16x2	「スーダン」（Sudan）的\n正确汉字写法是？	m:quiz_all_message:96597ef5
 87e02c097c6fbe6a	10x1	怪嘴龙	m:quiz_all_message:96802dfe
 056bda4d57f47f24	6x1	クハシ153-23	m:quiz_all_message:96871c2f
 07f56207bc799fd6	5x1	大和资料馆	m:quiz_all_message:96897c0a
@@ -13157,7 +13157,7 @@ d57cb57cae1e250b	11x2	每年的「9月8日」\n被定为什么日子？	m:quiz_a
 d4d4b801462953a2	5.5x1	4字腿部固定	m:quiz_all_message:78615119
 b986d90ea723d28e	13x3	电脑操作系统\n「Microsoft Windows 98」的\n代号是以下哪个？	m:quiz_all_message:78675610
 22db1128845fd35a	2x1	搏克	m:quiz_all_message:78762667
-3db6c7007d200699	11x2	下列哪个不是\n色彩三要素之一？	m:quiz_all_message:79070015
+3db6c7007d200699	11x2	下列哪个不是\n颜色的三要素之一？	m:quiz_all_message:79070015
 73c19c32c9bb5810	12x3	「美得连画也画不出」\n这句歌词出自\n哪首童谣？	m:quiz_all_message:79089422
 d565ab8b81e36806	16x2	以下哪款饮料\n是由伊藤园制造销售的？	m:quiz_all_message:79098968
 67b92727451c5cd3	4x1	周防正行	m:quiz_all_message:79304031
@@ -14539,7 +14539,7 @@ c370e2d1e392cee7	5x1	月形龙之介	m:quiz_all_message:af193c98
 f54ecd5025cc0441	4.5x1	3年奇面组	m:quiz_all_message:af428da3
 aff42eb860911cc2	2x1	代入	m:quiz_all_message:af6755d4
 3261a350ebb4bffa	4x1	拂晓	m:quiz_all_message:af6935f1
-3770cdd836e727b6	15x2	「トンガ」（汤加）的\n正确汉字写法是？	m:quiz_all_message:af7107dc
+3770cdd836e727b6	15x2	「トンガ」（Tonga）的\n正确汉字写法是？	m:quiz_all_message:af7107dc
 c50f1c46ac22f56d	4x1	狛犬	m:quiz_all_message:af8004a1
 ee7dbf1b67346885	15x3	潜水运动中，\n屏住呼吸比拼潜水距离\n或时间的项目叫什么？	m:quiz_all_message:af8603a8
 6b8862df3aed63bf	4x1	米哈伊尔	m:quiz_all_message:af15408b
@@ -14657,7 +14657,7 @@ d5a434a0e66e8fd0	15.5x2	白雪公主吃下女巫给的\n什么东西后陷入假
 60d98fa92ab562f8	12x3	销量破百万的\n热门歌曲《旅人之歌》\n是谁唱的？	m:quiz_all_message:b2b27269
 8a721f77b4f94a92	9x1	孝谦上皇（称德天皇）	m:quiz_all_message:b2bbf2f9
 5deb7a024dbedb8d	10.5x2	日本职业棒球1个赛季的\n最多安打纪录是几支？	m:quiz_all_message:b2bcfb14
-eb4c318e5b7279ab	10x2	物质与氧化合的\n化学变化是?	m:quiz_all_message:b2bde65e
+eb4c318e5b7279ab	10x2	物质与氧元素化合的\n化学变化叫什么？	m:quiz_all_message:b2bde65e
 6114cfe2f16378c7	13x1	亚历山大·普希金	m:quiz_all_message:b2be25e8
 1dd9fdf0895d4475	4x1	尼泊尔	m:quiz_all_message:b2c8e942
 41fc84341bb7692e	2x1	傍晚	m:quiz_all_message:b2c76edb
@@ -17064,7 +17064,7 @@ c9c67dc65b779182	5x1	平成小学	m:quiz_all_message:ce10a359
 54ccd01dc57f79db	5x1	松尾英里子	m:quiz_all_message:ce19f2ad
 1672254ac8fe3257	12x2	萨长同盟的「萨」指萨摩，\n那么「长」指什么？	m:quiz_all_message:ce36b898
 1d38b7d63da3bda2	3x1	3800日元	m:quiz_all_message:ce43b784
-9f1bf6809040e48e	14.5x1	「ギョーザ」用中文怎么写？	m:quiz_all_message:ce52d45d
+9f1bf6809040e48e	14.5x1	「ギョーザ」（Gyoza）\n用中文怎么写？	m:quiz_all_message:ce52d45d
 5049e757f0a86f9b	1.5x1	第4位	m:quiz_all_message:ce55ddb0
 4d119a43bcf41731	12.5x3	新年惯例的箱根驿传，\n去程是108.0km，\n那么回程是多少km？	m:quiz_all_message:ce83e07a
 5d7b40a0e0b981b3	1x1	胡子	m:quiz_all_message:ce191bf5
@@ -17272,7 +17272,7 @@ f2cfe33bd5943988	13x2	2008年夏场所的\n冠军力士是谁？	m:quiz_all_mess
 240e650923a47235	14x2	电影《银翼杀手》中\n哈里森·福特的角色名是？	m:quiz_all_message:d2b473f2
 5c8afa34cfe0ae96	3x1	立法权	m:quiz_all_message:d2b17587
 9091d6cec4559716	1.5x1	4选1	m:quiz_all_message:d2ba2beb
-af479261fea9c69e	15x3	对事物产生兴趣或关注，\n称为「食指大动」，\n这里的「食指」是指什么？	m:quiz_all_message:d2bc3f4c
+af479261fea9c69e	15x3	对事物产生兴趣或关注，\n日语说「食指动」，\n这里的「食指」是哪根手指？	m:quiz_all_message:d2bc3f4c
 d9bc933c9da014fc	10x1	龙珠的琪琪	m:quiz_all_message:d2bffcfa
 ae9c03ffc3c49842	11x1	原野射箭	m:quiz_all_message:d2c923fe
 e53d4834c9d4a0a7	9x1	迷宫侦探	m:quiz_all_message:d2c93050
@@ -17485,7 +17485,7 @@ cd65457fe7693377	10.5x1	大雄的后代叫什么名字？	m:quiz_all_message:d8f
 b05a60b6f7349a18	5x1	筱田麻里子	m:quiz_all_message:d8fe6caa
 2624f666c3a03afd	4x1	饭岛直子	m:quiz_all_message:d9a8b6a5
 d6e510f7f0431c27	6x1	金色的硫化铁	m:quiz_all_message:d9a53ea4
-711ec8e987721d0c	14x3	自然界中「吃」与\n「被吃」的结构关系，\n用四个汉字怎么说？	m:quiz_all_message:d9acad9a
+711ec8e987721d0c	14x3	自然界中「吃」与\n「被吃」的结构关系，\n叫什么？	m:quiz_all_message:d9acad9a
 78c37243fa9adabb	13x1	阿尔及利亚与尼日利亚	m:quiz_all_message:d9af6e2c
 cbd19f5cf9a95ce6	13x1	「啄木鸟」在日语里怎么读？	m:quiz_all_message:d9b45d7d
 e15d4e046af54af0	11.5x3	在《肥皂泡假日》中，\n每次都被The Peanuts\n肘击的是谁？	m:quiz_all_message:d9b385f4
@@ -17875,7 +17875,7 @@ d5a520ddc2d31d25	4x1	若槻千夏	m:quiz_all_message:d16184e5
 047dfaf8fe5251ae	2x1	洋灯	m:quiz_all_message:d16453f4
 eed0812b2fef0962	5x1	烧落叶	m:quiz_all_message:d17239c0
 81ea0a7c33e0c2a0	16x2	下列各藩中，废藩置县以前\n位于「近畿地方」的是？	m:quiz_all_message:d18227f7
-d0864c10dd957dfe	13x3	食物汉堡包的名称，\n来源于德国的哪座城市？	m:quiz_all_message:d0021156
+d0864c10dd957dfe	13x3	食物「Hamburger」的名称\n来源于德国的哪座城市？	m:quiz_all_message:d0021156
 3745384f759df7e3	4x1	关岛	m:quiz_all_message:d22730d1
 18dad2e1843c1b1c	4x1	坂本龙马	m:quiz_all_message:d23579e6
 5837767a893bc588	6x1	千叶县船桥市	m:quiz_all_message:d25844d7
@@ -18014,7 +18014,7 @@ efb65eefa80c96eb	8.5x1	氢的元素符号是？	m:quiz_all_message:da6a2562
 099e09e6315ba5b0	10x3	热门大片\n《最后的武士》的\n主演是谁？	m:quiz_all_message:da6ce0a1
 0e2041d65a84d167	4x1	骷髅13	m:quiz_all_message:da06d47d
 8ab31b43230e167f	14x2	寿司店行话中的\n「むらさき」指的是什么？	m:quiz_all_message:da8a45c6
-4b25f5f8ca655972	13x4	演员「本木雅弘」\n在第32届日本电影学院奖上\n荣获最佳男主角奖的\n作品，日文片名是什么？	m:quiz_all_message:da8b588c
+4b25f5f8ca655972	13x4	演员「本木雅弘」\n在第32届日本电影学院奖上\n荣获最佳男主角奖的\n作品是什么？	m:quiz_all_message:da8b588c
 a4d4e2631bb1d5bc	12x2	下列哪个最不容易氧化\n（最不容易生锈）？	m:quiz_all_message:da8d9d4f
 27ddb2005deefe4c	3x1	药师寺	m:quiz_all_message:da9bcf47
 2cabb51e49080456	6x1	区域骑士	m:quiz_all_message:da9ee2a0
@@ -18318,7 +18318,7 @@ d34f12e6ee8ce909	11x2	方程『3χ-2=χ+8』中\nχ的值是?	m:quiz_all_message
 2898572cc1c00a9d	3x1	麦克	m:quiz_all_message:dda33318
 3f1af60826d9eb12	3x1	工厂内	m:quiz_all_message:ddad533d
 e988e6ed58bd7e3d	4x1	萨洛奇	m:quiz_all_message:ddadba65
-3685fc651bbb8c44	14x3	蔬菜的汉字。\n配乌冬面的绿色的「葱」，\n读作什么？	m:quiz_all_message:ddb3a4d3
+3685fc651bbb8c44	14x3	蔬菜的汉字。\n配乌冬面的绿色的「葱」，\n在日语里怎么读？	m:quiz_all_message:ddb3a4d3
 c224792045d8d6e0	4x1	凯旋门大奖	m:quiz_all_message:ddb4ad3e
 be0075d9fe4abe4d	4x1	菅野美穗	m:quiz_all_message:ddb17a2f
 8f4a81d13f7c7302	6x1	世界末日	m:quiz_all_message:ddba2443
@@ -18430,7 +18430,7 @@ f715a2c9059e2402	4x1	豆皮牛奶	m:quiz_all_message:dee49a66
 ee533ecca5add8bc	13x3	能整除某个整数的整数，\n称为该数的□□。\n□□中应填入？	m:quiz_all_message:dee759d0
 3a62b7d49bface0d	4x1	山本隆弘	m:quiz_all_message:deea131b
 d9e358a05b9b0a6e	3x1	朝仓宫	m:quiz_all_message:def85a2c
-ed6f0a3c62898893	12.5x2	「かぼちゃ」用汉字写作\n是以下哪一个?	m:quiz_all_message:deffa937
+ed6f0a3c62898893	12.5x2	「かぼちゃ」（Pumpkin）\n用汉字怎么写？	m:quiz_all_message:deffa937
 d624652d79c32cdf	5x1	细胞核生物	m:quiz_all_message:df0a908a
 3c4e0902a905c852	15x4	德川家的菩提寺之一，\n安葬着秀忠、家宣、家继、\n家重、家庆、家茂共6人的\n东京寺院是？	m:quiz_all_message:df1bf353
 de2b6ecc263a7056	15x4	播出电视动画《勇者斗恶龙\n 达伊的大冒险》的，\n以下选项中，\n是哪家电视台的系列？	m:quiz_all_message:df1c2bda
@@ -18854,7 +18854,7 @@ f27dbaa1c9774aab	5x1	帕恰狗	m:quiz_all_message:e12a4f9b
 3d0652a5d1280262	2x1	柚子	m:quiz_all_message:e13af3c2
 c4d4c06d476ee550	3x1	前相扑	m:quiz_all_message:e13d2b4b
 cf2214ec548558af	9x1	凶暴的男人	m:quiz_all_message:e14e235e
-b75317b9c3dac846	12.5x2	白兰地酒。\n与葡萄酒原料相同的水果是？	m:quiz_all_message:e15e4e63
+b75317b9c3dac846	12.5x2	白兰地的原料\n与红酒相同，是哪种水果？	m:quiz_all_message:e15e4e63
 bb44c62c33f042ab	9x1	卡比托利欧博物馆	m:quiz_all_message:e15e8ca9
 b14f0a4256bd700f	3x1	送足	m:quiz_all_message:e17aa0cc
 459333850a74fa0a	2x1	天国	m:quiz_all_message:e18e4c9c
@@ -19375,7 +19375,7 @@ cf9074e756968050	5x1	分压定律	m:quiz_all_message:ea222daa
 e1f228ef5bd541e0	13x3	1979年可尔必思苏打\n推出了橙子味和\n另一种口味，是什么？	m:quiz_all_message:ea701c01
 97c099899654c916	4x1	桥本圣子	m:quiz_all_message:ea787b2d
 53527dba5276cde7	16x2	「变色龙」在日语里用汉字\n书写时，以下哪个正确？	m:quiz_all_message:ea794df5
-49d54e7d3941a8c4	12x3	「蛋「カラ」」\n括号内写成汉字时，\n正确的是哪个？	m:quiz_all_message:ea02095e
+49d54e7d3941a8c4	12x3	「蛋的カラ」中的「カラ」\n写成汉字时，\n正确的是哪个？	m:quiz_all_message:ea02095e
 46f426420ee2edba	15x2	「狐狸寿司」这个词的意思，\n下列哪项是正确的？	m:quiz_all_message:ea4055c8
 30b182ace35fe0f2	4x1	都柏林	m:quiz_all_message:ea7881db
 2a77b038c3dac59e	12.5x2	英语的pool\n指的是什么？	m:quiz_all_message:ea9161ef
@@ -20050,7 +20050,7 @@ a84fe4eb1c7b06a6	2x1	深绿	m:quiz_all_message:f6ba19bf
 b25c42c8959dd047	5x1	阿德莱德	m:quiz_all_message:f6c2b530
 0d29117860128a19	4x1	廓然大悟	m:quiz_all_message:f6c24fc6
 6ec487a7c4708c04	15x4	发源于意大利，\n使用以铃鼓为原型的球拍\n在沙地上进行的\n球类运动叫什么？	m:quiz_all_message:f6c5462b
-1167c0166076db13	14x2	「ランプ」用汉字书写时，\n正确的是哪个？	m:quiz_all_message:f6cad21c
+1167c0166076db13	14x2	「ランプ」（Lamp）的\n正确汉字写法是？	m:quiz_all_message:f6cad21c
 aabfbfdfb827dc2c	16x3	电影《蒸发密令》中，主演\n阿诺德·施瓦辛格\n执行的是什么计划？	m:quiz_all_message:f6cbcf56
 53cdce594ebfab4b	4x1	连接筷	m:quiz_all_message:f06cef0c
 e8c337fae68b4c62	2x1	温い	m:quiz_all_message:f6d538b8
@@ -20580,7 +20580,7 @@ bc8ce9aeab83f1d8	14.5x1	战国时代奖励相扑的是谁？	m:quiz_all_message:
 3ea05f4428c902da	2x1	脑波	m:quiz_all_message:f76391bd
 f9022f30c85f861e	3x1	左京区	m:quiz_all_message:f76547d0
 231809553d73c8b8	12x2	タイショウ穿行沙漠。\n该用哪个词？	m:quiz_all_message:f79444ad
-5e441b3155b42101	15x2	「ベテラン」用汉字书写时，\n正确的是哪个？	m:quiz_all_message:f85306b8
+5e441b3155b42101	15x2	「ベテラン」（Veteran）的\n正确汉字写法是？	m:quiz_all_message:f85306b8
 4f167dac120a0383	6.5x1	シキオリ ケイ	m:quiz_all_message:f87331e2
 bc5958b82419129b	5x1	いたけだか	m:quiz_all_message:f89342e8
 216100552ee26e03	12x2	勾股定理的\n别名叫什么？	m:quiz_all_message:f93350bd
@@ -20950,7 +20950,7 @@ eb40b2fecf8638c7	11x3	地层断裂并\n发生错位的样子\n叫什么？	m:qui
 18d4107c2cd0342a	5x1	公顷	m:quiz_all_message:fd6811c5
 909a1b7255e8c323	11x4	「为艺术而艺术」是\n19世纪初在哪个国家\n开始使用的\n口号？	m:quiz_all_message:fd7961b2
 9fc333123bb428cc	12.5x2	排球漫画\n《青春火花》的主人公是谁？	m:quiz_all_message:fd9050e2
-04f6d8dd364bae33	14x4	大相扑比赛中\n授予获胜力士的\n奖金\n特别称为什么？	m:quiz_all_message:fd13840a
+04f6d8dd364bae33	14x4	大相扑比赛中，\n颁给获胜力士的钱款\n有个专门的名称，\n叫什么？	m:quiz_all_message:fd13840a
 79e4e226d4b87d1e	6x1	樱花樱花	m:quiz_all_message:fd67965c
 ffc7dc1da780ae13	17x3	下列4个电影节中，\n属于世界三大奇幻电影节的\n是哪一个？	m:quiz_all_message:fd97886b
 adf986d25440c2d4	3x1	绝缘体	m:quiz_all_message:fd477062
@@ -20974,7 +20974,7 @@ e0127c325ecd3123	7x1	Usthetic	m:quiz_all_message:fdbe079d
 35d636be66bff5ce	5.5x1	重组DNA	m:quiz_all_message:fdc1739b
 6805d661c4bd8d59	6x1	岛根县松江市	m:quiz_all_message:fdc54336
 dca486a742a7948a	10x1	克里斯蒂安·贝尔	m:quiz_all_message:fdcb30bd
-d6366f83fc5481eb	12x1	「通草」怎么读？	m:quiz_all_message:fdcbe1d9
+d6366f83fc5481eb	12x1	「通草」在日语里怎么读？	m:quiz_all_message:fdcbe1d9
 0d7573ac8805342e	7x1	琳达·亨特	m:quiz_all_message:fdcee7ac
 7089d1130edb6b17	14x1	阿尔伯特·爱因斯坦	m:quiz_all_message:fdd3d3f4
 03af604848be48db	6x1	啖呵（たんか）	m:quiz_all_message:fddc546d

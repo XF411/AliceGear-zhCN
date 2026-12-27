@@ -25,7 +25,6 @@ m:quiz_entertainment_message:639078e0	丽	EVA 绫波丽
 m:quiz_entertainment_message:dd030a45	恶鬼	干扰项
 m:quiz_entertainment_message:f07b0609	丽	EVA 绫波丽
 m:quiz_entertainment_message:f6374edd	Horror	牙狼的怪物总称
-m:quiz_humanities_message:63d7ea3e	Anko	选项
 m:quiz_humanities_message:738066f5	米歇尔	人名
 m:quiz_humanities_message:b284d5f1	米歇尔	人名
 m:quiz_humanities_message:b60c8e53	马里	国名
@@ -91,9 +90,9 @@ s:event_re00023_01:13	    那就是——\\@\\n    	短句按场面单独译
 s:event_re00042_02:31	    打扰了\\@\\n    	短句按场面单独译
 s:event_re00042_02:34	    打扰了\\@\\n    	短句按场面单独译
 s:event_re00088_05:39	    喝！\\@\\n    	短句按场面单独译
-s:event_re00094_02:21	    到\\@\\n    	短句按场面单独译
+s:event_re00094_02:21	    好的\\@\\n    	回应阿姨劝吃，不是点名
 s:event_re00094_02:29	    到\\@\\n    	短句按场面单独译
-s:event_re00094_02:40	    到\\@\\n    	短句按场面单独译
+s:event_re00094_02:40	    是啊\\@\\n    	附和，不是点名
 s:event_re00104_02:86	    打扰了\\@\\n    	短句按场面单独译
 s:event_re00104_03:34	    没错\\@\\n    	短句按场面单独译
 s:event_re00151_05:100	    是，谢谢\\@\\n    	短句按场面单独译
@@ -111,3 +110,366 @@ s:story_005001006N:22	    您这是什么意思？\\@\\n    	短句按场面单�
 m:actress_message:068ed330	星探	人物名，不是抽卡
 m:assist_skill_affinity_tag_message:79ba628a	普通型	角色类型标签，和 Another 并列
 m:system_message:ab0bd327	普通型	角色筛选的类型选项
+s:event_re00094_02:31	    到！\\@\\n    	点名应声
+s:event_re00094_02:33	    到！\\@\\n    	点名应声
+m:system_message:0484c216	速度	排序指标
+m:page_armament_message:465cdace	　	逐字拼「机动类型」，第三个字位留空
+m:quiz_all_message:f2b8cdf6	バイオリン	02_00134 读音题，选项留假名
+m:quiz_humanities_message:f2b8cdf6	バイオリン	02_00134 读音题，选项留假名
+m:quiz_all_message:fcacad9f	はまぐり	02_00680 读音题，选项留假名
+m:quiz_humanities_message:fcacad9f	はまぐり	02_00680 读音题，选项留假名
+m:quiz_humanities_message:c565248d	はまぐり	02_01529 读音题，选项留假名
+m:quiz_all_message:1e934f97	こんにゃく	02_00986 读音题，选项留假名
+m:quiz_humanities_message:1e934f97	こんにゃく	02_00986 读音题，选项留假名
+m:quiz_humanities_message:4f3d80bd	こんにゃく	02_02273 读音题，选项留假名
+m:quiz_all_message:6188a093	チューリップ	03_00314 读音题，选项留假名
+m:quiz_all_message:657d70ae	アジサイ	03_00314 读音题，选项留假名
+m:quiz_art_message:6188a093	チューリップ	03_00314 读音题，选项留假名
+m:quiz_art_message:657d70ae	アジサイ	03_00314 读音题，选项留假名
+m:quiz_all_message:a01ce421	エクソシスト	05_00907 读音题，答案被译成中文
+m:quiz_entertainment_message:a01ce421	エクソシスト	05_00907 读音题，答案被译成中文
+m:quiz_entertainment_message:2e12cc80	エクソシスト	05_01191 读音题，答案被译成中文
+m:quiz_humanities_message:99038b6a	ひげ	02_02502 读音题，选项留假名
+m:quiz_humanities_message:72343069	あくび	02_02502 读音题，选项留假名
+m:quiz_humanities_message:4a952e15	しゃっくり	02_02594 读音题，选项留假名
+m:quiz_humanities_message:aaec7244	しじみ	02_02992 读音题，选项留假名
+m:quiz_humanities_message:a721c598	あずき	02_03078 读音题，答案被译成中文
+m:quiz_humanities_message:63d7ea3e	あんこ	02_03078 读音题，答案被译成中文
+m:quiz_humanities_message:34031b3c	ゆず	02_03247 读音题，选项留假名
+m:quiz_humanities_message:8fae7266	そば	02_03411 读音题，答案被译成中文
+m:quiz_humanities_message:ce346c93	ところてん	02_03469 读音题，答案被译成中文
+m:quiz_variety_message:75f44fdb	ホタルイカ	06_02222 读音题，答案被译成中文
+m:quiz_variety_message:79a1a03a	あく	06_02922 读音题，答案误作恶
+m:quiz_variety_message:5660349f	みず	06_02922 读音题，答案误作恶
+m:quiz_variety_message:9b128f38	たこ	06_03242 考读音，选项保留假名
+m:quiz_variety_message:b4d31b9d	いか	06_03242 考读音，选项保留假名
+m:quiz_variety_message:5fe4a09e	さば	06_03242 考读音，选项保留假名
+m:quiz_variety_message:7822099c	にしん	06_03678 读音题，选项留假名
+m:quiz_variety_message:9315b29f	さわら	06_03678 读音题，选项留假名
+m:quiz_all_message:d12961a3	ジャガイモ	02_00800 读音题，选项留假名
+m:quiz_humanities_message:d12961a3	ジャガイモ	02_00800 读音题，选项留假名
+m:quiz_humanities_message:d3cc7357	ジャガイモ	02_01789 读音题，选项留假名
+m:quiz_all_message:60502675	つばめ	06_00795 读音题，选项留假名
+m:quiz_variety_message:60502675	つばめ	06_00795 读音题，选项留假名
+m:quiz_variety_message:f0c61255	つばめ	06_01146 读音题，选项留假名
+m:quiz_science_message:e030cdaa	わに	01_01852 读音题，恢复问读法
+m:quiz_science_message:cff1590f	うなぎ	01_01852 读音题，恢复问读法
+m:quiz_science_message:24c6e20c	さわら	01_01852 读音题，恢复问读法
+m:quiz_science_message:cb048932	たこ	01_01852 读音题，恢复问读法
+m:quiz_variety_message:e34e013d	Double	06_03116 问W读法，四项统一拉丁字母
+m:quiz_variety_message:27b82e9b	World	06_03116 问W读法，四项统一拉丁字母
+m:quiz_variety_message:c87a45a5	Wa	06_03116 问W读法，四项统一拉丁字母
+m:quiz_all_message:6ff31b0b	Kinema	03_00392 外来词，四项统一拉丁字母
+m:quiz_all_message:40328fae	Cinema	03_00392 外来词，四项统一拉丁字母
+m:quiz_all_message:ab0534ad	Movie	03_00392 外来词，四项统一拉丁字母
+m:quiz_all_message:44c75f93	Screen	03_00392 外来词，四项统一拉丁字母
+m:quiz_art_message:6ff31b0b	Kinema	03_00392 外来词，四项统一拉丁字母
+m:quiz_art_message:40328fae	Cinema	03_00392 外来词，四项统一拉丁字母
+m:quiz_art_message:ab0534ad	Movie	03_00392 外来词，四项统一拉丁字母
+m:quiz_art_message:44c75f93	Screen	03_00392 外来词，四项统一拉丁字母
+m:quiz_all_message:bd551488	Yoisho	04_00534 吆喝声，四项统一罗马字
+m:quiz_all_message:9294802d	Dosukoi	04_00534 吆喝声，四项统一罗马字
+m:quiz_all_message:79a33b2e	Wasshoi	04_00534 吆喝声，四项统一罗马字
+m:quiz_all_message:96615010	Don	04_00534 吆喝声，四项统一罗马字
+m:quiz_sports_message:bd551488	Yoisho	04_00534 吆喝声，四项统一罗马字
+m:quiz_sports_message:9294802d	Dosukoi	04_00534 吆喝声，四项统一罗马字
+m:quiz_sports_message:79a33b2e	Wasshoi	04_00534 吆喝声，四项统一罗马字
+m:quiz_sports_message:96615010	Don	04_00534 吆喝声，四项统一罗马字
+m:quiz_all_message:70667f10	Hiroshi	05_00317 人名统一罗马字
+m:quiz_entertainment_message:70667f10	Hiroshi	05_00317 人名统一罗马字
+m:quiz_all_message:d3fe4225	广志	05_00780 蜡笔小新人名用通行译名
+m:quiz_entertainment_message:d3fe4225	广志	05_00780 蜡笔小新人名用通行译名
+m:quiz_entertainment_message:938f1f56	广志	05_01024 蜡笔小新人名用通行译名
+m:quiz_all_message:dd6b1064	Hiroshi	05_00957 人名统一罗马字
+m:quiz_all_message:199d3fc2	Yoshio	05_00957 人名统一罗马字
+m:quiz_all_message:f65f54fc	Taro	05_00957 人名统一罗马字
+m:quiz_entertainment_message:dd6b1064	Hiroshi	05_00957 人名统一罗马字
+m:quiz_entertainment_message:199d3fc2	Yoshio	05_00957 人名统一罗马字
+m:quiz_entertainment_message:f65f54fc	Taro	05_00957 人名统一罗马字
+m:quiz_entertainment_message:8e3ab5e7	Hiroshi	05_01259 人名统一罗马字
+m:quiz_entertainment_message:4acc9a41	Yoshio	05_01259 人名统一罗马字
+m:quiz_entertainment_message:a50ef17f	Taro	05_01259 人名统一罗马字
+m:quiz_all_message:6dffb57a	豆芽	06_00448 别名题，四项统一中文
+m:quiz_variety_message:6dffb57a	豆芽	06_00448 别名题，四项统一中文
+m:quiz_art_message:58e43d3b	鲍鱼	03_02142 片名，四项统一中文
+m:quiz_entertainment_message:463b50cb	胡萝卜	05_02712 蔬菜，四项统一中文
+m:quiz_entertainment_message:870d3be5	タッチ	05_02873 考假名写法，四项留原文
+m:quiz_humanities_message:2cfac80e	燕子号	02_01878 列车名统一带号
+m:quiz_humanities_message:c7cd730d	光号	02_01878 列车名统一带号
+m:quiz_humanities_message:280f1833	朱鹮号	02_01878 列车名统一带号
+m:quiz_humanities_message:455a3310	ランドセル（双肩书包）	02_02310 外来语题，形式与另三项一致
+m:quiz_humanities_message:c1d25827	したたか	02_02431 问日语词，四项留原文
+m:quiz_humanities_message:9f324821	三叶草	02_03366 植物，四项统一中文
+m:quiz_science_message:7272ac53	女郎花	01_01663 植物，四项统一中文
+m:quiz_sports_message:3f94e07a	蟋蟀	04_02134 四项统一中文
+m:quiz_sports_message:5b60000d	Tsubami	04_02827 吉祥物名统一罗马字
+m:quiz_sports_message:b4a26b33	Leo	04_02827 吉祥物名统一罗马字
+m:quiz_variety_message:b2abc375	银杏	06_01608 歌名，四项统一中文
+m:quiz_variety_message:535edf61	胡萝卜	06_02694 蔬菜，四项统一中文
+m:quiz_variety_message:974128cf	胡萝卜	06_02771 蔬菜，四项统一中文
+m:quiz_variety_message:7b9c2deb	牛蒡	06_03025 蔬菜，四项统一中文
+m:quiz_variety_message:2c1df701	领带	06_03175 四项统一中文
+m:quiz_variety_message:ed4a27fb	蕨菜	06_03824 植物，瓦拉碧是错译
+m:quiz_variety_message:02884cc5	笔头菜	06_03824 植物，瓦拉碧是错译
+m:quiz_humanities_message:d3841133	碳酸饮料	02_03420 软饮料错成西打酒，避开汽水
+m:quiz_variety_message:7e43362e	柠檬汽水	06_02147 软饮料错成西打酒，与可乐区分
+m:quiz_entertainment_message:e2bfa49d	明日香	05_01872 EVA角色，不是本作明日翔
+m:quiz_entertainment_message:82da0813	明日香	05_02620 迷宫系列角色，不是本作明日翔
+m:quiz_science_message:024d7334	ひろし	01_01509 读音题，答案混了汉字
+m:quiz_all_message:5e49e159	鲔	06_00735 考汉字，选项保留汉字
+m:quiz_all_message:718875fc	鲑	06_00735 考汉字，选项保留汉字
+m:quiz_variety_message:5e49e159	鲔	06_00735 考汉字，选项保留汉字
+m:quiz_variety_message:718875fc	鲑	06_00735 考汉字，选项保留汉字
+m:quiz_variety_message:c2e707a9	鲔	06_01054 考汉字，选项保留汉字
+m:quiz_variety_message:ed26930c	鲑	06_01054 考汉字，选项保留汉字
+m:quiz_humanities_message:e712c47d	鲑	02_02581 考汉字，选项保留汉字
+m:quiz_humanities_message:23e4ebdb	鲔	02_02581 考汉字，选项保留汉字
+m:quiz_humanities_message:cc2680e5	鰯	02_02581 考汉字，选项保留汉字
+m:quiz_variety_message:e5684509	鰯	06_01505 考汉字，选项保留汉字
+m:quiz_00210_01_message:34d563a0	母	00210_01_00018 考汉字，选项保留汉字
+m:quiz_00210_02_message:71fcc153	母	00210_02_00044 考汉字，选项保留汉字
+m:quiz_all_message:441fd318	米	02_00605 考单个汉字，选项保留汉字
+m:quiz_humanities_message:441fd318	米	02_00605 考单个汉字，选项保留汉字
+m:quiz_humanities_message:c22ed0c7	米	02_01374 考单个汉字，选项保留汉字
+m:quiz_humanities_message:63f9f25e	米	02_02910 考单个汉字，选项保留汉字
+m:quiz_humanities_message:ccc41fd8	米	02_01417 填单字，大米形式不一
+m:quiz_all_message:e698cc2e	黄身	02_00728 考汉字，选项保留汉字
+m:quiz_humanities_message:e698cc2e	黄身	02_00728 考汉字，选项保留汉字
+m:quiz_humanities_message:bf332862	黄身	02_01622 考汉字，选项保留汉字
+m:quiz_all_message:c1b93459	鉴赏	05_00890 考同音汉字，欣赏不同音
+m:quiz_entertainment_message:c1b93459	鉴赏	05_00890 考同音汉字，欣赏不同音
+m:quiz_entertainment_message:8890ccd8	鉴赏	05_01169 考同音汉字，欣赏不同音
+m:quiz_humanities_message:eeef8534	青	02_02966 考汉字，选项保留汉字
+m:quiz_humanities_message:c12e1191	赤	02_02966 考汉字，选项保留汉字
+m:quiz_humanities_message:791d24f9	青	02_03107 考汉字，青译成蓝答不出
+m:quiz_variety_message:e72bdc40	目	06_02774 难读姓氏，选项保留汉字
+m:quiz_variety_message:c02e1bfc	目	06_02870 难读姓氏，选项保留汉字
+m:quiz_variety_message:456c32cf	欠字旁	06_03160 部首名误译成哈欠
+m:quiz_art_message:aa5ef22f	Fa	03_02903 音名，四项统一唱名
+m:quiz_all_message:446cc8a3	出蓝之誉	02_00333 错项是打乱字序，答案须同字
+m:quiz_humanities_message:446cc8a3	出蓝之誉	02_00333 错项是打乱字序，答案须同字
+m:quiz_humanities_message:de9a8efe	药	02_02872 填汉字，药品形式不一
+m:quiz_all_message:7701eb81	自转车	06_00068 问日语说法，统一日语汉字
+m:quiz_all_message:9c365082	蒸气机关车	06_00068 问日语说法，统一日语汉字
+m:quiz_variety_message:7701eb81	自转车	06_00068 问日语说法，统一日语汉字
+m:quiz_variety_message:9c365082	蒸气机关车	06_00068 问日语说法，统一日语汉字
+m:quiz_all_message:6913721c	Randoseru	06_00478 只有答案是拉丁字母，四项统一
+m:quiz_all_message:8224c91f	Juice	06_00478 只有答案是拉丁字母，四项统一
+m:quiz_all_message:6de6a221	Mammoth	06_00478 只有答案是拉丁字母，四项统一
+m:quiz_variety_message:6913721c	Randoseru	06_00478 只有答案是拉丁字母，四项统一
+m:quiz_variety_message:8224c91f	Juice	06_00478 只有答案是拉丁字母，四项统一
+m:quiz_variety_message:6de6a221	Mammoth	06_00478 只有答案是拉丁字母，四项统一
+m:quiz_variety_message:78ec9800	Password	06_02043 只有答案是拉丁字母，四项统一
+m:quiz_variety_message:93db2303	Bowling	06_02043 只有答案是拉丁字母，四项统一
+m:quiz_variety_message:7c19483d	Pump	06_02043 只有答案是拉丁字母，四项统一
+m:quiz_variety_message:6770a718	笔记本	06_01549 四项统一中文
+m:quiz_all_message:de3a3a76	轮盘赌	06_00116 四项统一中文
+m:quiz_variety_message:de3a3a76	轮盘赌	06_00116 四项统一中文
+m:quiz_sports_message:b3d6b871	阪神タイガース	04_02813 考写法，四项留假名
+m:quiz_sports_message:9c172cd4	泛神タイガース	04_02813 考写法，四项留假名
+m:quiz_sports_message:772097d7	阪神タイガーズ	04_02813 考写法，四项留假名
+m:quiz_sports_message:98e2fce9	泛神タイガーズ	04_02813 考写法，四项留假名
+m:quiz_humanities_message:982adf95	おつかれさまでした	02_02867 问日语说法，只有答案是中文
+m:quiz_humanities_message:66cdd753	书き初め	02_03417 问日语写法，只有答案是中文
+m:quiz_all_message:30a3f9b0	梅	05_00908 人名，统一单个汉字
+m:quiz_all_message:1f626d15	竹	05_00908 人名，统一单个汉字
+m:quiz_all_message:1b97bd28	鰯	05_00908 人名，统一单个汉字
+m:quiz_entertainment_message:30a3f9b0	梅	05_00908 人名，统一单个汉字
+m:quiz_entertainment_message:1f626d15	竹	05_00908 人名，统一单个汉字
+m:quiz_entertainment_message:1b97bd28	鰯	05_00908 人名，统一单个汉字
+m:quiz_entertainment_message:5e78380f	梅	05_01194 人名，统一单个汉字
+m:quiz_entertainment_message:71b9acaa	竹	05_01194 人名，统一单个汉字
+m:quiz_entertainment_message:754c7c97	鰯	05_01194 人名，统一单个汉字
+m:quiz_all_message:aac93ebf	金丝雀	03_00390 片名，四项统一中文
+m:quiz_art_message:aac93ebf	金丝雀	03_00390 片名，四项统一中文
+m:quiz_all_message:ab68e0c4	金丝雀	04_00245 鸟名，四项统一中文
+m:quiz_sports_message:ab68e0c4	金丝雀	04_00245 鸟名，四项统一中文
+m:quiz_humanities_message:c6fdc0a8	胡萝卜	02_02668 蔬菜，四项统一中文
+m:quiz_variety_message:9ac9f254	胡萝卜	06_03372 蔬菜，四项统一中文
+m:quiz_variety_message:91acda77	牡蛎	06_02428 食材，四项统一中文
+m:quiz_variety_message:da5f170a	消防组	06_02431 四项统一中文
+m:quiz_variety_message:3562aa85	味噌（みそ）	06_03561 口诀题，四项都标读音
+m:quiz_variety_message:f1948523	酱油（しょうゆ）	06_03561 口诀题，四项都标读音
+m:quiz_all_message:add1cd86	御室（Omuro）	06_00127 只有答案标读音，四项都标
+m:quiz_all_message:82105923	大原（Ohara）	06_00127 只有答案标读音，四项都标
+m:quiz_all_message:6927e220	岚山（Arashiyama）	06_00127 只有答案标读音，四项都标
+m:quiz_all_message:86e5891e	河原町（Kawaramachi）	06_00127 只有答案标读音，四项都标
+m:quiz_variety_message:add1cd86	御室（Omuro）	06_00127 只有答案标读音，四项都标
+m:quiz_variety_message:82105923	大原（Ohara）	06_00127 只有答案标读音，四项都标
+m:quiz_variety_message:6927e220	岚山（Arashiyama）	06_00127 只有答案标读音，四项都标
+m:quiz_variety_message:86e5891e	河原町（Kawaramachi）	06_00127 只有答案标读音，四项都标
+m:quiz_all_message:e7df4dc4	空便当	06_00657 只有答案带假名，统一中文
+m:quiz_variety_message:e7df4dc4	空便当	06_00657 只有答案带假名，统一中文
+m:quiz_entertainment_message:3d876665	Sonotoori东	05_02242 艺名，统一罗马字加东
+m:quiz_entertainment_message:d6b0dd66	Sonomono东	05_02242 艺名，统一罗马字加东
+m:quiz_entertainment_message:3972b658	Souiu东	05_02242 艺名，统一罗马字加东
+m:quiz_humanities_message:f6d8379b	Mabuigumi	02_02627 书名形式混杂，四项统一拉丁字母
+m:quiz_humanities_message:d919a33e	Tempest	02_02627 书名形式混杂，四项统一拉丁字母
+m:quiz_humanities_message:322e183d	Shangri-La	02_02627 书名形式混杂，四项统一拉丁字母
+m:quiz_variety_message:6f7cdd8a	蕨菜	06_02100 山野菜，瓦拉碧是错译
+m:quiz_variety_message:bcea78f5	蕨菜	06_02196 植物，瓦拉碧是错译
+m:quiz_all_message:bb3cf9ff	光号	02_00546 列车名统一带号
+m:quiz_humanities_message:bb3cf9ff	光号	02_00546 列车名统一带号
+m:quiz_humanities_message:aa9d7f3e	光号	02_01261 列车名统一带号
+m:quiz_entertainment_message:72c327b3	Milk	05_02006 字序打乱题，统一罗马字
+m:quiz_entertainment_message:b6350815	Kurumi	05_02006 字序打乱题，统一罗马字
+m:quiz_entertainment_message:db520b1d	Pokemon	05_03347 问简称，四项统一拉丁字母
+m:quiz_entertainment_message:f0664f85	Pikachu	05_03347 问简称，四项统一拉丁字母
+m:quiz_sports_message:e69e7ece	投手	04_01167 棒球位置，共用译文是别的意思
+m:quiz_sports_message:c95fea6b	捕手	04_01167 棒球位置，共用译文是别的意思
+m:quiz_sports_message:22685168	一垒手	04_01167 棒球位置，共用译文是别的意思
+m:quiz_sports_message:cdaa3a56	右外野手	04_01167 棒球位置，共用译文是别的意思
+m:quiz_00209_02_message:94236f35	Screwdriver	00209_02_00027 酒名即螺丝刀，选项用英文
+m:quiz_00209_02_message:0494e606	Oil Dollar	00209_02_00027 酒名即螺丝刀，选项用英文
+m:quiz_00209_02_message:2d5c52f4	Hand Drill	00209_02_00027 酒名即螺丝刀，选项用英文
+m:quiz_00209_02_message:8334c365	Desert Storm	00209_02_00027 酒名即螺丝刀，选项用英文
+m:quiz_00680_02_message:eb584b07	黑色	00680_02_00069 共用译文是黑色法，颜色题改回
+m:quiz_all_message:5309956b	Latvia	02_00191 国名同题干汉字，选项用英文
+m:quiz_all_message:7cc801ce	Benin	02_00191 国名同题干汉字，选项用英文
+m:quiz_all_message:97ffbacd	Zimbabwe	02_00191 国名同题干汉字，选项用英文
+m:quiz_all_message:783dd1f3	Uruguay	02_00191 国名同题干汉字，选项用英文
+m:quiz_all_message:4a9170c2	Gambia	02_00562 国名同题干汉字，选项用英文
+m:quiz_all_message:6550e467	Albania	02_00562 国名同题干汉字，选项用英文
+m:quiz_all_message:8e675f64	Rwanda	02_00562 国名同题干汉字，选项用英文
+m:quiz_all_message:61a5345a	Solomon Islands	02_00562 国名同题干汉字，选项用英文
+m:quiz_all_message:e681db75	Israel	02_00718 国名同题干汉字，选项用英文
+m:quiz_all_message:c9404fd0	India	02_00718 国名同题干汉字，选项用英文
+m:quiz_all_message:2277f4d3	Malaysia	02_00718 国名同题干汉字，选项用英文
+m:quiz_all_message:cdb59fed	Croatia	02_00718 国名同题干汉字，选项用英文
+m:quiz_all_message:361262ba	Marathon	04_00491 地名同题干马拉松，选项用拉丁字母
+m:quiz_all_message:19d3f61f	Maracon	04_00491 地名同题干马拉松，选项用拉丁字母
+m:quiz_all_message:f2e44d1c	Marayon	04_00491 地名同题干马拉松，选项用拉丁字母
+m:quiz_all_message:1d262622	Marazon	04_00491 地名同题干马拉松，选项用拉丁字母
+m:quiz_all_message:dabd05e2	悬赏金	04_00774 专名，避开题干的奖金
+m:quiz_all_message:aa304940	Soccer	04_00796 球类名同题干，选项用英文
+m:quiz_all_message:85f1dde5	Judo	04_00796 球类名同题干，选项用英文
+m:quiz_all_message:6ec666e6	Tennis	04_00796 球类名同题干，选项用英文
+m:quiz_all_message:81040dd8	Table Tennis	04_00796 球类名同题干，选项用英文
+m:quiz_all_message:dd3779d6	Tennis	04_00797 球类名同题干，选项用英文
+m:quiz_all_message:f2f6ed73	Naginata	04_00797 球类名同题干，选项用英文
+m:quiz_all_message:19c15670	Judo	04_00797 球类名同题干，选项用英文
+m:quiz_all_message:f6033d4e	Kendo	04_00797 球类名同题干，选项用英文
+m:quiz_all_message:4d886447	Volleyball	04_00798 球类名同题干，选项用英文
+m:quiz_all_message:6249f0e2	Basketball	04_00798 球类名同题干，选项用英文
+m:quiz_all_message:897e4be1	Soccer	04_00798 球类名同题干，选项用英文
+m:quiz_all_message:66bc20df	Baseball	04_00798 球类名同题干，选项用英文
+m:quiz_all_message:569ee63d	Handball	04_00863 球类名同题干，选项用英文
+m:quiz_all_message:795f7298	Basketball	04_00863 球类名同题干，选项用英文
+m:quiz_all_message:9268c99b	Volleyball	04_00863 球类名同题干，选项用英文
+m:quiz_all_message:7daaa2a5	Beach Volleyball	04_00863 球类名同题干，选项用英文
+m:quiz_all_message:f512bea4	紧挨拇指的手指	06_00312 食指同题干，改为描述手指
+m:quiz_all_message:dad32a01	正中间的手指	06_00312 食指同题干，改为描述手指
+m:quiz_all_message:31e49102	紧挨小指的手指	06_00312 食指同题干，改为描述手指
+m:quiz_all_message:de26fa3c	最细的手指	06_00312 食指同题干，改为描述手指
+m:quiz_all_message:a425dd3b	Marathon	06_00376 地名同题干马拉松，选项用拉丁字母
+m:quiz_all_message:8be4499e	Masothon	06_00376 地名同题干马拉松，选项用拉丁字母
+m:quiz_all_message:60d3f29d	Mathoson	06_00376 地名同题干马拉松，选项用拉丁字母
+m:quiz_all_message:8f1199a3	Maracon	06_00376 地名同题干马拉松，选项用拉丁字母
+m:quiz_all_message:58ef1e83	Phoenix	06_00887 词义同题干，选项用英文
+m:quiz_all_message:772e8a26	Chef	06_00887 词义同题干，选项用英文
+m:quiz_all_message:9c193125	Violin	06_00887 词义同题干，选项用英文
+m:quiz_all_message:73db5a1b	Knitwear	06_00887 词义同题干，选项用英文
+m:quiz_art_message:febb7557	Serenade	03_02500 曲名同题干，选项用英文
+m:quiz_art_message:d17ae1f2	Sonata	03_02500 曲名同题干，选项用英文
+m:quiz_art_message:d58f31cf	Nocturne	03_02500 曲名同题干，选项用英文
+m:quiz_art_message:b622859d	队长	03_02948 共用译文是棒球队长，形式不一
+m:quiz_art_message:1ce6b38c	Sonatina	03_03031 小奏鸣曲会泄题，用外文
+m:quiz_art_message:d8109c2a	Minisona	03_03031 与另三项统一用外文
+m:quiz_entertainment_message:63449121	Ninety-nine	05_03178 组合名与另三项统一用外文
+m:quiz_humanities_message:5309956b	Latvia	02_00191 国名同题干汉字，选项用英文
+m:quiz_humanities_message:7cc801ce	Benin	02_00191 国名同题干汉字，选项用英文
+m:quiz_humanities_message:97ffbacd	Zimbabwe	02_00191 国名同题干汉字，选项用英文
+m:quiz_humanities_message:783dd1f3	Uruguay	02_00191 国名同题干汉字，选项用英文
+m:quiz_humanities_message:4a9170c2	Gambia	02_00562 国名同题干汉字，选项用英文
+m:quiz_humanities_message:6550e467	Albania	02_00562 国名同题干汉字，选项用英文
+m:quiz_humanities_message:8e675f64	Rwanda	02_00562 国名同题干汉字，选项用英文
+m:quiz_humanities_message:61a5345a	Solomon Islands	02_00562 国名同题干汉字，选项用英文
+m:quiz_humanities_message:e681db75	Israel	02_00718 国名同题干汉字，选项用英文
+m:quiz_humanities_message:c9404fd0	India	02_00718 国名同题干汉字，选项用英文
+m:quiz_humanities_message:2277f4d3	Malaysia	02_00718 国名同题干汉字，选项用英文
+m:quiz_humanities_message:cdb59fed	Croatia	02_00718 国名同题干汉字，选项用英文
+m:quiz_humanities_message:8934c5b2	Gambia	02_01288 国名同题干汉字，选项用英文
+m:quiz_humanities_message:a6f55117	Albania	02_01288 国名同题干汉字，选项用英文
+m:quiz_humanities_message:4dc2ea14	Rwanda	02_01288 国名同题干汉字，选项用英文
+m:quiz_humanities_message:a200812a	Solomon Islands	02_01288 国名同题干汉字，选项用英文
+m:quiz_humanities_message:9560e276	Israel	02_01598 国名同题干汉字，选项用英文
+m:quiz_humanities_message:baa176d3	India	02_01598 国名同题干汉字，选项用英文
+m:quiz_humanities_message:5196cdd0	Malaysia	02_01598 国名同题干汉字，选项用英文
+m:quiz_humanities_message:be54a6ee	Croatia	02_01598 国名同题干汉字，选项用英文
+m:quiz_humanities_message:7afbd444	Guinea	02_02930 国名同题干汉字，选项用英文
+m:quiz_humanities_message:553a40e1	Indonesia	02_02930 国名同题干汉字，选项用英文
+m:quiz_humanities_message:be0dfbe2	Morocco	02_02930 国名同题干汉字，选项用英文
+m:quiz_humanities_message:51cf90dc	Cameroon	02_02930 国名同题干汉字，选项用英文
+m:quiz_humanities_message:8c0c965b	Kosovo	02_03048 国名同题干汉字，选项用英文
+m:quiz_humanities_message:a3cd02fe	Brazil	02_03048 国名同题干汉字，选项用英文
+m:quiz_humanities_message:48fab9fd	Singapore	02_03048 国名同题干汉字，选项用英文
+m:quiz_humanities_message:a738d2c3	Uzbekistan	02_03048 国名同题干汉字，选项用英文
+m:quiz_humanities_message:b64ed2c5	Suriname	02_03164 国名同题干汉字，选项用英文
+m:quiz_humanities_message:998f4660	Vanuatu	02_03164 国名同题干汉字，选项用英文
+m:quiz_humanities_message:72b8fd63	Saint Lucia	02_03164 国名同题干汉字，选项用英文
+m:quiz_humanities_message:9d7a965d	Fiji	02_03164 国名同题干汉字，选项用英文
+m:quiz_humanities_message:b8d70661	黄莺小姐	02_03331 原译女播音员同题干且答非所问
+m:quiz_humanities_message:de7ea9d4	先生	02_03492 考日语词，保留日语汉字
+m:quiz_humanities_message:865a62db	Armenia	02_03640 国名同题干汉字，选项用英文
+m:quiz_humanities_message:a99bf67e	Italy	02_03640 国名同题干汉字，选项用英文
+m:quiz_humanities_message:42ac4d7d	Uruguay	02_03640 国名同题干汉字，选项用英文
+m:quiz_humanities_message:ad6e2643	Jordan	02_03640 国名同题干汉字，选项用英文
+m:quiz_sports_message:361262ba	Marathon	04_00491 地名同题干马拉松，选项用拉丁字母
+m:quiz_sports_message:19d3f61f	Maracon	04_00491 地名同题干马拉松，选项用拉丁字母
+m:quiz_sports_message:f2e44d1c	Marayon	04_00491 地名同题干马拉松，选项用拉丁字母
+m:quiz_sports_message:1d262622	Marazon	04_00491 地名同题干马拉松，选项用拉丁字母
+m:quiz_sports_message:dabd05e2	悬赏金	04_00774 专名，避开题干的奖金
+m:quiz_sports_message:aa304940	Soccer	04_00796 球类名同题干，选项用英文
+m:quiz_sports_message:85f1dde5	Judo	04_00796 球类名同题干，选项用英文
+m:quiz_sports_message:6ec666e6	Tennis	04_00796 球类名同题干，选项用英文
+m:quiz_sports_message:81040dd8	Table Tennis	04_00796 球类名同题干，选项用英文
+m:quiz_sports_message:dd3779d6	Tennis	04_00797 球类名同题干，选项用英文
+m:quiz_sports_message:f2f6ed73	Naginata	04_00797 球类名同题干，选项用英文
+m:quiz_sports_message:19c15670	Judo	04_00797 球类名同题干，选项用英文
+m:quiz_sports_message:f6033d4e	Kendo	04_00797 球类名同题干，选项用英文
+m:quiz_sports_message:4d886447	Volleyball	04_00798 球类名同题干，选项用英文
+m:quiz_sports_message:6249f0e2	Basketball	04_00798 球类名同题干，选项用英文
+m:quiz_sports_message:897e4be1	Soccer	04_00798 球类名同题干，选项用英文
+m:quiz_sports_message:66bc20df	Baseball	04_00798 球类名同题干，选项用英文
+m:quiz_sports_message:569ee63d	Handball	04_00863 球类名同题干，选项用英文
+m:quiz_sports_message:795f7298	Basketball	04_00863 球类名同题干，选项用英文
+m:quiz_sports_message:9268c99b	Volleyball	04_00863 球类名同题干，选项用英文
+m:quiz_sports_message:7daaa2a5	Beach Volleyball	04_00863 球类名同题干，选项用英文
+m:quiz_sports_message:a26d46ed	Handball	04_01046 球类名同题干，选项用英文
+m:quiz_sports_message:8dacd248	Basketball	04_01046 球类名同题干，选项用英文
+m:quiz_sports_message:669b694b	Volleyball	04_01046 球类名同题干，选项用英文
+m:quiz_sports_message:89590275	Beach Volleyball	04_01046 球类名同题干，选项用英文
+m:quiz_sports_message:4ab4d561	Soccer	04_02405 球类名同题干，选项用英文
+m:quiz_sports_message:657541c4	Judo	04_02405 球类名同题干，选项用英文
+m:quiz_sports_message:8e42fac7	Tennis	04_02405 球类名同题干，选项用英文
+m:quiz_sports_message:618091f9	Table Tennis	04_02405 球类名同题干，选项用英文
+m:quiz_sports_message:fcdc23d4	Volleyball	04_02488 球类名同题干，选项用英文
+m:quiz_sports_message:d31db771	Basketball	04_02488 球类名同题干，选项用英文
+m:quiz_sports_message:382a0c72	Soccer	04_02488 球类名同题干，选项用英文
+m:quiz_sports_message:d7e8674c	Baseball	04_02488 球类名同题干，选项用英文
+m:quiz_sports_message:c352a527	Tennis	04_02647 球类名同题干，选项用英文
+m:quiz_sports_message:ec933182	Naginata	04_02647 球类名同题干，选项用英文
+m:quiz_sports_message:07a48a81	Judo	04_02647 球类名同题干，选项用英文
+m:quiz_sports_message:e866e1bf	Kendo	04_02647 球类名同题干，选项用英文
+m:quiz_variety_message:f512bea4	紧挨拇指的手指	06_00312 食指同题干，改为描述手指
+m:quiz_variety_message:dad32a01	正中间的手指	06_00312 食指同题干，改为描述手指
+m:quiz_variety_message:31e49102	紧挨小指的手指	06_00312 食指同题干，改为描述手指
+m:quiz_variety_message:de26fa3c	最细的手指	06_00312 食指同题干，改为描述手指
+m:quiz_variety_message:a425dd3b	Marathon	06_00376 地名同题干马拉松，选项用拉丁字母
+m:quiz_variety_message:8be4499e	Masothon	06_00376 地名同题干马拉松，选项用拉丁字母
+m:quiz_variety_message:60d3f29d	Mathoson	06_00376 地名同题干马拉松，选项用拉丁字母
+m:quiz_variety_message:8f1199a3	Maracon	06_00376 地名同题干马拉松，选项用拉丁字母
+m:quiz_variety_message:58ef1e83	Phoenix	06_00887 词义同题干，选项用英文
+m:quiz_variety_message:772e8a26	Chef	06_00887 词义同题干，选项用英文
+m:quiz_variety_message:9c193125	Violin	06_00887 词义同题干，选项用英文
+m:quiz_variety_message:73db5a1b	Knitwear	06_00887 词义同题干，选项用英文
+m:quiz_variety_message:f3b20968	Phoenix	06_01293 词义同题干，选项用英文
+m:quiz_variety_message:dc739dcd	Chef	06_01293 词义同题干，选项用英文
+m:quiz_variety_message:374426ce	Violin	06_01293 词义同题干，选项用英文
+m:quiz_variety_message:d8864df0	Knitwear	06_01293 词义同题干，选项用英文
+m:quiz_variety_message:0730a4c2	鲔	06_03145 考汉字，选项保留汉字
+m:quiz_variety_message:28f13067	鰯	06_03145 考汉字，选项保留汉字
+m:quiz_variety_message:c3c68b64	鲋	06_03145 考汉字，选项保留汉字
+m:quiz_variety_message:39ff9cee	Big Bang	06_03669 同题干大爆炸，改外文
+m:quiz_variety_message:fd09b348	Big Ben	06_03669 与另三项统一用外文
+m:quiz_00209_02_message:d56e64e3	黑色法	调酒手法

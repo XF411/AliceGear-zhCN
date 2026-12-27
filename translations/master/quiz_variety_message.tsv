@@ -2435,8 +2435,8 @@ f32ed6fb3d1e2dbd	12.5x1	到2009年，横滨开港○周年？	m:quiz_variety_mes
 6caf683c53abae42	48.5x1	大阪南河内地区食用的「かすうどん」（油渣乌冬面），是放了什么切碎后油炸的配料的乌冬面？	m:quiz_variety_message:048aeca9
 537c9dc633fc6f1b	3x1	抗菌化	m:quiz_variety_message:48afe536
 17aff3526b884ce6	23x1	下列哪一种是在「夏季」当令的水产？	m:quiz_variety_message:48bd7792
-99445ea45215c009	14.5x1	「コンビニ」用中文怎么写？	m:quiz_variety_message:48c52b1c
-d3234a43f88e6b53	30.5x1	用汉字书写「ラーメン」时，下列哪种写法是错误的？	m:quiz_variety_message:048ca4bf
+99445ea45215c009	14.5x1	「コンビニ」（Convenience Store）用中文怎么写？	m:quiz_variety_message:48c52b1c
+d3234a43f88e6b53	30.5x1	用汉字书写「ラーメン」（Ramen）时，下列哪种写法是错误的？	m:quiz_variety_message:048ca4bf
 e9ea24d52b85b51d	4x1	谐音梗	m:quiz_variety_message:48ccb822
 3e748ce01b5d4a19	22.5x1	以下哪家不是美国的啤酒公司？	m:quiz_variety_message:48d91b57
 6d87c51cad2ed206	19x1	每年的「5月2日」被定为什么日？	m:quiz_variety_message:48e55359
@@ -3370,7 +3370,7 @@ eceea231b06f5e5d	2x1	节水	m:quiz_variety_message:510df086
 0af3388af87aa627	36x1	以下哪个HTML标签的作用是「表示这是定义列表」？	m:quiz_variety_message:517bfee6
 ca69c31a5be779f2	1x1	邻	m:quiz_variety_message:519bb5d0
 22f5c13fea1b5bc4	44.5x1	利用水蒸发时吸收汽化热的原理、主要供家庭使用的简易制冷装置叫什么？	m:quiz_variety_message:523ea2f6
-4211b10f771c710f	15.5x1	日语中『萤乌贼』怎么读？	m:quiz_variety_message:525ace33
+4211b10f771c710f	15.5x1	「萤乌贼」这个词在日语里怎么读？	m:quiz_variety_message:525ace33
 f22d278e39335ce1	5x1	品牌名	m:quiz_variety_message:527b0d7b
 aa66e03de642b1d1	4x1	多重扇	m:quiz_variety_message:527e2a6b
 016b8eb77c12e139	2x1	山卸	m:quiz_variety_message:528abbef
@@ -5522,7 +5522,7 @@ dce19a2c999b67a4	6x1	Jerry藤尾	m:quiz_variety_message:b0e85a3c
 85244e4478e63991	7x1	LOFT的母亲节	m:quiz_variety_message:b0f14d67
 39648350d1b1b605	28.5x1	曾推出名为「Pyuta」的家用电脑的是哪家厂商？	m:quiz_variety_message:b0f3996c
 a5695a73f2a9655e	25.5x1	『国立历史民俗博物馆』位于千叶县哪个市？	m:quiz_variety_message:b0fac898
-1dd74f7091379143	36.5x1	亲子丼中与鸡蛋搭配的是鸡肉，那么与鲑鱼子搭配的是？	m:quiz_variety_message:b1a10e1a
+1dd74f7091379143	36.5x1	亲子丼中与鸡蛋搭配的是鸡肉，那么与红鱼子（Ikura）搭配的是？	m:quiz_variety_message:b1a10e1a
 ce23c437d6868325	4.5x1	2008年8月	m:quiz_variety_message:b1a784c6
 a620a5772902115f	36x1	以下哪个HTML标签的作用是「给表格加上标题」？	m:quiz_variety_message:b1ae17f8
 131e71a0e8d3d09d	27.5x1	做寿喜烧时，据说哪种食材不能放在肉的旁边？	m:quiz_variety_message:b1c562df
@@ -6052,7 +6052,7 @@ e297e05466e5bf32	4x1	死党	m:quiz_variety_message:c4c7fb8a
 1ec058db3ccfebb1	3x1	阿尔刻	m:quiz_variety_message:c4c91de1
 01ef38290d7d146d	4x1	约18小时	m:quiz_variety_message:c4ceaa7e
 f53d63458855cc0b	4x1	扇贝罐头	m:quiz_variety_message:c4dd83d7
-8265d0806bb9d4b0	23.5x1	发泡酒「淡丽W」中的W怎么读？	m:quiz_variety_message:c4e080d5
+8265d0806bb9d4b0	23.5x1	发泡酒「淡丽W」中的「W」读作什么？	m:quiz_variety_message:c4e080d5
 b2697720267ad2aa	31x1	推出「Baby Star炒面」的是下列哪家零食厂商？	m:quiz_variety_message:c4ef9937
 9485bbb89c9e970d	43x1	彦根城的纪念活动「国宝·彦根城筑城400年祭」的形象吉祥物是以下哪个？	m:quiz_variety_message:c5ae27e8
 d83a1f063b9b4f7f	32x1	按烹饪等所用的部位划分，蔬菜「藠头」属于哪一类？	m:quiz_variety_message:c5b217a3
@@ -6655,7 +6655,7 @@ b97af26f13e6a5d7	3x1	伊曾保	m:quiz_variety_message:d35f6632
 810feb93594a7955	34.5x1	「智利近海（智利）」保持着哪一项自然方面的纪录？（截至2010年9月）	m:quiz_variety_message:d38ac4ff
 0d9ee1f23c0a9f9c	2x1	兼续	m:quiz_variety_message:d38d37e4
 15118ccf977cf77b	18x1	卫星「Aegir」是哪个天体的卫星？	m:quiz_variety_message:d40fa129
-fa3877ee5762ab26	27x1	汉字「不死鸟」的正确含义是以下哪个？	m:quiz_variety_message:d41c8880
+fa3877ee5762ab26	27x1	汉字「不死鸟」的意思，对应下列哪个词？	m:quiz_variety_message:d41c8880
 718581ac11ce43fb	5x1	绿叶调	m:quiz_variety_message:d42d0d67
 a44abdb7213cac8c	6x1	埃及文明	m:quiz_variety_message:d42f1ba6
 ad8bc7ffbefe5c05	4x1	Komappe	m:quiz_variety_message:d44a0ea4
@@ -7155,7 +7155,7 @@ effdc0cc197279cb	36.5x1	下列哪种德国点心早在15世纪就已作为圣诞
 cebe91cea8ce5659	6x1	款冬	m:quiz_variety_message:e9d3b330
 a9fdd82301ca6827	4x1	明治虾	m:quiz_variety_message:e9dcaad2
 66b502ad85284032	27.5x1	每天的，每一天，都会改变。这是哪家的广告语？	m:quiz_variety_message:e9eeb032
-fe14b51484d01b2c	18.5x1	鱼类「カツオ」，写成汉字是下列哪一个？	m:quiz_variety_message:e9f28079
+fe14b51484d01b2c	18.5x1	鱼类「カツオ」（Bonito）写成汉字是下列哪一个？	m:quiz_variety_message:e9f28079
 632b60990e6ca577	42.5x1	冈山县的乡土料理Mamakari很有名，「Mamakari」是哪种鱼的地方叫法？	m:quiz_variety_message:e12a132a
 74c488f9c2a846b3	44x1	以基准时点（1968年1月4日）的总市值为100，将东证一部全部上市股票的总市值指数化的指标是？	m:quiz_variety_message:e015b96d
 1ce53a5163ef77d6	6.5x1	2007年5月11日	m:quiz_variety_message:e15d948c
@@ -7946,7 +7946,7 @@ e4d2c5aa1557c1ea	3x1	尾崎丰	m:quiz_variety_message:fdd582bb
 e11eafa8d51dcf21	40x1	在少年漫画杂志《周刊少年Jump》上连载的《银魂》，作者是谁？（截至2010年5月）	m:quiz_variety_message:fde881b9
 926857f624806117	23.5x1	「ミラバケッソ」广告中登场的「可乐丽」是什么动物？	m:quiz_variety_message:fde7985b
 298fd0558cbdee1d	9x1	诺曼底地区	m:quiz_variety_message:fdea55b2
-98463bbce3b835e4	26x1	「电梯」在日语中用汉字书写时，正确的是哪一个？	m:quiz_variety_message:fdf4b1f2
+98463bbce3b835e4	26x1	「エレベーター」（Elevator）用汉字书写时，正确的是哪一个？	m:quiz_variety_message:fdf4b1f2
 cd9ddd624874963a	7.5x1	Vino/Molfe	m:quiz_variety_message:fe00d3eb
 1a2dc9351d858ac6	6x1	光Cluster	m:quiz_variety_message:fe2fb24c
 d490b24befb995a4	20x1	漫画《ONE PIECE》中登场的索隆是几刀流？	m:quiz_variety_message:fe4a6584
