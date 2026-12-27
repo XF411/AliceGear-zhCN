@@ -155,7 +155,7 @@ e7f6ff4f2efb069e	9x1	西武新宿线东伏见站	m:quiz_humanities_message:0f35f
 7a6159f4eb9277cc	5x1	维罗纳	m:quiz_humanities_message:0f54b352
 1eadcfd86327ab47	9x1	电动破坏打印机	m:quiz_humanities_message:0f77a411
 94bae7d0c190d94f	11.5x1	下列哪个是JR的车站？	m:quiz_humanities_message:0f080b84
-6163910bf783c59e	19x1	小说《五月断景》的作者是以下哪一位？	m:quiz_humanities_message:0f84c68e
+6163910bf783c59e	19x1	小说《皋月断景》的作者是以下哪一位？	m:quiz_humanities_message:0f84c68e
 2929f8f4fbb75429	29.5x1	被视为未婚女性的穿着，在成人式上也很常见的和服是？	m:quiz_humanities_message:0f143bcf
 b127dc93c329afd6	32x1	以下哪个不属于被称为熊野三山的神社？	m:quiz_humanities_message:0f637ea3
 cc934d45a446c8d0	1x1	七	m:quiz_humanities_message:0f784df2
@@ -417,12 +417,12 @@ a71b9d569129ada7	11x1	亚历山大·仲马	m:quiz_humanities_message:2bab4419
 45943d6f34155cbb	5x1	Doctors	m:quiz_humanities_message:2bb86db0
 a6d338a6fa6bef9c	3x1	板桥藩	m:quiz_humanities_message:2bb78453
 0d460c3022cb3674	4x1	渡边喜美	m:quiz_humanities_message:2bc990cb
-1c7945c2fb51d8ff	8x1	美子（阿美）	m:quiz_humanities_message:2bccb7db
+1c7945c2fb51d8ff	8x1	美子	m:quiz_humanities_message:2bccb7db
 9f74ff5130e412e7	10x1	难波Nannan Town	m:quiz_humanities_message:2bcea11a
 fc1c29638670793f	5x1	单间光号	m:quiz_humanities_message:2bd08790
 53018b75c95d8317	4x1	穆鲁奥卡	m:quiz_humanities_message:2bdbc0a5
 1d27cde034245823	8x1	凉风拂肤，令人惬意	m:quiz_humanities_message:2bdc0175
-41c5dd76fe7cdb80	23.5x1	思念故乡，变得「カンショウ」（多愁善感）。应使用哪组汉字？	m:quiz_humanities_message:002be999
+41c5dd76fe7cdb80	23.5x1	思念故乡，变得「カンショウ」（触景生情）。应使用哪组汉字？	m:quiz_humanities_message:002be999
 5c68b1f93a2f62de	6x1	东武集团	m:quiz_humanities_message:2bf4a102
 d2e4a35a834226b0	45.5x1	东京晴空塔建成后的高度在世界自立式建筑物中将排第几？（截至2010年7月）	m:quiz_humanities_message:2bf22bde
 812d847353f54247	31x1	东京塔特别展望台夜间空间演出所用的LED中，没有哪种颜色？	m:quiz_humanities_message:2bfd323c
@@ -432,7 +432,7 @@ d35572d309c64176	13x1	可口可乐冰上竞技场	m:quiz_humanities_message:2c2e
 bae06f4e6d6a8e94	44x1	打印机的「页面描述语言」中，「PRESCRIBE」是由哪家公司开发的？	m:quiz_humanities_message:2c4d4e10
 f62ce0d7984f5612	3x1	肺结核	m:quiz_humanities_message:2c4f9a1b
 8f6c4506924b6317	2x1	暗期	m:quiz_humanities_message:2c5fdcb4
-e630dbb8bc792ea8	26.5x1	建于公元前的英格兰巨石建筑叫什么？	m:quiz_humanities_message:2c6b7e43
+e630dbb8bc792ea8	26.5x1	建于公元前、位于英格兰的史前遗迹叫什么？	m:quiz_humanities_message:2c6b7e43
 3e1f04ab40e10f5d	35x1	1918年，美国总统威尔逊为结束大战发表了和平原则○○	m:quiz_humanities_message:2c9fefc7
 fb90b8f735e5e866	2x1	内阁	m:quiz_humanities_message:2c24ef3c
 aafac703177444f3	3x1	箕面市	m:quiz_humanities_message:2c32e185
@@ -480,7 +480,7 @@ d5263d71452d9e17	3x1	弁天桥	m:quiz_humanities_message:2d663ee5
 6b9dcb9addf0a84d	3x1	洗颜类	m:quiz_humanities_message:2d746e8b
 68c12d72c4452695	6x1	中京体育报	m:quiz_humanities_message:2d5416ce
 d7297994c596b3a4	4x1	着撞家自	m:quiz_humanities_message:2d6086f2
-cf968c6c914728b6	9x1	Mikata雪上公园	m:quiz_humanities_message:2d6319f5
+cf968c6c914728b6	9x1	美方雪上公园	m:quiz_humanities_message:2d6319f5
 63e4ce39146d5542	3x1	一体机	m:quiz_humanities_message:2d6551e3
 96adbb9de35e2e48	6x1	Poneglyph	m:quiz_humanities_message:2d88273d
 a555bd9d8163f34d	33.5x1	英国出身的推理女王阿加莎·克里斯蒂的代表作是？	m:quiz_humanities_message:2d93146c
@@ -706,7 +706,7 @@ be0eadb74b27eaf6	21.5x1	词语「破天荒」最恰当的意思是？	m:quiz_hum
 9213fa3448451c6c	21.5x1	以下哪种打印机是真实存在的？	m:quiz_humanities_message:03ed6161
 c827c46ae3b40942	28x1	漫画家「富坚义博」出身于下列哪个都道府县？	m:quiz_humanities_message:3eded1ad
 09975bcfe0239ec9	16.5x1	推行天保改革的老中是谁？	m:quiz_humanities_message:3ee4d1b5
-cef8a5773afaaa25	36.5x1	「他是有テキセイ当店长的人。」句中「テキセイ」对应的汉字是？	m:quiz_humanities_message:3ef8e1fe
+cef8a5773afaaa25	36.5x1	「他很有当店长的テキセイ。」句中「テキセイ」对应的汉字是？	m:quiz_humanities_message:3ef8e1fe
 4587018e5d112d01	4x1	伤害案件	m:quiz_humanities_message:3ef172c0
 f8b9608951f7b4f5	15x1	DyDo DRINCO冰上竞技场	m:quiz_humanities_message:03efb56a
 96f05f27675570b0	3.5x1	4年以上	m:quiz_humanities_message:3eff12e5
@@ -839,7 +839,7 @@ bd48ae8c4bded4b4	4x1	穗积八束	m:quiz_humanities_message:4d210cee
 e388d2661c8f2e7d	3x1	黑川国	m:quiz_humanities_message:4d813f44
 ee2cae1d8901fb67	3x1	第21期	m:quiz_humanities_message:4d03626a
 0ee66e9f032b629d	4x1	高山流水	m:quiz_humanities_message:004d5157
-435186392cee9bce	9x1	雨Pokapo·风Pikapo	m:quiz_humanities_message:4d7079d1
+435186392cee9bce	9x1	雨波卡波·风皮卡波	m:quiz_humanities_message:4d7079d1
 8eb758f9fd2acba2	7x1	2010年10月21日	m:quiz_humanities_message:4d141514
 f1987ea5307a3615	10x1	眼角上吊的眼睛	m:quiz_humanities_message:4da49010
 bc26a12d24b5e883	25x1	平安时代贵族住宅的建筑样式叫什么？	m:quiz_humanities_message:4daf15ef
@@ -986,7 +986,7 @@ e91433f99ac3d127	5x1	Red吉田	m:quiz_humanities_message:5bba731f
 84deb4ea9206fa50	4x1	离婚同居	m:quiz_humanities_message:5bbf540f
 119d38f3d743d787	4x1	言妄多谢	m:quiz_humanities_message:5bc1b096
 a7fc02892044bb9f	3x1	关电工	m:quiz_humanities_message:5bc03950
-c92f33fb9be1deae	6x1	北野事务所	m:quiz_humanities_message:5bd2993f
+c92f33fb9be1deae	6x1	Office北野	m:quiz_humanities_message:5bd2993f
 e0f680710f589b83	6.5x1	1977年8月15日	m:quiz_humanities_message:5bdd70dc
 541e93d2cb149113	35x1	2004年11月至2006年1月在日本经济新闻早报上连载的渡边淳一的小说是？	m:quiz_humanities_message:5be6cbc9
 481d0345e363a993	31x1	1997年凭《女人们的圣战》获第117届直木三十五奖的作家是？	m:quiz_humanities_message:5bf3aa76
@@ -1276,7 +1276,7 @@ e56314749d8571d4	23.5x1	以下哪一项不属于「无核三原则」？	m:quiz_
 dc804434c6ee01f6	4x1	おおあし	m:quiz_humanities_message:6fbfc417
 9e76c1f54959c894	27x1	1871年废藩置县以前，「板桥藩」位于哪个地区？	m:quiz_humanities_message:06fc1b39
 0f410770277885e5	32x1	以下哪个地区将「牙鲆」指定为都道府县之鱼？	m:quiz_humanities_message:6fc09b83
-47b6ff0f99c73122	4x1	limit	m:quiz_humanities_message:6fc6115f
+47b6ff0f99c73122	4x1	Limit	m:quiz_humanities_message:6fc6115f
 3cab715e30af0dc5	1.5x1	1等	m:quiz_humanities_message:6fc8817b
 d7a7631b443a9bf8	4x1	百济寺遗址	m:quiz_humanities_message:6fd837d5
 2677d7d9e17925cf	4x1	盐江温泉	m:quiz_humanities_message:6fd16621
@@ -1361,7 +1361,7 @@ f712b45ff7fe88be	3x1	八户市	m:quiz_humanities_message:7c365eb9
 bca4086068f47072	36.5x1	被誉为「暴风雪山庄」模式代表作的阿加莎·克里斯蒂作品是哪部？	m:quiz_humanities_message:7c8247a0
 7839f9f34060b29e	5x1	国之常立神	m:quiz_humanities_message:7c8544ba
 9301f2fe7cbe74a6	13x1	中华人民共和国的建国纪念日	m:quiz_humanities_message:7c39475b
-bdb6666001ae0008	14x1	余吴高原度假村YAP	m:quiz_humanities_message:7c52327c
+bdb6666001ae0008	14x1	余吴高原度假村	m:quiz_humanities_message:7c52327c
 31e07a9159d5eebf	3.5x1	154万台	m:quiz_humanities_message:07cbab86
 680288087b37c4e7	3x1	离职证明	m:quiz_humanities_message:7cbf44a2
 8549b9ba0bda4fdc	43x1	曾任内阁总理大臣的福田康夫过去供职的石油销售企业，在2010年5月时的公司名是？	m:quiz_humanities_message:7cc01b36
@@ -1516,10 +1516,10 @@ cab1e2cb2ceaa274	13.5x1	柬埔寨过去的宗主国是哪国？	m:quiz_humanitie
 aa57d7379609026b	4x1	亨利	m:quiz_humanities_message:8b476211
 f93b65594f990c10	6x1	Kamui御坂	m:quiz_humanities_message:8b648553
 9def5cc0eda9da04	4x1	天使之恋	m:quiz_humanities_message:8baa14cf
-632a39108032c868	4x1	细绳面包	m:quiz_humanities_message:8bb6d485
+632a39108032c868	4x1	Ficelle	m:quiz_humanities_message:8bb6d485
 707a48d9d6851d91	5x1	天保改革	m:quiz_humanities_message:8bdcd865
 8fc5646e7c81d550	6x1	蛇颈龟	m:quiz_humanities_message:8be6d87d
-26eb232caad2cb21	32.5x1	【片假名部分的正确汉字是？】通过鉴赏来「キタ」える（锻炼）自己的批评眼光	m:quiz_humanities_message:8bef4b43
+26eb232caad2cb21	32.5x1	【片假名部分的正确汉字是？】通过鉴赏来「キタ」える（磨砺）自己的批评眼光	m:quiz_humanities_message:8bef4b43
 3d36d894609aed30	21.5x1	东京塔的吉祥物叫什么？	m:quiz_humanities_message:8bf37b08
 181275812c3fc297	4x1	安道尔	m:quiz_humanities_message:8c2aa608
 c40784253047a9b4	4x1	狂言绮语	m:quiz_humanities_message:8c2cee1e
@@ -1615,7 +1615,7 @@ ff00ccb232e9da4b	2x1	28度	m:quiz_humanities_message:8f3e8f27
 7c1f7663dc594fc6	25.5x1	写下小说《盛开的樱花林下》的明治年间出生的作家是？	m:quiz_humanities_message:8f065b34
 efdfad09e1788378	39.5x1	把菌种粉末或一部分酸奶溶进牛奶里，静置后会变成什么？	m:quiz_humanities_message:8f96a675
 57015c79ffc27b78	31x1	全球生产的天然橡胶8成以上用于制造什么产品？（提示：黑色）	m:quiz_humanities_message:8f711e58
-dd4b78d5ab8c0f03	5x1	巴黎人面包	m:quiz_humanities_message:8f4304b8
+dd4b78d5ab8c0f03	5x1	Parisien	m:quiz_humanities_message:8f4304b8
 43d72e129bfee5ac	37.5x1	小说《福尔摩斯》中，福尔摩斯所住公寓的房东叫什么？	m:quiz_humanities_message:8f6237f1
 59a78bb454de0e70	35x1	通往东京塔大展望台的楼梯大约有多少级？（截至2010年10月）	m:quiz_humanities_message:8f15729d
 802b392865fc77bb	11x1	富士天滑雪度假村	m:quiz_humanities_message:8f91556e
@@ -1711,7 +1711,7 @@ ed37ca27edaa6ebe	5x1	相模大野站	m:quiz_humanities_message:9d8ef7d8
 f39777f5ef5230a1	11x1	彼得·钱伯斯	m:quiz_humanities_message:9d934e55
 8c173dd26b4b1259	21x1	光源氏之子夕雾的生母是谁？	m:quiz_humanities_message:9d190983
 ff2189d0c974e253	4x1	格拉纳达	m:quiz_humanities_message:9d638106
-67e7185a74540f35	4x1	Magenda	m:quiz_humanities_message:9d923792
+67e7185a74540f35	4x1	品洪	m:quiz_humanities_message:9d923792
 886e360e944c13e5	5x1	巴塞罗那	m:quiz_humanities_message:9d971082
 8b8a0849887b6a90	36.5x1	源平合战之一的「一之谷之战」发生在如今的哪个县？	m:quiz_humanities_message:9dafc491
 5852e8e7c15a8426	13.5x1	「东京塔」的正式名称是？	m:quiz_humanities_message:9db3f4da
@@ -1741,7 +1741,7 @@ c3ecf6933cfa4ef9	3x1	舞滨站	m:quiz_humanities_message:9e9941f0
 468b3d3f24debafa	10x1	清爽的初夏时节	m:quiz_humanities_message:9e615691
 5be2f4e69237a395	30.5x1	「格陵兰国际圣诞老人协会」是什么时候成立的？	m:quiz_humanities_message:9ebbedbe
 1e8925fea0fec82a	5x1	开罗宣言	m:quiz_humanities_message:9ebc1ea5
-fe5a855ab8666a5a	40.5x1	指旁观者比当事人更能看清全局。那么这个四字成语是？	m:quiz_humanities_message:9ec5f926
+fe5a855ab8666a5a	40.5x1	指局外人比当事人更能看清全局。那么这个四字成语是？	m:quiz_humanities_message:9ec5f926
 19d6fc5e52341bcd	21.5x1	表示「国际货币基金组织」的缩写是下列哪一个？	m:quiz_humanities_message:9ed9c96d
 4672ec1a59e8e1e2	19x1	「长野县」的县厅所在地是哪个市？	m:quiz_humanities_message:9edf817b
 943b755d41da901a	4x1	保守新党	m:quiz_humanities_message:9ef02216
@@ -1870,7 +1870,7 @@ d94dbd0ca1643f91	30.5x1	东方神起的有天从小学到出道前生活在哪�
 d55c7396b06ff29e	8x1	初砚	m:quiz_humanities_message:18a434cb
 8f1cfa70ac11b423	4x1	丹羽文雄	m:quiz_humanities_message:18aa54ee
 302d770ff869c72a	9x1	救援医生	m:quiz_humanities_message:18abdd28
-6b842d50698c7e2b	33.5x1	众议院对参议院的优越权不适用于哪一事项是以下哪一个?	m:quiz_humanities_message:18acde32
+6b842d50698c7e2b	33.5x1	众议院对参议院的优越权，不适用于以下哪一事项？	m:quiz_humanities_message:18acde32
 34a5ba93569ef498	6x1	内阁府副大臣	m:quiz_humanities_message:18b8f481
 ec31528e96810767	4x1	湘北高中	m:quiz_humanities_message:18b23a72
 97e7ce354ab24bb1	8x1	Aero Form	m:quiz_humanities_message:18b97d47
@@ -1971,7 +1971,7 @@ cbfe36dbfc70125f	2x1	下关	m:quiz_humanities_message:25bb8aa6
 0f5cb32619449b9f	4x1	战斗恶苦	m:quiz_humanities_message:26b644d3
 7c2b79dfdcd0fb56	9x1	川崎大师（神奈川县）	m:quiz_humanities_message:26c1f1be
 313644dfd9c4373c	7x1	松本站（长野县）	m:quiz_humanities_message:26c8a04a
-55398d760e136018	4x1	约一兆日元	m:quiz_humanities_message:26cf919b
+55398d760e136018	4x1	约1万亿日元	m:quiz_humanities_message:26cf919b
 8a40497bc70a1ab9	20.5x1	日本的《公职选举法》制定于公元哪一年？	m:quiz_humanities_message:026d57c0
 4df333e20ab499ab	5x1	千叶县警察	m:quiz_humanities_message:26d22816
 a40fdf82e049f989	1x1	撰	m:quiz_humanities_message:26dd31f4
@@ -2040,7 +2040,7 @@ ea0ac2dc8eec740d	3x1	铃木行	m:quiz_humanities_message:31bdbb2d
 6cbd7d80671492d5	4x1	人迹未踏	m:quiz_humanities_message:31d6ce0a
 d7f3a41bc61b1e6d	25x1	以下哪个冲绳方言意为「女人」？	m:quiz_humanities_message:31db03e3
 88e7f527ae3c1795	3x1	1941年	m:quiz_humanities_message:31dc00f9
-e86ef1dc6a4bdf30	8x1	Escalation	m:quiz_humanities_message:31e3d7f0
+e86ef1dc6a4bdf30	8x1	逐步升级	m:quiz_humanities_message:31e3d7f0
 4330a29447886801	22.5x1	下列哪部动画以富山县为舞台？	m:quiz_humanities_message:31e103fb
 a6ef48e9b8c47c2d	29.5x1	岛根县出身的女演员江角真纪子没有出演以下哪部电视剧？	m:quiz_humanities_message:31fd33b0
 39c9e71f70d90675	8x1	无产阶级文学	m:quiz_humanities_message:31ffe7bb
@@ -2447,7 +2447,7 @@ adf1cfc08a971815	28x1	建筑设计专业杂志《GA JAPAN》的发行日是？�
 3d97d1a025f7b990	19.5x1	以下哪个是代表和歌山县的县鸟？	m:quiz_humanities_message:64d7d1dc
 367159586432184a	26.5x1	著有代表作《吕西斯特拉忒》的古代喜剧作家是？	m:quiz_humanities_message:64d199ca
 beceab3e7500d8b6	9x1	安东尼·高迪	m:quiz_humanities_message:64e01c2d
-340c6f57c65df78a	4x1	人（顾客）	m:quiz_humanities_message:64ef05cf
+340c6f57c65df78a	4x1	顾客	m:quiz_humanities_message:64ef05cf
 bc2e3b014b026990	2x1	东寺	m:quiz_humanities_message:64f872b1
 17bb816ae6cb8907	4x1	一网打尽	m:quiz_humanities_message:65a1a2f2
 52eb5ddeefb306cd	5x1	上野动物园	m:quiz_humanities_message:65b6d58c
@@ -2515,7 +2515,7 @@ ab2c16c4f1d13720	2x1	一天	m:quiz_humanities_message:70ece355
 b8d593059e1d28be	15x1	二社一寺·田母泽御用邸周边地区	m:quiz_humanities_message:71b0e407
 89bdc753b4dcd471	10x1	重要文化价值创造者	m:quiz_humanities_message:71b19dc0
 d6cd350a375ec9e8	36x1	宫城县出身的漫才组合三明治人（Sandwichman）是在什么时候夺得M-1大奖赛冠军的？	m:quiz_humanities_message:71b97739
-291f3597193c3dbd	5.5x1	乔治2世	m:quiz_humanities_message:71be7423
+291f3597193c3dbd	5.5x1	乔治二世	m:quiz_humanities_message:71be7423
 4df9bbd31f8b851b	10x1	理查德·尼克松	m:quiz_humanities_message:71c9314f
 d221a5f873151a21	3x1	文学奖	m:quiz_humanities_message:71d5f105
 84a1bdbebcca8b42	25.5x1	不顾周围、随心所欲地行动。是以下哪个四字成语？	m:quiz_humanities_message:71d2021e
@@ -2598,7 +2598,7 @@ ccf75c5a55c76dd1	3x1	南京町	m:quiz_humanities_message:77f3b531
 97f399cb44aa7719	3x1	冈崎市	m:quiz_humanities_message:78a48d47
 19d5ef546ad4f3a8	5x1	丰平峡水坝	m:quiz_humanities_message:78a23550
 b1e9b7ea9b0415d0	4.5x1	约400亿日元	m:quiz_humanities_message:78b43be9
-da1f6a8a4fbee3e2	2x1	16楼	m:quiz_humanities_message:78bb220b
+da1f6a8a4fbee3e2	2x1	16层	m:quiz_humanities_message:78bb220b
 68423eb872fe2ec6	14x1	科洛尼亚-德尔萨克拉门托	m:quiz_humanities_message:78bef51a
 b0b80bfcf2e9a70d	20.5x1	万国邮政联盟总部位于瑞士的哪座城市？	m:quiz_humanities_message:78bfbe16
 ca09ede1e980e3a0	4x1	刚果河	m:quiz_humanities_message:78c839b0
@@ -2670,7 +2670,7 @@ e8f7dc3cb5eaee04	41.5x1	美国作家艾德·麦克班恩创作的著名警察小
 87f872fcf65b1dc7	3x1	丝满市	m:quiz_humanities_message:84e273f4
 6a48c657d8169a12	6x1	泥剪	m:quiz_humanities_message:84ec13d1
 318ba00758cbf22f	4x1	烟花工厂	m:quiz_humanities_message:84ed6a16
-f4f8f866be2fe895	3x1	科摩罗	m:quiz_humanities_message:84ed9a17
+f4f8f866be2fe895	3x1	Comoros	m:quiz_humanities_message:84ed9a17
 d1257ef10653eeb3	4x1	栽培渔业	m:quiz_humanities_message:84f47d4d
 d8b0f85cd6278fcd	1.5x1	5等	m:quiz_humanities_message:84ff3a78
 501baafa5ecb8e5d	2x1	大冢	m:quiz_humanities_message:85a9f3d9
@@ -2695,7 +2695,7 @@ e8cecca570d084db	20.5x1	《阿里巴巴与四十大盗》。打开山洞的咒�
 2c5bb3c5c5563caf	7x1	通货紧缩	m:quiz_humanities_message:87e57372
 054e8ee03e472fe9	5x1	偶数月15日	m:quiz_humanities_message:87eb1357
 35a95ccb52f994ee	8x1	椰奶	m:quiz_humanities_message:87f9b338
-45819961223a8764	8x1	武将「本多忠胜」	m:quiz_humanities_message:87fc6429
+45819961223a8764	8x1	武将本多忠胜	m:quiz_humanities_message:87fc6429
 dba88565dc0dd24b	8x1	诺福克农法	m:quiz_humanities_message:88a8c358
 5e4e0437e96c61f9	6x1	防蛀牙日	m:quiz_humanities_message:88a20dab
 cb30528e427929e9	13x1	众议院议员的徽章是镀金的	m:quiz_humanities_message:88b0adc4
@@ -2728,7 +2728,7 @@ f7ffb11c00a6374e	27.5x1	过了多久都毫无长进、没有学识的人。是�
 8eadea1eb1a271a6	30.5x1	1867年德川庆喜宣布大政奉还的京都城堡是哪座？	m:quiz_humanities_message:90ca98d5
 7cbd5285871f49e9	4x1	Seollal	m:quiz_humanities_message:90cc1209
 2a0111966de9ca2c	37.5x1	活跃于战国时代至安土桃山时代的武将前田利家，幼名是下列中的哪一个？	m:quiz_humanities_message:90d6a89e
-db5733cc92c22012	6x1	八公塔	m:quiz_humanities_message:90eb5b9d
+db5733cc92c22012	6x1	Hachiko Tower	m:quiz_humanities_message:90eb5b9d
 e18c3aa752ec7a28	7x1	赤古里祭	m:quiz_humanities_message:90ebab9c
 bd448a4ec00b7f02	4x1	尾崎红叶	m:quiz_humanities_message:90f24cc6
 a50216c732c83387	5x1	大河原侯爵	m:quiz_humanities_message:90f76bd6
@@ -2738,7 +2738,7 @@ a9be7692b668d8eb	12.5x1	非洲真实存在的国家是？	m:quiz_humanities_mess
 a55a15a5cc22a53a	8x1	「打印机年鉴」	m:quiz_humanities_message:91c72872
 3ce27ceaa806d227	1x1	箔	m:quiz_humanities_message:091ca551
 84da38f6fd69dbb4	7.5x1	六宫的公主 月	m:quiz_humanities_message:91cff040
-2ab238a9b56663ed	5x1	秘鲁寒流	m:quiz_humanities_message:91d79edc
+2ab238a9b56663ed	5x1	秘鲁海流	m:quiz_humanities_message:91d79edc
 160dd03394751e3d	4x1	鸡鸣狗盗	m:quiz_humanities_message:91d8873e
 a6a04be1374321de	5x1	布达佩斯	m:quiz_humanities_message:91db1839
 7262baf78cbcbbe9	8x1	土库曼斯坦	m:quiz_humanities_message:91dd502f
@@ -2858,14 +2858,14 @@ ea9eac9c541487ce	3x1	长江	m:quiz_humanities_message:140ceb5b
 36a489d8de4f83e3	16.5x1	推行宽政改革的老中是？	m:quiz_humanities_message:142dd812
 7345f55222fd2189	17.5x1	以下哪个不是「新年试笔」的别称？	m:quiz_humanities_message:143ef1bb
 de5f8510ea05c966	3x1	宫本茂	m:quiz_humanities_message:144eb7cd
-d35700f36917903f	5x1	辛酸Nameko	m:quiz_humanities_message:146d508f
+d35700f36917903f	5x1	辛酸滑子	m:quiz_humanities_message:146d508f
 2a789dd1acb3be5f	5x1	伊野波雅彦	m:quiz_humanities_message:148ae8a2
 83dbecdb42eeb30e	38.5x1	以高级住宅区闻名的「比弗利山庄」位于美国哪个州？	m:quiz_humanities_message:151b23a1
 43134607484bdecb	3x1	人参酒	m:quiz_humanities_message:153ae0e9
 09c9e3fae28b9e51	3x1	冬アナ	m:quiz_humanities_message:153ca8ff
 dbde69a08b4f5c5e	4x1	竹之破势	m:quiz_humanities_message:155e8c2c
 993131417cbb7cf3	3x1	约20倍	m:quiz_humanities_message:157e0468
-f5ba88cdebcb3fa9	17.5x1	探访「ケイショウ」（风景优美）之地的旅行。应使用哪组汉字？	m:quiz_humanities_message:158bdee0
+f5ba88cdebcb3fa9	17.5x1	探访「ケイショウ」（山水秀丽）之地的旅行。应使用哪组汉字？	m:quiz_humanities_message:158bdee0
 67d8a6c9f6f29c38	4x1	醉汉	m:quiz_humanities_message:159f0452
 92db7b22c280dc74	27x1	下列之中「埃德加·爱伦·坡」所写的小说是？	m:quiz_humanities_message:160f0a8e
 f56f537c9d75b154	21.5x1	以下哪个公园设在横滨中华街？	m:quiz_humanities_message:161c2327
@@ -3139,7 +3139,7 @@ b6694146421d5ac9	28x1	哲学著作《存在与虚无》的作者是哪位法国�
 820064075d0a1ff3	5x1	健康保险证	m:quiz_humanities_message:537ed007
 b3959eba05d680e3	5x1	つみれなべ	m:quiz_humanities_message:538e1f54
 61f28b92576fb19e	43.5x1	神社入口处成对摆放着狛犬。在古印度，狛犬起源于什么动物？	m:quiz_humanities_message:538edd9e
-038336ca7e45bcef	2x1	15楼	m:quiz_humanities_message:538f6693
+038336ca7e45bcef	2x1	15层	m:quiz_humanities_message:538f6693
 920043ec82dc45aa	5x1	小池真理子	m:quiz_humanities_message:539cbf3b
 e56e64e6cdb2feb5	5.5x1	30分钟 1500日元	m:quiz_humanities_message:540a0345
 4040048c2d1d5a98	4x1	大隈重信	m:quiz_humanities_message:540af344
@@ -3166,7 +3166,7 @@ f9645226b8c12e6c	3x1	1882年	m:quiz_humanities_message:569f650c
 6919689fc75f7c24	6x1	关东学园大学	m:quiz_humanities_message:570c7a04
 ced06a2e1151ce87	9x1	关帝庙建成之日	m:quiz_humanities_message:570d03c3
 a5083d0fa8cf232f	2x1	蒲田	m:quiz_humanities_message:576e5ed7
-87df304b3887bd41	2x1	13楼	m:quiz_humanities_message:577ab6ae
+87df304b3887bd41	2x1	13层	m:quiz_humanities_message:577ab6ae
 211c8b903ee1f553	5x1	魂断阿寒	m:quiz_humanities_message:577c0eb9
 12552f532194fc70	12x1	孟菲斯及其墓地遗址	m:quiz_humanities_message:577f61bf
 6e56ba69b340232c	13x1	厄斯金·考德威尔	m:quiz_humanities_message:578bf03b
@@ -3249,7 +3249,7 @@ b3a95b22f548ecbd	11x1	川崎市梦见崎动物公园	m:quiz_humanities_message:7
 f376fa79b37ee2dc	5x1	娜娜酱	m:quiz_humanities_message:706ca8ba
 a6be88c39eb9e987	13x1	室町幕府第8代将军是谁？	m:quiz_humanities_message:707b1d0e
 4ec2ce1330d8a88c	8x1	一穰	m:quiz_humanities_message:707c1e14
-d674ec9a18b1d3c2	8x1	Second Virgin	m:quiz_humanities_message:708b1097
+d674ec9a18b1d3c2	8x1	第二处女	m:quiz_humanities_message:708b1097
 ccb0df7d51da1126	3x1	赤城山	m:quiz_humanities_message:709a2fff
 d96f8965025d31a7	2x1	金融	m:quiz_humanities_message:709c67e9
 40f15c7371724f46	3x1	人事院	m:quiz_humanities_message:0710aba4
@@ -3278,7 +3278,7 @@ f4c7a50de3cabf67	11x1	苏加诺-哈达国际机场	m:quiz_humanities_message:748
 ed03b3e816733011	35.5x1	以到沙地采集昆虫的中学教师为主人公的安部公房小说是哪部？	m:quiz_humanities_message:750e0b93
 b4568daee007ba95	4x1	江户小路	m:quiz_humanities_message:752aefcb
 7b3a811483e667b4	11x1	詹姆斯·麦迪逊	m:quiz_humanities_message:753ce172
-0532b3de3018117c	6.5x1	爱德华2世	m:quiz_humanities_message:754ba41e
+0532b3de3018117c	6.5x1	爱德华二世	m:quiz_humanities_message:754ba41e
 290925a8613cf7e7	3x1	豆味噌	m:quiz_humanities_message:754e830e
 c176df0ab5d66b4b	50.5x1	瘟疫流行时，从京都祇园请来牛头天王举行盛大祭典，疫病便随之平息。起源于此的祭典是？	m:quiz_humanities_message:756a6756
 1152fda6d2d526d8	16x1	这是一句谚语。「月遇丛云，花遇？」	m:quiz_humanities_message:759ef6d2
@@ -3319,7 +3319,7 @@ a3bc551ab4115518	3x1	2011年	m:quiz_humanities_message:814add5c
 7cf3dc8119a18531	33x1	以下冲绳方言中，哪个是「早上好」的意思？	m:quiz_humanities_message:814d2e47
 75b344a55a8ca0e1	4x1	格鲁吉亚	m:quiz_humanities_message:816ced0f
 6ef72718447d6127	31x1	官房长官枝野幸男是在哪一年首次当选众议院议员的？	m:quiz_humanities_message:816d5602
-34acd775cb553ac3	4x1	异曲同工	m:quiz_humanities_message:818a2ce5
+34acd775cb553ac3	4x1	异同工曲	m:quiz_humanities_message:818a2ce5
 fe5a0b0479241ab6	48.5x1	战国武将「浅井长政」与正室「市」的三个女儿合称浅井三姐妹。以下哪位不在其中？	m:quiz_humanities_message:819f8f90
 0f94be563c7e9111	3x1	红玉髓	m:quiz_humanities_message:820ef88b
 d60e9a3a814eb88e	27x1	斋宫是在哪位天皇的时代正式确立为制度的？	m:quiz_humanities_message:821b5bfe
@@ -3453,14 +3453,14 @@ ee3854324a70e056	26.5x1	演员长谷川博己出身于以下哪个都道府县�
 da3110c76582e5e6	31.5x1	下列作品中，不属于日本推理小说「三大奇书」的是？	m:quiz_humanities_message:1417d80a
 4ee7691fa0869adb	32.5x1	岛根县的「石见银山遗迹」是什么时候列入世界遗产的？	m:quiz_humanities_message:1431e859
 e530f51cde2a8126	4x1	内之浦岳	m:quiz_humanities_message:01447ded
-2e16c58ec1e6d9ed	24x1	「トルコ」（土耳其）的汉字写法是哪个？	m:quiz_humanities_message:1449b4d7
+2e16c58ec1e6d9ed	24x1	「トルコ」（Turkey）的汉字写法是哪个？	m:quiz_humanities_message:1449b4d7
 9e7270710178d7d8	6x1	夏蜜柑花	m:quiz_humanities_message:1485f140
 c83d743a50df556a	7x1	弋（弋字部）	m:quiz_humanities_message:1512b09f
 d7263903f5ce06a9	6x1	理想科学工业	m:quiz_humanities_message:1523f7b2
 b91ca93f9b914b6a	4x1	昭和30年	m:quiz_humanities_message:1525bfa4
 d2ec6ded57c10802	2x1	38人	m:quiz_humanities_message:1550ec09
 f95027d307af9d9e	36.5x1	韩国男子演唱舞蹈组合超新星有几名成员？（截至2010年12月）	m:quiz_humanities_message:1597eeab
-20b1b6b5d935d107	8x1	Double Kitchen	m:quiz_humanities_message:1653b258
+20b1b6b5d935d107	8x1	双重厨房	m:quiz_humanities_message:1653b258
 c90d9a481a9cd3a1	5x1	佐仓惣五郎	m:quiz_humanities_message:1658f56d
 08ff20ac09fa8b0f	3x1	第21条	m:quiz_humanities_message:1669b240
 13eddd27d9a8b558	4x1	严岛神社	m:quiz_humanities_message:1704f23f
@@ -3479,7 +3479,7 @@ c36be97f2570c822	21x1	希腊神话中，掌管海洋的神是哪一位？	m:quiz
 b35d3f06c8d71a18	28x1	下列时令问候语中，适合在10月使用的是？	m:quiz_humanities_message:2053ac93
 3e9b37bdee7ed9eb	2x1	鲛人	m:quiz_humanities_message:2089e7bd
 f120e5c1e65f1b98	5x1	羽合温泉	m:quiz_humanities_message:2090f0e6
-804c1564adf0d211	20.5x1	「オカス」（侵犯）他人财产。应使用哪个汉字及送假名？	m:quiz_humanities_message:02093b05
+804c1564adf0d211	20.5x1	「オカス」（非法占用）他人财产。应使用哪个汉字及送假名？	m:quiz_humanities_message:02093b05
 095299cf4ba0570f	4x1	岁年年岁	m:quiz_humanities_message:2145edaf
 7451d37ee0a60ed6	18.5x1	下列哪个不是北海道的城市？	m:quiz_humanities_message:02150b4e
 af6a4891a9895ff0	1.5x1	4楼	m:quiz_humanities_message:2157bdc1
@@ -3492,7 +3492,7 @@ cb284af571937afe	3x1	天城山	m:quiz_humanities_message:2242ed29
 7b34dcdaa06048f1	3x1	久慈川	m:quiz_humanities_message:2311f399
 0b37d339fca73110	21x1	下列小说中，「芥川龙之介」的作品是？	m:quiz_humanities_message:2330c0d0
 eaf0a5c02e415f45	24x1	下列小说中，「狄克森·卡尔」的作品是？	m:quiz_humanities_message:02333b1d
-364dda87a4da9994	41.5x1	小说写下《鹭与雪》《夜蝉》《Turn》《蒙面作家有两人》的小说家是谁？	m:quiz_humanities_message:2354ac15
+364dda87a4da9994	41.5x1	写下小说《鹭与雪》《夜蝉》《Turn》《蒙面作家有两人》的小说家是谁？	m:quiz_humanities_message:2354ac15
 45bdebb311968ec2	2x1	判例	m:quiz_humanities_message:2381fed9
 a586c28c2328d094	10x1	西武新宿线花小金井站	m:quiz_humanities_message:2401bc1f
 517f95586b64a3e5	6.5x1	たっそ たくや	m:quiz_humanities_message:2434a5e5
@@ -3521,7 +3521,7 @@ e494aa714290aae5	4x1	篠井英介	m:quiz_humanities_message:3070c8f8
 b965f7ee410e7f56	8x1	くわっちーさびら	m:quiz_humanities_message:3088df99
 f31d96778719adfc	14.5x1	天使之卵-Angel's Egg	m:quiz_humanities_message:3092a7c4
 83eeb9c11c441efc	4x1	马风胡北	m:quiz_humanities_message:3094efd2
-337716bc643d5e00	20.5x1	日本农业新闻创刊与下列哪件事是同一天？	m:quiz_humanities_message:3106bbd6
+337716bc643d5e00	20.5x1	日本农业新闻的创刊日期是下列哪一天？	m:quiz_humanities_message:3106bbd6
 ad8aa42d8d83e692	12.5x1	「シンコウ宗教」使用的汉字是？	m:quiz_humanities_message:3109a234
 87e84a5652c72c5d	4x1	一刀铅割	m:quiz_humanities_message:3134a136
 9b1c1507d2416437	5x1	「まつやまち」	m:quiz_humanities_message:3206b84a
@@ -3681,7 +3681,7 @@ ae956eade8fcbf54	36x1	除停办的年份外，法国戛纳国际电影节每年�
 147295228bed804d	8x1	墨西哥河龟	m:quiz_humanities_message:6424b343
 88c402658ecce5e7	4x1	共荣存共	m:quiz_humanities_message:6453f62f
 d46dc3de5ed85213	2x1	77年	m:quiz_humanities_message:6466efd5
-c95a10ae2dca35ed	3x1	圆球面包	m:quiz_humanities_message:6474bfbb
+c95a10ae2dca35ed	3x1	Boule	m:quiz_humanities_message:6474bfbb
 42170f590c011c1b	35.5x1	时代小说大家山本周五郎的笔名源自某个人物，那个人是谁？	m:quiz_humanities_message:6513f3fd
 90a1e80ecf2f3684	3x1	羽田桥	m:quiz_humanities_message:06527a7d
 510c694c1f022bf4	22x1	特别史迹「大宰府遗址」位于哪个都道府县？	m:quiz_humanities_message:6571d72e
@@ -3820,7 +3820,7 @@ cdca4a2373872a20	12x1	愿你永如海蓝宝石	m:quiz_humanities_message:9836efd
 45481144ac0aa144	47.5x1	近年在韩国可以见到的、将「赤古里裙」改成现代风格的服装叫什么？（截至2011年2月）	m:quiz_humanities_message:9884bed1
 bbff2888b61060d1	26x1	下列歌曲中，不是诗人野口雨情作词的是？	m:quiz_humanities_message:9922b823
 870bffa0dd0b1e06	14.5x1	下列哪个是东京23区中的区？	m:quiz_humanities_message:9946d4e6
-917a3a77deebb219	4x1	Matango	m:quiz_humanities_message:9967e7af
+917a3a77deebb219	4x1	马坦戈	m:quiz_humanities_message:9967e7af
 760e2b1113b01c51	16x1	黄色魔术交响乐团	m:quiz_humanities_message:9968fe4d
 276b8117bac13b31	4x1	里根	m:quiz_humanities_message:10088df2
 e7b85bfc8474c644	8x1	锡安国家公园	m:quiz_humanities_message:10119aa9
@@ -3832,7 +3832,7 @@ cd0daf133ae3b608	8x1	じゅんぷうまんぽ	m:quiz_humanities_message:11462acf
 92ce49fb3779b94b	8x1	圣马力诺共和国	m:quiz_humanities_message:12433c88
 146a79fb6854330c	4x1	多事多难	m:quiz_humanities_message:12487bbd
 0f5addf1b50d6a01	26.5x1	舍弃私心，顺其自然地生活。是以下哪个四字成语？	m:quiz_humanities_message:12915f95
-cf5dd9feab9b7c92	33.5x1	【片假名部分的正确汉字是？】他像他父亲一样，性格很「ガンコ」（固执）	m:quiz_humanities_message:13401c0b
+cf5dd9feab9b7c92	33.5x1	【片假名部分的正确汉字是？】他像他父亲一样，性格很「ガンコ」（倔强）	m:quiz_humanities_message:13401c0b
 8eecb31e8d2180fc	5x1	カブ（れる）	m:quiz_humanities_message:13471f11
 037d282a8d7da25a	2x1	污物	m:quiz_humanities_message:13612f42
 f0ba622c707d3ac0	5x1	arcade	m:quiz_humanities_message:13738f2d
@@ -3944,7 +3944,7 @@ ed17b56e02ffc9e4	29x1	时令问候语「草木也失去生机」用于几月？	
 d1858f2643be3ff4	6x1	一片银色世界	m:quiz_humanities_message:52436c81
 eb9213e55d34d4f2	7x1	コウゴウ（しい）	m:quiz_humanities_message:52541bff
 560560614806c9e3	10x1	卡洛·艾莫尼诺	m:quiz_humanities_message:52655cd2
-7d30d2c29fb6d727	2.5x1	第9部	m:quiz_humanities_message:52839d38
+7d30d2c29fb6d727	2.5x1	第9张	m:quiz_humanities_message:52839d38
 9f95b27cb2db6d87	42x1	羽田机场国际线航站楼4楼的商业区叫什么？（截至2010年12月）	m:quiz_humanities_message:52846e23
 340f6763fc1226de	33x1	以「木叶警部」为吉祥物的是哪里的警察？	m:quiz_humanities_message:52985e68
 7a04408cf1e13345	7x1	日本经济新闻社	m:quiz_humanities_message:53256bcb
@@ -3989,7 +3989,7 @@ fcfedb3be8ce9788	19x1	下列之中，位于「南美洲」的国家是？	m:quiz
 b137b533675101d3	2x1	诗佛	m:quiz_humanities_message:69811ebe
 3183d3e5b37e62d0	35.5x1	审问意大利传教士西多契，并著有《西洋纪闻》等书的朱子学者是谁？	m:quiz_humanities_message:069877fc
 10dc839ba17eb789	3x1	极乐寺	m:quiz_humanities_message:70179b32
-2eeb7965d746fad1	13.5x1	自主「キセイ」（限制）。应使用哪组汉字？	m:quiz_humanities_message:70411d16
+2eeb7965d746fad1	13.5x1	自主「キセイ」（自我约束）。应使用哪组汉字？	m:quiz_humanities_message:70411d16
 a95f471c27e01b62	2x1	孔子	m:quiz_humanities_message:70602e5f
 ae8a6321afed8ffe	24.5x1	被称为「文明开化」、小说这种文学登场的时代是？	m:quiz_humanities_message:70672d45
 a3ee0b390d73ff72	3x1	毛泽东	m:quiz_humanities_message:70728e30
@@ -4022,8 +4022,8 @@ fd633a91e0728446	18.5x1	德岛县的土鸡品种是下列哪个？	m:quiz_humani
 8c3951876821641d	6x1	水车馆事件	m:quiz_humanities_message:79943ee2
 05843ca568e0b3ac	4x1	那须高原	m:quiz_humanities_message:80048a60
 354233d09241351f	4x1	乌鲁乌鲁	m:quiz_humanities_message:80162a0f
-cb6624659836690d	15x1	圣基茨和尼维斯	m:quiz_humanities_message:80184a2a
-bf9cae7a6cf92245	8x1	卫衣（sweatshirt）	m:quiz_humanities_message:81248f6b
+cb6624659836690d	15x1	Saint Kitts and Nevis	m:quiz_humanities_message:80184a2a
+bf9cae7a6cf92245	8x1	卫衣	m:quiz_humanities_message:81248f6b
 e0ca9c093c2b76d0	2x1	西冈	m:quiz_humanities_message:81961cae
 1baff7422594e3ea	41.5x1	京都市东山区八坂神社的祭礼祇园祭中，「山鉾巡行」在每年的几月几日举行？	m:quiz_humanities_message:82076bb5
 164703658c76f36f	6x1	文艺复兴	m:quiz_humanities_message:82238fed
@@ -4189,7 +4189,7 @@ fcc6f7d056a8543d	25x1	以下哪一位是获得诺贝尔「物理学奖」的日�
 91790949fc9f1440	6x1	台场（东京）	m:quiz_humanities_message:840373ce
 5e49fb7cfd3739a8	4x1	交通事故	m:quiz_humanities_message:845199f6
 e5dfa8bcc7905a84	14x1	坂本堤律师一家遇害事件发生	m:quiz_humanities_message:861727af
-edf353a9ad5f255e	32.5x1	形容世事变迁迅速，虚幻无常。那么这个四字成语是？	m:quiz_humanities_message:873021be
+edf353a9ad5f255e	32.5x1	形容世间事物变化很快，终究一场空。那么这个四字成语是？	m:quiz_humanities_message:873021be
 898e0ff5d01b54ea	7x1	97分局系列	m:quiz_humanities_message:883200eb
 9198a37ee9fcdfa8	30.5x1	乌龙茶写成汉字时会出现一种鸟，是什么鸟？	m:quiz_humanities_message:904655df
 365883e628d42fdd	6x1	大日本电波塔	m:quiz_humanities_message:912931aa
@@ -4318,7 +4318,7 @@ af46b97339cc3dcc	3x1	俵万智	m:quiz_humanities_message:13009496
 40b274494d6f05a4	8x1	日本节电系统	m:quiz_humanities_message:16566549
 5741f7895be395e6	2x1	遂积	m:quiz_humanities_message:16569548
 9d8766eb3420a731	28.5x1	1923年9月1日发生的关东大地震，震级是多少？	m:quiz_humanities_message:16775600
-87504d01487904c8	5x1	Centrair	m:quiz_humanities_message:17165250
+87504d01487904c8	5x1	中部国际	m:quiz_humanities_message:17165250
 ac328caf9e696d01	40.5x1	建筑杂志《Casa BRUTUS》目前连载的漫画以什么为主人公？（截至2010年9月）	m:quiz_humanities_message:19488456
 f583645b82a71674	2x1	适性	m:quiz_humanities_message:19566016
 f80b9adf8dafdf6d	5x1	乔叟	m:quiz_humanities_message:20878798
@@ -4583,7 +4583,7 @@ affe78a3fa005b0e	4x1	重卷土来	m:quiz_humanities_message:a34f5fd0
 5480694979ceaab2	19.5x1	下列湖泊中，不属于富士五湖的是？	m:quiz_humanities_message:a041cc68
 9571c66a2136c644	16.5x1	用中文写「ホテル」（hotel）是哪一个？	m:quiz_humanities_message:a42b08f7
 d1b3f77f5fc06891	27.5x1	食物「Hamburger」的名称，来源于德国的哪座城市？	m:quiz_humanities_message:a44f6432
-5fbd37eb9b9cfbec	5x1	Clearness	m:quiz_humanities_message:a46b806a
+5fbd37eb9b9cfbec	5x1	清澈	m:quiz_humanities_message:a46b806a
 e3c19c3e2f3e2e31	4x1	えんどう	m:quiz_humanities_message:a49a36fe
 62184110c7c6cae9	6x1	河童也会被水冲走	m:quiz_humanities_message:a49b4f39
 5a60c3de57ed42ea	6x1	Maple君	m:quiz_humanities_message:a49c8ee9
@@ -4667,7 +4667,7 @@ a06d168a8a23c055	39x1	像岛根县的宍道湖那样，海水与淡水混合的�
 566a5ad9cd70260a	35.5x1	在著作《山陵志》中，首次把古坟的形状命名为前方后圆坟的是谁？	m:quiz_humanities_message:a8649f4b
 f235a6886f1a3fca	38x1	以下哪个是推荐的夏季空调设定温度？	m:quiz_humanities_message:a8900ecf
 0b3628b2a3c14ed6	4x1	百年年中	m:quiz_humanities_message:a9818e23
-588ca7cdd9d75007	21.5x1	完全没有缺点。那么这个四字成语是？	m:quiz_humanities_message:a10072b7
+588ca7cdd9d75007	21.5x1	没有任何瑕疵。那么这个四字成语是？	m:quiz_humanities_message:a10072b7
 f1284224ad8871fe	4x1	虾夷富士	m:quiz_humanities_message:a12496ef
 a41598badd38a41d	7x1	拉蒙·卡萨斯	m:quiz_humanities_message:a016338b
 b9c5a398643f4a48	3x1	29个	m:quiz_humanities_message:a29105ac
@@ -4679,7 +4679,7 @@ be359672f53b0588	28x1	《缎带骑士》的蓝宝石是什么时候迁入宝冢�
 0dcf2b9fb88258ae	12.5x1	下列哪位是专栏作家？	m:quiz_humanities_message:a77264ac
 62c37ba9c26f0f37	1x1	锁链	m:quiz_humanities_message:a77597b7
 eb73a7e73abb25e1	5x1	诺曼王朝	m:quiz_humanities_message:a81318ed
-3614da54fe12c60f	4x1	法棍	m:quiz_humanities_message:a082901d
+3614da54fe12c60f	4x1	Baguette	m:quiz_humanities_message:a082901d
 ee0512b3d7225b9a	20x1	明治时代小说家夏目漱石的本名是什么？	m:quiz_humanities_message:a85186b1
 693e0ce84f867e3a	1x1	横	m:quiz_humanities_message:a087470c
 7bd40481c7d320bd	12.5x1	伊达政宗的绰号是？	m:quiz_humanities_message:a95264f8
@@ -4735,7 +4735,7 @@ cf4d815958fbdfa7	5x1	比基尼环礁	m:quiz_humanities_message:aaa77f26
 d91ac8eeca1c5588	32x1	「狐狸看尾巴便知」这句话的意思，下列哪项是正确的？	m:quiz_humanities_message:aad6b096
 cdf0d4c32f47b8ab	13x1	是双是单说不清楚	m:quiz_humanities_message:aae523b0
 5f7edfa7769944f9	8x1	おたぎねんぶつじ	m:quiz_humanities_message:aaf254ce
-f3f52e4f68bbd814	10x1	特立尼达和多巴哥	m:quiz_humanities_message:ab2c0eb2
+f3f52e4f68bbd814	10x1	Trinidad and Tobago	m:quiz_humanities_message:ab2c0eb2
 4d45703ce87d919b	8x1	尖石石器时代遗址	m:quiz_humanities_message:ab2e1873
 05dd1e46441ea426	6.5x1	你喜欢美人吗？	m:quiz_humanities_message:ab4db566
 742d133e625ad5c3	4x1	三善康信	m:quiz_humanities_message:ab5f1509
@@ -4776,7 +4776,7 @@ c843589ee6d26fdd	6x1	2010年1月1日	m:quiz_humanities_message:ac582df1
 e01cedd95f5a4de9	28.5x1	猜国名。说到里约狂欢节、亚马孙河、足球，会想到哪个国家？	m:quiz_humanities_message:ac791eb8
 15ab6cad944ea025	4x1	人工鱼礁	m:quiz_humanities_message:ac936b7c
 0c8742011aa062cd	20.5x1	游乐园「富士急乐园」在哪里？	m:quiz_humanities_message:ac8296de
-0c958a34677eb2b1	20.5x1	「覆盆子」指的是下列哪种水果？	m:quiz_humanities_message:ac014236
+0c958a34677eb2b1	20.5x1	日语里汉字写作「覆盆子」的是下列哪种水果？	m:quiz_humanities_message:ac014236
 6c26671e2486c2d2	7x1	天满天阵繁昌亭	m:quiz_humanities_message:ac20817e
 4dba819fe5a05b5e	46.5x1	芦原直的小说《青春电吉他》中，「藤原竹良」与同学组建的摇滚乐队叫什么？	m:quiz_humanities_message:ac142389
 4eec47d5d4e7ddda	4x1	麻生太郎	m:quiz_humanities_message:aca3a597
@@ -5064,7 +5064,7 @@ c7fb66d9aa5d25a9	7x1	爱无法停止	m:quiz_humanities_message:b302ab46
 cc1b4f16b5ab31e7	5x1	勃列日涅夫	m:quiz_humanities_message:b484a196
 0132b540cbbd0521	4x1	努尔哈六	m:quiz_humanities_message:b493d6e8
 adb3318dbd17e4d9	4x1	船舶信息	m:quiz_humanities_message:b543ecb1
-144410b5ce469af7	13x1	下松Town Center周边地区	m:quiz_humanities_message:b546cba1
+144410b5ce469af7	13x1	下松城镇中心周边地区	m:quiz_humanities_message:b546cba1
 45c6fe5741c8631a	12x1	日本海、太平洋、东海	m:quiz_humanities_message:b551bcdf
 3291f2061e6e87c1	47.5x1	以下哪家便利店安装了富士电机与伊藤忠商事共同开发的节电装置？	m:quiz_humanities_message:b596be7d
 b1d36bd044ef6b40	30.5x1	在困境中艰苦努力的样子。那么这个四字成语是？	m:quiz_humanities_message:b599a79f
@@ -5201,7 +5201,7 @@ bd72b80c188be144	5x1	Marukyu	m:quiz_humanities_message:bbdf1f05
 ad93350895324536	28.5x1	日本的彩票中，首次使头奖加前后奖合计达到1亿日元的是？	m:quiz_humanities_message:bc2febb4
 9c610e1c435ee0f1	6x1	流通经济大学	m:quiz_humanities_message:bc3bc107
 d28b615aa2c16f09	5x1	みぞれなべ	m:quiz_humanities_message:bc4c746a
-ed62314be1e1ce3e	2x1	14楼	m:quiz_humanities_message:bc4d0dad
+ed62314be1e1ce3e	2x1	14层	m:quiz_humanities_message:bc4d0dad
 7af404d234141c8e	4x1	半信半疑	m:quiz_humanities_message:bc5a7ad3
 9a8c9dea1b125914	19.5x1	坂本龙马的出生地是现在的哪个县？	m:quiz_humanities_message:bc06c205
 6fabf846e01b8673	3x1	尼崎市	m:quiz_humanities_message:bc7c4a80
@@ -5235,7 +5235,7 @@ eb24861ab0f99037	5x1	京大金枪鱼	m:quiz_humanities_message:bd7bf61e
 0c9e16cb336f653c	7x1	Jumbo彩票	m:quiz_humanities_message:bd08eda5
 14bc7be99c77d00c	9x1	早期基督教建筑	m:quiz_humanities_message:bd9dc7f5
 169460b05e7af624	4x1	抗震结构	m:quiz_humanities_message:bd22ab12
-15939909425530f1	2.5x1	第8部	m:quiz_humanities_message:bd41f606
+15939909425530f1	2.5x1	第8张	m:quiz_humanities_message:bd41f606
 db788a6a8a4c3015	7x1	兰多的小屋	m:quiz_humanities_message:bd67c655
 f63196be4ab84475	7x1	sakanaction	m:quiz_humanities_message:bd69a670
 b52141725b9e1a88	3x1	开镜饼	m:quiz_humanities_message:bd70b12b
@@ -5289,11 +5289,11 @@ b68cd655b04a8f70	10.5x1	冰岛的首都是？	m:quiz_humanities_message:bf0edb61
 34bfe454138524bd	11.5x1	小红帽被什么吃掉了？	m:quiz_humanities_message:bf6ab7a4
 bc91b6b219e05e23	24.5x1	青森县有一首「县民之歌」，它的歌名是？	m:quiz_humanities_message:bf12eb2a
 3aaf862a39876829	4x1	井伏鳟二	m:quiz_humanities_message:bf33d863
-d9fd774f4ed6f213	11x1	「楠」是指哪种植物？	m:quiz_humanities_message:bf63e650
+d9fd774f4ed6f213	11x1	日语里的「楠」是指哪种植物？	m:quiz_humanities_message:bf63e650
 3de024203749f2cb	4x1	12月23日	m:quiz_humanities_message:bf96ccd9
 c46b381f3a4ff194	4x1	温故知新	m:quiz_humanities_message:bf360f72
 92db22f9722f5933	25.5x1	向下班回家的上司打招呼，下列哪句日语最合适？	m:quiz_humanities_message:bf845e7d
-6bb350b215bdbe53	7.5x1	贝加尔湖（俄）	m:quiz_humanities_message:bf913fc2
+6bb350b215bdbe53	7.5x1	世界上最深的湖是？	m:quiz_humanities_message:bf913fc2
 6de927468ed99003	31.5x1	1988年富士电视台播出的电视剧《想要拥抱你》的主题曲是？	m:quiz_humanities_message:bf986e36
 18652ae4f1f73744	6x1	羽田国际机场	m:quiz_humanities_message:bf3419b3
 a31019f2611f3752	6x1	伊藤整文学奖	m:quiz_humanities_message:bf4514c9
@@ -5441,7 +5441,7 @@ d14a45e7a503aa6f	2x1	室町	m:quiz_humanities_message:c32cbb48
 3d89e3da394d1e5d	3x1	众议院	m:quiz_humanities_message:c33f62e0
 c2da865b312fad17	28.5x1	穷究事物的道理，从而获得知识。这个四字成语是？	m:quiz_humanities_message:c35cfd3e
 60519158bc953d85	12x1	金融时报	m:quiz_humanities_message:c36b30cf
-f6996662e82e356c	10x1	Seaside百道地区	m:quiz_humanities_message:c36d78d9
+f6996662e82e356c	10x1	海滨百道地区	m:quiz_humanities_message:c36d78d9
 59de96c9b2a25d50	4x1	谋杀启事	m:quiz_humanities_message:c36ee7de
 7323a71cca5e7f08	3x1	浅草寺	m:quiz_humanities_message:c38c88e2
 d803765a30e00072	5x1	跨年荞麦面	m:quiz_humanities_message:c39a765a
@@ -5698,7 +5698,7 @@ ff368d69e23ff709	29.5x1	自己做的事，报应落在自己身上。那么这�
 3e2a05be0031ab41	3x1	伊势路	m:quiz_humanities_message:ce89e6b4
 c9e52c86ce08bf42	5x1	奈良县警察	m:quiz_humanities_message:ce125cc0
 293975549be2c35b	2x1	特例	m:quiz_humanities_message:ce178bd1
-e7d61cbe5d356527	7x1	Song Woo-jung	m:quiz_humanities_message:ce603ebc
+e7d61cbe5d356527	7x1	宋宇贞	m:quiz_humanities_message:ce603ebc
 778561d59b4df4d6	3x1	都岛区	m:quiz_humanities_message:ce670f6d
 360c573dc8e3dac5	2x1	木鼻	m:quiz_humanities_message:ce696f48
 16a8aa038f09a42d	5x1	18米	m:quiz_humanities_message:ce045279
@@ -5869,7 +5869,7 @@ daf644d1185bb295	35x1	从2010年4月起，担任「乐透6」「迷你乐透」�
 53dc4a572262976f	3x1	第22条	m:quiz_humanities_message:d29f9de6
 cbe94f5d3caf06ac	36.5x1	夏目漱石的小说《心》的开头是「我一直称呼那个人为什么」？	m:quiz_humanities_message:d32c3861
 8dad07bb5ef25d63	2x1	12家	m:quiz_humanities_message:d35df7d1
-9a73a6149390fa86	5x1	樱桃树	m:quiz_humanities_message:d36cb0fc
+9a73a6149390fa86	5x1	樱桃	m:quiz_humanities_message:d36cb0fc
 589c581b93a3e34a	2x1	傲满	m:quiz_humanities_message:d37bc782
 8dd99223f4d50fc3	2x1	香菇	m:quiz_humanities_message:d38edfc0
 9e47aaac8f17d733	4x1	若色自神	m:quiz_humanities_message:d39c7faf
@@ -6114,7 +6114,7 @@ b6edd333e1c5b9ba	63.5x1	日俄战争的日本海海战中，起草「皇国兴�
 4a11314b8c1fa6c8	11x1	汤姆·迈克尔·拉德	m:quiz_humanities_message:dd5557f2
 ff366435bcfdb306	55.5x1	壬申之乱时，从近江京出阵的大友皇子军在犬上川一带内讧，最终分裂。以下哪位当时不在场？	m:quiz_humanities_message:dd10087e
 0248ab9f1e3f0cf3	3x1	8月9日	m:quiz_humanities_message:dd91089d
-f8afc4ba3d85ff5e	32x1	东海爱知新闻每期有多少版？（截至2010年8月）	m:quiz_humanities_message:dd251184
+f8afc4ba3d85ff5e	32x1	东海爱知新闻每期有多少页？（截至2010年8月）	m:quiz_humanities_message:dd251184
 dfe156018b747e91	22.5x1	位于瑞士与法国之间的新月形湖泊是？	m:quiz_humanities_message:dd473557
 960d73e88fcf485b	2x1	敌性	m:quiz_humanities_message:dda04fb0
 e5ccad962cf613c3	19.5x1	下列哪项不属于裁判员审判的对象？	m:quiz_humanities_message:dda9dc8e
@@ -6368,7 +6368,7 @@ eb55638acfb07d6d	6x1	2007年8月2日	m:quiz_humanities_message:e728c465
 d3ac72116b995d81	8x1	马泰拉洞窟民居	m:quiz_humanities_message:e908c431
 20fd71b53b5fbe4d	8x1	东西德统一	m:quiz_humanities_message:e914f47a
 3ac7def6ef507b57	5x1	哈罗滨站	m:quiz_humanities_message:e941df92
-18cd8efc85a35ac0	10.5x1	dana（给予、赠送）	m:quiz_humanities_message:e965f900
+18cd8efc85a35ac0	10.5x1	给予、赠送	m:quiz_humanities_message:e965f900
 d19d13fe7651ffd4	2x1	骏河	m:quiz_humanities_message:e981de2a
 22b2f06af6006286	12.5x1	不在石川县内的温泉是哪个？	m:quiz_humanities_message:e1066aa8
 d6ca0612b650bd52	4x1	在原业平	m:quiz_humanities_message:e2571c0b
@@ -6398,7 +6398,7 @@ f21b96b1fb64bf2e	2x1	观照	m:quiz_humanities_message:e37347d7
 e2f77c38d8a1f135	31x1	「罗伯特·穆格」因其功绩被称为什么之父？	m:quiz_humanities_message:e43120a3
 bce185df429204e7	24x1	「阿尔及利亚」是位于地球上哪个地区的国家？	m:quiz_humanities_message:e44665cf
 29eac7640fc1d1fa	7x1	豆沙（红豆）	m:quiz_humanities_message:e48371ac
-2a7726feebe3d8c2	6x1	carnelian	m:quiz_humanities_message:e48656bc
+2a7726feebe3d8c2	6x1	Carnelian	m:quiz_humanities_message:e48656bc
 cf5508519e6a6d79	5x1	16米	m:quiz_humanities_message:e53016e1
 d226acdd07a62343	3x1	惠比寿	m:quiz_humanities_message:e60948a8
 c71f710a64baa016	14x1	凯鲁乔·兰博基尼	m:quiz_humanities_message:e83578b7
@@ -6437,7 +6437,7 @@ d1586a3b1261838a	32x1	以卡通形象「北斗君」为吉祥物的是哪里的�
 7295ce02222bfb50	9x1	国际能源署	m:quiz_humanities_message:ea17aa2b
 4a77393e3f1bd2fa	12x1	托马斯·杰斐逊	m:quiz_humanities_message:ea19ca0e
 3d5056d9d476ca92	4x1	竹之浦岳	m:quiz_humanities_message:ea73c6ee
-48dffaf7a219562e	10x1	Park Road周边地区	m:quiz_humanities_message:ea86deac
+48dffaf7a219562e	10x1	公园路周边地区	m:quiz_humanities_message:ea86deac
 fed8826c68130258	5x1	卡斯凯什	m:quiz_humanities_message:ea95f705
 838ea666340faad9	5x1	上原广美	m:quiz_humanities_message:ea87576a
 c71575cf2eba99ad	36.5x1	和歌「人心难测知 唯有故里花 依旧吐芬芳」（人はいさ…）的作者是谁？	m:quiz_humanities_message:ea380946
@@ -6520,7 +6520,7 @@ ad2af76914cb3572	5x1	新茶的香气	m:quiz_humanities_message:ee60d739
 4a41724d45b5f530	2x1	交涉	m:quiz_humanities_message:ee161b93
 a632b99dda52efc9	4x1	岩仓具视	m:quiz_humanities_message:ee187bb6
 e7c69f7b6ab0ef9f	4x1	今井地区	m:quiz_humanities_message:ee730e91
-b39735008a8ba7eb	18.5x1	「オサメル」（缴纳）年贡。应使用哪个汉字及送假名？	m:quiz_humanities_message:ee2588b5
+b39735008a8ba7eb	18.5x1	「オサメル」（上交）年贡。应使用哪个汉字及送假名？	m:quiz_humanities_message:ee2588b5
 64967974f37a0f2e	47.5x1	以色列首都耶路撒冷是「三大宗教」的圣地，以下哪个宗教不属于这「三大宗教」？	m:quiz_humanities_message:ee9345a7
 8ebb43ad3e3b3851	4x1	贝雅	m:quiz_humanities_message:ee602738
 b6464d4642fe49db	4x1	毒苹果	m:quiz_humanities_message:ee650028
@@ -6876,7 +6876,7 @@ e5ae8467243c7ce8	22.5x1	下列事项中，由织田信长推行的是？	m:quiz_
 89195ed35c009579	5x1	越级申诉	m:quiz_humanities_message:fd6a997f
 b7909db19135d9a7	4x1	由井正雪	m:quiz_humanities_message:fd6f4e6e
 70fc19499a391420	4x1	伊豆半岛	m:quiz_humanities_message:fd6fbe6f
-0c85e8ea666deea0	4x1	冰壶石	m:quiz_humanities_message:fd7ff8c0
+0c85e8ea666deea0	4x1	石头	m:quiz_humanities_message:fd7ff8c0
 7e2aeb3d4c5d374f	1x1	志向	m:quiz_humanities_message:fd8f3793
 0a703a5048c51fb5	5x1	节电俱乐部	m:quiz_humanities_message:fd17e2e1
 7d6a0f10241f7c5d	2x1	领取	m:quiz_humanities_message:fd54c7b0
@@ -6887,7 +6887,7 @@ bd797e0a3b01e9f4	9x1	日本节能系统	m:quiz_humanities_message:fd61de4a
 e5ed11044a4b1996	4x1	旁手袖观	m:quiz_humanities_message:fd738e24
 dc9444363ad888a2	54.5x1	1963年联合国通过的、旨在防止核武器拥有国增加的「不扩散核武器条约」，正确简称是下列哪个？	m:quiz_humanities_message:fd3621a9
 7641fc8ef0ae9393	34x1	在645年大化改新中大显身手的中大兄皇子，后来成为哪位天皇？	m:quiz_humanities_message:fdbaeca3
-07cd7231c383ce9a	16.5x1	鹤的脚加上乌龟的脚，一共有几只？	m:quiz_humanities_message:fdc4f83b
+07cd7231c383ce9a	16.5x1	鹤的脚加上乌龟的脚，一共有几条？	m:quiz_humanities_message:fdc4f83b
 7d58253da484c860	3x1	大津市	m:quiz_humanities_message:fdc06426
 1d06a2cc6034835b	31x1	御节料理中的「田作」（小鱼干）寄托着下列哪种愿望？	m:quiz_humanities_message:fdd8c870
 8f46dc4cba15b7cb	26.5x1	东名高速公路的起点是世田谷区的东京IC，终点是哪里？	m:quiz_humanities_message:fdde8066

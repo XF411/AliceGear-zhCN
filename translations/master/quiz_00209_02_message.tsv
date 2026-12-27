@@ -78,7 +78,7 @@ abc4caed0bff4691	4x1	莫吉托	m:quiz_00209_02_message:4bdde463
 d6bc6ad6b80187b4	9x2	红葡萄酒和白葡萄酒\n颜色不同的原因是？	m:quiz_00209_02_message:4ced59d4
 eeeff44ea668a48f	10x3	啤酒和威士忌的\n原料之一\n「Malt」是指？	m:quiz_00209_02_message:4d2f33e3
 7ae82fee2b026484	3x1	羊奶	m:quiz_00209_02_message:4d7adeef
-bb7cddbab547e3ec	4x1	雪莉酒	m:quiz_00209_02_message:4e63d796
+bb7cddbab547e3ec	4x1	雪莉	m:quiz_00209_02_message:4e63d796
 4b6fefab79140ccb	5x1	琴蕾	m:quiz_00209_02_message:4eb4c2b5
 448dd58be1147106	9x1	斯高蒙特修道院	m:quiz_00209_02_message:4ebaebc4
 7eb8fd680af2638f	6x1	猪头桶	m:quiz_00209_02_message:4f9f39de
@@ -231,7 +231,7 @@ f8234718d5fb716a	4x1	Reposado	m:quiz_00209_02_message:49d72fdd
 588dd154cfc88fd8	3x1	5种的	m:quiz_00209_02_message:50c237ed
 d1a6b687eac33518	9x1	总统	m:quiz_00209_02_message:50cc1e9c
 006daefcf954ea5f	2x1	泥炭	m:quiz_00209_02_message:52c6d522
-03eb43ad41188984	4x1	驾驶法	m:quiz_00209_02_message:52ce4180
+03eb43ad41188984	4x1	抽球	m:quiz_00209_02_message:52ce4180
 1f2a2c889cb92d9f	4x1	熟成时间	m:quiz_00209_02_message:53d3aa36
 a0a5fda5c63cfce8	3x1	城里人	m:quiz_00209_02_message:54be6e2f
 feb98a75388a2737	4x1	荞麦烧酒	m:quiz_00209_02_message:55a38599
@@ -260,7 +260,7 @@ f6be3cb908875ee3	4x1	织田信长	m:quiz_00209_02_message:69a143a6
 d8d4e417f5d0e1c7	15x4	大吟酿酒和吟酿酒\n以精米步合来区分\n那么要归为大吟酿\n精米步合须在百分之多少以下？	m:quiz_00209_02_message:74abff85
 7291f0a4efd5237c	8x1	红粉佳人	m:quiz_00209_02_message:075afa5c
 33f75cef92b56a99	7x1	冰咖啡	m:quiz_00209_02_message:75e3f93f
-710b427f98240b88	5x1	Chaser	m:quiz_00209_02_message:77d7b6fe
+710b427f98240b88	5x1	追击者	m:quiz_00209_02_message:77d7b6fe
 33b598a8f1f024bb	3x1	七五式	m:quiz_00209_02_message:77d99f8f
 c508c0dbef4c6c32	5x1	波本桶	m:quiz_00209_02_message:77df225c
 19340cee4f7b1fd0	3x1	Norn	m:quiz_00209_02_message:77e71bf0
@@ -400,7 +400,7 @@ fddd7da3c2bdffd2	9x1	花式调酒	m:quiz_00209_02_message:37687a11
 1bd22743c2f084ef	4x1	西打酒	m:quiz_00209_02_message:59747bc6
 237aa3dc5a6ec3f9	16x4	淡紫色的美丽鸡尾酒\n「飞翔的荷兰人」所用的\n花朵利口酒，除了玫瑰\n还用了什么花的花瓣？	m:quiz_00209_02_message:61881c14
 74d512548c8eb6c1	6x1	普施咖啡	m:quiz_00209_02_message:63363f58
-3f4fef61dfb92e87	3x1	Drum桶	m:quiz_00209_02_message:66578d2c
+3f4fef61dfb92e87	3x1	架子鼓	m:quiz_00209_02_message:66578d2c
 fa7278e08ea6a6d5	10x1	查尔特勒修道院	m:quiz_00209_02_message:67725f36
 00882bc0238730e1	6x1	一滴水	m:quiz_00209_02_message:77300ed3
 855f1c2ed7097acb	16x3	由岩仓具视的欧美使节团带回\n并献给明治天皇的\n威士忌是？	m:quiz_00209_02_message:78932d55
@@ -488,7 +488,7 @@ d24015fc25b2e159	14x4	意大利某画家雇了一位女性\n作圣母玛利亚�
 1ef678b232f9c8b6	7x1	咸狗	m:quiz_00209_02_message:ac65c964
 e8d57fd5c87a14db	4x1	混合法	m:quiz_00209_02_message:ad4e320f
 5621e9b67db94fba	14x1	在拳击庆功宴上调制的	m:quiz_00209_02_message:ada7a353
-76cf44ce6bd98701	2x1	Jiji	m:quiz_00209_02_message:adaf37f1
+76cf44ce6bd98701	2x1	吉吉	m:quiz_00209_02_message:adaf37f1
 9a1e1c16db2386b0	16x4	发源于古巴哈瓦那的著名鸡尾酒\n用蒸馏酒加入砂糖、青柠\n和薄荷混合而成的\n是哪一款？	m:quiz_00209_02_message:adfadafd
 b1349846ca4d2cd5	11x3	酒铺一角设置的\n站着喝酒的空间\n一般叫什么？	m:quiz_00209_02_message:ae3c5205
 f2b736f59835b879	9x1	Cerveza Nicola	m:quiz_00209_02_message:ae88baf7
@@ -545,7 +545,7 @@ fc3c85d0f63c7178	13x1	都使用相同的原材料	m:quiz_00209_02_message:c3b336
 8c4552b3f43f7440	3x1	黑面包	m:quiz_00209_02_message:c3bba284
 b2072cb89e6318e6	14x3	将熟成波本威士忌的木桶\n内侧烧焦的加工工艺\n叫什么？	m:quiz_00209_02_message:c3e6db2a
 f8ef82415bf2a25b	15x1	关西酿造、在江户饮用的酒	m:quiz_00209_02_message:c4d6669d
-b03c68e4132e514c	4x1	日本	m:quiz_00209_02_message:c5fd9df6
+b03c68e4132e514c	4x1	吉潘古	m:quiz_00209_02_message:c5fd9df6
 3a6985bfc8692dcc	10x1	九月节	m:quiz_00209_02_message:c6da10f0
 3cd8cbe40169a977	3x1	假指甲	m:quiz_00209_02_message:c7c7fb46
 c521d23d3660fc94	6x1	卡尔瓦多斯	m:quiz_00209_02_message:c9c3f2f5
@@ -570,7 +570,7 @@ c521d23d3660fc94	6x1	卡尔瓦多斯	m:quiz_00209_02_message:c9c3f2f5
 4050641c46cae4f8	15x4	艾尔与拉格啤酒\n公认的最佳饮用温度也不同\n拉格啤酒是5℃\n那艾尔啤酒是多少℃？	m:quiz_00209_02_message:c85475ce
 0a3a52e346151b74	2x1	黑	m:quiz_00209_02_message:c1685568
 8ee169b14d649f99	3x1	真章鱼	m:quiz_00209_02_message:c6059171
-a39d44b645151e20	3x1	梨酒	m:quiz_00209_02_message:ca057a0d
+a39d44b645151e20	3x1	佩里	m:quiz_00209_02_message:ca057a0d
 a11216c7d6ac63a6	14x3	与合成味淋不同，本味淋\n被归为酒类，它可以说是\n用什么制成的利口酒？	m:quiz_00209_02_message:ca509701
 b2929276731212a0	4x1	雾	m:quiz_00209_02_message:cae47ff3
 301a892ed6aebd3c	13x4	白兰地按熟成年数\n划分等级\n以下等级中\n熟成年数最长的是？	m:quiz_00209_02_message:cb92fd36
@@ -658,7 +658,7 @@ d603efd973dbd334	6x1	红衣主教	m:quiz_00209_02_message:e035c278
 143b20bbaa341c5c	10x1	起泡酒	m:quiz_00209_02_message:e95c0fd2
 d767febe374e33a6	5x1	雪莉桶	m:quiz_00209_02_message:e768ab6f
 39274741ea8ccc7c	4x1	摇和法	m:quiz_00209_02_message:e3245fa3
-f16810861901afe2	2x1	白酒（甜米酒）	m:quiz_00209_02_message:e4499bba
+f16810861901afe2	2x1	白甜米酒	m:quiz_00209_02_message:e4499bba
 aaa30056b9be4226	5x1	Chesto	m:quiz_00209_02_message:e7603fcd
 1586b087d7d2f820	5x1	红眼	m:quiz_00209_02_message:e56260d1
 2dbe49fb86598e6c	16x2	从图坦卡蒙法老陪葬的壶中\n检测出的酒是哪种？	m:quiz_00209_02_message:e61000db

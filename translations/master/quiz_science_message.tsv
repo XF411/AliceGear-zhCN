@@ -117,7 +117,7 @@ cfd0170488ab4c98	6x1	长野县饭田市	m:quiz_science_message:2c1e715f
 4e32c4da4f414e85	4x1	造纸商	m:quiz_science_message:2c7a1d9a
 db6aafff79b2731d	26x1	算术中的「乘法」是指下列哪一个？	m:quiz_science_message:2c17e261
 91c411f0b7e39754	17.5x1	惯性定律是指下列哪条定律？	m:quiz_science_message:2c31d232
-8353e3d57ceda243	29.5x1	连接动脉和静脉的分支状细小血管叫做叫什么?	m:quiz_science_message:2c55bef7
+8353e3d57ceda243	29.5x1	连接动脉和静脉的分支状细小血管叫什么？	m:quiz_science_message:2c55bef7
 21bc7221d0bc46f7	11x1	瓦莲京娜·捷列什科娃	m:quiz_science_message:2c362129
 e969345918d051db	8x1	埃	m:quiz_science_message:2ce238e9
 4721f0c07c25917e	43.5x1	以傅科摆实验闻名的「让·贝尔纳·莱昂·傅科」出生于哪个国家？	m:quiz_science_message:2cf90bb8
@@ -126,7 +126,7 @@ a9c85f747f2f3d9f	4x1	うちゅう	m:quiz_science_message:2d8ce791
 f1930ed5108f58ab	19.5x1	「英寻（fathom）」是用来计量什么的单位？	m:quiz_science_message:2d97d4c0
 49cb6425f9fad7f5	4x1	太平洋一侧	m:quiz_science_message:2daf00d3
 06e6484962f69a1b	6x1	通货调整制度	m:quiz_science_message:2db61788
-fbc05065aaba9b54	5x1	宵之明星	m:quiz_science_message:2dcb6c16
+fbc05065aaba9b54	5x1	长庚星	m:quiz_science_message:2dcb6c16
 79091dda8e1676ef	3x1	马赫	m:quiz_science_message:2e32c3e6
 757b5f97dd2726e2	29.5x1	小行星带（主带）位于太阳系的什么位置？	m:quiz_science_message:2e515c38
 e58d609e1a517858	34x1	A乘坐的汽车2小时行驶100km。那么时速是多少km？	m:quiz_science_message:2e776c6b
@@ -152,7 +152,7 @@ e699d949d3f22e08	4x1	自在电子	m:quiz_science_message:3b92f49f
 931214f286b26527	1x1	留	m:quiz_science_message:3bd0a809
 ef8f0df706a2d00a	45x1	□是A每周读书的本数。以下哪个算式表示A在6周里读书的总数？	m:quiz_science_message:3bd75b12
 98da7490cac849a8	5.5x1	626米	m:quiz_science_message:3bea5810
-a2abf405cc75b9fe	41.5x1	首位诺贝尔化学奖得主雅各布斯·亨里克斯·范托夫是哪国的化学家？	m:quiz_science_message:3bf16b41
+a2abf405cc75b9fe	41.5x1	首位诺贝尔化学奖得主雅各布斯·亨里克斯·范特霍夫是哪国的化学家？	m:quiz_science_message:3bf16b41
 a98708335adb85ea	9x1	柳津西山地热发电站	m:quiz_science_message:3c08ce04
 ea6a79eec59cb8ef	7x1	鬼首地热发电站	m:quiz_science_message:3c879c09
 cb8f8c0800c48f11	29x1	物体在平面上以恒定速度沿直线运动，这叫什么？	m:quiz_science_message:3cba9f0b
@@ -182,7 +182,7 @@ a83a0c91f1e74a0b	4x1	迷路电子	m:quiz_science_message:3f6724a2
 f2c914a11d215191	26x1	将加在电热丝上的电压增至2倍，其发热量会变成几倍？	m:quiz_science_message:4a3d993c
 8e487f728ac43f53	29.5x1	以下哪部电视剧采用了平井坚的出道曲作为主题曲？	m:quiz_science_message:4a7fc5aa
 c3c22b54c9e08fc7	3x1	体循环	m:quiz_science_message:4a64f6fb
-8e1151bb251a260d	14.5x1	「病毒」在拉丁语中是何意？	m:quiz_science_message:4a912c73
+8e1151bb251a260d	14.5x1	「Virus」一词在拉丁语中原本是什么意思？	m:quiz_science_message:4a912c73
 d7883ca97d183cd1	5x1	地纹芋螺	m:quiz_science_message:04b7f6f2
 a328980a0cbb5e13	2x1	七光	m:quiz_science_message:4b487515
 fec306e9ab88c071	20x1	过滤血液、制造原尿的器官是	m:quiz_science_message:4b534644
@@ -300,7 +300,7 @@ e7276a1c0cc6d14c	13x1	托马斯·罗伯特·马尔萨斯	m:quiz_science_message:
 add2f35679fef137	7x1	气体反应定律	m:quiz_science_message:6f69556d
 619748d52999c17f	28.5x1	中微子探测装置「超级神冈探测器」位于哪个县？	m:quiz_science_message:6faf2e08
 ab9f4f496ef854a1	35x1	持续加热纯净物时，其温度变化有什么特征？	m:quiz_science_message:6fed729e
-74afc09021858fee	4x1	晚之明星	m:quiz_science_message:06ff288e
+74afc09021858fee	4x1	晚明星	m:quiz_science_message:06ff288e
 fc34e0e5007561c8	44.5x1	谜题集系列丛书《头脑体操》的作者、日本心理学家是以下哪一位？	m:quiz_science_message:7a0f1971
 ad52309931d24d52	3x1	解剖学	m:quiz_science_message:7a2eda39
 7ac53b4a50ca566a	7x1	诺贝尔和平奖	m:quiz_science_message:7a4ab6fc
@@ -398,7 +398,7 @@ dce712673efa0e5e	24x1	增加液体的质量后再加热，沸点会怎样？	m:q
 0f43e3aa4a341e4b	12x1	太阳系中最大的行星是	m:quiz_science_message:9b5ac6ce
 117e48cf66ff93e8	8x1	侏红小蜻	m:quiz_science_message:9b067e18
 bbc30ea46ea4fc0e	27x1	日语中把「化学」读作「バケガク」，是为了避免与什么混淆？	m:quiz_science_message:9b53973a
-285a6d09452437fc	33.5x1	将分数的分母和分子除以相同的数，化为简单分数的形式，叫做叫什么?	m:quiz_science_message:9bb42f17
+285a6d09452437fc	33.5x1	将分数的分母和分子除以相同的数，化为简单分数的形式，这叫什么？	m:quiz_science_message:9bb42f17
 74cf83837b346cbc	3x1	太鼓	m:quiz_science_message:9bf6b14b
 db41e22b6c16b666	4x1	精神分析	m:quiz_science_message:9c0fd6c4
 4458f86600dc351e	17x1	请回答□中应填入什么。75□34+33=74	m:quiz_science_message:9c3e5323
@@ -658,7 +658,7 @@ c049cf8af26cbad8	42.5x1	春之七草有水芹、荠菜、鼠曲草、繁缕、�
 021426031d5cb773	11x1	大卫·休谟	m:quiz_science_message:85e428d6
 1a439dbdda4a7556	27.5x1	从日本传到美国，在北美成为害虫的昆虫是？	m:quiz_science_message:85edbbe8
 e3657311a9db1472	28.5x1	表示地震所释放能量大小的指标值叫什么？	m:quiz_science_message:86cc8b3d
-7e3ac0c9bbecfd12	50.5x1	含有字母的等式，仅当字母代入特定数值时才成立，这样的等式叫做叫什么?	m:quiz_science_message:87ab05b1
+7e3ac0c9bbecfd12	50.5x1	含有字母的等式，仅当字母代入特定数值时才成立，这样的等式叫什么？	m:quiz_science_message:87ab05b1
 7a01c32c9a108577	4x1	高桥大辅	m:quiz_science_message:87c6fa4a
 96794ee152da0b1f	25.5x1	英语「Biotechnology」在日语中对应的说法是以下哪个？	m:quiz_science_message:88b2e7b4
 30ef4e00f18a46bf	8x1	水杨酸甲酯	m:quiz_science_message:88cdb820
@@ -860,7 +860,7 @@ be8f920325c94f59	24.5x1	钯的元素符号是下列哪一个？	m:quiz_science_m
 2a2d8459d36d2108	6x1	碧奇魂	m:quiz_science_message:1952a0ba
 68a944c35cf8b6eb	21.5x1	下列哪个不属于牛顿运动三定律？	m:quiz_science_message:2148be3d
 8d947e224607b958	5x1	正三十面体	m:quiz_science_message:2175bd3f
-ac39d80de6e1561e	4x1	盖革	m:quiz_science_message:2290d285
+ac39d80de6e1561e	4x1	Geiger	m:quiz_science_message:2290d285
 60379b243191acab	5x1	真涡虫	m:quiz_science_message:2310e424
 b06d274b987878ad	12x1	莱昂纳多·斐波那契	m:quiz_science_message:2336d477
 80df8a56a34384df	3x1	毛利卫	m:quiz_science_message:2352b8b2
@@ -1085,7 +1085,7 @@ e3f5fd2bb34ac4d5	17.5x1	「秋之七草」中属于菊科的植物是？	m:quiz_
 b517c3e6ce2d2e1b	43.5x1	「为什么有人不成功？因为他们不努力思考。」这是谁的名言？	m:quiz_science_message:63142830
 d0987fd0f0174cad	4x1	焦耳	m:quiz_science_message:65942573
 b0e069bf62141b2d	2x1	玉算	m:quiz_science_message:66025172
-6ee3d044db2ab249	18x1	不能被2整除的整数叫做叫什么?	m:quiz_science_message:66196223
+6ee3d044db2ab249	18x1	不能被2整除的整数叫什么？	m:quiz_science_message:66196223
 0717e363db172218	17.5x1	每年几月能看到狮子座流星雨？	m:quiz_science_message:67995482
 a9a27f1a08c20aef	25x1	第1届诺贝尔物理学奖是为表彰什么发现而颁发的？	m:quiz_science_message:69008026
 d0b81e9a72b98bb1	4x1	平成12年	m:quiz_science_message:69385435
@@ -1130,7 +1130,7 @@ a71d8468851754a6	12x1	特里夫·哈维默	m:quiz_science_message:a59c6ddc
 2938e2d1fdc0d25b	49.5x1	肉眼无法辨别其存在，要用显微镜等才能观察到的极微小的生物，指的是下列哪个？	m:quiz_science_message:a415c843
 6c0cf769c1b77602	41.5x1	出生于德国的犹太人、美国理论物理学家，也以和平主义者著称的科学家是？	m:quiz_science_message:a471a486
 e16989f2c4e92a52	14x1	克里斯蒂安·惠更斯	m:quiz_science_message:a488f8eb
-48b9726e3a04305b	4x1	钽	m:quiz_science_message:a672b552
+48b9726e3a04305b	4x1	Tantalum	m:quiz_science_message:a672b552
 3d78602d326ae8d6	37.5x1	近来热门的「纳米技术」中，「纳」是表示多大的单位？	m:quiz_science_message:a908c889
 63153bdfe0938331	2x1	肺流	m:quiz_science_message:a1534df8
 ff24edd6b9e9acce	7x1	震级	m:quiz_science_message:a1620ad5
@@ -1202,7 +1202,7 @@ abc26121d6de932a	9x1	御夫座的五车二	m:quiz_science_message:b693f48b
 d96a5e89573de0e6	42.5x1	向日葵的日文名，源于人们说它的花会追随什么的移动而转动？	m:quiz_science_message:b0997cd4
 c1d375232179465c	29.5x1	1949年首位获得诺贝尔物理学奖的日本科学家是谁？	m:quiz_science_message:b2312b54
 daf7a5cb85043baa	15.5x1	以下哪个算式计算结果为10?	m:quiz_science_message:b3972da6
-f3e485f27c86b0e6	15.5x3	压力一定时，理想气体的\n体积与绝对温度成正比，[\n表示这一规律的是哪个定律？	m:quiz_science_message:b47624b5
+f3e485f27c86b0e6	15.5x3	压力一定时，理想气体的体积与绝对温度成正比，表示这一规律的是哪个定律？	m:quiz_science_message:b47624b5
 1b6a7f08e2a8be77	5x1	稻槎菜	m:quiz_science_message:b68483f5
 662b3ba01e35d14a	32x1	水沸腾时会产生气泡，气泡里主要是什么？	m:quiz_science_message:b077950d
 8127c2de49598cd0	27.5x1	「すいへいリーベ・・・」是用来记忆什么的谐音口诀？	m:quiz_science_message:b98385b0
@@ -1263,7 +1263,7 @@ eb81182472e87365	8x1	卡尔·萨根	m:quiz_science_message:c6ee777a
 942d602d0d46583d	4x1	鸟神星	m:quiz_science_message:c9c6d252
 a5b1c45905ad1b03	8x1	计算机相关	m:quiz_science_message:c9c8b277
 417b0bc9f6393060	44.5x1	地震规模（M・・震级）增大2，地震的能量大约增大多少倍？	m:quiz_science_message:c9e9713f
-42317e4bf4dc98c7	46.5x1	将约5亿0,500万年前的海洋动物群封存为化石，当时曾是海底悬崖的沉积层叫什么？	m:quiz_science_message:c23fb31e
+42317e4bf4dc98c7	46.5x1	将约5亿500万年前的海洋动物群封存为化石，当时曾是海底悬崖的沉积层叫什么？	m:quiz_science_message:c23fb31e
 6141ed7ba5c39499	4x1	约4cm/时	m:quiz_science_message:c24c6a6f
 f2c10091452a9a54	40.5x1	对皮肤粗糙和痘痘有效的口服药俏正美BB Plus，其主要成分是以下哪个？	m:quiz_science_message:c25bdfdb
 83e235d68e4a1574	5x1	电水母	m:quiz_science_message:c041d954
@@ -1374,7 +1374,7 @@ e7c3b01f71e9ad29	3x1	呼吸号	m:quiz_science_message:daa347e5
 78468d2991938ed6	5x1	阿玛尼	m:quiz_science_message:db7ded98
 0e358d096448a58b	12.5x1	「科里奥利力」因何得名？	m:quiz_science_message:db40ee9a
 89e6e3fd81110848	3x1	1655年	m:quiz_science_message:db575b2e
-321ac2f934a24f11	31.5x1	极地地区有被称为「极冠」、看起来白亮部分的行星是？	m:quiz_science_message:db24825f
+321ac2f934a24f11	31.5x1	两极有被称为「极冠」、看起来白亮的部分，这颗行星是？	m:quiz_science_message:db24825f
 c334ac0b16668299	32.5x1	一般认为，流动着含氧量最高的血液的血管是？	m:quiz_science_message:dc2d2a83
 cf77c6f49ed0bd4a	6x1	科尔内利乌斯	m:quiz_science_message:dc0289ee
 738c8a46dab2c987	31.5x1	构成春季大三角的恒星之一「角宿一」属于哪个星座？	m:quiz_science_message:dc494646
@@ -1432,7 +1432,7 @@ dfc002436a783146	27x1	以种群为研究对象的生态学是？（截至2010年
 8e010f482c9fb566	18.5x1	钠用化学式怎么表示？	m:quiz_science_message:e76c8c54
 2b32e36ce8b48a16	31.5x1	用汉字表示运算种类的「加减乘除」中，哪个表示除法？	m:quiz_science_message:e78b3479
 0a90fbac0ee2dfdf	4x1	出版商	m:quiz_science_message:e88c323c
-3df988f6e2ee40c8	4x1	夕之明星	m:quiz_science_message:e93d43b0
+3df988f6e2ee40c8	4x1	夕明星	m:quiz_science_message:e93d43b0
 bc25d857ce562071	41.5x1	1997年由朱迪·福斯特主演的科幻电影《超时空接触》的原作者是谁？	m:quiz_science_message:e140f692
 e4133a2c2cb0bdd7	23x1	下列哪个是表示每分钟转数的单位	m:quiz_science_message:e247f614
 59a17f923a678bbe	3x1	不纯煤	m:quiz_science_message:e329eba6
@@ -1511,7 +1511,7 @@ d1fd736c6d373af3	2x1	鸭居	m:quiz_science_message:f2f1b82f
 8018d7af6e8a6623	4x1	Saturn	m:quiz_science_message:f3b5d1e1
 1ee9d076403a0a96	4x1	小平桂一	m:quiz_science_message:f3b006f0
 016a1912e86e095c	3x1	天鸽座	m:quiz_science_message:f3c8aa7f
-827a1fd5e0a04d1c	33.5x1	以将各种风险最小化为目的交易或行动叫做叫什么?	m:quiz_science_message:f3e96937
+827a1fd5e0a04d1c	33.5x1	以将各种风险降到最低为目的的交易或行动叫什么？	m:quiz_science_message:f3e96937
 f7c932588d5c8fcb	13x1	尼尔·阿姆斯特朗斯	m:quiz_science_message:f4c102a3
 c4f6f15a7405fac4	30x1	叶片通过光合作用制造的淀粉会变成什么来运输？	m:quiz_science_message:f4e0c1eb
 24aab2a15803262e	25x1	「英担（hundredweight）」是用来计量什么的单位？	m:quiz_science_message:f5a82ec0
