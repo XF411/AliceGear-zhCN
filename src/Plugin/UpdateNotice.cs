@@ -55,7 +55,7 @@ namespace AliceGearZhCN
                 if (asked) return;
                 asked = true;
                 var list = new UpdateList(current);
-                host.StartCoroutine(Quiet(list.Collect(Fetch, JsonUtility.FromJson<ReleasePage>), () => Found(list.Newer())));
+                host.StartCoroutine(Quiet(list.Collect(Fetch), () => Found(list.Newer())));
             }
             catch (Exception e) { Failed(e.Message); }
         }

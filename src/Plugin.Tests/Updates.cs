@@ -1,10 +1,11 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using System.IO;
 using System.Linq;
-using System.Runtime.Serialization.Json;
-using System.Text;
+using System.Runtime.Serialization;
+using System.Text.RegularExpressions;
+using HarmonyLib;
+using UnityEngine.EventSystems;
 using static AliceGearZhCN.Tests.Program;
 
 namespace AliceGearZhCN.Tests
@@ -14,7 +15,7 @@ namespace AliceGearZhCN.Tests
     {
         public static void Run()
         {
-            Versions(); Pages(); Failures(); Notes(); LongNotes(); Breaks(); Assistant();
+            Versions(); Reading(); Pages(); Failures(); Notes(); LongNotes(); Breaks(); Assistant(); Probing();
         }
 
         static void Versions()
@@ -46,46 +47,66 @@ namespace AliceGearZhCN.Tests
                 got(pages[page - 1]);
             }
             var list = new UpdateList(current);
-            try { for (var steps = list.Collect(Fetch, Read); steps.MoveNext();) { } }
+            try { for (var steps = list.Collect(Fetch); steps.MoveNext();) { } }
             finally { fetched = count; }
             return list.Newer();
         }
 
-        // JsonUtility 离不开引擎，这里换成系统自带的
-        static ReleasePage Read(string text) => (ReleasePage)new DataContractJsonSerializer(typeof(ReleasePage)).ReadObject(new MemoryStream(Encoding.UTF8.GetBytes(text)));
+        static string Quote(string s) => s == null ? "null" : "\"" + Regex.Replace(s, "[\"\\\\\0-\x1f]", m => "\\u" + ((int)m.Value[0]).ToString("x4")) + "\"";
+        static string Word(bool b) => b ? "true" : "false";
 
-        /// <summary>真接口里还有很多用不到的字段。</summary>
-        static string Json(IEnumerable<Release> releases)
-        {
-            var memory = new MemoryStream();
-            new DataContractJsonSerializer(typeof(Release[])).WriteObject(memory, releases.ToArray());
-            return Encoding.UTF8.GetString(memory.ToArray()).Replace("{\"", "{\"url\":\"https:\\/\\/example.invalid\",\"author\":{\"login\":\"someone\",\"id\":1},\"assets\":[],\"");
-        }
+        /// <summary>照真接口的样子写，用不到的字段也带上几个。</summary>
+        static string Page(IEnumerable<Release> releases) => "[\n" + string.Join(",\n", releases.Select(r =>
+            "{\"url\": \"https:\\/\\/example.invalid\\/1\", \"id\": 281474976710656, \"author\": {\"login\": \"someone\", \"id\": 1, \"site_admin\": false, \"body\": \"不是这个\"}, "
+            + $"\"tag_name\": {Quote(r.tag_name)}, \"name\": null, \"draft\": {Word(r.draft)}, \"prerelease\": {Word(r.prerelease)}, \"published_at\": {Quote(r.published_at)}, "
+            + "\"assets\": [{\"name\": \"a.zip\", \"tag_name\": \"v9.9.9\", \"size\": 1.5e+3, \"uploader\": {}}, {\"labels\": []}], "
+            + $"\"body\": {Quote(r.body)}, \"reactions\": {{\"+1\": 0, \"-1\": -2}}}}")) + "\n]\n";
 
         static string Tags(IEnumerable<Release> found) => string.Join(" ", found.Select(r => r.Version));
+
+        /// <summary>和游戏里走的是同一段代码。不能在这里换别的读法，不然真游戏里读不出来也发现不了。</summary>
+        static void Reading()
+        {
+            var body = "## 更新内容\r\n- “引号”\"和\\反斜杠\\n\t制表符，😀，{ } [ ] , :";
+            var found = Collect("0.1.0-beta.3", out _, Page(new[] { Make("v0.1.0-beta.9", body, true), Make("v0.1.0-beta.8", null, true) }));
+            Same("读出版本", "0.1.0-beta.9 0.1.0-beta.8", Tags(found));
+            Same("内容一字不差", body, found[0].body);
+            Same("没写内容", null, found[1].body);
+            Same("发布时间和测试版标记", "2026-12-27T04:00:00Z True False", $"{found[0].published_at} {found[0].prerelease} {found[0].draft}");
+
+            Same("各种转义", "\"\\/\b\f\n\r\t中😀", Json.Parse(" \"\\\"\\\\\\/\\b\\f\\n\\r\\t\\u4e2d\\uD83D\\ude00\" "));
+            var map = (Dictionary<string, object>)Json.Parse("{\"a\":[1,-2.5,1e3],\"b\":{},\"c\":[],\"d\":true,\"e\":false,\"f\":null}");
+            Same("数字、空的、对错", "1 -2.5 1000 0 0 True False ", string.Join(" ", ((List<object>)map["a"]).Concat(new object[] { ((Dictionary<string, object>)map["b"]).Count, ((List<object>)map["c"]).Count, map["d"], map["e"], map["f"] })));
+            foreach (var bad in new[] { "", " ", "[", "[1,]", "[1 2]", "{\"a\"}", "{\"a\":1,}", "{a:1}", "tru", "nul", "\"没写完", "\"\\", "\"\\x\"", "\"\\u12g4\"", "\"\\u+123\"", "1.2.3", "[] []", "<html>", new string('[', 100000) })
+            {
+                try { Json.Parse(bad); }
+                catch (FormatException) { Check("看不懂的", true); continue; }
+                Check("应当看不懂：" + bad, false);
+            }
+        }
 
         static void Pages()
         {
             // 隔了 30 版，一版不能少，从新到旧
-            var found = Collect("0.1.0-beta.3", out int fetched, Json(Betas(33, 1)));
+            var found = Collect("0.1.0-beta.3", out int fetched, Page(Betas(33, 1)));
             Same("隔 30 版", string.Join(" ", Enumerable.Range(4, 30).Reverse().Select(i => "0.1.0-beta." + i)), Tags(found));
             Same("一页就够", 1, fetched);
             Check("每版的内容都在", found.All(r => UpdateNotes.Plain(r.body) == "・第 " + r.Version.Split('.').Last() + " 版的改动"));
-            Same("接口给的顺序不影响", Tags(found), Tags(Collect("0.1.0-beta.3", out _, Json(Betas(33, 1).OrderBy(r => r.body)))));
+            Same("接口给的顺序不影响", Tags(found), Tags(Collect("0.1.0-beta.3", out _, Page(Betas(33, 1).OrderBy(r => r.body)))));
 
             // 翻页
-            found = Collect("0.1.0-beta.3", out fetched, Json(Betas(250, 151)), Json(Betas(150, 51)), Json(Betas(50, 1)));
+            found = Collect("0.1.0-beta.3", out fetched, Page(Betas(250, 151)), Page(Betas(150, 51)), Page(Betas(50, 1)));
             Same("翻三页", "247 beta.250 beta.4 3", $"{found.Count} {found[0].Version.Substring(6)} {found.Last().Version.Substring(6)} {fetched}");
-            Same("翻到当前版本就停", "97 1", $"{Collect("0.1.0-beta.3", out fetched, Json(Betas(100, 1))).Count} {fetched}");
-            Same("正好满一页就再翻一页", "100 2", $"{Collect("0.1.0-alpha.1", out fetched, Json(Betas(100, 1)), "[]").Count} {fetched}");
-            Same("两页之间重复的只算一次", 120, Collect("0.1.0-alpha.1", out _, Json(Betas(120, 21)), Json(Betas(21, 1))).Count);
-            Same("翻满十页", 950, Collect("0.1.0-alpha.1", out _, Enumerable.Range(0, 10).Select(i => Json(Betas(950 - i * 100, Math.Max(1, 851 - i * 100)))).ToArray()).Count);
+            Same("翻到当前版本就停", "97 1", $"{Collect("0.1.0-beta.3", out fetched, Page(Betas(100, 1))).Count} {fetched}");
+            Same("正好满一页就再翻一页", "100 2", $"{Collect("0.1.0-alpha.1", out fetched, Page(Betas(100, 1)), "[]").Count} {fetched}");
+            Same("两页之间重复的只算一次", 120, Collect("0.1.0-alpha.1", out _, Page(Betas(120, 21)), Page(Betas(21, 1))).Count);
+            Same("翻满十页", 950, Collect("0.1.0-alpha.1", out _, Enumerable.Range(0, 10).Select(i => Page(Betas(950 - i * 100, Math.Max(1, 851 - i * 100)))).ToArray()).Count);
 
             // 挑哪些
             var mixed = new[] { Make("v0.3.0-beta.1", prerelease: true), Make("v0.2.1", draft: true), Make("v0.2.0", prerelease: true), Make("0.1.1"), Make("nightly"), Make("v0.1.1-beta.10"), Make("v0.1.1-beta.9"), Make("v0.1.0") };
-            Same("正式版不提示测试版", "0.1.1", Tags(Collect("0.1.0", out _, Json(mixed))));
-            Same("测试版都提示", "0.3.0-beta.1 0.2.0 0.1.1 0.1.1-beta.10 0.1.1-beta.9 0.1.0", Tags(Collect("0.1.0-beta.3", out _, Json(mixed))));
-            Same("已经最新", "", Tags(Collect("0.3.0-beta.1", out _, Json(mixed))));
+            Same("正式版不提示测试版", "0.1.1", Tags(Collect("0.1.0", out _, Page(mixed))));
+            Same("测试版都提示", "0.3.0-beta.1 0.2.0 0.1.1 0.1.1-beta.10 0.1.1-beta.9 0.1.0", Tags(Collect("0.1.0-beta.3", out _, Page(mixed))));
+            Same("已经最新", "", Tags(Collect("0.3.0-beta.1", out _, Page(mixed))));
             Same("一版都没发过", "", Tags(Collect("0.1.0", out _, "[]")));
             Same("日期", DateTimeOffset.Parse("2026-12-27T04:00:00Z").ToLocalTime().ToString("yyyy-MM-dd"), Make("v1.0.0").Date);
             Same("没有日期", "", new Release { tag_name = "v1.0.0" }.Date);
@@ -101,12 +122,18 @@ namespace AliceGearZhCN.Tests
                 Check(name + "：应当算没查到", false);
             }
             Fails("第一页就没取到", 1, new string[] { null });
-            Fails("中间一页没取到，前面的也不算", 2, Json(Betas(250, 151)), null, Json(Betas(50, 1)));
+            Fails("中间一页没取到，前面的也不算", 2, Page(Betas(250, 151)), null, Page(Betas(50, 1)));
             Fails("返回的是报错", 1, "{\"message\":\"Not Found\",\"status\":\"404\"}");
             Fails("返回的是网页", 1, "<!DOCTYPE html><html></html>");
             Fails("空的", 1, "");
             Fails("半截", 1, "[{\"tag_name\":\"v0.1.0-beta.9\"");
-            Fails("十页还没翻到头", 10, Enumerable.Range(0, 11).Select(i => Json(Betas(1200 - i * 100, 1101 - i * 100))).ToArray());
+            Fails("后面多出东西", 1, "[] x");
+            // 读不出来不能说成没有新版本
+            Fails("没有版本号这一项", 1, "[{\"name\":\"v0.1.0-beta.9\",\"body\":\"甲\"}]");
+            Fails("版本号不是文字", 1, "[{\"tag_name\":9}]");
+            Fails("里面不是一版一版的", 1, "[\"v0.1.0-beta.9\"]");
+            Fails("里面是空的", 1, "[null]");
+            Fails("十页还没翻到头", 10, Enumerable.Range(0, 11).Select(i => Page(Betas(1200 - i * 100, 1101 - i * 100))).ToArray());
         }
 
         const string Sum = "2b706bfa1c03e5097b7579ab2093490ca074db871beddcf68ea646a0528f18a1";
@@ -208,6 +235,19 @@ namespace AliceGearZhCN.Tests
             Check("新版助手闲着", !GameScreen.Working(new New(new Worker(), new Resident())));
             Check("跑日常或常驻功能在动手都让开", GameScreen.Working(new New(new Worker { Busy = true }, new Resident())) && GameScreen.Working(new New(new Worker(), new Resident { Busy = true })));
             Check("看不出来就当在忙", GameScreen.Working(new Old(null)) && GameScreen.Working(new New(new Worker(), null)) && GameScreen.Working(new Renamed()) && GameScreen.Working(new Changed()));
+        }
+
+        /// <summary>窗口挡玩家的点击，不挡助手探路。不经过引擎造一个输入模块，填上它记指针的那张表。</summary>
+        static void Probing()
+        {
+            var module = (StandaloneInputModule)FormatterServices.GetUninitializedObject(typeof(StandaloneInputModule));
+            PointerEventData mouse = new PointerEventData(null) { pointerId = -1 }, touch = new PointerEventData(null) { pointerId = 0 }, probe = new PointerEventData(null);
+            Same("探路用的编号和鼠标一样，不能靠编号分", mouse.pointerId, probe.pointerId);
+            Check("表还没有就都挡", PlayerRaycaster.Own(module, probe));
+            AccessTools.Field(typeof(PointerInputModule), "m_PointerData").SetValue(module, new Dictionary<int, PointerEventData> { { -1, mouse }, { 0, touch } });
+            Check("玩家的都挡", PlayerRaycaster.Own(module, mouse) && PlayerRaycaster.Own(module, touch));
+            Check("别的插件探路不挡", !PlayerRaycaster.Own(module, probe));
+            Check("看不出是谁的就挡", PlayerRaycaster.Own(null, probe));
         }
     }
 }

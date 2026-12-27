@@ -1,7 +1,9 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 using Object = UnityEngine.Object;
 
@@ -27,7 +29,7 @@ namespace AliceGearZhCN
         {
             if (!font) font = Font.CreateDynamicFontFromOSFont(new[] { "Microsoft YaHei UI", "Microsoft YaHei", "微软雅黑", "Microsoft JhengHei UI", "SimHei", "Yu Gothic UI", "Arial" }, 18);
 
-            root = new GameObject("AliceGearZhCN.UpdateWindow", typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
+            root = new GameObject("AliceGearZhCN.UpdateWindow", typeof(Canvas), typeof(CanvasScaler), typeof(PlayerRaycaster));
             try { Build(current, news, answer); }
             // 搭到一半出错，剩下的挡板会让整个画面点不动
             catch { Destroy(); throw; }
@@ -236,5 +238,24 @@ namespace AliceGearZhCN
 
         /// <summary>不参与键盘、手柄的焦点移动。</summary>
         static void Plain(Selectable s) => s.navigation = new Navigation { mode = Navigation.Mode.None };
+    }
+
+    /// <summary>
+    /// 只挡玩家的点击，别的插件自己发射线探路时当窗口不在。
+    /// 助手的循环解析要先探到主页按钮点得到才动手，动手了才算忙；探路也挡住的话，它一直等窗口关，窗口又等它忙起来才让，两边就这么耗着。
+    /// 放它探过去点不穿：它一动手，窗口当帧就整个藏起来，它从下一帧才开始点。
+    /// </summary>
+    internal sealed class PlayerRaycaster : GraphicRaycaster
+    {
+        static readonly FieldInfo pointers = typeof(PointerInputModule).GetField("m_PointerData", BindingFlags.Instance | BindingFlags.NonPublic);
+
+        public override void Raycast(PointerEventData e, List<RaycastResult> hits)
+        {
+            if (Own(e.currentInputModule, e)) base.Raycast(e, hits);
+        }
+
+        /// <summary>玩家的鼠标、触摸、手柄光标都由输入模块发射线，用的是它自己记着的那几份。看不出来就当是玩家的，照样挡。</summary>
+        internal static bool Own(BaseInputModule module, PointerEventData e) =>
+            !(module is PointerInputModule && pointers?.GetValue(module) is Dictionary<int, PointerEventData> own) || own.ContainsValue(e);
     }
 }

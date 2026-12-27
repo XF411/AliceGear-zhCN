@@ -7,9 +7,7 @@ using System.Text.RegularExpressions;
 
 namespace AliceGearZhCN
 {
-#pragma warning disable CS0649 // 字段由 JsonUtility 填
-    /// <summary>发布页上的一版。字段名和接口返回的一样，JsonUtility 按名字填。</summary>
-    [Serializable]
+    /// <summary>发布页上的一版。字段名和接口返回的一样。</summary>
     internal sealed class Release
     {
         public string tag_name, published_at, body;
@@ -21,11 +19,6 @@ namespace AliceGearZhCN
         public string Date => DateTimeOffset.TryParse(published_at, CultureInfo.InvariantCulture, DateTimeStyles.AssumeUniversal, out var t)
             ? t.ToLocalTime().ToString("yyyy-MM-dd", CultureInfo.InvariantCulture) : "";
     }
-
-    /// <summary>接口返回的最外层是数组，JsonUtility 不认，包一层再读。</summary>
-    [Serializable]
-    internal sealed class ReleasePage { public Release[] items; }
-#pragma warning restore CS0649
 
     /// <summary>从发布列表里挑出比当前新的版本。</summary>
     internal sealed class UpdateList
@@ -39,26 +32,41 @@ namespace AliceGearZhCN
 
         /// <summary>
         /// 一页一页往后翻，翻到当前版本或翻完为止。哪一页没取到就抛异常，整个不算：不能给人看一份漏了几版的清单。
-        /// fetch 取一页，把内容交给第二个参数，取不到就抛；read 是 JsonUtility。都从外面传进来，方便离线测试。
+        /// fetch 取一页，把内容交给第二个参数，取不到就抛。从外面传进来，方便离线测试。
         /// </summary>
-        public IEnumerator Collect(Func<int, Action<string>, IEnumerator> fetch, Func<string, ReleasePage> read)
+        public IEnumerator Collect(Func<int, Action<string>, IEnumerator> fetch)
         {
             bool done = false;
             for (int page = 1; !done; page++)
             {
                 if (page > MaxPages) throw new FormatException("版本太多，没翻到头");
-                string text = null;
+                string text = "";
                 for (var steps = fetch(page, t => text = t); steps.MoveNext();) yield return steps.Current;
-                // 出错时返回的是对象。JsonUtility 遇到对不上的字段会直接跳过，不报错，所以自己先看一眼
-                if (text == null || !text.TrimStart().StartsWith("[", StringComparison.Ordinal)) throw new FormatException("返回的不是发布列表");
-                done = Add(read("{\"items\":" + text + "}").items ?? new Release[0]);
+                done = Add(Read(text));
             }
         }
 
-        /// <summary>返回不用再往后翻了。</summary>
-        bool Add(Release[] page)
+        /// <summary>一页内容里的每一版。有一处看不懂就抛异常，不能当成没有新版本。</summary>
+        static List<Release> Read(string text)
         {
-            bool done = page.Length < PageSize;
+            // 出错时返回的是对象
+            if (!(Json.Parse(text) is List<object> list)) throw new FormatException("返回的不是发布列表");
+            return list.Select(item =>
+            {
+                object Get(string name) => item is Dictionary<string, object> map && map.TryGetValue(name, out var value) ? value : null;
+                return new Release
+                {
+                    tag_name = Get("tag_name") as string ?? throw new FormatException("发布列表里有一版没写版本号"),
+                    published_at = Get("published_at") as string, body = Get("body") as string,
+                    draft = Get("draft") is true, prerelease = Get("prerelease") is true,
+                };
+            }).ToList();
+        }
+
+        /// <summary>返回不用再往后翻了。</summary>
+        bool Add(List<Release> page)
+        {
+            bool done = page.Count < PageSize;
             foreach (var r in page)
             {
                 var version = r.Version;
