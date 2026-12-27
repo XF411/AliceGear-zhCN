@@ -8,8 +8,13 @@ MonoMod                MIT        https://github.com/MonoMod/MonoMod
 Mono.Cecil 0.10.4      MIT        https://github.com/jbevain/cecil/tree/0.10.4
 Microsoft.Cci.Pdb      Ms-PL      https://github.com/jbevain/cecil/tree/0.10.4      编在 Mono.Cecil.Pdb.dll 里
 UnityDoorstop 4.6.0    LGPL-2.1   https://github.com/NeighTools/UnityDoorstop/tree/v4.6.0
-                                  就是 winhttp.dll。完整源码在安装包的“第三方许可”文件夹里，可以自行编译替换
+                                  就是 winhttp.dll。完整源码压缩包随插件安装在 AliceGearZhCN 目录里，可以自行编译替换
 资源圆体 1.910         OFL 1.1    https://github.com/CyanoHao/Resource-Han-Rounded
-                                  zhfont.pack 是用它渲染出来的位图字形，属于修改版，同样按 OFL 1.1 分发
+                                  zhfont.pack 和 zhimages.pack 中的文字是用它渲染出来的位图字形，属于修改版，同样按 OFL 1.1 分发
+
+履历书中的部分字样由以下字体在构建时排印，安装包只含排好版的文字图层，不附字体文件。
+小赖字体 3.126         OFL 1.1    https://github.com/lxgw/kose-font/releases/tag/v3.126
+悠哉字体 0.868         OFL 1.1    https://github.com/lxgw/yozai-font/releases/tag/v0.868
+霞鹜文楷 1.530         OFL 1.1    https://github.com/lxgw/LxgwWenKai/releases/tag/v1.530
 
 各自的许可证原文附在后面。

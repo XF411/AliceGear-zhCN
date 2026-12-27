@@ -17,3 +17,7 @@ logs/
 *.unity3d
 Assembly-CSharp*.dll
 UnityEngine*.dll
+node_modules/
+# 图片排版用的原字体只保存在本地
+*.otf
+*.ttf

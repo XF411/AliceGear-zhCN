@@ -13,6 +13,18 @@ namespace AliceGearZhCN
     {
         public const string Version = "0.1.0"; // 与 csproj 的 Version 一致
 
+        ImagePatcher images;
+
+        void LateUpdate()
+        {
+            try { images?.Tick(); }
+            catch (Exception e)
+            {
+                images = null;
+                Logger.LogWarning("图片汉化已暂停，文字汉化继续工作：" + e.Message);
+            }
+        }
+
         void Awake()
         {
             try { Setup(); }
@@ -33,11 +45,18 @@ namespace AliceGearZhCN
             var fontPack = Path.Combine(dir, "zhfont.pack");
             var diagDir = Path.Combine(Paths.BepInExRootPath, "AliceGearZhCN");
 
+            var imagePack = Path.Combine(dir, "zhimages.pack");
+            if (Config.Bind("汉化", "翻译图片", true, "只替换已校验的图片文字。关闭后重启即可恢复原图。").Value && File.Exists(imagePack))
+            {
+                try { images = new ImagePatcher(imagePack, Logger.LogInfo); }
+                catch (Exception e) { Logger.LogWarning("无法载入图片汉化：" + e.Message); }
+            }
+
             bool hasText = text && File.Exists(textPack);
             font &= File.Exists(fontPack);
             if (!hasText && !font && !diag && !scan)
             {
-                Logger.LogInfo("没有 zh.pack 和 zhfont.pack，或者都关掉了，什么也不做");
+                Logger.LogInfo("没有启用文本和字体补丁");
                 return;
             }
 

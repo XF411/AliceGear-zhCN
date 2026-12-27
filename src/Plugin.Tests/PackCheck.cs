@@ -10,6 +10,22 @@ namespace AliceGearZhCN.Tests
     /// <summary>核对 Python 打出来的包：读进来再按格式写回去，要和解压后的原始内容逐字节相同，说明每个字段两边理解一致。</summary>
     internal static class PackCheck
     {
+        public static void Images(string path)
+        {
+            var images = ImageRule.Load(path);
+            int count = 0;
+            foreach (var rule in images.Values)
+            {
+                foreach (var layer in rule.Layers)
+                {
+                    var data = layer.Inflate();
+                    Check(rule.Name + " 字层解压", data.Length == 4 * layer.Width * layer.Height && data.Any(v => v != 0));
+                    count++;
+                }
+            }
+            System.Console.WriteLine($"已核对 {images.Count} 组图片，{count} 层");
+        }
+
         /// <param name="expect">对照表，每行：ctx（可空）、日文、应得的译文（空表示保持日文），转义规则同译文文件。</param>
         public static void Text(string path, string expect)
         {

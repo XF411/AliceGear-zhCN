@@ -1,7 +1,7 @@
 """打出发给别人的安装包：python tools/build_installer.py 0.1.0-beta.1
 
 编译插件、打包译文，连同 BepInEx 和字形塞进一个“安装汉化.exe”，再和说明一起压成 dist/AliceGear-zhCN-<版本>.zip。
-要先生成 dist/zhfont.pack（见 fonts/README.md）。编译插件要有装好 BepInEx 的游戏，找不到时用 --game 指定。
+要先生成 dist/zhfont.pack 和 dist/zhimages.pack（见 fonts/README.md 和 tools/images/README.md）。编译插件要有装好 BepInEx 的游戏，找不到时用 --game 指定。
 """
 import argparse
 import hashlib
@@ -57,11 +57,18 @@ def main():
     ap.add_argument("version", help="如 0.1.0-beta.1")
     ap.add_argument("--loader", help="已经下载好的 BepInEx 官方压缩包")
     ap.add_argument("--game", help="游戏目录，编译插件用")
+    ap.add_argument("--msbuild", help="使用 Visual Studio 的 MSBuild.exe 编译")
     args = ap.parse_args()
+    def build(project, *props):
+        if args.msbuild:
+            run(args.msbuild, f"src/{project}/" + ("AliceGearZhCN" if project == "Plugin" else project) + ".csproj",
+                "/restore", "/t:Rebuild", "/p:Configuration=Release", "/v:q", "/nologo", *props)
+        else:
+            run("dotnet", "build", f"src/{project}", "-c", "Release", "-v", "q", "--nologo", "--no-incremental", *props)
     if not re.fullmatch(r"\d+\.\d+\.\d+(-[0-9A-Za-z.]+)?", args.version):
         raise SystemExit("版本号要写成 0.1.0 或 0.1.0-beta.1")
 
-    run("dotnet", "build", "src/Plugin", "-c", "Release", "-v", "q", "--nologo", *([f"-p:GameDir={args.game}"] if args.game else []))
+    build("Plugin", *([f"-p:GameDir={args.game}"] if args.game else []))
     run(sys.executable, "tools/l10n.py", "lint")
     run(sys.executable, "tools/l10n.py", "pack")
 
@@ -76,17 +83,20 @@ def main():
                 if not i.is_dir():
                     add(z, "loader/" + i.filename, src.read(i))
         add(z, "plugin/AliceGearZhCN.dll", (ROOT / "src/Plugin/bin/Release/net472/AliceGearZhCN.dll").read_bytes())
-        for name in ("zh.pack", "zhfont.pack", "zhfont-OFL.txt"):
+        for name in ("zh.pack", "zhfont.pack", "zhfont-OFL.txt", "zhimages.pack"):
             add(z, "plugin/" + name, (DIST / name).read_bytes())
         add(z, "plugin/licenses.txt", text(licenses))
+        for f in sorted((INSTALLER / "licenses").glob("*.zip")):
+            add(z, "plugin/" + f.name, f.read_bytes())
     packed = INSTALLER / "obj" / "payload.zip"
     packed.parent.mkdir(exist_ok=True)
     packed.write_bytes(payload.getvalue())
 
-    run("dotnet", "build", "src/Installer", "-c", "Release", "-v", "q", "--nologo", "--no-incremental", f"-p:Version={args.version}", f"-p:Payload={packed}")
+    build("Installer", f"-p:Version={args.version}", f"-p:Payload={packed}")
     exe = INSTALLER / "bin/Release/net472/AliceGearZhCN-Setup.exe"
 
     out = DIST / f"AliceGear-zhCN-{args.version}.zip"
+    out.with_suffix(".exe").write_bytes(exe.read_bytes())
     folder = f"AliceGear-zhCN-{args.version}/"
     with zipfile.ZipFile(out, "w") as z:
         add(z, folder + "安装汉化.exe", exe.read_bytes())

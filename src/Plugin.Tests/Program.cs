@@ -24,6 +24,7 @@ namespace AliceGearZhCN.Tests
             Hashes(); Texts(); Allocations(); Fonts(); Diagnostics();
             string Arg(string name, int k = 1) { int i = Array.IndexOf(args, name); return i < 0 ? null : Path.GetFullPath(args[i + k]); }
             if (Arg("--text") != null) PackCheck.Text(Arg("--text"), Arg("--text", 2));
+            if (Arg("--images") != null) PackCheck.Images(Arg("--images"));
             if (Arg("--font") != null) PackCheck.Font(Arg("--font"));
             Translator.Pack = TextPack.Load(Path.Combine(dir, "zh.pack"));
             if (Arg("--game-asm") != null) GameAssembly.Run(Arg("--game-asm"), dir);

@@ -93,6 +93,29 @@ class Installer(unittest.TestCase):
         self.assertEqual(tree(self.game), self.clean, "卸载后要和没装过一样")
         self.refused("uninstall", "没有装汉化")
 
+    def test_previous_manual_plugin_and_settings(self):
+        self.loader()
+        other = self.game / "BepInEx/plugins/AliceGearAssistant"
+        other.mkdir(parents=True)
+        (other / "AliceGearAssistant.dll").write_bytes(b"assistant")
+        (other / "installed.json").write_bytes(b'{"version":"beta"}')
+        old = self.game / PLUGIN
+        old.mkdir()
+        (old / "AliceGearZhCN.dll").write_bytes(b"previous")
+        (old / "zh.pack").write_bytes(b"old text")
+        cfg = self.game / "BepInEx/config/alicegear.zhcn.cfg"
+        cfg.parent.mkdir(exist_ok=True)
+        cfg.write_bytes(b"original")
+        before = tree(self.game)
+        self.install()
+        self.assertEqual(cfg.read_bytes(), b"original")
+        self.assertEqual((old / "zhimages.pack").read_bytes(), self.files["plugin/zhimages.pack"])
+        cfg.write_bytes(b"edited")
+        self.install()
+        self.assertEqual(cfg.read_bytes(), b"edited")
+        self.assertIn("恢复", self.uninstall())
+        self.assertEqual(tree(self.game), before)
+
     def test_update_keeps_loader_record(self):
         self.install()
         record = self.game / PLUGIN / "installed.json"

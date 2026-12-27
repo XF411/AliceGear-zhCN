@@ -12,12 +12,6 @@ using System.Web.Script.Serialization;
 
 namespace AliceGearZhCN.Setup
 {
-    /// <summary>没做成，内容可以直接给人看。</summary>
-    public sealed class SetupError : Exception { public SetupError(string message) : base(message) { } }
-
-    /// <summary>没有写入权限，要用管理员身份重来。</summary>
-    public sealed class NeedAdmin : Exception { }
-
     public enum LoaderState
     {
         /// <summary>没装 BepInEx。</summary>
@@ -187,6 +181,16 @@ namespace AliceGearZhCN.Setup
                 if (IsDisabled(config)) Put(Config, new UTF8Encoding(false).GetBytes(Regex.Replace(config, @"^([ \t]*enabled[ \t]*=[ \t]*)false", "$1true", RegexOptions.Multiline | RegexOptions.IgnoreCase)), In(record.Loader, Config));
             }
             var plugin = Payload(PluginPart);
+            // 无安装记录的旧版可能是玩家手动放入的。和加载器的备份分开，避免交给日常助手。
+            if (!Has(Record))
+            {
+                foreach (var path in plugin.Keys.Concat(pluginLeftovers).Where(Has))
+                {
+                    if (Has(path + Backup)) throw new SetupError("已存在同名备份，请先保管好该文件：" + path + Backup);
+                    files[path + Backup] = File.ReadAllBytes(At(path));
+                    record.Previous.Add(path);
+                }
+            }
             foreach (var f in plugin) files[f.Key] = f.Value;
             record.Version = Version;
             record.Plugin = plugin.Keys.ToList();
@@ -235,7 +239,8 @@ namespace AliceGearZhCN.Setup
         /// <summary>上次装到一半被打断（断电、强行结束）：换下来还没换上的放回去，临时文件清掉。</summary>
         void Recover()
         {
-            var paths = Payload(LoaderPart).Keys.Concat(Payload(PluginPart).Keys).Concat(new[] { Record, Proxy + Backup, Config + Backup });
+            var paths = Payload(LoaderPart).Keys.Concat(Payload(PluginPart).Keys).Concat(new[] { Record, Proxy + Backup, Config + Backup })
+                .Concat(Payload(PluginPart).Keys.Concat(pluginLeftovers).Select(f => f + Backup));
             Guard(() =>
             {
                 foreach (var f in paths)
@@ -287,14 +292,23 @@ namespace AliceGearZhCN.Setup
                 {
                     if (Same(f, PluginDll) && !others)
                         foreach (var b in record.Backup.Where(Inside).Where(b => Has(b + Backup))) { Delete(b); File.Move(At(b) + Backup, At(b)); }
-                    Delete(f);
+                    if (In(record.Previous, f) && (Payload(PluginPart).ContainsKey(f) || In(pluginLeftovers, f)))
+                    {
+                        // 卸载中途被打断后，已恢复的原件不能再删。
+                        if (Has(f + Backup))
+                        {
+                            Delete(f);
+                            File.Move(At(f + Backup), At(f));
+                        }
+                    }
+                    else Delete(f);
                 }
                 var folders = delete.Where(Inside).SelectMany(Parents);
                 if (!others && whole) folders = folders.Concat(writable).Concat(new[] { @"BepInEx\patchers", @"BepInEx\plugins", @"BepInEx\core", "BepInEx" });
                 foreach (var d in folders.Distinct(StringComparer.OrdinalIgnoreCase).OrderByDescending(d => d.Length))
                     if (Directory.Exists(At(d)) && !Directory.EnumerateFileSystemEntries(At(d)).Any()) Directory.Delete(At(d));
             }, "卸载");
-            return "汉化已卸载，游戏恢复成日文" + (!whole ? "。BepInEx 不是汉化装的，留着没动" : others ? "。还有别的插件在用 BepInEx，留着没动" : "");
+            return (In(record.Previous, PluginDll) ? "已恢复安装前的手动汉化" : "汉化已卸载，游戏恢复成日文") + (!whole ? "。BepInEx 不是汉化装的，留着没动" : others ? "。还有别的插件在用 BepInEx，留着没动" : "");
         }
 
         /// <summary>BepInEx 是汉化装的，但日常助手（AliceGearAssistant）还在用：把清单并进它的安装记录，由最后卸载的那个收尾。</summary>
@@ -359,22 +373,12 @@ namespace AliceGearZhCN.Setup
 
         static void Try(Action act) { try { act(); } catch (Exception e) when (e is IOException || e is UnauthorizedAccessException) { } }
 
-        public sealed class InstallRecord
-        {
-            public string Version { get; set; }
-            /// <summary>汉化装的 BepInEx 文件。本来就有的不记，卸载时也不删。</summary>
-            public List<string> Loader { get; set; } = new List<string>();
-            public List<string> Plugin { get; set; } = new List<string>();
-            /// <summary>换掉过的玩家自己的文件，原件在旁边的 .zhcn-backup，卸载时放回去。</summary>
-            public List<string> Backup { get; set; } = new List<string>();
-        }
-
         InstallRecord ReadRecord()
         {
             try
             {
                 var r = Has(Record) ? new JavaScriptSerializer().Deserialize<InstallRecord>(File.ReadAllText(At(Record))) : null;
-                return r == null ? new InstallRecord() : new InstallRecord { Version = r.Version, Loader = Clean(r.Loader), Plugin = Clean(r.Plugin), Backup = Clean(r.Backup) };
+                return r == null ? new InstallRecord() : new InstallRecord { Version = r.Version, Loader = Clean(r.Loader), Plugin = Clean(r.Plugin), Previous = Clean(r.Previous), Backup = Clean(r.Backup) };
             }
             catch (Exception e) when (e is IOException || e is ArgumentException || e is InvalidOperationException) { return new InstallRecord(); }
         }
