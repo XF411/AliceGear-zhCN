@@ -55,7 +55,7 @@ namespace AliceGearZhCN
             // 上边：标题和版本
             Vector2 topLeft = new Vector2(0, 1), topRight = new Vector2(1, 1), bottomRight = new Vector2(1, 0);
             Paint(Rect(panel, "Top", topLeft, topRight, new Vector2(0, -3), Vector2.zero), Accent);
-            Write(Rect(panel, "Title", topLeft, topRight, new Vector2(28, -58), new Vector2(-28, -18)), "有新版本", 26, Main, TextAnchor.MiddleLeft, true);
+            Write(Rect(panel, "Title", topLeft, topRight, new Vector2(28, -58), new Vector2(-28, -18)), "AGA 汉化补丁有新版本", 26, Main, TextAnchor.MiddleLeft, true);
             Write(Rect(panel, "Versions", topLeft, topRight, new Vector2(28, -92), new Vector2(-28, -60)), $"当前 {current}，最新 {news[0].Version}", 18, Dim, TextAnchor.MiddleLeft);
 
             // 中间：修改内容，能滚
