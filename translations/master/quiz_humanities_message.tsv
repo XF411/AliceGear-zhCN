@@ -114,7 +114,7 @@ dcc6e346b8d2a101	32.5x1	位于信浓川和阿贺野川河口，拥有古町通�
 d95afc51f6791ae3	4x1	犹太教	m:quiz_humanities_message:0dcbebe9
 da6d0a74859b42f0	5x1	ちどりがわ	m:quiz_humanities_message:0deb93ac
 5c6b4ffeeeced6eb	8x1	明治神宫（东京都）	m:quiz_humanities_message:0df5b526
-d800524b9798a6d7	39.5x1	话语背后不只有表面的意思，还含有深意。请问是哪个四字词语？	m:quiz_humanities_message:00df781d
+d800524b9798a6d7	39.5x1	话语背后不只有表面的意思，还含有深意。请问是哪个四字成语？	m:quiz_humanities_message:00df781d
 92bb24bc71b3bb3a	8x1	岩手船越站（岩手）	m:quiz_humanities_message:0dfce4d2
 0a20fe63e1320bac	7x1	大阪城周边地区	m:quiz_humanities_message:0dff7bd5
 2cff13037021c5e3	5x1	深夜光号	m:quiz_humanities_message:00e4c308
@@ -161,7 +161,7 @@ b127dc93c329afd6	32x1	以下哪个不属于被称为熊野三山的神社？	m:q
 cc934d45a446c8d0	1x1	七	m:quiz_humanities_message:0f784df2
 1ea9900a0c7a76dd	4x1	铁人宰相	m:quiz_humanities_message:0f1338d5
 a00785977de13dda	8x1	蛇目缝纫机工业	m:quiz_humanities_message:0f2938cd
-f6b88d37153fa1c3	27.5x1	摒除杂念，进入忘我之境。是以下哪个四字词语？	m:quiz_humanities_message:0f071266
+f6b88d37153fa1c3	27.5x1	摒除杂念，进入忘我之境。是以下哪个四字成语？	m:quiz_humanities_message:0f071266
 6bb41b7158f2b14a	8x1	日美安全保障条约	m:quiz_humanities_message:0f350886
 5c75a69f808a6de3	4x1	三瓶温泉	m:quiz_humanities_message:0f516443
 0af4df51668c35f7	35x1	2010年时，伊沃·约西波维奇担任哪个国家的总统？	m:quiz_humanities_message:0f566759
@@ -310,8 +310,8 @@ d50a36ee691b132e	4x1	子孙兴旺	m:quiz_humanities_message:1e80663e
 e10265c35bbb4622	37x1	（截至2011年6月）运营「节电网」这一网站的企业是下列哪家？	m:quiz_humanities_message:1e397004
 e1dff513f9b70df5	8x1	吉米·卡特	m:quiz_humanities_message:1e923650
 72720809b771a390	11x1	绿色Jumbo彩票	m:quiz_humanities_message:1e971140
-58b61547760ed789	29.5x1	内心软弱，外表却显得强硬。是以下哪个四字词语？	m:quiz_humanities_message:1ea98d45
-91c502a80ec9619a	24.5x1	为了讨对方欢心而说的甜言蜜语。这个四字熟语是？	m:quiz_humanities_message:1ecba996
+58b61547760ed789	29.5x1	内心软弱，外表却显得强硬。是以下哪个四字成语？	m:quiz_humanities_message:1ea98d45
+91c502a80ec9619a	24.5x1	为了讨对方欢心而说的甜言蜜语。这个四字成语是？	m:quiz_humanities_message:1ecba996
 73b7fd6f006df7b6	4x1	后鸟羽院	m:quiz_humanities_message:1eccaa8c
 7e1cec808e4965c5	18x1	「开罗国际机场」位于哪个国家？	m:quiz_humanities_message:1ecde180
 3cd94b967e46ccda	10x1	株式会社西东京塔	m:quiz_humanities_message:1ed09ac7
@@ -375,12 +375,12 @@ c9523f03d8c1d0cf	32.5x1	描写秋山兄弟与正冈子规事迹的历史小说�
 c05b02fd8afdd46c	5x1	马其顿	m:quiz_humanities_message:2a0895fa
 6b37fc22725d7d61	4x1	鱼腥草	m:quiz_humanities_message:2a932f8e
 d3eb6a13809211c2	7x1	东京高塔	m:quiz_humanities_message:2a1182a1
-31c5f8346757a736	42.5x1	天子失德时，天命降于有德之人，改换新的王朝。请问是哪个四字词语？	m:quiz_humanities_message:2a3041e9
+31c5f8346757a736	42.5x1	天子失德时，天命降于有德之人，改换新的王朝。请问是哪个四字成语？	m:quiz_humanities_message:2a3041e9
 8a809c10e2ae6fe9	4x1	自家撞着	m:quiz_humanities_message:02a11257
 18c6858d0607103c	9.5x1	本州最东端的车站是？	m:quiz_humanities_message:2a52653a
 e5360441b2624402	15.5x1	以下哪种是福冈县的乡土料理？	m:quiz_humanities_message:2aa0bca8
 82c1489589742ab7	16.5x1	关原之战发生在哪里？	m:quiz_humanities_message:2aa9ed5c
-0eac82a1aa06a065	28.5x1	断绝迷惘和烦恼，领悟真理。这个四字熟语是哪个？	m:quiz_humanities_message:2abc8ce3
+0eac82a1aa06a065	28.5x1	断绝迷惘和烦恼，领悟真理。这个四字成语是哪个？	m:quiz_humanities_message:2abc8ce3
 5d1de2bbd3d8c35e	15.5x1	《建筑基准法》是何时制定的？	m:quiz_humanities_message:2ac4d06d
 3e2164529c9b13f1	27.5x1	2005年「清凉商务」开始时，环境大臣是谁？	m:quiz_humanities_message:2ad8e026
 82c5e177ccee4132	7x1	うちひしがれる	m:quiz_humanities_message:2ae5e324
@@ -510,7 +510,7 @@ fd5b499b2c4fd3e5	33x1	用手机写作和阅读的小说叫什么？（截至2010
 dba96c624a5323d6	36.5x1	建筑中，悬山顶、歇山顶等侧面形成的三角形部分的造型，名称是下列哪个？	m:quiz_humanities_message:2e31f051
 b2bc616a6e8dc539	43.5x1	小松左京的小说《日本沉没》中，凭直觉察觉日本列岛异变并着手调查的地球物理学家叫什么？	m:quiz_humanities_message:2e49acdf
 98a25b992a889567	4x1	宫之浦岳	m:quiz_humanities_message:2e85e948
-68de210d2fd4b39e	29.5x1	许多人围在四周观看。这个四字熟语是？	m:quiz_humanities_message:2e559c94
+68de210d2fd4b39e	29.5x1	许多人围在四周观看。这个四字成语是？	m:quiz_humanities_message:2e559c94
 ea0199d867f5c20a	8x1	美国的民主党	m:quiz_humanities_message:2e689f96
 bf2f84dcfa50c294	9x1	科林·威尔逊	m:quiz_humanities_message:2e745fdc
 19d227601cfd90ec	1.5x1	8次	m:quiz_humanities_message:2e026377
@@ -518,7 +518,7 @@ fc8e864f06cea993	5x1	おしはかる	m:quiz_humanities_message:2e103319
 ca1569748df35541	21x1	下列汉字中，日语不能读作「セン」的是？	m:quiz_humanities_message:2eb224b9
 6d6800358681c47a	4.5x1	前略&敬具	m:quiz_humanities_message:2ebbb787
 9c5f4be995b41401	32x1	以卡通形象「Mipo君」为吉祥物的是哪里的警察？	m:quiz_humanities_message:2ebd3d5b
-f0b81ad2f13b8d10	30.5x1	在困难的处境中艰苦努力的样子。是以下哪个四字词语？	m:quiz_humanities_message:2ed9519e
+f0b81ad2f13b8d10	30.5x1	在困难的处境中艰苦努力的样子。是以下哪个四字成语？	m:quiz_humanities_message:2ed9519e
 67197eedaa8ebb3c	5x1	伊豆的舞女	m:quiz_humanities_message:2ee21a8a
 786d4259a0b3b2aa	8x1	北大西洋公约组织	m:quiz_humanities_message:2ee1858d
 8ab873197e506258	7x1	新东京都塔	m:quiz_humanities_message:2ee4529c
@@ -526,7 +526,7 @@ f0b81ad2f13b8d10	30.5x1	在困难的处境中艰苦努力的样子。是以下�
 9592c5098084e002	3x1	府中站	m:quiz_humanities_message:2ef892d6
 e33f181b78b1b8d6	23.5x1	海外旅行过海关时需要的、由国家签发的证件是？	m:quiz_humanities_message:2ef929db
 34827e627a0c7660	35.5x1	日本国宪法规定，法官「仅受宪法及什么的约束」？	m:quiz_humanities_message:2f1b3ba9
-86212622f7bf81e8	23.5x1	一同度过贫苦生活的妻子。这个四字熟语是哪个？	m:quiz_humanities_message:2f3b43ec
+86212622f7bf81e8	23.5x1	一同度过贫苦生活的妻子。这个四字成语是哪个？	m:quiz_humanities_message:2f3b43ec
 b9bd24551e141a44	4x1	樽床伸二	m:quiz_humanities_message:2f3c40f6
 3376bc344097fb3d	4x1	蓝色生死恋	m:quiz_humanities_message:2f4dbd8d
 9dcff9b66a1542ea	17x1	亚历山德里娅·克拉夫特·肖	m:quiz_humanities_message:2f5e9424
@@ -621,7 +621,7 @@ abde4c7316a1b623	2x1	15家	m:quiz_humanities_message:3c9f9cef
 55d2fb9bc3271236	18.5x1	以下哪个国家不属于波罗的海三国？	m:quiz_humanities_message:3c14a2fe
 ae829006f723238c	4x1	桂秋刀鱼	m:quiz_humanities_message:3c26b81e
 45f5404e8abebbf1	4x1	培根	m:quiz_humanities_message:3c42d4db
-ae94d29dd5ad001d	27.5x1	当自己死过一次般拼命努力。这个四字熟语是哪个？	m:quiz_humanities_message:3c50b67e
+ae94d29dd5ad001d	27.5x1	当自己死过一次般拼命努力。这个四字成语是哪个？	m:quiz_humanities_message:3c50b67e
 9d75b17436bf8a68	5x1	消失的魔球	m:quiz_humanities_message:3c57b564
 d32dd41253ad1740	21.5x1	韩流明星张东健的出生年月日是？	m:quiz_humanities_message:3c63e792
 bc0a8bca885a9230	26x1	织田信长遭明智光秀袭击的事变叫什么？	m:quiz_humanities_message:3c70ce3b
@@ -744,7 +744,7 @@ d0bd103bf1428f4b	4x1	日建设计	m:quiz_humanities_message:3fd6b61b
 19a18f5d549b81d6	3x1	独裁龙	m:quiz_humanities_message:4a0acab6
 4beda7b756118830	3x1	星见台	m:quiz_humanities_message:4a3e5a8a
 86b07c23e201699b	19.5x1	以下哪部不是小说家西尾维新的作品？	m:quiz_humanities_message:4a5d3555
-514951eb0dc3e2b6	32.5x1	不依靠语言文字，通过修行传授开悟。这个四字熟语是哪个？	m:quiz_humanities_message:4a7b0506
+514951eb0dc3e2b6	32.5x1	不依靠语言文字，通过修行传授开悟。这个四字成语是哪个？	m:quiz_humanities_message:4a7b0506
 1f98d255498650dc	2x1	彻停	m:quiz_humanities_message:4a7cf61d
 8345186ab1ade2e6	8x1	湘南学馆高中	m:quiz_humanities_message:4a8d4089
 b3a4a3c61647000d	9.5x1	「现在在哪里？」	m:quiz_humanities_message:4a8edf8e
@@ -846,7 +846,7 @@ bc26a12d24b5e883	25x1	平安时代贵族住宅的建筑样式叫什么？	m:quiz
 83e91f6e994db2eb	30.5x1	入选都市景观100选的「大野城下町地区」位于哪个都道府县？	m:quiz_humanities_message:4dbc3c46
 90d0d10006740568	3x1	土合站	m:quiz_humanities_message:4dbd874b
 6b914849afc094f9	23.5x1	每天的饮食，指很平常的事。那么这个四字成语是？	m:quiz_humanities_message:4dcb792a
-ee5e8c88cc0bb94d	29.5x1	没有特长也没有才能，只是饭量大。是以下哪个四字词语？	m:quiz_humanities_message:4dd85083
+ee5e8c88cc0bb94d	29.5x1	没有特长也没有才能，只是饭量大。是以下哪个四字成语？	m:quiz_humanities_message:4dd85083
 ee905f1400a0a144	5x1	草量级	m:quiz_humanities_message:4de31b97
 785f055ffe303354	11x1	冬天来了，春天还会远吗	m:quiz_humanities_message:4de55381
 0d183fc904367f3b	30.5x1	「エージェント」（代理人、中介）……正确的英文拼写是？	m:quiz_humanities_message:04dec9a5
@@ -894,7 +894,7 @@ c9a665e35a2fc2f1	5x1	东寻坊温泉	m:quiz_humanities_message:4f2f20d2
 1311410d7431568b	2x1	天坛	m:quiz_humanities_message:4f4e9b06
 e81e9255d212dbd1	26.5x1	在高野山修建金刚峰寺、弘扬真言宗的是谁？	m:quiz_humanities_message:4f6a7f5e
 1a8d73c5fcda9b03	18.5x1	萨长同盟的「萨」指萨摩，那么「长」指什么？	m:quiz_humanities_message:4f8dc773
-770f24c29c11dfdf	29.5x1	干劲十足，气势高昂，精神饱满。这个四字熟语是？	m:quiz_humanities_message:04f8f9f6
+770f24c29c11dfdf	29.5x1	干劲十足，气势高昂，精神饱满。这个四字成语是？	m:quiz_humanities_message:04f8f9f6
 c3a4ba130e590d4d	26.5x1	入选日本瀑布100选的「华严瀑布」位于哪里？	m:quiz_humanities_message:4f9eeeda
 9dce6cd3c8346143	7x1	苏卡达陆龟	m:quiz_humanities_message:4f10f7db
 55e0cb0d03fe641e	8.5x1	Print & Attack	m:quiz_humanities_message:4f15d0cb
@@ -943,13 +943,13 @@ b66123d15cd997d2	38.5x1	德岛县阿波市的熊谷寺是四国八十八所灵�
 fc8e11777b28c0ac	3x1	正法寺	m:quiz_humanities_message:5a610e73
 9ece562da5123f68	4x1	索非亚	m:quiz_humanities_message:5a685f87
 38fda55dc5e564ae	39.5x1	作家「村上春树」的小说《挪威的森林》中，主人公「我」的全名是？	m:quiz_humanities_message:5a3891b5
-01359cbcca30fbde	36.5x1	形容内心平静澄澈，且含有「水」字的四字熟语是？	m:quiz_humanities_message:5a8814b1
+01359cbcca30fbde	36.5x1	形容内心平静澄澈，且含有「水」字的四字成语是？	m:quiz_humanities_message:5a8814b1
 801a089c91faf7e8	49.5x1	御节料理中，把唇形科多年生草本植物根部可食用的球状块茎用紫苏醋染红的是哪道菜？	m:quiz_humanities_message:5a9424fa
 56331e47e691f0c1	5x1	港口信息	m:quiz_humanities_message:5a81878f
 63bb5f3e88029abc	4x1	外巧内嫉	m:quiz_humanities_message:5a626175
 8ccb87c6189afff9	22.5x1	1867年实行大政奉还的江户幕府第15代将军是谁？	m:quiz_humanities_message:5aae24e2
 3974b4ff0786a683	27x1	1871年废藩置县之前，「岛原藩」位于哪个地区？	m:quiz_humanities_message:5ab214a9
-cedfa70ce4545027	28.5x1	欢于天，喜于地。形容非常高兴。是下列哪个四字熟语？	m:quiz_humanities_message:5ac319d3
+cedfa70ce4545027	28.5x1	欢于天，喜于地。形容非常高兴。是下列哪个四字成语？	m:quiz_humanities_message:5ac319d3
 0226631b8d15ac99	26x1	小说《福尔摩斯新探案》的作者是谁？	m:quiz_humanities_message:5aca4827
 a31f0bedb461d283	5x1	南阿弗利加	m:quiz_humanities_message:5acd4b3d
 cf1b84139c286141	3x1	釜山	m:quiz_humanities_message:5ad17b76
@@ -1247,7 +1247,7 @@ a50a5f3458f099cd	17.5x1	从南朝立场记述南北朝动乱的是？	m:quiz_hum
 2023be6f6a0961c5	8x1	埃内韦塔克环礁	m:quiz_humanities_message:6e515080
 1a61c9c30534f53d	43.5x1	演员长谷川博己饰演福山的电视剧《四个谎言》，是在哪个系列的电视台播出的？	m:quiz_humanities_message:6e698493
 69a96082687a3a80	17.5x1	下列哪个是2005年流行语的年度大奖？	m:quiz_humanities_message:6ea15d19
-203ada738e437c37	24.5x1	世人的评价更上一层楼。请问是哪个四字词语？	m:quiz_humanities_message:6ea7150f
+203ada738e437c37	24.5x1	世人的评价更上一层楼。请问是哪个四字成语？	m:quiz_humanities_message:6ea7150f
 62afaedefefb9300	33.5x1	活跃于江户时代后期，为解决戈洛夫宁事件尽力的商人是谁？	m:quiz_humanities_message:6ebd6d52
 4433f7996934a4aa	28.5x1	文艺复兴建筑是哪一年在意大利佛罗伦萨兴起的？	m:quiz_humanities_message:6ec379ca
 1e65c364c7ba3015	10x1	东京都大田区羽田机场	m:quiz_humanities_message:6ee1d584
@@ -1287,7 +1287,7 @@ d7a7631b443a9bf8	4x1	百济寺遗址	m:quiz_humanities_message:6fd837d5
 8e37a28a50b6df38	5x1	贪吃鬼	m:quiz_humanities_message:7a0cdac7
 51b9f16651732216	2x1	调布	m:quiz_humanities_message:7a1e7aa8
 c451af9c9baade17	2.5x1	7处	m:quiz_humanities_message:7a2a1a95
-da6ec03492fb0f29	22.5x1	蛮横无理的举动。粗野的言行。是下列哪个四字熟语？	m:quiz_humanities_message:7a2de98e
+da6ec03492fb0f29	22.5x1	蛮横无理的举动。粗野的言行。是下列哪个四字成语？	m:quiz_humanities_message:7a2de98e
 4432f2528d7587e7	3x1	宪法党	m:quiz_humanities_message:7a4e8651
 a66e759ec80da284	4x1	静冈大学	m:quiz_humanities_message:7a9c2786
 6c570d8dde600c86	30.5x1	NHK的BS2播出的韩剧系列是从哪一年开始的？	m:quiz_humanities_message:7a22f06c
@@ -1402,7 +1402,7 @@ dcf12f5a0fabdd3a	4x1	瑳川哲朗	m:quiz_humanities_message:7d194250
 415d886b6f35d0ed	31.5x1	昭和51年退出自民党的河野洋平、山口敏夫等人组建的政党是？	m:quiz_humanities_message:7da88c58
 2069478cab21dfb8	8.5x1	羽田机场第2大楼站	m:quiz_humanities_message:7dc573a3
 92ae92263fa16a8a	29.5x1	把圣诞老人称为「严寒老人」的是哪个国家？	m:quiz_humanities_message:7dcaa88b
-bc7cb42bce0102df	37.5x1	表面上掩饰得很好，内心却在嫉妒。是以下哪个四字词语？	m:quiz_humanities_message:7dcce09d
+bc7cb42bce0102df	37.5x1	表面上掩饰得很好，内心却在嫉妒。是以下哪个四字成语？	m:quiz_humanities_message:7dcce09d
 8ea3e4149fb2678c	30.5x1	下列入选赏樱名所100选的地点中，位于「兵库县」的是哪个？	m:quiz_humanities_message:7dd698c0
 d761f2f5f0e87319	3x1	1947年	m:quiz_humanities_message:7de343f0
 dc71e3c37ce4f54b	4x1	颜和语爱	m:quiz_humanities_message:7ded23d5
@@ -1453,7 +1453,7 @@ c73d612ddadf8f73	8x1	《欧娃的一切》	m:quiz_humanities_message:7f3b60cd
 f54d22ff0d30a39f	42x1	羽田机场国际线航站楼5楼的商业区叫什么？（截至2010年12月）	m:quiz_humanities_message:7f6de6e9
 bbbc72de0425c085	13x1	安东尼·高迪的建筑作品	m:quiz_humanities_message:7f7c1b4b
 b3a9e8dab97d7be3	19x1	岩手县选定的县鱼是什么？	m:quiz_humanities_message:7f7ecf40
-f8133b87bc15136e	21.5x1	随心所欲地尽情享受奢侈。是以下哪个四字词语？	m:quiz_humanities_message:7f8a5ec4
+f8133b87bc15136e	21.5x1	随心所欲地尽情享受奢侈。是以下哪个四字成语？	m:quiz_humanities_message:7f8a5ec4
 66b7d7573eef9911	8x1	要求特别多的餐厅	m:quiz_humanities_message:7f8be5c9
 f960de1c7038242c	3x1	粟国岛	m:quiz_humanities_message:7f27a087
 dd6a04010cf3c628	21.5x1	日本建筑家「辰野金吾」的出生日期是？	m:quiz_humanities_message:7f44cf58
@@ -1672,7 +1672,7 @@ bf31c5ccaeb84657	4x1	东海道线	m:quiz_humanities_message:9bb7eca1
 eaa6cc4bdafa6ecc	3x1	爱丽丝	m:quiz_humanities_message:9bcc2f28
 02545de036203c78	46.5x1	「DOWNTOWN」的松本人志和滨田雅功都出身于兵库县，是兵库县的哪个市？	m:quiz_humanities_message:9bd2cb68
 fe13d7488da3b150	4x1	和制英语	m:quiz_humanities_message:9bd53873
-706e346b1923997a	19.5x1	分不清是真是假。请问是哪个四字词语？	m:quiz_humanities_message:9bf4fb3b
+706e346b1923997a	19.5x1	分不清是真是假。请问是哪个四字成语？	m:quiz_humanities_message:9bf4fb3b
 b0d2127bea20b794	5x1	帕欧的故事	m:quiz_humanities_message:9bf30820
 e966de0c79fcb86d	7x1	1858年10月13日	m:quiz_humanities_message:9c1c6116
 cc21cdff0313a497	4x1	三位一体	m:quiz_humanities_message:9c2d263b
@@ -1760,7 +1760,7 @@ f6cea7da4bbae54b	4x1	唯我独尊	m:quiz_humanities_message:9f471b8c
 0f3051e7e1dd746e	8x1	松下电工	m:quiz_humanities_message:9f3616f6
 37a9498f8264bc1c	5x1	草津白根山	m:quiz_humanities_message:9f5844c1
 7aeca0ca0098dfb8	4x1	四面楚歌	m:quiz_humanities_message:9f41539a
-a55814b19cb2e8ab	43.5x1	好事不太为人所知，坏事却很快传遍世间。是下列哪个四字熟语？	m:quiz_humanities_message:9f079311
+a55814b19cb2e8ab	43.5x1	好事不太为人所知，坏事却很快传遍世间。是下列哪个四字成语？	m:quiz_humanities_message:9f079311
 2c8e9649de9ff8ff	23.5x1	棒球场的女播音员被比作哪种鸟，称为什么小姐？	m:quiz_humanities_message:9f798789
 8b98afbb72c09965	25x1	日本名城「今治城」建在现在的哪里？	m:quiz_humanities_message:9f912646
 fc5e49c3968ddcec	10.5x1	玛丽·安托瓦内特	m:quiz_humanities_message:9fb0e50e
@@ -1885,7 +1885,7 @@ fc90531aa12cb99a	25.5x1	技巧相同，意趣却各异。那么这个四字成�
 149888fadddd27f9	24x1	韩剧《冬季恋歌》（冬のソナタ）在日本的俗称是什么？	m:quiz_humanities_message:19a66d8f
 504629d3a41547d6	29.5x1	以下哪种是在正月饮用、以驱除一年的邪气并祈求长寿的药酒？	m:quiz_humanities_message:19a02599
 9aa8733c8fa71516	22x1	以下哪个国家用汉字写作「米国」？	m:quiz_humanities_message:19ba5dc4
-84a3e09785cb79f6	31.5x1	气势旺盛，甚至超过劈竹之势。是以下哪个四字词语？	m:quiz_humanities_message:19c4495c
+84a3e09785cb79f6	31.5x1	气势旺盛，甚至超过劈竹之势。是以下哪个四字成语？	m:quiz_humanities_message:19c4495c
 ccf24282bcc1d05b	4x1	狩野义家	m:quiz_humanities_message:19e3c202
 3fe0763099224b7c	3x1	50部	m:quiz_humanities_message:19ebea31
 25770a29a6117c2f	2x1	茶釜	m:quiz_humanities_message:19eda227
@@ -1985,7 +1985,7 @@ b9a8e3b27954c0ee	24.5x1	分布于温带混交林，有腐殖质堆积的肥沃�
 7f32c4cca24d8024	6.5x1	Windows95发售	m:quiz_humanities_message:27c213f7
 f46b575e4080d2cd	1x1	命	m:quiz_humanities_message:27c734e7
 e4da2052abca5d55	38.5x1	「韩流α」是以下哪家电视台播出的韩剧时段？（截至2010年12月）	m:quiz_humanities_message:27d9d0a7
-e12231cf863b7585	16.5x1	清净的自然。这个四字熟语是哪个？	m:quiz_humanities_message:27e3d0bf
+e12231cf863b7585	16.5x1	清净的自然。这个四字成语是哪个？	m:quiz_humanities_message:27e3d0bf
 4ad853951a01369e	9.5x1	探险者1号	m:quiz_humanities_message:27f8e3ee
 cdb5d4ad43692d81	6.5x1	2,000万台以上	m:quiz_humanities_message:27fd34ff
 ab7024e3a8c370b1	6x1	国际协力机构	m:quiz_humanities_message:27ff223e
@@ -2019,7 +2019,7 @@ fefa081d403d8f39	4x1	食相肉骨	m:quiz_humanities_message:29edfa40
 94afc20f2fc28213	36x1	希腊国家足球队参加过几次FIFA世界杯？（截至2011年6月）	m:quiz_humanities_message:30a0bd24
 3a6d5850b4c08e3b	4x1	马克思	m:quiz_humanities_message:30a92e1a
 b559167b14ec9fdf	17.5x1	以下哪条铁路线不与涩谷站相连？	m:quiz_humanities_message:30afa4c6
-34f2fee9cb3698a0	30.5x1	无论发生什么都冷静沉着的样子。这个四字熟语是哪个？	m:quiz_humanities_message:30c4d1e1
+34f2fee9cb3698a0	30.5x1	无论发生什么都冷静沉着的样子。这个四字成语是哪个？	m:quiz_humanities_message:30c4d1e1
 0f5886661c181b72	4x1	一大死番	m:quiz_humanities_message:30ca730e
 8e97094f611149fd	16x1	第二次世界大战是哪一年结束的？	m:quiz_humanities_message:30cbc803
 6dfb979ba4b3935c	1x1	幕	m:quiz_humanities_message:30cf541e
@@ -2051,7 +2051,7 @@ da93d18f4aea8e80	6x1	旭川拉面	m:quiz_humanities_message:32d4199d
 ab6476986ba9862a	4x1	歌川广重	m:quiz_humanities_message:32d7869a
 105638da2afa242b	28.5x1	入选都市景观100选的「饭森山地区」位于哪个都道府县？	m:quiz_humanities_message:32e91a9f
 d172bea43b781523	26.5x1	以种植橄榄和橙子闻名的地中海最大岛屿是哪个？	m:quiz_humanities_message:32e6037d
-35e7c0c5328b8ff1	29.5x1	殷切期盼，一天仿佛千年般漫长。这个四字熟语是？	m:quiz_humanities_message:33a7bda2
+35e7c0c5328b8ff1	29.5x1	殷切期盼，一天仿佛千年般漫长。这个四字成语是？	m:quiz_humanities_message:33a7bda2
 9ac95f608492c7f5	25x1	「苏丹」国名写成汉字时，正确的是哪个？	m:quiz_humanities_message:33b2dc1d
 a9c84023b22723b0	2x1	鸽号	m:quiz_humanities_message:033b5cab
 7d222bcd7b73de8b	3x1	幻影城	m:quiz_humanities_message:33b959e2
@@ -2084,11 +2084,11 @@ d2d6f4a6563a68a2	13x1	富兰克林·罗斯福	m:quiz_humanities_message:35a672c8
 0c6c936e82c7220d	19x1	下列机场中，位于「新潟县」的是哪个？	m:quiz_humanities_message:035bac73
 116c4c3a816467b8	4x1	刀割铅一	m:quiz_humanities_message:35c1710b
 5fcd531e32ac5420	6x1	近畿日本铁道	m:quiz_humanities_message:35ddb141
-c6e7e2b5b8633a9a	19.5x1	明亮整洁的书房。是以下哪个四字词语？	m:quiz_humanities_message:35e0b243
-35600a7bed317afd	23.5x1	问题和困难很多。这个四字熟语是哪个？	m:quiz_humanities_message:35e6fa55
+c6e7e2b5b8633a9a	19.5x1	明亮整洁的书房。是以下哪个四字成语？	m:quiz_humanities_message:35e0b243
+35600a7bed317afd	23.5x1	问题和困难很多。这个四字成语是哪个？	m:quiz_humanities_message:35e6fa55
 63a104c232734e29	4x1	丸正制粉	m:quiz_humanities_message:35e6389f
 1442a02d33d0d0a6	15.5x1	下列国家中，国土面积最大的是？	m:quiz_humanities_message:35efaba1
-1933e4a3c9e50009	22.5x1	实力强大的人们相互竞争。是下列哪个四字熟语？	m:quiz_humanities_message:35faca1e
+1933e4a3c9e50009	22.5x1	实力强大的人们相互竞争。是下列哪个四字成语？	m:quiz_humanities_message:35faca1e
 fbf4e6e97461da9b	2x1	因岛	m:quiz_humanities_message:36b134e1
 c0c76792d940cb17	5x1	感伤的街角	m:quiz_humanities_message:36c7084a
 b824145870c56b95	31.5x1	武将「织田信长」攻灭武田氏一族的一系列战役叫什么？	m:quiz_humanities_message:36ce9b74
@@ -2130,7 +2130,7 @@ e7d547fccf12d171	3x1	胃癌	m:quiz_humanities_message:038e0ebe
 fe452c96241f242d	26x1	下列冲绳方言中，表示「冲绳」的是哪个？	m:quiz_humanities_message:38e7cad4
 7038d0883a002a99	21.5x1	以下世界遗产中，位于墨西哥的是哪个？	m:quiz_humanities_message:38ee9b20
 3a9af94dc7e20c01	5x1	约五分之一	m:quiz_humanities_message:38f421b7
-c0668d8389092c2a	24.5x1	难以忘怀对故乡的思念。这个四字熟语是哪个？	m:quiz_humanities_message:38fbfa9f
+c0668d8389092c2a	24.5x1	难以忘怀对故乡的思念。这个四字成语是哪个？	m:quiz_humanities_message:38fbfa9f
 0c1c5a7b7115e7dc	29x1	作家「村山由佳」获得第129届直木奖的作品是什么？	m:quiz_humanities_message:38fdb289
 00abb7104fe37efb	2x1	供给	m:quiz_humanities_message:39a2e816
 809ebf32d4859781	21.5x1	岩手县知事达增拓也的名字，正确读法是？	m:quiz_humanities_message:039a240d
@@ -2313,7 +2313,7 @@ af15640cfbaede36	21.5x1	爱知县的『八丁味噌』属于哪种味噌？	m:qu
 e4d3e6bd3c5fab66	5x1	红白醋丝	m:quiz_humanities_message:52fb31b7
 883bffc880455b06	35.5x1	比喻做出明知会吃亏的蠢事的日本谚语是以下哪一个?	m:quiz_humanities_message:52fc32ad
 4ddc50c2dcc91709	24.5x1	刺杀日本政治家「伊藤博文」的是谁？	m:quiz_humanities_message:053a93c1
-573bb5a9f423d327	31.5x1	说了许多冒昧的话，谨此致歉。是以下哪个四字词语？	m:quiz_humanities_message:53aea5db
+573bb5a9f423d327	31.5x1	说了许多冒昧的话，谨此致歉。是以下哪个四字成语？	m:quiz_humanities_message:53aea5db
 a0354464daff93c5	42x1	兄弟工业的标签打印机「P-touch」，截至2007年1月底的全球累计销量是？	m:quiz_humanities_message:0053b517
 c703b62536c3ca93	46x1	（截至2011年5月）专栏作家、女装艺人松子Deluxe所属的事务所是以下哪一家？	m:quiz_humanities_message:53bd8c72
 99452c0ec5db42e1	4x1	鸵鸟	m:quiz_humanities_message:053c191d
@@ -2408,7 +2408,7 @@ f32b5fa4023e167d	41.5x1	为「东京晴空塔」定名而公开征集名称时�
 feed9674d5ed2f81	33.5x1	每年转播圣诞老人当前位置的是哪个国家的国防部？	m:quiz_humanities_message:60d97986
 a387d733fd16367e	5x1	宽政改革	m:quiz_humanities_message:60eb6366
 62a49052f870380b	4x1	蒲桃	m:quiz_humanities_message:60eb9367
-7317eb7b6ea9c978	17.5x1	比喻欢乐街。是下列哪个四字熟语？	m:quiz_humanities_message:060ec2ab
+7317eb7b6ea9c978	17.5x1	比喻欢乐街。是下列哪个四字成语？	m:quiz_humanities_message:060ec2ab
 3510100a4c8aa14a	3x1	从堂兄弟	m:quiz_humanities_message:61a5c45b
 910534233445fc57	4x1	去势政策	m:quiz_humanities_message:61a38c4d
 0dd1feb229b34f2a	48.5x1	茨城县的县徽以初绽的蔷薇花蕾为象征，表现了「先进性」「创造性」「跃动」和什么？	m:quiz_humanities_message:61a48f57
@@ -2426,14 +2426,14 @@ db203b18cef999e2	5x1	米波君	m:quiz_humanities_message:62b1ed74
 9dec0ec125e45057	4x1	骨肉相食	m:quiz_humanities_message:062c6ee5
 f8187088f54e28a2	36x1	1899年，英国与布尔人的德兰士瓦、奥兰治两国开始了〇〇战争。	m:quiz_humanities_message:62ceb2e0
 603a031970570c70	4x1	福井谦一	m:quiz_humanities_message:62d056a0
-9be0659f2e3d8d12	25.5x1	技巧相同而意趣各异。这个四字熟语是哪个？	m:quiz_humanities_message:62d282ab
+9be0659f2e3d8d12	25.5x1	技巧相同而意趣各异。这个四字成语是哪个？	m:quiz_humanities_message:62d282ab
 1383943e3c44d408	6x1	侦探伽利略	m:quiz_humanities_message:62d571b0
 75c6fed3fb21b028	7x1	2010年10月11日	m:quiz_humanities_message:62d581b1
 d1d36fab70b94499	4x1	《芋粥》	m:quiz_humanities_message:62db1195
 d38881962bd8bbb9	13.5x1	以下哪处温泉不在和歌山县内？	m:quiz_humanities_message:62e882b3
 919d0e13a7273276	3x1	井上操	m:quiz_humanities_message:62e0984b
 e0add8731a9c0858	24.5x1	下列日语外来语中，源自荷兰语的是哪个？	m:quiz_humanities_message:62f4b2f8
-386b4ababf60b058	20.5x1	公正而没有私心。是以下哪个四字词语？	m:quiz_humanities_message:62fbab1a
+386b4ababf60b058	20.5x1	公正而没有私心。是以下哪个四字成语？	m:quiz_humanities_message:62fbab1a
 fbe8db00f0c9a539	29.5x1	童话《小红帽》中，小红帽是去探望谁？	m:quiz_humanities_message:63a06d98
 fd295807e7714676	5x1	萨尔瓦多	m:quiz_humanities_message:063b199b
 310146df00afcc5e	45.5x1	近铁巴士与千曲巴士运营的、连接大阪与轻井泽的高速巴士叫什么？	m:quiz_humanities_message:63ba15c5
@@ -2486,7 +2486,7 @@ e9b6bfdbf06e8d1e	6x1	北见每日新闻	m:quiz_humanities_message:67fefbf1
 5b0e4294cbf9f166	4x1	Tawawan	m:quiz_humanities_message:68abd546
 3ed5a41c208ba80a	6x1	樱花塔	m:quiz_humanities_message:68b97529
 c4ee1468d9cc5497	44.5x1	2010年7月18日在三重县伊贺市被收容的大龟（体长75厘米，体重35公斤），正式名称是哪一个？	m:quiz_humanities_message:68be7633
-63207a31ad2549f6	24.5x1	互相帮助，共同繁荣。是以下哪个四字词语？	m:quiz_humanities_message:68c9335f
+63207a31ad2549f6	24.5x1	互相帮助，共同繁荣。是以下哪个四字成语？	m:quiz_humanities_message:68c9335f
 a84c8263fee8e401	4x1	末枝叶节	m:quiz_humanities_message:68cec044
 3379c3adf668b9a4	5x1	北里柴三郎	m:quiz_humanities_message:68d8cefd
 8399aa166aec1baa	5x1	分支制	m:quiz_humanities_message:68d2000e
@@ -2518,7 +2518,7 @@ d6cd350a375ec9e8	36x1	宫城县出身的漫才组合三明治人（Sandwichman�
 291f3597193c3dbd	5.5x1	乔治2世	m:quiz_humanities_message:71be7423
 4df9bbd31f8b851b	10x1	理查德·尼克松	m:quiz_humanities_message:71c9314f
 d221a5f873151a21	3x1	文学奖	m:quiz_humanities_message:71d5f105
-84a1bdbebcca8b42	25.5x1	不顾周围、随心所欲地行动。是以下哪个四字词语？	m:quiz_humanities_message:71d2021e
+84a1bdbebcca8b42	25.5x1	不顾周围、随心所欲地行动。是以下哪个四字成语？	m:quiz_humanities_message:71d2021e
 b78ca57649acb4e9	9x1	残暑依旧严酷之际	m:quiz_humanities_message:71da18e6
 fabf0dc6bc55d190	34x1	作家江户川乱步的小说中，哪部没有被改编成电影？（截至2010年5月）	m:quiz_humanities_message:71e71be4
 c4e5b345a4c72508	29.5x1	推理作家「绫辻行人」的"馆系列"第一作叫什么？	m:quiz_humanities_message:71fb2baf
@@ -2681,7 +2681,7 @@ c070d1824bee3535	3x1	かりー	m:quiz_humanities_message:85dd29b2
 7f2e1a8dd383bfcc	30x1	时令问候语「天高马肥之候」用于几月？	m:quiz_humanities_message:85e662a6
 dbfd975690e4628b	21.5x1	没有任何地位和官职。这个四字成语是哪个？	m:quiz_humanities_message:085fcf85
 cc55cc6c77074124	9x1	社会帮手	m:quiz_humanities_message:86abd44f
-2aea3217bb5fc0fc	29.5x1	内心软弱，外表却显得强硬。请问是哪个四字词语？	m:quiz_humanities_message:086ad67f
+2aea3217bb5fc0fc	29.5x1	内心软弱，外表却显得强硬。请问是哪个四字成语？	m:quiz_humanities_message:086ad67f
 1bfc75b77a2ff5f1	3x1	青森站	m:quiz_humanities_message:86b71405
 fce9105d090cf306	2x1	鲛站	m:quiz_humanities_message:86bb92e0
 9152428fef4538ca	3x1	科威都	m:quiz_humanities_message:86c0a168
@@ -2723,7 +2723,7 @@ f848a3284a8fe9e6	5x1	《罗生门》	m:quiz_humanities_message:89ecaa96
 9cddcf9f01e108f5	17.5x1	《源氏物语》首次出现于文献是在哪一年？	m:quiz_humanities_message:90a1edf2
 d07c7c418451fbb0	4x1	站前地区	m:quiz_humanities_message:090aabe8
 26efeb823bf570ea	21x1	波罗的海在日本的古称是？（截至2010年7月）	m:quiz_humanities_message:90aef410
-f7ffb11c00a6374e	27.5x1	过了多久都毫无长进、没有学识的人。是哪个四字词语？	m:quiz_humanities_message:90b2c45b
+f7ffb11c00a6374e	27.5x1	过了多久都毫无长进、没有学识的人。是哪个四字成语？	m:quiz_humanities_message:90b2c45b
 28f407f8f95d4b3e	21x1	日本护理保险的第2号被保险人从几岁开始？	m:quiz_humanities_message:90c58137
 8eadea1eb1a271a6	30.5x1	1867年德川庆喜宣布大政奉还的京都城堡是哪座？	m:quiz_humanities_message:90ca98d5
 7cbd5285871f49e9	4x1	Seollal	m:quiz_humanities_message:90cc1209
@@ -2755,7 +2755,7 @@ d03b192424d55be2	4x1	御节料理	m:quiz_humanities_message:92b1258e
 5750f89e45f41103	3x1	井深大	m:quiz_humanities_message:92dbd96f
 a8df4fd30d83f27e	29.5x1	下列入选都市景观100选的地区中，位于「山口县」的是哪个？	m:quiz_humanities_message:92e84a49
 0140cf6419270fe1	2.5x1	300系	m:quiz_humanities_message:92fde93c
-fc4434bb697d9587	24.5x1	零散而缺乏统率的一群人。是以下哪个四字词语？	m:quiz_humanities_message:93a6ed74
+fc4434bb697d9587	24.5x1	零散而缺乏统率的一群人。是以下哪个四字成语？	m:quiz_humanities_message:93a6ed74
 8220d5a22f96d530	3x1	芦屋市	m:quiz_humanities_message:93bdde25
 40a4658df4dc85fe	16.5x1	下列哪个不属于服务业？	m:quiz_humanities_message:93c4c9a7
 0250b178b2cba07e	45.5x1	位于长野县轻井泽町、御代田町与群马县嬬恋村交界处，标高2,568m的安山岩质复式火山是？	m:quiz_humanities_message:93c281b1
@@ -2770,7 +2770,7 @@ ee0042ba5d04fab3	25.5x1	栃木县出身、著有《因为是人啊》的诗人�
 18b3f96f0ccdbff8	3x1	5月3日	m:quiz_humanities_message:94a28841
 f24f3b45ae20800a	44x1	专业打印机厂商「利盟」的总公司位于哪个国家？（截至2010年8月）	m:quiz_humanities_message:94af45a8
 9c0e75aebc256754	26x1	小说家「绵矢莉莎」获得第130届芥川奖的作品是什么？	m:quiz_humanities_message:94b53df5
-f780c77614b1b0bb	24.5x1	比喻防守非常坚固。是以下哪个四字词语？	m:quiz_humanities_message:94cb296d
+f780c77614b1b0bb	24.5x1	比喻防守非常坚固。是以下哪个四字成语？	m:quiz_humanities_message:94cb296d
 6ef05203e2c60190	2x1	鲻鱼	m:quiz_humanities_message:94e2c216
 a79aa8fb8695592f	5x1	地方刑事官	m:quiz_humanities_message:94e48a00
 82bac5440ff0b9c0	12x1	欧力士野牛	m:quiz_humanities_message:094ebf68
@@ -2802,7 +2802,7 @@ a07377f49bbf7fd6	32.5x1	山口县的乡土料理「瓦片荞麦面」用的是�
 b14a3ffc4bd2228f	32x1	美国总统「乔治·H·W·布什」是第几任总统？	m:quiz_humanities_message:97a8452e
 d7302299fa1285d9	4x1	菊理媛神	m:quiz_humanities_message:97b2ffb9
 e3d0beba814e85a7	27.5x1	活跃于平安时代的「六歌仙」中，唯一的女歌人是谁？	m:quiz_humanities_message:97bb6c87
-6cf6888b3f6dfbd5	24.5x1	外表吓人，内心却很善良的人。这个四字熟语是？	m:quiz_humanities_message:97c33009
+6cf6888b3f6dfbd5	24.5x1	外表吓人，内心却很善良的人。这个四字成语是？	m:quiz_humanities_message:97c33009
 2ff97b2bde19d006	17.5x1	韩语里项链叫什么？	m:quiz_humanities_message:97cc29eb
 308d523d022eda93	11x1	迷幻革命之父	m:quiz_humanities_message:97d485bd
 279d70dadf46b244	28.5x1	构成大熊座腰部到尾巴的七颗星叫什么？	m:quiz_humanities_message:97df0042
@@ -2928,7 +2928,7 @@ a77a4fe122fc1c06	29x1	2011年2月底在京都大学等校曝光的事件是以�
 0050f2586e961a78	2x1	刺青	m:quiz_humanities_message:247c3780
 44fa93643b65e25c	4x1	京都盆地	m:quiz_humanities_message:249b8fad
 90cfb8dab9a7a6ff	6x1	Hieroglyph	m:quiz_humanities_message:0249b398
-98362a0854922902	31.5x1	一个人的言行或文章前后矛盾。是以下哪个四字词语？	m:quiz_humanities_message:250f93bf
+98362a0854922902	31.5x1	一个人的言行或文章前后矛盾。是以下哪个四字成语？	m:quiz_humanities_message:250f93bf
 321d688179575398	45x1	（截至2010年4月）宫崎县拥有一项世界之最的吉尼斯纪录，是以下哪一个？	m:quiz_humanities_message:251cba16
 377e4481e16495df	7x1	问丸（货运商）	m:quiz_humanities_message:0251dd04
 0ae6f6dc0179032e	6x1	千米	m:quiz_humanities_message:254a3c32
@@ -2973,7 +2973,7 @@ ad85de5f618e137b	14x1	特鲁乔·兰博基尼	m:quiz_humanities_message:0302c3b4
 3fbeee17fa2bb3f3	7x1	活字打印机	m:quiz_humanities_message:309d4e27
 b17654f3387762ae	3x1	顺德院	m:quiz_humanities_message:310d3e29
 1bfdfc561011446a	8x1	鲱鱼子	m:quiz_humanities_message:316b442d
-bd6b20abaccaad4b	20.5x1	走投无路时想出的手段。这个四字熟语是哪个？	m:quiz_humanities_message:316dcef1
+bd6b20abaccaad4b	20.5x1	走投无路时想出的手段。这个四字成语是哪个？	m:quiz_humanities_message:316dcef1
 f5da37ec97bde625	11x1	芦野池沼群县立自然公园	m:quiz_humanities_message:319e5c6f
 a30dcb01c01c9aa4	3x1	作品奖	m:quiz_humanities_message:321a8801
 72544736307d0adf	33.5x1	鲍比·赫尔姆斯于1957年发行的圣诞歌曲叫什么？	m:quiz_humanities_message:321d8b1b
@@ -3030,7 +3030,7 @@ d7d48ae1482c71e0	17.5x1	以下哪处赏樱景点不在福岛县内？	m:quiz_hum
 e853fff974ca4ca4	6.5x1	扎拉基 奥巴马	m:quiz_humanities_message:391e1bf6
 4f64013b1f010d9c	4x1	北久里滨	m:quiz_humanities_message:0392cef4
 5816f25466a3d3a8	24.5x1	日本谚语「元の木阿弥」里的「木阿弥」是什么？	m:quiz_humanities_message:392cf117
-92b21742f8a9f27d	39.5x1	铅刀只能切一次。虽力量微薄仍想有所贡献时的谦辞。是以下哪个四字词语？	m:quiz_humanities_message:395bb47b
+92b21742f8a9f27d	39.5x1	铅刀只能切一次。虽力量微薄仍想有所贡献时的谦辞。是以下哪个四字成语？	m:quiz_humanities_message:395bb47b
 105e8a12e417661f	4x1	净几明窗	m:quiz_humanities_message:397a7733
 dd0d38af7d392d45	4x1	事难多多	m:quiz_humanities_message:397c3f25
 46c6044747d68a1b	5x1	幸运星	m:quiz_humanities_message:398e16b6
@@ -3052,7 +3052,7 @@ e31e26d8c0327b72	21x1	「帕劳」是位于地球上哪个地区的国家？	m:q
 7575086ac8d1f63f	11x1	周四Wide·韩流时间	m:quiz_humanities_message:0417ab22
 597dcfaab523f76c	39.5x1	炸鱼饼「鱼可乐饼」（鱼肉泥裹面包糠油炸而成）的著名产地是下列哪里？	m:quiz_humanities_message:418bf774
 a5c47cf26c993726	8x1	十字屋敷的小丑	m:quiz_humanities_message:0419cb07
-bf52f4a941aa0512	31.5x1	一网把鱼捕尽。（将坏人～。）这个四字熟语是哪个？	m:quiz_humanities_message:420f231a
+bf52f4a941aa0512	31.5x1	一网把鱼捕尽。（将坏人～。）这个四字成语是哪个？	m:quiz_humanities_message:420f231a
 dd745aa943f35931	15.5x1	汉字写作「水马」的昆虫是哪个？	m:quiz_humanities_message:421a42a5
 ca9b89ea4c490ec3	7x1	苏格兰	m:quiz_humanities_message:422ee052
 ecd560abdfef8d5e	7x1	越中剑温泉	m:quiz_humanities_message:424a7c96
@@ -3082,7 +3082,7 @@ beb0cd63d54220e2	6x1	芥川龙之介奖	m:quiz_humanities_message:453b88c4
 ad0aa2c178f59fa2	28.5x1	以下国际机构的简称中，哪个与联合国专门机构无关？	m:quiz_humanities_message:460e92a2
 5bf509a251edd110	2x1	转译	m:quiz_humanities_message:460f29af
 1a8114711778ab91	2x1	鲤鱼	m:quiz_humanities_message:462f51ea
-4914db43076d69ce	42.5x1	蛇乘着涌起的云化为龙，比喻英雄把握时机登上舞台。这个四字熟语是哪个？	m:quiz_humanities_message:466afe67
+4914db43076d69ce	42.5x1	蛇乘着涌起的云化为龙，比喻英雄把握时机登上舞台。这个四字成语是哪个？	m:quiz_humanities_message:466afe67
 33855363d2d66e1f	40.5x1	开发内部显色式全彩印刷设备「Cycolor」的风险企业位于哪个国家？	m:quiz_humanities_message:469e6fe3
 5e37b5720c902ef3	9x1	美国海岸警卫队	m:quiz_humanities_message:471c8d49
 7cd7c8d78e655687	26x1	海外知名作家毕翠克丝·波特是哪国人？	m:quiz_humanities_message:471e5942
@@ -3189,7 +3189,7 @@ d9537a5a3b8e12ad	23.5x1	韩国女歌手组合少女时代有几名成员？	m:qu
 475f7a5064258b53	3x1	沉默权	m:quiz_humanities_message:0609c1b1
 a05d9fdee86860c9	6x1	哭颜上的KISS	m:quiz_humanities_message:609dafcc
 dba1d94b1adca8b8	6x1	哈萨克斯坦	m:quiz_humanities_message:610f3902
-41585bee9ae633f4	30.5x1	为避开灾难等而向神佛祈祷。是以下哪个四字词语？	m:quiz_humanities_message:611b13b1
+41585bee9ae633f4	30.5x1	为避开灾难等而向神佛祈祷。是以下哪个四字成语？	m:quiz_humanities_message:611b13b1
 5f3dfc461fe8e3e5	17.5x1	「戏ける」怎么读？请从下列选项中选择	m:quiz_humanities_message:0612f2e0
 616440d3bd7662bc	5x1	传统型支配	m:quiz_humanities_message:613ba93e
 9dd2e029033a2f97	3.5x1	7月24日	m:quiz_humanities_message:615fc5fb
@@ -3261,7 +3261,7 @@ ee88e8d10b5efcfc	3x1	土星人	m:quiz_humanities_message:715e0dde
 a27bcdb0d964827d	5x1	雅尔塔协定	m:quiz_humanities_message:717e759b
 63e32291576ee7ae	23.5x1	下列哪位名人不是出身于巴西城市圣保罗？	m:quiz_humanities_message:719f476a
 ae40d764a4d17eba	4x1	一者二择	m:quiz_humanities_message:723b298b
-1dccf2209c32ad7f	27.5x1	夸张地说大话。这个四字熟语是哪个？	m:quiz_humanities_message:723da357
+1dccf2209c32ad7f	27.5x1	夸张地说大话。这个四字成语是哪个？	m:quiz_humanities_message:723da357
 1877ada6a2d2da90	10x1	日本时事能力检定协会	m:quiz_humanities_message:724c6ce7
 8b6c8358b53b990e	7x1	因德罗墨达座	m:quiz_humanities_message:725ecc88
 6b220f4a7393a9ac	5x1	Off Course	m:quiz_humanities_message:725f454e
@@ -3425,7 +3425,7 @@ cdb0e22da5040bb0	2x1	梅花	m:quiz_humanities_message:982c9783
 0bb5ab92ff45c039	9x1	贝加尔湖（俄罗斯）	m:quiz_humanities_message:983fbe2a
 1eab274717b4b223	6x1	佐治亚州	m:quiz_humanities_message:984d2c57
 8df9ce009cff5c7b	7x1	乐雅乐	m:quiz_humanities_message:985f8c38
-db932910a6945733	35.5x1	一同行动、共担命运。（不论好坏）是下列哪个四字熟语？	m:quiz_humanities_message:986a5708
+db932910a6945733	35.5x1	一同行动、共担命运。（不论好坏）是下列哪个四字成语？	m:quiz_humanities_message:986a5708
 dd9729112f1a5cb7	2x1	我鬼	m:quiz_humanities_message:986ecb15
 afa2d067a96b6c59	4x1	者一二择	m:quiz_humanities_message:990c9288
 fb9626130a33b5f2	6x1	刹帝利	m:quiz_humanities_message:990f0d8f
@@ -3483,7 +3483,7 @@ f120e5c1e65f1b98	5x1	羽合温泉	m:quiz_humanities_message:2090f0e6
 095299cf4ba0570f	4x1	岁年年岁	m:quiz_humanities_message:2145edaf
 7451d37ee0a60ed6	18.5x1	下列哪个不是北海道的城市？	m:quiz_humanities_message:02150b4e
 af6a4891a9895ff0	1.5x1	4楼	m:quiz_humanities_message:2157bdc1
-d1d649e028612f33	19.5x1	骨肉至亲相互争斗。是以下哪个四字词语？	m:quiz_humanities_message:2182ef0d
+d1d649e028612f33	19.5x1	骨肉至亲相互争斗。是以下哪个四字成语？	m:quiz_humanities_message:2182ef0d
 7df75e18927bd9c8	29.5x1	变化多端，难以预测。那么这个四字成语是？	m:quiz_humanities_message:2191c6a4
 e7cae6705fbc8cfa	6x1	鹿儿岛县警察	m:quiz_humanities_message:2227f82b
 4d730f734d6b3413	1x1	亘	m:quiz_humanities_message:2228e1c9
@@ -3568,7 +3568,7 @@ bb4bc3d74d7ec0c7	4x1	苦之肉计	m:quiz_humanities_message:3902dbbc
 507512c0a50ae561	2x1	南家	m:quiz_humanities_message:3992d6fc
 122c969dd949750f	8x1	日本生态系统	m:quiz_humanities_message:3997f1ec
 c661c078285ecdff	4x1	道后温泉	m:quiz_humanities_message:4010f284
-e2d345a9d93f1f89	23.5x1	曾经失败的人重新反攻。是哪个四字词语？	m:quiz_humanities_message:4017f19e
+e2d345a9d93f1f89	23.5x1	曾经失败的人重新反攻。是哪个四字成语？	m:quiz_humanities_message:4017f19e
 fb9476b512414867	6x1	吉野里遗址	m:quiz_humanities_message:4019a370
 25642662c89bc3a1	35x1	大受欢迎的PS3游戏《恶魔之魂》，其前身是哪款游戏？	m:quiz_humanities_message:4031c1cd
 2d230109a51018c2	4x1	残蚊帐	m:quiz_humanities_message:4052ae12
@@ -3644,7 +3644,7 @@ f9f794947698afa2	2x1	玛姆	m:quiz_humanities_message:5544a478
 c5456d0046b2d8eb	5x1	鲜亮的绿色	m:quiz_humanities_message:5578ec76
 259b70be8ba2cc54	26x1	下列各藩中，废藩置县以前位于「近畿地方」的是？	m:quiz_humanities_message:5591f6b4
 6b040d867f3e8549	4x1	喜欢天地	m:quiz_humanities_message:5659dca3
-4233b087074e8719	39.5x1	只差一根头发丝就会陷入险境的状况。是以下哪个四字词语？	m:quiz_humanities_message:5685df9b
+4233b087074e8719	39.5x1	只差一根头发丝就会陷入险境的状况。是以下哪个四字成语？	m:quiz_humanities_message:5685df9b
 3f68a0401f5b6a26	19.5x1	热烈地相互议论。这个四字成语是哪个？	m:quiz_humanities_message:5730f0c0
 37faa550c408ef34	29x1	时令问候语中「秋意愈发浓厚」用于几月？	m:quiz_humanities_message:5739a134
 20e55e1dbab2ec14	23.5x1	韩国演员、歌手朴容夏的出生日期是？	m:quiz_humanities_message:5747b5ac
@@ -3664,7 +3664,7 @@ d51b6c5c6bc19de8	7x1	サボリングする	m:quiz_humanities_message:6061e67a
 b9a21ce58cb29e3d	23.5x1	名称意为「架在火上的锅」的法国菜是？	m:quiz_humanities_message:6066e560
 f13432aa4d55c564	2x1	彻底	m:quiz_humanities_message:6148b285
 c1b998f2a58dc50f	13x1	埃德加·赖斯·巴勒斯	m:quiz_humanities_message:6172b29d
-aaeb480a379f58e3	24.5x1	指镇压思想、言论等。是以下哪个四字词语？	m:quiz_humanities_message:6198c759
+aaeb480a379f58e3	24.5x1	指镇压思想、言论等。是以下哪个四字成语？	m:quiz_humanities_message:6198c759
 97db419a2e948922	8x1	隐约有了春意	m:quiz_humanities_message:6224c724
 9d17eb64106f95a9	6x1	纳屋助左卫门	m:quiz_humanities_message:6227a822
 48a5b2ca44bdb07c	3x1	黑山国	m:quiz_humanities_message:6240abe1
@@ -3675,7 +3675,7 @@ c56988e6752c9f5c	20.5x1	米尔福德峡湾是哪个国家的世界遗产？	m:qu
 3d6394d1ec35619d	3x1	16种	m:quiz_humanities_message:6322f27c
 0b6b0721e4aa5c1d	34.5x1	2010年开业的福冈PARCO，是建在哪家百货店旧址上的商业设施？	m:quiz_humanities_message:6336d8cf
 ae956eade8fcbf54	36x1	除停办的年份外，法国戛纳国际电影节每年在几月举行？	m:quiz_humanities_message:6339c12d
-7d25f663e21f406d	32.5x1	坏事接连发生之后，情况开始好转。这个四字熟语是？	m:quiz_humanities_message:6352b40a
+7d25f663e21f406d	32.5x1	坏事接连发生之后，情况开始好转。这个四字成语是？	m:quiz_humanities_message:6352b40a
 68586b257d4eee35	3x1	姬路市	m:quiz_humanities_message:6382c1d6
 99f220f3a490c0e5	5x1	旧·海之日	m:quiz_humanities_message:6395b6a8
 147295228bed804d	8x1	墨西哥河龟	m:quiz_humanities_message:6424b343
@@ -3711,7 +3711,7 @@ f60fc272fbb574ae	10x1	覆膜彩票（刮刮乐）	m:quiz_humanities_message:7019
 ee4810fd6d262827	3.5x1	12月4日	m:quiz_humanities_message:7079c905
 0160026a7e35365f	33x1	「巨人马场去世」是公元哪一年的事？	m:quiz_humanities_message:7109f23d
 87020a424416f864	25x1	「ガイアナ」（Guyana）的汉字写法，下列哪个正确？	m:quiz_humanities_message:7115c276
-cc68fbdb7fb7f737	29.5x1	温和的面容与温暖的话语。是以下哪个四字词语？	m:quiz_humanities_message:7177e6a5
+cc68fbdb7fb7f737	29.5x1	温和的面容与温暖的话语。是以下哪个四字成语？	m:quiz_humanities_message:7177e6a5
 d93e2972d2a6fd49	26x1	叶尼塞河支流安加拉河上的水坝是以下哪一座？	m:quiz_humanities_message:7207a34f
 e693c5816c385849	4x1	藉狼乱暴	m:quiz_humanities_message:7242fcc3
 31d589e62709633f	29.5x1	（截至2010年7月）以下书店中，请选出在冲绳县内开有门店的一家。	m:quiz_humanities_message:7256d670
@@ -3831,7 +3831,7 @@ cd0daf133ae3b608	8x1	じゅんぷうまんぽ	m:quiz_humanities_message:11462acf
 5a53cbe5a3644253	39.5x1	以「Purple」（ぱーぷる）为笔名创作手机小说《明天的彩虹》的作家是谁？	m:quiz_humanities_message:11965f13
 92ce49fb3779b94b	8x1	圣马力诺共和国	m:quiz_humanities_message:12433c88
 146a79fb6854330c	4x1	多事多难	m:quiz_humanities_message:12487bbd
-0f5addf1b50d6a01	26.5x1	舍弃私心，顺其自然地生活。是以下哪个四字词语？	m:quiz_humanities_message:12915f95
+0f5addf1b50d6a01	26.5x1	舍弃私心，顺其自然地生活。是以下哪个四字成语？	m:quiz_humanities_message:12915f95
 cf5dd9feab9b7c92	33.5x1	【片假名部分的正确汉字是？】他像他父亲一样，性格很「ガンコ」（固执）	m:quiz_humanities_message:13401c0b
 8eecb31e8d2180fc	5x1	カブ（れる）	m:quiz_humanities_message:13471f11
 037d282a8d7da25a	2x1	污物	m:quiz_humanities_message:13612f42
@@ -3842,7 +3842,7 @@ f177fff0b1d33a98	4x1	日本新党	m:quiz_humanities_message:15398fef
 f7ca43bd6983b141	43x1	NHK电视剧《Second Virgin》中，长谷川博己饰演的金融厅年轻精英官僚是下列哪一位？	m:quiz_humanities_message:16133ac5
 9a221208dcfb903a	15.5x1	金融厅是哪个省厅下属的外局？	m:quiz_humanities_message:016306b2
 3e58335b03254814	2x1	支付	m:quiz_humanities_message:16637cb3
-431246cde56053fb	34.5x1	至今人类从未踏足过的地方。是以下哪个四字词语？	m:quiz_humanities_message:16784fe2
+431246cde56053fb	34.5x1	至今人类从未踏足过的地方。是以下哪个四字成语？	m:quiz_humanities_message:16784fe2
 2746067342edcf31	4x1	附和雷同	m:quiz_humanities_message:17540ec6
 193c184be2f2f1a9	7x1	李明博	m:quiz_humanities_message:0017635d
 f913e6f76cdad4c3	4x1	养乐多	m:quiz_humanities_message:17723e95
@@ -3923,7 +3923,7 @@ ef1925d40e760a15	9x1	昆士兰州	m:quiz_humanities_message:44678f96
 217e3ad84ece0d2e	4x1	公平无私	m:quiz_humanities_message:45552af2
 73883307816b0dea	23.5x1	冈山县有几个山阳新干线车站？	m:quiz_humanities_message:45855f2e
 60f6d98eb9950c0c	26.5x1	手机小说网站「野草莓」由哪家出版公司运营？	m:quiz_humanities_message:45903e91
-1f68584fd3096786	23.5x1	预计会有许多困难。这个四字熟语是哪个？	m:quiz_humanities_message:46018b40
+1f68584fd3096786	23.5x1	预计会有许多困难。这个四字成语是哪个？	m:quiz_humanities_message:46018b40
 68b381f0e429b728	6x1	东京都文京区	m:quiz_humanities_message:46522a74
 fd08cfcab5094573	40.5x1	与其在大组织里居于人下，不如在小组织里当领头。这个四字成语是哪个？	m:quiz_humanities_message:46825fa8
 4e12356cc1d86dde	2x1	锐贫	m:quiz_humanities_message:46855cb2
@@ -4004,7 +4004,7 @@ f330c1dcffcb8f70	5x1	Elekiter	m:quiz_humanities_message:73098cef
 9c23955068221e25	8x1	Natural Eight	m:quiz_humanities_message:74130d9a
 4fde57bc39a41da5	4x1	燃烧的法庭	m:quiz_humanities_message:74733f88
 2663dd696b18f8a8	6x1	三内丸山遗址	m:quiz_humanities_message:74893e28
-c96bcb9746968b96	27.5x1	自然界发生的灾害、异常现象。这个四字熟语是哪个？	m:quiz_humanities_message:75123bd8
+c96bcb9746968b96	27.5x1	自然界发生的灾害、异常现象。这个四字成语是哪个？	m:quiz_humanities_message:75123bd8
 a8a11b201fb85172	30.5x1	以下入选樱花名胜百选的地点中，哪个位于秋田县？	m:quiz_humanities_message:75283bc0
 3772ef9e334c4f08	24x1	小说《奇鸟行状录》的作者是下列哪位？	m:quiz_humanities_message:75340b8b
 657ec454888a4760	10x1	重要无形文化财管理者	m:quiz_humanities_message:75444dfd
@@ -4061,7 +4061,7 @@ cb4f706472933cb1	19.5x1	折衷样建筑风格的代表性建筑是？	m:quiz_hum
 c1a869b338868f7a	4x1	十胜水坝	m:quiz_humanities_message:97605e6e
 fa937e4f45549a3a	7x1	没有标准答案	m:quiz_humanities_message:97869f84
 63c358201cd12218	15.5x1	开创镰仓幕府的是谁？	m:quiz_humanities_message:98561f06
-1f7b7b6bbcd05bd8	38.5x1	学习旧事物，从中发现新事物。这个四字熟语是哪个？	m:quiz_humanities_message:98988e9a
+1f7b7b6bbcd05bd8	38.5x1	学习旧事物，从中发现新事物。这个四字成语是哪个？	m:quiz_humanities_message:98988e9a
 73392eeeb3a5aafa	3x1	武藏丸	m:quiz_humanities_message:99743e07
 cf56e01e94e7b755	4x1	日本设计	m:quiz_humanities_message:101722be
 b94b4d879387501d	38.5x1	寺院和神社在正月授予的吉祥物，有时与弓配成一套，这种箭叫什么？	m:quiz_humanities_message:103059e1
@@ -4114,7 +4114,7 @@ fd96669dddb5ea19	25x1	日本名城「松山城」建在现在的什么地方？	
 c62045e90d58cf1a	28.5x1	新年第一次用毛笔写字或作画的活动，日语怎么写？（截至2010年11月）	m:quiz_humanities_message:416356bb
 d23a40f436c99af9	3x1	17条	m:quiz_humanities_message:433893a5
 e921325046381e4b	17.5x1	不与北欧国家挪威接壤的国家是？	m:quiz_humanities_message:0436686a
-cc0ed5f81aaabc02	25.5x1	整齐有序、气势昂扬的样子。这个四字熟语是？	m:quiz_humanities_message:442359dc
+cc0ed5f81aaabc02	25.5x1	整齐有序、气势昂扬的样子。这个四字成语是？	m:quiz_humanities_message:442359dc
 6196ac5d0638404d	39.5x1	「秋田收割庵，苫疏难蔽寒。　我衣袖口上，夜露湿未干。」……这首短歌的作者是？	m:quiz_humanities_message:445254a6
 a4b2d2402254de60	9x1	邑乐町（おうらまち）	m:quiz_humanities_message:450188dc
 aff2c21ca9e25770	1.5x1	7条	m:quiz_humanities_message:461319e4
@@ -4150,7 +4150,7 @@ f5451170d3aaf213	10x1	菲利普·马洛	m:quiz_humanities_message:596561f3
 e394c7c4fe4b87d2	4x1	福田桥	m:quiz_humanities_message:600615b8
 b81c260fb413adf5	2x1	兵库	m:quiz_humanities_message:601162c6
 3e3359ea4cd4bf9e	27x1	矿石「quartz」用中文汉字怎么写？	m:quiz_humanities_message:615656c5
-3e110838a713d457	27.5x1	行动时只考虑自己的利益。是下列哪个四字熟语？	m:quiz_humanities_message:626207af
+3e110838a713d457	27.5x1	行动时只考虑自己的利益。是下列哪个四字成语？	m:quiz_humanities_message:626207af
 04452a02c9daf2b4	6x1	福井县的地名	m:quiz_humanities_message:626504b5
 7af2c1f9af2c0223	15x1	参议院议员的徽章大一圈	m:quiz_humanities_message:638716c7
 d4993d48ccaa6419	5x1	扫描描仪	m:quiz_humanities_message:0651157b
@@ -4194,7 +4194,7 @@ edf353a9ad5f255e	32.5x1	形容世事变迁迅速，虚幻无常。那么这个�
 9198a37ee9fcdfa8	30.5x1	乌龙茶写成汉字时会出现一种鸟，是什么鸟？	m:quiz_humanities_message:904655df
 365883e628d42fdd	6x1	大日本电波塔	m:quiz_humanities_message:912931aa
 2ce5438185595702	7x1	大阪第一酒店	m:quiz_humanities_message:913026f1
-e6a1d62668cdfab1	23.5x1	从两者中选出一个。是以下哪个四字词语？	m:quiz_humanities_message:916387c5
+e6a1d62668cdfab1	23.5x1	从两者中选出一个。是以下哪个四字成语？	m:quiz_humanities_message:916387c5
 767c3240894c07c2	31.5x1	按建筑基准法的分类，下列中不属于特殊建筑物的是？	m:quiz_humanities_message:929016c7
 22fbfb323c481b87	30.5x1	不适应自然环境的终将灭亡。那么这个四字成语是？	m:quiz_humanities_message:942388a2
 bc441f131b645d14	4x1	泰晤士河	m:quiz_humanities_message:949246aa
@@ -4209,7 +4209,7 @@ eab8c1f4042f1dc6	6x1	2010年8月8日	m:quiz_humanities_message:1127611a
 48241796b10bceea	11x1	输出管制统筹委员会	m:quiz_humanities_message:01201128
 9d998036ca0e087f	41x1	语感测试！能同时填入「○离」「格○」「特○」的汉字是以下哪一个？	m:quiz_humanities_message:1282763c
 a9f557b39c0e3430	32.5x1	桂太郎曾3次出任内阁总理大臣，第3次就任时的年号是？	m:quiz_humanities_message:1302409d
-0c3fae46e5cccb5a	22.5x1	意识不清的样子。这个四字熟语是？	m:quiz_humanities_message:1455849c
+0c3fae46e5cccb5a	22.5x1	意识不清的样子。这个四字成语是？	m:quiz_humanities_message:1455849c
 35e39e33e96f3fd1	14x1	人偶在Live House推理	m:quiz_humanities_message:1632098c
 75ccfe7dee4ae42d	3x1	いなぐ	m:quiz_humanities_message:1675820b
 47cd8b629cfe2d58	10x1	都营地铁大江户线	m:quiz_humanities_message:1701252e
@@ -4392,17 +4392,17 @@ c9ca63a7570928bf	3x1	南中町	m:quiz_humanities_message:58322194
 e1bfb29da125bdc2	8.5x1	Print & Attach	m:quiz_humanities_message:64219453
 3d861cdae74993cf	17.5x1	伊达政宗继承家督时是几岁？	m:quiz_humanities_message:64234058
 9e2eae9fad5d69a3	3x1	山形市	m:quiz_humanities_message:64388308
-21f5f4b66b124baa	20.5x1	无关紧要的琐碎小事。是以下哪个四字词语？	m:quiz_humanities_message:64540534
+21f5f4b66b124baa	20.5x1	无关紧要的琐碎小事。是以下哪个四字成语？	m:quiz_humanities_message:64540534
 6c95661eb3ab44ea	8x1	レイルサーボする	m:quiz_humanities_message:64943647
 4602b1bc87430c31	3x1	江木衷	m:quiz_humanities_message:66154876
-b6a18209597303c4	27.5x1	比喻人生虚幻无常的词语。是以下哪个四字词语？	m:quiz_humanities_message:67376977
+b6a18209597303c4	27.5x1	比喻人生虚幻无常的词语。是以下哪个四字成语？	m:quiz_humanities_message:67376977
 6e1dfc58da40906c	4.5x1	偶数月5日	m:quiz_humanities_message:68297869
 33b8431a198409dd	31.5x1	小栗虫太郎的长篇侦探小说《黑死馆杀人事件》中，担任侦探的是谁？	m:quiz_humanities_message:68984660
 fc28b18eed86a7bc	4x1	铃木康夫	m:quiz_humanities_message:69034390
 648d6e8e690004d8	3x1	金绿石	m:quiz_humanities_message:69394388
 ae605aad8b5b9588	6x1	Hip Up	m:quiz_humanities_message:69854069
-3d77cfef59ce04ca	29.5x1	干劲十足、气势高涨、精神饱满的样子。是以下哪个四字词语？	m:quiz_humanities_message:70106829
-b30834bfd4a9b683	25.5x1	振作精神，努力奋斗。这个四字熟语是？	m:quiz_humanities_message:70394198
+3d77cfef59ce04ca	29.5x1	干劲十足、气势高涨、精神饱满的样子。是以下哪个四字成语？	m:quiz_humanities_message:70106829
+b30834bfd4a9b683	25.5x1	振作精神，努力奋斗。这个四字成语是？	m:quiz_humanities_message:70394198
 ea9bd94282fd1279	4x1	自由联合	m:quiz_humanities_message:71324928
 fe190ba4e6d1f206	20x1	日本大企业夏普的创始人是谁？	m:quiz_humanities_message:71837721
 8421600390a5191c	39.5x1	年末圣诞季送给亲近之人的礼物叫什么？（截至2010年11月）	m:quiz_humanities_message:73553439
@@ -4464,7 +4464,7 @@ d3c2246416693cef	9.5x1	「明天在哪里？」	m:quiz_humanities_message:a1b964
 e3a78b6a9f2fa934	2x1	无定	m:quiz_humanities_message:a1d5207b
 8e08cf2734121b9f	6x1	手纲（缰绳）	m:quiz_humanities_message:a1db405e
 30cb0fb63fab3188	19.5x1	险峻陡峭的山崖。这个四字成语是哪个？	m:quiz_humanities_message:a1e7ca9a
-23be1b2add84a4b6	20.5x1	一年到头。总是。经常。是下列哪个四字熟语？	m:quiz_humanities_message:a1ee9b6e
+23be1b2add84a4b6	20.5x1	一年到头。总是。经常。是下列哪个四字成语？	m:quiz_humanities_message:a1ee9b6e
 f52eaa0ea15756d1	41.5x1	入选都市景观100选的「港北新城Town Center地区」位于哪个都道府县？	m:quiz_humanities_message:a1f2ab25
 05118fad48dd2760	24x1	以下国家中，汉字写作「亚美尼亚」的是哪个？	m:quiz_humanities_message:a1f4e333
 90f5903843188151	3x1	宇都宫	m:quiz_humanities_message:a2c42e44
@@ -4482,7 +4482,7 @@ abaa72deda5a04f8	31.5x1	「长筱之战」中，与织田信长联手对抗武�
 f77b97bab56f120c	21x1	（截至2010年2月）茨城县内有多少个市町村？	m:quiz_humanities_message:a3b25d6a
 9bc96f458400c38b	4x1	昭和20年	m:quiz_humanities_message:a3ba4792
 c8aabff2ca7cac8b	15.5x1	以下哪片海域不在中部地区？	m:quiz_humanities_message:a3c51806
-1cca688946140bb3	38.5x1	指依依惜别。源自反复吟唱送别之曲「阳关曲」。是以下哪个四字词语？	m:quiz_humanities_message:a3d631af
+1cca688946140bb3	38.5x1	指依依惜别。源自反复吟唱送别之曲「阳关曲」。是以下哪个四字成语？	m:quiz_humanities_message:a3d631af
 6548415955ba6dfe	7x1	性感又帅气	m:quiz_humanities_message:a3e42b4f
 52285ab81cbb093c	4x1	文莱	m:quiz_humanities_message:a3eb32ad
 b124b3185497b8ff	4x1	语绮狂言	m:quiz_humanities_message:a3ed7abb
@@ -4495,7 +4495,7 @@ b124b3185497b8ff	4x1	语绮狂言	m:quiz_humanities_message:a3ed7abb
 b5e01a5c67f5e1af	33x1	以下哪个地区将「白腹琉璃」指定为都道府县之鸟？	m:quiz_humanities_message:a4bbf5b6
 3beeb4bf1e3df367	5x1	咯咯咯的～	m:quiz_humanities_message:a4bc06ad
 156313c3b9c30f90	29x1	普利司通创始人石桥正二郎是以下哪位政治家的外祖父？	m:quiz_humanities_message:a4ccb0da
-cef452cd9b8108c1	39.5x1	早上下令，傍晚更改。指命令等屡次变更。请问是哪个四字词语？	m:quiz_humanities_message:a4df9973
+cef452cd9b8108c1	39.5x1	早上下令，傍晚更改。指命令等屡次变更。请问是哪个四字成语？	m:quiz_humanities_message:a4df9973
 942a08d88f024fea	11x1	法兰西桥·宝琳桥	m:quiz_humanities_message:a4f03a1e
 5e69ca072656da69	44x1	文龟2年（1502年）修筑大浦城（位于现在的弘前市），并命养子盛信驻守的战国武将是谁？	m:quiz_humanities_message:a4f6b0c2
 6487c8d5c673ed38	4x1	古贺精里	m:quiz_humanities_message:a4fe5a3b
@@ -4612,7 +4612,7 @@ d55df7700224c68c	6x1	手取川之战	m:quiz_humanities_message:a84b3c26
 4e462a19b34d8f6f	4x1	那须资德	m:quiz_humanities_message:a86c75b2
 cba8769d17c1d366	30.5x1	在俳句的岁时记中，「银河」是哪个季节的季语？	m:quiz_humanities_message:a88c3e84
 60fc808d1ac03af8	6x1	草字头	m:quiz_humanities_message:a089d728
-f7678e2bfc4c5d50	23.5x1	各种花一齐开放。这个四字熟语是哪个？	m:quiz_humanities_message:a92a3876
+f7678e2bfc4c5d50	23.5x1	各种花一齐开放。这个四字成语是哪个？	m:quiz_humanities_message:a92a3876
 9407348d5333e1c2	26.5x1	御馆之乱发生时，武田家的家督是哪位武将？	m:quiz_humanities_message:a94e54b3
 dd9b6b6a8e63fdee	2x1	鲔站	m:quiz_humanities_message:a97a0645
 0455814f3bdb5896	8x1	福光Arosa温泉	m:quiz_humanities_message:a97dc795
@@ -4656,7 +4656,7 @@ da56e068fba7a562	6.5x1	2011年6月21日	m:quiz_humanities_message:a2508dd2
 63a1eb1aa03c65f7	10x1	西班牙穆旁王朝	m:quiz_humanities_message:a3536f9b
 609bfe2ba0379f7f	4x1	下仁田町	m:quiz_humanities_message:a3670fa6
 a9f3fa5ed1d46990	10x1	侠盗猎车手	m:quiz_humanities_message:a3696f83
-631b1f9df50a9c33	37.5x1	听从天命，心境安宁，不为琐事动摇。请问是哪个四字词语？	m:quiz_humanities_message:a3946d39
+631b1f9df50a9c33	37.5x1	听从天命，心境安宁，不为琐事动摇。请问是哪个四字成语？	m:quiz_humanities_message:a3946d39
 e368b240c572374e	5x1	九头龙温泉	m:quiz_humanities_message:a4189bd1
 340e31400e5645a2	10x1	松下电器株式会社	m:quiz_humanities_message:a4399a53
 0d678d87f2bb8985	2.5x1	牛 奶	m:quiz_humanities_message:a5585cc9
@@ -4706,7 +4706,7 @@ ffee7587dc0cd8db	7x1	87分局系列	m:quiz_humanities_message:a3064473
 9e4cea1cf04e139f	2x1	分权	m:quiz_humanities_message:a5718579
 e1284d65fa806a57	4x1	菊花飘香之候	m:quiz_humanities_message:a6281923
 4911cc3cbce17930	34x1	在占星等领域中，被称为第13星座的是下列哪个？（截至2011年4月）	m:quiz_humanities_message:a7413540
-62f7394f0092ffc6	19.5x1	每次战斗都获胜。这个四字熟语是哪个？	m:quiz_humanities_message:a9613514
+62f7394f0092ffc6	19.5x1	每次战斗都获胜。这个四字成语是哪个？	m:quiz_humanities_message:a9613514
 30adf0bf77608872	4x1	永井荷风	m:quiz_humanities_message:a9873634
 c2645c5356717fa2	5x1	武藏野台地	m:quiz_humanities_message:aa0bca69
 24f9bc5b999bca1b	7x1	名古屋交趾鸡	m:quiz_humanities_message:aa1af501
@@ -4727,11 +4727,11 @@ ac2b61557d001482	12x1	意大利统一革命（1848年）	m:quiz_humanities_messa
 554e518745fa0445	47.5x1	又称下鸭神社的贺茂御祖神社于1994年列入世界文化遗产。「贺茂御祖神社」怎么读？	m:quiz_humanities_message:aa4005c1
 bee71d54d224028b	8x1	帕洛阿尔托研究中心	m:quiz_humanities_message:aa9921e9
 f8f69b30f14f0adb	35.5x1	葡萄牙里斯本举行的「圣安东尼节」上，哪种鱼会成为特色菜？	m:quiz_humanities_message:aa222112
-d9fbc845df42c75e	22.5x1	用金玉装饰的华美宫殿。这个四字熟语是哪个？	m:quiz_humanities_message:aa495435
+d9fbc845df42c75e	22.5x1	用金玉装饰的华美宫殿。这个四字成语是哪个？	m:quiz_humanities_message:aa495435
 cf4d815958fbdfa7	5x1	比基尼环礁	m:quiz_humanities_message:aaa77f26
-93e38052f5b967ec	23.5x1	竭尽礼数招揽人才。这个四字熟语是？	m:quiz_humanities_message:aaaeec18
+93e38052f5b967ec	23.5x1	竭尽礼数招揽人才。这个四字成语是？	m:quiz_humanities_message:aaaeec18
 4d820c7d82a14f87	24.5x1	羽田机场旧国际线航站楼最后一班航班的目的地是？	m:quiz_humanities_message:aabb8da7
-46d6aa20897c91aa	33.5x1	气魄、能力、功绩等极为出众，或指这样的人。这个四字熟语是？	m:quiz_humanities_message:aaca80dd
+46d6aa20897c91aa	33.5x1	气魄、能力、功绩等极为出众，或指这样的人。这个四字成语是？	m:quiz_humanities_message:aaca80dd
 d91ac8eeca1c5588	32x1	「狐狸看尾巴便知」这句话的意思，下列哪项是正确的？	m:quiz_humanities_message:aad6b096
 cdf0d4c32f47b8ab	13x1	是双是单说不清楚	m:quiz_humanities_message:aae523b0
 5f7edfa7769944f9	8x1	おたぎねんぶつじ	m:quiz_humanities_message:aaf254ce
@@ -4748,7 +4748,7 @@ aa26370fbdb06d75	18.5x1	美国第6任总统是谁？	m:quiz_humanities_message:a
 6b17336fb61c9e40	4x1	养殖渔业	m:quiz_humanities_message:ab35e9e8
 5d9f0a5703aed8d0	40.5x1	被认为是「世界上原油日产量最高的国家」的是哪个国家？（截至2010年9月）	m:quiz_humanities_message:ab70b664
 3a13298ff2393b6f	32x1	以「Keita君」为吉祥物的是哪里的警察？	m:quiz_humanities_message:ab79e790
-2b35f545303ec809	30.5x1	不合道理的话语，指小说、戏曲等。这个四字熟语是哪个？	m:quiz_humanities_message:ab826ff6
+2b35f545303ec809	30.5x1	不合道理的话语，指小说、戏曲等。这个四字成语是哪个？	m:quiz_humanities_message:ab826ff6
 9702013c22d8c01c	4x1	兴奋剂	m:quiz_humanities_message:ab900d53
 c74a4336596910ce	3x1	香母酢	m:quiz_humanities_message:ab54523c
 3aa1c98701cbfe39	4x1	钝川温泉	m:quiz_humanities_message:ab274987
@@ -4766,7 +4766,7 @@ e0fe4c6c04000ac0	5x1	长蛇座	m:quiz_humanities_message:abdbf030
 a60c2826fdc75961	26.5x1	入选世界遗产的「小笠原群岛」位于哪里？	m:quiz_humanities_message:abe04b25
 6dd8d3f18a00a719	4x1	神宫司治	m:quiz_humanities_message:abe8a1dc
 1afd80edb515f505	24.5x1	年菜中的「醋拌红白萝卜丝」象征的是什么？	m:quiz_humanities_message:abef52c7
-d9902c42e903fe22	26.5x1	一个行动获得两份利益。这个四字熟语是？	m:quiz_humanities_message:ac1d727d
+d9902c42e903fe22	26.5x1	一个行动获得两份利益。这个四字成语是？	m:quiz_humanities_message:ac1d727d
 e28004fee827fdda	5x1	北山柴三郎	m:quiz_humanities_message:ac2ee15b
 0eabfe502bc4b6fe	4x1	Noppon	m:quiz_humanities_message:ac5dfae0
 946bf7a33622a57b	2x1	释迦	m:quiz_humanities_message:ac32d110
@@ -4902,7 +4902,7 @@ a57ea4e171f7ab6c	4x1	竹蜻蜓	m:quiz_humanities_message:b2dcf13a
 4dcd3e32a925e4d9	7x1	海岭	m:quiz_humanities_message:b3a07e2c
 d64e7b0ea7a1f1d4	29x1	「蛋「カラ」」括号内写成汉字时，正确的是哪个？	m:quiz_humanities_message:b3a9ed12
 bb1fef2d500ec4d1	21.5x1	1416年袭击镰仓公方、次年自杀的是？	m:quiz_humanities_message:b3b5dd59
-940f45ae8a315eb7	30.5x1	一生不与异性交合。（佛教用语）请问是哪个四字词语？	m:quiz_humanities_message:b3cd81d7
+940f45ae8a315eb7	30.5x1	一生不与异性交合。（佛教用语）请问是哪个四字成语？	m:quiz_humanities_message:b3cd81d7
 97670c7f08233ab4	11x1	香山公园（琉璃光寺内）	m:quiz_humanities_message:b3e222ba
 4ab9d08f33422d26	4x1	位三一体	m:quiz_humanities_message:b3ecb29e
 34451282d1bd2029	4x1	椰子树	m:quiz_humanities_message:b3f92320
@@ -4943,7 +4943,7 @@ c1b259fb98190e96	41x1	作为清凉商务装的一种而闻名、同时也是冲�
 329d6a11aca6fd79	9x1	埃尔多拉多国际机场	m:quiz_humanities_message:b07ac69f
 f666eae03feb4815	2x1	我空	m:quiz_humanities_message:b7af5fb0
 a59916778dc3d198	35.5x1	日俄战争中击败波罗的海舰队的大日本帝国海军联合舰队，其旗舰是？	m:quiz_humanities_message:b7b46ce1
-9b99e998ee489b77	25.5x1	不分昼夜、不停歇地工作。这个四字熟语是？	m:quiz_humanities_message:b7bb7503
+9b99e998ee489b77	25.5x1	不分昼夜、不停歇地工作。这个四字成语是？	m:quiz_humanities_message:b7bb7503
 354dd2792c342421	5x1	里斯曼	m:quiz_humanities_message:b7cee464
 53271a77490876a6	8x1	Donchan过家家	m:quiz_humanities_message:b7d7f33f
 ccbd62a31000c6f6	21.5x1	橄榄球澳大利亚国家队的昵称是什么？	m:quiz_humanities_message:b7d00024
@@ -4963,9 +4963,9 @@ cbb4d6fdf1f7a481	6x1	日本工业大学	m:quiz_humanities_message:b8ce113a
 310cb0db0b0ec673	8x1	关圣帝君的诞辰	m:quiz_humanities_message:b8cf68fd
 209cb7a38d630a60	4x1	大杜鹃	m:quiz_humanities_message:b8ddc892
 047fdfbcea4c41f0	3x1	馆林市	m:quiz_humanities_message:b8e7c88a
-a5dce2cb39a6d059	31.5x1	自负地认为没有人比自己更了不起。这个四字熟语是哪个？	m:quiz_humanities_message:b8e99a64
+a5dce2cb39a6d059	31.5x1	自负地认为没有人比自己更了不起。这个四字成语是哪个？	m:quiz_humanities_message:b8e99a64
 5fb455de60302aad	6x1	Pigaru君	m:quiz_humanities_message:b8e82169
-6ffeeaf4d437dcb1	30.5x1	周围全是敌人、没有同伴的状况。请问是哪个四字词语？	m:quiz_humanities_message:b8efd272
+6ffeeaf4d437dcb1	30.5x1	周围全是敌人、没有同伴的状况。请问是哪个四字成语？	m:quiz_humanities_message:b8efd272
 0e029afcc60800ec	4x1	高木彬光	m:quiz_humanities_message:b08f2edc
 4680874908e2c752	41x1	在埃德萨战役中败给萨珊王朝沙普尔一世并沦为俘虏的罗马军人皇帝是？	m:quiz_humanities_message:b8f5aa2f
 9b33a12804cf4fde	27.5x1	继承苏我马子之位，作为大臣掌握权力的人物是？	m:quiz_humanities_message:b9a1754f
@@ -5089,7 +5089,7 @@ afc3160a17ea54ef	6x1	萨尔茨堡	m:quiz_humanities_message:b980b607
 ef7e19f64df8f892	33x1	上地雄辅于2009年3月11日以「游助」的名义发行的歌曲叫什么？	m:quiz_humanities_message:b1970fc5
 88c13beb3fa6730f	18x1	小说《龙神之雨》的作者是以下哪位？	m:quiz_humanities_message:b2856efc
 c0d97ccb67ba1312	41.5x1	发行杂志《韩流Pia》的Pia株式会社成立于公元哪一年？	m:quiz_humanities_message:b2900f43
-1df4560309efefb1	24.5x1	读到好文章而深受感动。这个四字熟语是哪个？	m:quiz_humanities_message:b2995eb7
+1df4560309efefb1	24.5x1	读到好文章而深受感动。这个四字成语是哪个？	m:quiz_humanities_message:b2995eb7
 8659dc183ee4be4e	3x1	中国町	m:quiz_humanities_message:b3059a97
 827fdec18bc21c72	7x1	冰露兰	m:quiz_humanities_message:b3941e11
 efabe19a6257e18f	4x1	乌合之众	m:quiz_humanities_message:b4086c9c
@@ -5119,7 +5119,7 @@ e2085bd37afc363f	29x1	2007年石川辽（业余高尔夫选手）获奖的流行
 a019671d4b4ec040	33x1	时令问候语「今年也终于临近岁末」用于几月？	m:quiz_humanities_message:b34704cb
 62341a289461f11c	3.5x1	Get's！	m:quiz_humanities_message:b58294ce
 7426d701efa686ba	3x1	1961年	m:quiz_humanities_message:b62080f2
-30951cc20ec1ada8	41.5x1	只会学鸡叫、像狗一样偷东西之类的人。请问是哪个四字词语？	m:quiz_humanities_message:b67606d6
+30951cc20ec1ada8	41.5x1	只会学鸡叫、像狗一样偷东西之类的人。请问是哪个四字成语？	m:quiz_humanities_message:b67606d6
 ddc497a46a44514b	2x1	东海	m:quiz_humanities_message:b70075f8
 513920959390f765	4x1	一体三位	m:quiz_humanities_message:b71962a3
 a6dcb8f2d10c9819	43.5x1	昭和20年（1945年）9月2日，日本在以下哪艘战列舰上签署了第二次世界大战的投降书？	m:quiz_humanities_message:b72491a0
@@ -5184,7 +5184,7 @@ cb3181e2b46c256f	5x1	埃塞俄比亚	m:quiz_humanities_message:bb2fd056
 0e6464bdb19eaac9	27.5x1	与岐阜县相邻的都道府县有几个？（截至2010年5月）	m:quiz_humanities_message:bb6b061c
 cc709b6d595fe23b	13.5x1	峨眉山是哪个国家的世界遗产？	m:quiz_humanities_message:bb9f9798
 34587ecc11dc2f4f	7x1	《我们这一家》	m:quiz_humanities_message:bb45dcb6
-c0df17a0d5cf351e	28.5x1	三样事物结合为一体。这个四字熟语是哪个？	m:quiz_humanities_message:bb83a7d3
+c0df17a0d5cf351e	28.5x1	三样事物结合为一体。这个四字成语是哪个？	m:quiz_humanities_message:bb83a7d3
 3434d6ece73323ed	6x1	和歌山县警察	m:quiz_humanities_message:bb3421cd
 9cc0937eaa139207	11.5x1	男鹿半岛在哪个县？	m:quiz_humanities_message:bb264368
 2c5667746c41f6e4	5x1	斯普利特	m:quiz_humanities_message:bbac04be
@@ -5391,7 +5391,7 @@ d14c1047d38cce27	10.5x1	ひがしこくばら ひでお	m:quiz_humanities_messag
 20c1658955b2a014	22x1	「たこ」（章鱼）写成汉字时，正确的是哪个？	m:quiz_humanities_message:c7b5ed49
 bcd8279ccafe1e3c	3x1	天守阁	m:quiz_humanities_message:c7b21e52
 9b3b8610545d281a	33x1	横滨中华街的第1届「北门祭」（きたもん祭）是在几月举办的？	m:quiz_humanities_message:c7baf4ab
-bbfae27a73ab019c	29.5x1	容易厌倦，做什么都不长久。这个四字熟语是？	m:quiz_humanities_message:c7d1818c
+bbfae27a73ab019c	29.5x1	容易厌倦，做什么都不长久。这个四字成语是？	m:quiz_humanities_message:c7d1818c
 22768d61b99fdca5	5x1	尼古拉堂	m:quiz_humanities_message:c7d14346
 47697d6d31b3952d	13.5x1	以下哪部是北村薰的小说？	m:quiz_humanities_message:c7de986e
 c62a3fb7b9c333e6	2x1	山东	m:quiz_humanities_message:c7ec728f
@@ -5427,7 +5427,7 @@ ed3b350a6b4fd081	7x1	炭火烤土鸡	m:quiz_humanities_message:c9f812e6
 3fa29e52f2af668b	11x1	伍德罗·威尔逊	m:quiz_humanities_message:c12d8e96
 eb9a5484a2779d4b	4x1	破坏	m:quiz_humanities_message:c15f1ceb
 f2767b5ae33ff5ff	35.5x1	「海水」在英语中叫「salt water」，那么「淡水」在英语中叫什么？	m:quiz_humanities_message:c17e2fa2
-94c637e0a7f56c59	14.5x1	每年每年。这个四字熟语是哪个？	m:quiz_humanities_message:c21d43e1
+94c637e0a7f56c59	14.5x1	每年每年。这个四字成语是哪个？	m:quiz_humanities_message:c21d43e1
 7a344e49e5bc46f6	2x1	雁	m:quiz_humanities_message:c22a8e10
 f84142cee99a299b	46.5x1	2003年6～7月在韩国播出的电视剧《阁楼男女》，是韩剧中首次以什么为主题的作品？	m:quiz_humanities_message:c023a136
 44a511f96530711d	9x1	日本推理作家协会奖	m:quiz_humanities_message:c23c70a8
@@ -5439,7 +5439,7 @@ be191e2defa18eda	1.5x1	Z村	m:quiz_humanities_message:c25fddbd
 d14a45e7a503aa6f	2x1	室町	m:quiz_humanities_message:c32cbb48
 9f3c0c02ad70ac86	30.5x1	名古屋惊奇美食「小仓吐司」。面包上放的是什么？	m:quiz_humanities_message:c32df044
 3d89e3da394d1e5d	3x1	众议院	m:quiz_humanities_message:c33f62e0
-c2da865b312fad17	28.5x1	穷究事物的道理，从而获得知识。这个四字熟语是？	m:quiz_humanities_message:c35cfd3e
+c2da865b312fad17	28.5x1	穷究事物的道理，从而获得知识。这个四字成语是？	m:quiz_humanities_message:c35cfd3e
 60519158bc953d85	12x1	金融时报	m:quiz_humanities_message:c36b30cf
 f6996662e82e356c	10x1	Seaside百道地区	m:quiz_humanities_message:c36d78d9
 59de96c9b2a25d50	4x1	谋杀启事	m:quiz_humanities_message:c36ee7de
@@ -5524,7 +5524,7 @@ b60bde52e2dfae79	30.5x1	「丑小鸭」长大后变成了什么？	m:quiz_humani
 0cd3b84431234075	23x1	一般认为织田信长自尽的地点是哪里？	m:quiz_humanities_message:c871b779
 4fdb4e8e486b78b9	2x1	伞寿	m:quiz_humanities_message:c924d314
 9f99cff827f26a12	4x1	动脉列岛	m:quiz_humanities_message:c967f645
-4478376cfc2c0825	27.5x1	利用恶行来揭露恶行。这个四字熟语是？	m:quiz_humanities_message:c1155a85
+4478376cfc2c0825	27.5x1	利用恶行来揭露恶行。这个四字成语是？	m:quiz_humanities_message:c1155a85
 47342354b58be3bf	17.5x1	以下哪部是2008年本屋大奖的获奖作品？	m:quiz_humanities_message:c1336ad6
 64e0f81ef3412df5	3x1	蠕虫	m:quiz_humanities_message:c2442c26
 e19092633516fc01	4x1	澄川喜一	m:quiz_humanities_message:c2568c49
@@ -5582,7 +5582,7 @@ eeb63aa734a055ca	3x1	1700年	m:quiz_humanities_message:c773962c
 8b8144a481596c7a	5x1	金属焊	m:quiz_humanities_message:c3722794
 1d13d854723149aa	4x1	空空漠漠	m:quiz_humanities_message:c3839100
 c0ef0b9cff5eca86	3x1	1400年	m:quiz_humanities_message:c3864611
-13dfce33e9423377	30.5x1	比喻只要坚持不懈地努力就能达成。这个四字熟语是？	m:quiz_humanities_message:c4313927
+13dfce33e9423377	30.5x1	比喻只要坚持不懈地努力就能达成。这个四字成语是？	m:quiz_humanities_message:c4313927
 ed87eb7ed8aafabc	25.5x1	用来拦截河流的「水坝」，用英语怎么拼写？	m:quiz_humanities_message:c5982637
 e76a6b0bbd1b4179	5x1	卡塔尔语	m:quiz_humanities_message:c6335134
 360f9c82ffd208a5	5x1	南蛮鸡	m:quiz_humanities_message:c6441458
@@ -5605,7 +5605,7 @@ bfc0d28b4855534e	5x1	爱川阿莲	m:quiz_humanities_message:ca7781bd
 a2d3a56bd5f52643	6x1	爱上女主播	m:quiz_humanities_message:caafee99
 fa573cc154cb5560	39.5x1	搞笑组合「Tutorial」的德井义实、福田充德出身于哪个都道府县？	m:quiz_humanities_message:cab4ddc8
 23c1e60eb2380c2f	1x1	沙	m:quiz_humanities_message:cab91021
-cb8208a84c2c0fe3	21.5x1	夫妻恩爱和睦。是以下哪个四字词语？	m:quiz_humanities_message:cac398a4
+cb8208a84c2c0fe3	21.5x1	夫妻恩爱和睦。是以下哪个四字成语？	m:quiz_humanities_message:cac398a4
 d3388a395cf78254	9x1	Carrousel麻纪的简称	m:quiz_humanities_message:cad8abf5
 790a6a896b775a71	3x1	措置法	m:quiz_humanities_message:cae25bec
 ec4a2f66d6c4c08b	19x1	「那霸机场」位于哪个都道府县？	m:quiz_humanities_message:caeab115
@@ -5647,7 +5647,7 @@ d6b31545e4401dbd	9x1	约瑟夫·斯大林	m:quiz_humanities_message:cc42ec20
 dc76296b75152b01	21.5x1	脱离现实的理论。这个四字成语是哪个？	m:quiz_humanities_message:cc98a70e
 4861757ca70dd498	23.5x1	越南货币「盾」（Dong）的名称由来是下列哪个？	m:quiz_humanities_message:cc2173fe
 2b7a7995684939f2	5x1	山本町公园	m:quiz_humanities_message:cc13691e
-598a76153545a7ef	25.5x1	常人意想不到的想法。这个四字熟语是哪个？	m:quiz_humanities_message:cc849745
+598a76153545a7ef	25.5x1	常人意想不到的想法。这个四字成语是哪个？	m:quiz_humanities_message:cc849745
 276ecd7e6666b875	6x1	野村集团	m:quiz_humanities_message:cca5540d
 e98bc424799997ed	2x1	征婚	m:quiz_humanities_message:ccb96446
 1e10a56b7619e18e	2x1	恶评	m:quiz_humanities_message:ccb99447
@@ -5739,7 +5739,7 @@ c02bfadc5eef7113	5x1	虎头鱼	m:quiz_humanities_message:cfb73534
 d60cf0bb5ad56974	3x1	十六茶	m:quiz_humanities_message:cfc74189
 1a955f252505d8c1	22.5x1	第52任宫崎县知事「东国原英夫」的名字怎么读？	m:quiz_humanities_message:cfced2b7
 4f52ebbd7a24973b	34.5x1	利用放电现象将同种金属接合在一起的焊接法叫什么？	m:quiz_humanities_message:cfe8e2e4
-6ce6d25f72d93e80	18.5x1	出色的意见或议论。这个四字熟语是哪个？	m:quiz_humanities_message:cfeeaaf2
+6ce6d25f72d93e80	18.5x1	出色的意见或议论。这个四字成语是哪个？	m:quiz_humanities_message:cfeeaaf2
 1fa25232c36a20d7	43x1	八代市位于熊本县，那么八千代市位于哪个都道府县？（截至2010年8月）	m:quiz_humanities_message:cff29ab9
 86f8ba5014822764	4x1	立身出世	m:quiz_humanities_message:cff606a4
 df99a34cbe159010	29x1	日语俗语「狐之子颊白」的正确含义是哪个？	m:quiz_humanities_message:cffbcb4d
@@ -5800,7 +5800,7 @@ aae7ddbb8578f45b	4x1	魑魍魉魅	m:quiz_humanities_message:d4f0c271
 021f75a77cd08151	2x1	鸡蛋	m:quiz_humanities_message:d4f1bbb6
 15abad7dcce328d0	4x1	羽田内阁	m:quiz_humanities_message:d4f67a66
 5663a3d60dbe714c	16x1	在东京都内环行的JR线路叫什么？	m:quiz_humanities_message:d04f5422
-2e5de41abccd05d0	25.5x1	再也无法重新站起来的惨败。这个四字熟语是哪个？	m:quiz_humanities_message:d4f82888
+2e5de41abccd05d0	25.5x1	再也无法重新站起来的惨败。这个四字成语是哪个？	m:quiz_humanities_message:d4f82888
 590a6d8d4f8ac231	4x1	尼克松	m:quiz_humanities_message:d4fea254
 1b905df8d0dc8196	34.5x1	人气游戏「Quiz Magic Academy」的初代机型是什么时候开始运营的？	m:quiz_humanities_message:d05a359d
 3a2a9828b6a3a423	8x1	じゅんぷうまんほ	m:quiz_humanities_message:d5b00569
@@ -5820,7 +5820,7 @@ c2f791badd90aa18	10x1	卢森堡大公国	m:quiz_humanities_message:d6b5132e
 b9cbd1048c085916	4x1	村姑娘	m:quiz_humanities_message:d6c1c945
 aef2dc4afb82ff7c	31.5x1	著名童话作家夏尔·佩罗侍奉的法国国王是谁？	m:quiz_humanities_message:d6d5e3f6
 e91994144472ce0d	6.5x1	巴拉科 奥巴马	m:quiz_humanities_message:d6dc70c8
-b4c8bad0ce5c18a7	29.5x1	变化多端，难以预测。是下列哪个四字熟语？	m:quiz_humanities_message:d6e0fa0c
+b4c8bad0ce5c18a7	29.5x1	变化多端，难以预测。是下列哪个四字成语？	m:quiz_humanities_message:d6e0fa0c
 be06ecf4103e28a4	49.5x1	动画电影《圣诞夜惊魂》中登场的、人称南瓜王的骷髅男是谁？	m:quiz_humanities_message:d6e9abf8
 4c88b62a596ffed1	11.5x1	独角仙有几条腿？	m:quiz_humanities_message:d6f3d3a5
 198cfbf331e3493b	13x1	童话「○指姬」，○中应填入？	m:quiz_humanities_message:d6f59bb3
@@ -5903,7 +5903,7 @@ b0151cd48fa01679	17.5x1	命令茶人千利休切腹的武将是谁？	m:quiz_hum
 a838f0b9c03721df	4x1	丰田通商	m:quiz_humanities_message:d79cb7d0
 80d1cb1278239ebe	1x1	袴	m:quiz_humanities_message:d84bc449
 e51709c225744f9f	25x1	小说《舞！舞！舞！》的作者是下列中的谁？	m:quiz_humanities_message:d85f1efb
-7a65fbfc678c269d	22.5x1	各种妖魔鬼怪的总称。是以下哪个四字词语？	m:quiz_humanities_message:d86a0701
+7a65fbfc678c269d	22.5x1	各种妖魔鬼怪的总称。是以下哪个四字成语？	m:quiz_humanities_message:d86a0701
 f1babe16c2ab6b02	25x1	以下哪部是「埃勒里·奎因」写的小说？	m:quiz_humanities_message:d89e9685
 cce2e6e60be61040	6x1	Fight一发	m:quiz_humanities_message:d90b0351
 9d2c99ad1b95bec3	12x1	萨克森-科堡-哥达王朝	m:quiz_humanities_message:d97dcffb
@@ -5947,7 +5947,7 @@ be0e3f0e563585d0	4x1	力励奋努	m:quiz_humanities_message:d989ae7e
 e0a7209d52254139	1.5x1	2岁	m:quiz_humanities_message:d990b925
 1846aaa67e0bbc7d	2x1	天皇	m:quiz_humanities_message:d1363eee
 ae66d9d9e5dc1498	20x1	小说《ICO -雾之城-》的作者是以下哪位？	m:quiz_humanities_message:d1846fe1
-96dda55f39075ed1	17.5x1	紧急关头。这个四字熟语是？	m:quiz_humanities_message:d1985faa
+96dda55f39075ed1	17.5x1	紧急关头。这个四字成语是？	m:quiz_humanities_message:d1985faa
 7bc38d3921d334e6	2x1	饲育	m:quiz_humanities_message:d2467b04
 349defa1cb655978	2x1	信仰	m:quiz_humanities_message:d2510c7a
 8407855da9ae9a36	29x1	独立行政法人「信息处理推进机构」是从哪个省独立出来的法人？	m:quiz_humanities_message:d2589f44
@@ -5959,7 +5959,7 @@ be4a58268c4282c7	3x1	剃った	m:quiz_humanities_message:d3921f8a
 8143c7c98527586b	1.5x1	5楼	m:quiz_humanities_message:d4726f5e
 df690c7ccf3bcef6	20x1	下列小说中，「夏目漱石」的作品是？	m:quiz_humanities_message:d4935daf
 c3aa2af3c6142cf1	4x1	魅魑魉魍	m:quiz_humanities_message:d005124c
-04d15fa014fa8b1a	25.5x1	振作精神，努力奋斗。这个四字熟语是哪个？	m:quiz_humanities_message:d5136b0e
+04d15fa014fa8b1a	25.5x1	振作精神，努力奋斗。这个四字成语是哪个？	m:quiz_humanities_message:d5136b0e
 a076f4e985f4e0a3	41.5x1	长崎县县民歌、故乡长崎县之歌《南风》的第二段歌词中出现的是？	m:quiz_humanities_message:d5642e62
 fb1b6d93a65ce548	5x1	小泉纯一郎	m:quiz_humanities_message:d6421dad
 0a6d232343cc3014	32x1	玩游戏玩得「アキタ」（腻了）。将括起来的部分写成汉字时，正确的是哪一个？	m:quiz_humanities_message:d6632ee4
@@ -5999,7 +5999,7 @@ c32c577a6bc7680f	5x1	博登湖	m:quiz_humanities_message:d528201a
 6da0ab1e6b761029	6x1	日本电影之父	m:quiz_humanities_message:d917331a
 b50a71129682eeee	9x1	Jingle Bell Samba	m:quiz_humanities_message:d1452555
 5163b83d9315c46f	4x1	涡姑娘	m:quiz_humanities_message:d2341978
-4378c993806c9cd4	31.5x1	被别的事情吸引而忘记重要的事。请问是哪个四字词语？	m:quiz_humanities_message:d5513798
+4378c993806c9cd4	31.5x1	被别的事情吸引而忘记重要的事。请问是哪个四字成语？	m:quiz_humanities_message:d5513798
 c8642eb892acb827	26.5x1	昂山素季是哪个国家的民主化运动领导人？	m:quiz_humanities_message:d6074221
 90aaf741629dd3b4	4x1	电子书籍	m:quiz_humanities_message:d7777919
 5033b5645035d1cf	14.5x1	神奈川县的县鸟是下列哪个？	m:quiz_humanities_message:d8017226
@@ -6029,7 +6029,7 @@ b874a3b124d9faf8	4x1	空前绝后	m:quiz_humanities_message:da5631dd
 cef1c82f58907184	3x1	小牧IC	m:quiz_humanities_message:da70018e
 b3c6b073016e7ce4	4x1	滨田靖一	m:quiz_humanities_message:da81471b
 b2918745bac22172	4x1	常盘公园	m:quiz_humanities_message:daa9e76c
-1c835873ceeba940	28.5x1	毫不在意他人的意见，听过就算。是下列哪个四字熟语？	m:quiz_humanities_message:daa07452
+1c835873ceeba940	28.5x1	毫不在意他人的意见，听过就算。是下列哪个四字成语？	m:quiz_humanities_message:daa07452
 9f4e6ce7729dedf2	3x1	木曾川	m:quiz_humanities_message:dab5d727
 74c0c27135872551	26x1	以下哪个冲绳方言意为「午饭」？	m:quiz_humanities_message:dad828dc
 cb3923abb06aeb86	18.5x1	冬奥会冰壶项目。选手投出的是？	m:quiz_humanities_message:dad17928
@@ -6092,7 +6092,7 @@ e7531715669bfe97	25.5x1	木村武雄在众议院议员选举中当选了几次�
 e476cdcadf22a6e0	4x1	裙子	m:quiz_humanities_message:dcbe1474
 3d4463865634b286	8x1	里约热内卢	m:quiz_humanities_message:dcc95118
 6091e586a4d381a0	7x1	墨西哥城	m:quiz_humanities_message:dcd2a083
-cf0a26c924b31265	30.5x1	做一件事达成两个目的。是哪个四字词语？	m:quiz_humanities_message:dcd26249
+cf0a26c924b31265	30.5x1	做一件事达成两个目的。是哪个四字成语？	m:quiz_humanities_message:dcd26249
 553224eae3ffb5cb	4x1	高梨政赖	m:quiz_humanities_message:dcda78b1
 6da1ebdfa45183a9	22x1	电视节目《马路须加学园》是哪家电视台制作的？	m:quiz_humanities_message:dce77bb3
 bc39f7b26d9e2ab8	22.5x1	沉没的豪华客轮「泰坦尼克号」的船籍国是？	m:quiz_humanities_message:dce86251
@@ -6290,13 +6290,13 @@ dbc77ee996d4e374	4x1	径直行情	m:quiz_humanities_message:e24bdc41
 527d5ee627b57ed3	21.5x1	世界上发行量最大的报纸是？（截至2008年）	m:quiz_humanities_message:e26c571f
 9d11bd9ab28136b4	13.5x1	一国国王及王族的总称是？	m:quiz_humanities_message:e29e8e8d
 2760cdc120aea6fc	6.5x1	4,000万台以上	m:quiz_humanities_message:e30b1b59
-451b435b6ea962a8	20.5x1	指牵强附会、诡辩。请问是哪个四字词语？	m:quiz_humanities_message:e32ba1d6
+451b435b6ea962a8	20.5x1	指牵强附会、诡辩。请问是哪个四字成语？	m:quiz_humanities_message:e32ba1d6
 2dae22bd7b38ca9d	17.5x1	法国总统是谁？（截至2010年12月）	m:quiz_humanities_message:e34fcd13
 ef9394ad6327a29b	18.5x1	有「イショク」经历的新人。用哪组汉字？	m:quiz_humanities_message:e35ce4ba
 afccf3b3567df4c4	4x1	大牟田市	m:quiz_humanities_message:e36f779c
 c193374dea37b0bf	5x1	南极	m:quiz_humanities_message:e37d27f2
 06dfba4081751745	4x1	愚公移山	m:quiz_humanities_message:e39fb8cf
-f0aae929843166b5	19.5x1	无边无际，十分辽阔。这个四字熟语是哪个？	m:quiz_humanities_message:e42d10e8
+f0aae929843166b5	19.5x1	无边无际，十分辽阔。这个四字成语是哪个？	m:quiz_humanities_message:e42d10e8
 d62f761835430cba	1x1	六	m:quiz_humanities_message:e44ff6f1
 bfc61fc7590391a4	31.5x1	津本阳的小说《下天是梦吗》中，作为主人公的战国武将是谁？	m:quiz_humanities_message:e048cd95
 33e9677417a2a746	2x1	弓道	m:quiz_humanities_message:e49a66f7
@@ -6416,7 +6416,7 @@ de379a725526c46a	4x1	かきてん	m:quiz_humanities_message:e500280b
 f565011e9fbaaa5a	37.5x1	以贸易和天主教徒之城闻名，特产有蜂蜜蛋糕、玳瑁工艺品等的城市是？	m:quiz_humanities_message:e725098c
 851a7dcc4acfd1ea	43.5x1	东京晴空塔的第一展望台将建在离地多少米的高度？（截至2010年7月）	m:quiz_humanities_message:e767551a
 9f404e88ef5f05bb	5x1	电弧焊	m:quiz_humanities_message:e846630c
-0bfbae859f3bac91	25.5x1	登上高位，扬名于世。是以下哪个四字词语？	m:quiz_humanities_message:e858874c
+0bfbae859f3bac91	25.5x1	登上高位，扬名于世。是以下哪个四字成语？	m:quiz_humanities_message:e858874c
 421c0f5815773d16	10.5x1	ひがしこくばる ひでお	m:quiz_humanities_message:e860535f
 2cc002d7d7ab57f7	3x1	染料类	m:quiz_humanities_message:e982412d
 f9d0935251891f16	26.5x1	原福冈软银鹰队选手川崎宗则的出生地是？	m:quiz_humanities_message:e2706754
@@ -6529,7 +6529,7 @@ de401abba6a38561	8x1	场边席	m:quiz_humanities_message:ee793063
 c11e8f0ad5d6bd6e	32x1	「邓丽君去世」是公元哪一年的事？	m:quiz_humanities_message:eeaf0da9
 0da7d6c1c5422e01	14.5x1	河流名「千曲川」怎么读？	m:quiz_humanities_message:eeb33de2
 213b34f30e3c95d8	24x1	以下哪所大学属于大学群「早庆」？	m:quiz_humanities_message:eeb575f4
-489ce11e9e2c74f8	26.5x1	任凭感情驱使而行动。是以下哪个四字词语？	m:quiz_humanities_message:eed11931
+489ce11e9e2c74f8	26.5x1	任凭感情驱使而行动。是以下哪个四字成语？	m:quiz_humanities_message:eed11931
 db183194d198a770	11x1	詹姆斯·布坎南	m:quiz_humanities_message:eeec1a33
 a7bfbc9195438f33	3x1	警视厅	m:quiz_humanities_message:eef8f24a
 53f29175c9190327	4x1	穆鲁阿卡	m:quiz_humanities_message:ef2def03
@@ -6558,7 +6558,7 @@ d5629e49cecdb48b	3x1	本能寺	m:quiz_humanities_message:efdf3691
 8378e6fbd0232b28	10.5x1	帕劳共和国的首都是？	m:quiz_humanities_message:efe7e282
 3a2cdaf211a3b1e5	8.5x1	go的现在进行时是？	m:quiz_humanities_message:effbd2c9
 0a21e922273967ba	10x1	温彻斯特大教堂	m:quiz_humanities_message:f0a01f72
-ba77752edb90dca5	33.5x1	从哪个角度看都很美的人。也指善于与人交往。是以下哪个四字词语？	m:quiz_humanities_message:f0a7ec69
+ba77752edb90dca5	33.5x1	从哪个角度看都很美的人。也指善于与人交往。是以下哪个四字成语？	m:quiz_humanities_message:f0a7ec69
 6acfea002d2a2ee4	2x1	纳税	m:quiz_humanities_message:f00ae22b
 e233c59d828c892a	2x1	山麓	m:quiz_humanities_message:f0b90829
 c12ae414dc5828a7	29x1	专栏作家胜谷诚彦是以下哪个团体的会员？	m:quiz_humanities_message:f0c380ac
@@ -6570,7 +6570,7 @@ f970f84b42d3b130	3x1	蚬子	m:quiz_humanities_message:f1b5f382
 3363f46c8369ed22	7x1	白领	m:quiz_humanities_message:f1c791fe
 9f8c4b85641ef6a0	9x1	高知夜来祭	m:quiz_humanities_message:f1c8881c
 a6867d0cdc4e5ba0	3x1	饱きた	m:quiz_humanities_message:f1cdaf0c
-b9c96e8248839b11	26.5x1	什么也不做，只在一旁看着。这个四字熟语是哪个？	m:quiz_humanities_message:f1e94b54
+b9c96e8248839b11	26.5x1	什么也不做，只在一旁看着。这个四字成语是哪个？	m:quiz_humanities_message:f1e94b54
 537ec6400d1f4a72	18.5x1	希腊、保加利亚等国所在的半岛是？	m:quiz_humanities_message:f1f57b1f
 48236e8b2bc0576a	5x1	佐野四郎	m:quiz_humanities_message:f2aa9d98
 628e2549d681f45a	5x1	阿拉斯加州	m:quiz_humanities_message:f2aec34f
@@ -6620,7 +6620,7 @@ e48180bfcdc3283a	32.5x1	新年菜肴「田作」又叫「ごまめ」，它是�
 557551980bec4c2f	7x1	西北太平洋海域	m:quiz_humanities_message:f7a9b7ae
 1c60c54ba6f68898	30x1	以「Rapi」（ラピィ）为吉祥物的是哪里的警察？	m:quiz_humanities_message:f7a80ca3
 e64012ff70afad77	34.5x1	2004年12月，日本汉字能力检定协会发布的「年度汉字」是？	m:quiz_humanities_message:f7ae44b5
-ff1af0e57ba9aa7c	20.5x1	未来永劫。永远的未来。是下列哪个四字熟语？	m:quiz_humanities_message:f7b43ce8
+ff1af0e57ba9aa7c	20.5x1	未来永劫。永远的未来。是下列哪个四字成语？	m:quiz_humanities_message:f7b43ce8
 ceed444caf9d4579	33x1	被认为是「世界上王室成员最多的国家」的是哪国？（截至2010年9月）	m:quiz_humanities_message:f7ca2870
 09467ef9b8bbe9a9	2x1	据威	m:quiz_humanities_message:f7d11b21
 3864ae5fcf159ec2	3x1	红薯	m:quiz_humanities_message:f07d5746
@@ -6842,7 +6842,7 @@ a22b842606f99415	16.5x1	运营羽田机场的政府部门是哪个？	m:quiz_hum
 08167fab7b30abe5	5x1	原爆圆顶馆	m:quiz_humanities_message:fbdc200a
 48f5bff4551c3a5e	43.5x1	指称新干线N700系列车车头（鼻部）形状的和制英语叫什么？	m:quiz_humanities_message:fbe1d309
 b0d26b36e235d310	33x1	为绘本《火车头弥右卫门》撰写故事的日本小说家是？	m:quiz_humanities_message:fbf2faa0
-e0648e62d0052591	26.5x1	准备周全，毫无疏漏。是下列哪个四字熟语？	m:quiz_humanities_message:fbfde342
+e0648e62d0052591	26.5x1	准备周全，毫无疏漏。是下列哪个四字成语？	m:quiz_humanities_message:fbfde342
 8b8036a6b8faecb7	12.5x1	下列哪位不是北海道出身？	m:quiz_humanities_message:fc1aa247
 69132653b36146a6	3x1	1820年	m:quiz_humanities_message:fc1b194a
 64d40d60fb325fd3	7x1	读卖新闻销售店	m:quiz_humanities_message:fc2b27a0
@@ -6891,13 +6891,13 @@ dc9444363ad888a2	54.5x1	1963年联合国通过的、旨在防止核武器拥有�
 7d58253da484c860	3x1	大津市	m:quiz_humanities_message:fdc06426
 1d06a2cc6034835b	31x1	御节料理中的「田作」（小鱼干）寄托着下列哪种愿望？	m:quiz_humanities_message:fdd8c870
 8f46dc4cba15b7cb	26.5x1	东名高速公路的起点是世田谷区的东京IC，终点是哪里？	m:quiz_humanities_message:fdde8066
-021f2a12905aacc0	29.5x1	过去没有、今后也不会再有的事。这个四字熟语是？	m:quiz_humanities_message:fdf8b035
+021f2a12905aacc0	29.5x1	过去没有、今后也不会再有的事。这个四字成语是？	m:quiz_humanities_message:fdf8b035
 281eab981d2151a2	4x1	柔内刚外	m:quiz_humanities_message:fdf1230b
 b95ac73cf673d496	6x1	韩流烩饭	m:quiz_humanities_message:fe1ffb85
 baefa67bcd3a0a8d	34.5x1	织田信长（当时名为吉法师）年幼时便成为那古野城主，当时他几岁？	m:quiz_humanities_message:fe3e38cd
 85c2f0c0d6088de5	38.5x1	以下哪个是由日本政府确认产品有效性与安全性的健康食品的名称？	m:quiz_humanities_message:fe5a5408
 be07b67e90ee584b	5x1	浅沼稻次郎	m:quiz_humanities_message:fe06ecde
-f3f2c4cc15b7d75f	21.5x1	佛的无边慈悲。是以下哪个四字词语？	m:quiz_humanities_message:fe7c645b
+f3f2c4cc15b7d75f	21.5x1	佛的无边慈悲。是以下哪个四字成语？	m:quiz_humanities_message:fe7c645b
 f400f3bf62bd2ab1	7x1	联系战略	m:quiz_humanities_message:fe8f06c4
 f1c26323f2f40cc1	4x1	沙丁鱼	m:quiz_humanities_message:fe8ff6c5
 cb582c93565b59f0	5x1	ちょうずや	m:quiz_humanities_message:fe09f53c
@@ -6922,7 +6922,7 @@ bf707b00232fdf9b	3x1	扫罗	m:quiz_humanities_message:fef93a6f
 5101de8318353741	2x1	根室	m:quiz_humanities_message:ff2c2726
 6e67b570cfda9fc7	3x1	尼康	m:quiz_humanities_message:ff5f3c9d
 43ba5ff8996d97c2	25x1	以下哪个国家用汉字写作「南阿弗利加」？	m:quiz_humanities_message:ff6cafbb
-895156a0f3ef4a31	23.5x1	谨慎地思考并作出判断。请问是哪个四字词语？	m:quiz_humanities_message:ff7f8612
+895156a0f3ef4a31	23.5x1	谨慎地思考并作出判断。请问是哪个四字成语？	m:quiz_humanities_message:ff7f8612
 43fdbbfbe1a76afb	11x1	欢迎来到东莫村	m:quiz_humanities_message:ff8bd55c
 5e8734f323b03f3d	25.5x1	入选关东车站百选的「三轩茶屋站」位于哪个都道府县？	m:quiz_humanities_message:ff08c37e
 751a0d7fd68a36b8	22x1	日本大企业「普利司通」的创始人是谁？	m:quiz_humanities_message:ff14f335

@@ -114,7 +114,7 @@
 - 占位符、标签、控制符（第 5 节）。
 - 型号和代号：TS32-MFs、A.J.T.F.、AEGiS（i 小写）、E／G／H／F 属性字母、/T、/B、Mk2、AKs。
 - 官方就用英文的词：Actress、VICE、Alice Gear、Another、Outland、SIN、PickUp、Enigma、Stellar、Factor。
-  - Actress 不加复数 s：アクトレスたち → Actress们。汉字「女優」是普通词，译「女演员」。
+  - Actress 不加复数 s：アクトレスたち 泛指时写 Actress，确指一群人才写 Actress们。汉字「女優」是普通词，译「女演员」。
 - 难度 NORMAL、HARD、EX HARD、VERYHARD。
 - 网址、网页通信用的字符串（在 `denylist.tsv` 里）。
 - 排序用读音。角色名上方的注音（RUBY）写罗马字：Hirasaka Yotsuyu。

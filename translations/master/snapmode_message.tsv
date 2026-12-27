@@ -22,7 +22,7 @@ f55018b22d684d62	4x1	黑白	m:snapmode_message:53ef4ef8
 669d084811609efa	6x1	胶片颗粒	m:snapmode_message:75b99436
 1c368bd4952f4649	3x1	怀旧棕	m:snapmode_message:75f13048
 aac6734583123b1c	8x1	颜色预设	m:snapmode_message:179faf27
-c164897a854c7540	12x2	因判定为联动内容\n不属于拍摄活动的对象	m:snapmode_message:498b40be
+c164897a854c7540	12x2	判定为联动内容，\n不属于拍摄活动的对象	m:snapmode_message:498b40be
 2470de3d8292743d	{0} 8.5x1	已删除 {0}	m:snapmode_message:3888f15e
 a4fbb9ba1998aad0	3x1	色差	m:snapmode_message:38098e11
 f54202b90ff8554d	3x1	暗部	m:snapmode_message:067601a4

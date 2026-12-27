@@ -63,7 +63,7 @@ d37ebfa0d4f8a177	\\@ 6x3	    我很中意You们\\@\\n    	s:actress_044001:61
 f8b33b31a6189a9d	\\@ 8x3	    But！这一切都得You们两个\\@\\n    	s:actress_044001:64
 385c9b26c2250d47	\\@ 9x2	    愿意认可我才行\\@\\n    	s:actress_044001:65
 6833f672d3e11115	\\@ 13x3	    OK！那么，我就祈祷有个好结果啦！\\@\\n    	s:actress_044001:66
-83123288bc33f5ea	\\@ 8x3	    人们都叫我，帝国中野的保安官……\\@\\n    	s:actress_044002:1
+83123288bc33f5ea	\\@ 8x3	    人们都叫我，帝国中野的警长……\\@\\n    	s:actress_044002:1
 ea916e75f69b20be	\\@ 7x3	    HEY！中野到底谁才是In da House？\\@\\n    	s:actress_044002:2
 c39fe5cfc3822776	\\@ 7x2	    来分个高下吧，Do or Die！\\@\\n    	s:actress_044002:3
 b99eafcb74ca8cce	\\@ 7x2	    有种拔枪试试，Four Five\\@\\n    	s:actress_044002:4
@@ -94,7 +94,7 @@ fd8a3c632e339e2e	\\@ 11x3	    而且Boss也再三叮嘱，\\n要我好好照顾Y
 e2de4cbcc1910866	\\@ 12x3	    不过多亏雪莉加入～真的帮了大忙哦☆\\@\\n    	s:actress_044002:31
 0872f2ce2dd263e2	\\@ 12x3	    Feel so good！雪莉真是够\\ndope，My sis YO！\\@\\n    	s:actress_044002:32
 f26fefae79ea543f	\\@ 5x1	    Thanks！\\@\\n    	s:actress_044002:33
-9b71c0b1b4a2efdf	\\@ 14x3	    既然雇了我，我就打算以帝国中野保安\\n官的身份，赌上一切去战斗！\\@\\n    	s:actress_044002:34
+9b71c0b1b4a2efdf	\\@ 14x3	    既然雇了我，我就打算以帝国中野\\n警长的身份，赌上一切去战斗！\\@\\n    	s:actress_044002:34
 ab4dc695b8a257c4	\\@ 9x2	    那个～不好意思，我是中丸设备的～\\@\\n    	s:actress_044002:35
 f12045002d6773b2	\\@ 9x3	    来～啦～我是江古田的偶像，桃歌酱～☆\\@\\n    	s:actress_044002:36
 86f4de4193ba0e6a	\\@ 8x3	    咦咦～请问～有什么事吗～？\\@\\n    	s:actress_044002:37
@@ -137,7 +137,7 @@ af021a9298e59d54	\\@ 14x3	    中野会破产也好，Boss卷款逃走\\n也好�
 0361d85cc6a6e74a	\\@ 10x1	    话是这么说啦～……\\@\\n    	s:actress_044002:75
 187d6cd62adf32a5	\\@ 10x3	    首先得把Boss找出来！理由之后再问他\\@\\n    	s:actress_044002:76
 a30086932a59a6d4	\\@ 11x3	    HEY！要是犯人就是Boss！\\n到时候该怎么办YO\\@\\n    	s:actress_044002:77
-78cb0d05dd1cb244	\\@ 8x3	    到那个时候，身为帝国中野\\n的保安官，我就……\\@\\n    	s:actress_044002:78
+78cb0d05dd1cb244	\\@ 8x3	    到那个时候，\\n身为帝国中野的警长，我就……\\@\\n    	s:actress_044002:78
 74774bacf9e0b422	\\@ 7x2	    雪莉？你怎么了？\\@\\n    	s:actress_044002:79
 464fa581c23350a2	\\@ 9x1	    No problem！\\@\\n    	s:actress_044002:80
 e09cdaee5ead4a18	\\@ 11x3	    帝国中野的和平，由我来守护！\\@\\n    	s:actress_044002:81
@@ -223,7 +223,7 @@ c60e2e9588dc1c62	\\@ 12x2	    「世界上最悲伤的事，\\n<blank>「</blank
 4be9cad49688e3ff	\\@ 16x3	    「背叛与被背叛的事实，\\n<blank>「</blank>会永远折磨着人的心，\\n<blank>「</blank>那是非常悲伤的」\\@\\n    	s:actress_044004:5
 490bcfb034e4d387	\\@ 12x3	    「所以，你绝对不可以，\\n<blank>「</blank>做出背叛别人的事」\\@\\n    	s:actress_044004:6
 f18400d1f43a56de	\\@ 8x3	    「你要憎恨不义，\\n<blank>「</blank>陪伴在人们身边，\\n<blank>「</blank>成为太阳！」\\@\\n    	s:actress_044004:7
-e55bfb3b46f3e698	\\@ 9x3	    没错，这就是我立志成为\\n保安官的理由……\\@\\n    	s:actress_044004:8
+e55bfb3b46f3e698	\\@ 9x3	    没错，这就是我立志成为\\n警长的理由……\\@\\n    	s:actress_044004:8
 fe52bf6dbad80415	\\@ 11x2	    Ooh，雪莉的爸爸，\\n到底经历过什么YO……\\@\\n    	s:actress_044004:9
 5abdda1de26df2c1	\\@ 13x3	    从主席和现场的对立，\\n头牌之间风格与理念的分歧开始——\\@\\n    	s:actress_044004:10
 e65a261ec57247d0	\\@ 12x2	    接着是争抢海外外援的泥沼挖角战\\@\\n    	s:actress_044004:11
@@ -244,7 +244,7 @@ e9ab65b4956573c7	\\@ 7x3	    真是的，这次又在打什么坏主意？\\@\\n
 2a73637298321fea	\\@ 10x3	    才～没～有～呢～人家才\\n没打什么坏主意嘛\\@\\n    	s:actress_044004:27
 04f1fcfe86b646ba	\\@ 12x3	    可是这个，还给社长悬赏１０万美元——\\@\\n    	s:actress_044004:28
 a98ed6ff6afa71e3	\\@ 9x3	    喂，你们几个，这笔赏金真的会给吗？\\@\\n    	s:actress_044004:29
-dbd2a381a2fbe459	\\@ 8x3	    Of course！保安官从不撒谎\\@\\n    	s:actress_044004:30
+dbd2a381a2fbe459	\\@ 8x3	    Of course！警长从不撒谎\\@\\n    	s:actress_044004:30
 e6bd31a702de7cc5	\\@ 11x3	    那我就帮你们把他带来吧，\\n死活不论对吧？\\@\\n    	s:actress_044004:31
 f853b8ffcafad434	\\@ 8x2	    YES！死活都无妨YO！\\@\\n    	s:actress_044004:32
 f36d0a7f1c0b1bb5	\\@ 10x3	    喂～～～！雪莉和弥生都在说什么呢～\\@\\n    	s:actress_044004:33
@@ -288,7 +288,7 @@ bbe35cc5c7672a19	\\@ 11x3	    社长～～～！真是的～你在做什么呀�
 8a337f30aeceb9f8	\\@ 6x1	    诶～～～！\\@\\n    	s:actress_044004:72
 eab68df9ffb25b2d	\\@ 7.5x2	    Freeze！Don't move！\\@\\n    	s:actress_044005:0
 98b0edd7b8270508	\\@ 12x2	    Too much pain啊，Boss……\\@\\n    	s:actress_044005:1
-c2cd2debf06770b2	\\@ 12x3	    But！我是帝国中野的保安官！\\@\\n    	s:actress_044005:2
+c2cd2debf06770b2	\\@ 12x3	    But！我是帝国中野的警长！\\@\\n    	s:actress_044005:2
 4451b5688cf8d7a9	\\@ 8x3	    从看到桃歌和弥生的tears的那一刻起\\@\\n    	s:actress_044005:3
 543bc84b522b230d	\\@ 8x3	    我就做好了，会变成这样的觉悟……\\@\\n    	s:actress_044005:4
 dd07ee45af031d28	\\@ 9x2	    不行～！不可以啊，雪莉\\@\\n    	s:actress_044005:5
@@ -341,11 +341,11 @@ a8384581522914e4	\\@ 8x3	    有了这间事务所，\\nYou们一定能更加活
 ede2a91c90e63a90	\\@ 11x2	    诶？怎、怎么了啊\\@\\n    	s:actress_044005:54
 7c1ba8becc19a46b	\\@ 11x1	    Wait，Wait……\\@\\n    	s:actress_044005:55
 f1ff7573e2ef6d5b	\\@ 11x3	    Boss也是我的雇主，\\n我却怀疑他，还对他开了枪\\@\\n    	s:actress_044005:56
-7b4879517ae79828	\\@ 15x3	    这样的我已经没有资格做\\n帝国中野的保安官了……\\@\\n    	s:actress_044005:57
+7b4879517ae79828	\\@ 15x3	    这样的我已经没有资格做\\n帝国中野的警长了……\\@\\n    	s:actress_044005:57
 e920022f7dc9545c	\\@ 11x3	    说什么呢YO，那种枪开多少次都没关系YO\\@\\n    	s:actress_044005:58
 ee411ca58d37ab3f	\\@ 9x3	    No……我把指尖对准Boss的那一瞬间……\\@\\n    	s:actress_044005:59
 d16f4d846c06e3a5	\\@ 9x3	    因为太憎恨背叛，\\n我的心中确实有了杀意……\\@\\n    	s:actress_044005:60
-ca340cfb4829715d	\\@ 14x3	    Oh my god，一想到如果那是真枪……\\n我作为保安官，完全不合格\\@\\n    	s:actress_044005:61
+ca340cfb4829715d	\\@ 14x3	    Oh my god，一想到如果那是真枪……\\n我作为警长，完全不合格\\@\\n    	s:actress_044005:61
 8afa51189124ceeb	\\@ 11x3	    要、要这么说的话，\\n桃歌酱简直就是一团杀意哦☆\\@\\n    	s:actress_044005:62
 9e73ddea897d62e8	\\@ 7x2	    Thanks，桃歌、弥生\\@\\n    	s:actress_044005:63
 cf4535929832ba59	\\@ 14x3	    But……现在的我，\\n还当不了You们的太阳……\\@\\n    	s:actress_044005:64

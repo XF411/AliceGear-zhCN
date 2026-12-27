@@ -17,7 +17,7 @@ dac10b616e01b727	4.5x1	AEGiS通行证	m:gem_shop_message:88ec00b1
 63a2e490b73d2aaa	{0} {1} 4x1	{0}  {1}个	m:gem_shop_message:895de735
 aa920e1b94879181	7x1	克拉×102	m:gem_shop_message:2590a01f
 6881986726afa51a	14x1	感谢您的购买	m:gem_shop_message:5086f1f1
-8ee0bfff47fd1c68	11x2	有购买正在等待批准，\n无法进行新的购买	m:gem_shop_message:6587ce49
+8ee0bfff47fd1c68	11x2	已有一笔购买正在等待批准，\n暂时无法再次购买	m:gem_shop_message:6587ce49
 0a89756efe3d760d	3x1	赠品	m:gem_shop_message:8161bc4f
 4fca75a0753032a7	15x1	发生了原因不明的错误	m:gem_shop_message:72712b5b
 dbc41c5611ac836f	18x3	之前的购买尚未完成\n请在选项画面的「完成购买处理」中\n完成购买	m:gem_shop_message:97201fdc

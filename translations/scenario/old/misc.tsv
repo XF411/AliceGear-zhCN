@@ -54,8 +54,8 @@ fe54dbd00d8ee157	5x1	选择角色	s:minigame_BreakingTiles:15
 df61457989cc41db	5x1	设为自动	s:minigame_DOA:9
 8dd8625ec1865bba	5x1	镜头位置	s:minigame_DOA:17
 e2ab4e49062df01a	\\@ 3x1	    测试\\@\\n    	s:minigame_HitokoeDemo:0
-d78edc1e57d40256	9x1	本垒打大赛	s:minigame_Homerun:0
-bc06d4c429792826	7x1	本垒打次数	s:minigame_Homerun:3
+d78edc1e57d40256	9x1	全垒打大赛	s:minigame_Homerun:0
+bc06d4c429792826	7x1	全垒打次数	s:minigame_Homerun:3
 1413f3052452609a	6x1	外角球	s:minigame_Homerun:17
 546588a193a399e6	2.5x1	魔球1	s:minigame_Homerun:21
 282a6d93be8dda80	2.5x1	魔球2	s:minigame_Homerun:22

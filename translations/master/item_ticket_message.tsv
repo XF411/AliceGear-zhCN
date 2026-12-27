@@ -1,6 +1,6 @@
 h	sig	zh	ctx
 8ab5964c9d18bd2d	18.5x4	可在复刻活动兑换所 回归\n使用。\n※2/9（一）14:59后将按礼节令×5\n　进行转换	m:item_ticket_message:0acc3045
-a9cba852c38e8e50	17x3	里面装有Actress们的服装。\n至于装了什么，\n打开后才能揭晓。	m:item_ticket_message:0b360073
+a9cba852c38e8e50	17x3	里面装有Actress的服装。\n至于装了什么，\n打开后才能揭晓。	m:item_ticket_message:0b360073
 77f529ae06c5e4eb	17x5	2025年5月\n可在竞速文鸟皮皮 饰品抽卡中\n使用的勋章。\n※6/16（一）14:59后将按金币×100\n　进行转换	m:item_ticket_message:0cfe1c99
 2cbbee5a6aa0e6af	8x1	璀璨兑换券	m:item_ticket_message:0efbfb8d
 c0630f844b40c2cd	9x1	塑料勋章	m:item_ticket_message:0f01cbbb
@@ -18,7 +18,7 @@ bbf23460058bb260	9x1	BU选拔点	m:item_ticket_message:2c7bd664
 3bd5d502ea7f6150	20x3	2020年「盛夏的ZUNTATA祭\n～来自睦海的紧急联络～」中获得的勋章。\n可在担担抽卡中使用。	m:item_ticket_message:2e5d5faf
 5f9bcf0b27a219da	7x5	2023年\n强袭魔女\n联动活动中\n获得的券	m:item_ticket_message:2fef7cd8
 57735e9b9414f432	9x3	可在复刻活动兑换所\n月光\n使用	m:item_ticket_message:3ca0e300
-4a79c36af84fd177	17.5x3	2018年「代理队长攻击手薰子！\n外传 梦幻真理」中获得的券。\n可在Pompom抽卡中使用。	m:item_ticket_message:3ce8f041
+4a79c36af84fd177	17.5x3	2018年「代理队长攻击手薰子！\n外传 梦幻真理」中获得的券。\n可在花球抽卡中使用。	m:item_ticket_message:3ce8f041
 694c76c36c86955e	19x2	收集后可用于特别选拔的券。\n※11/24（周一）14:59消失	m:item_ticket_message:03ecd7e5
 3376c127a969fa3b	8x1	邀约券/Dolls	m:item_ticket_message:4ac5bf7f
 aa0a727435d84b8a	9x3	2025年5月\n可在黄金饰品抽卡中\n使用的券	m:item_ticket_message:4aec453e
@@ -61,11 +61,11 @@ c699951845192112	5x1	Zero勋章	m:item_ticket_message:38df3b89
 aa816cba131d8cb6	9x3	2026年5月\n可在黄金饰品抽卡中\n使用的券	m:item_ticket_message:52c551a5
 9886712a0ddb8c7b	9x3	可在复刻活动兑换所\n璀璨\n使用	m:item_ticket_message:59a3dae6
 8bb5fa4f0d817e3c	16x3	可在复刻活动服装兑换所\n使用。\n※将于2/6（四） 14:59消失	m:item_ticket_message:62b9cccb
-2432d25725aec24c	10x3	猎头自选\n星探\n中可使用的点数	m:item_ticket_message:64c3f356
+2432d25725aec24c	10x3	可在\n猎头自选选拔\n中使用的点数	m:item_ticket_message:64c3f356
 647a58bcd8613326	18.5x4	2026年2月\n可在节分 鬼角抽卡中使用的豆子。\n※2/27（五）14:59后将按解析电池×1\n　进行转换	m:item_ticket_message:69df4788
 95b47acfdeedac6b	18x3	可在2023年赞助播出眼镜抽卡中使用的\n赞助商。\n※将于5/15（一）14:59消失	m:item_ticket_message:69fd257f
 db2d96e5c1df7504	20x5	2024年4月「Code Geass 反叛的鲁路修\n联动活动」中获得的勋章。\n可在ZERO面具抽卡中使用。\n※5/24（五）14:59后将按金币×3000\n　进行转换	m:item_ticket_message:71f65313
-c43a630d3efcfdaf	7x1	Pompom辅助券	m:item_ticket_message:75c198db
+c43a630d3efcfdaf	7x1	花球辅助券	m:item_ticket_message:75c198db
 f44402d5fb1f390e	7x4	2026年2月\n可在节分\n鬼角抽卡中\n使用的豆子	m:item_ticket_message:77ae0e79
 caa9da9f71964724	5.5x1	SW抽卡券R	m:item_ticket_message:78b75db3
 fdc1c5a647a3f711	8x1	水滴券	m:item_ticket_message:87ab4006
@@ -113,7 +113,7 @@ d2a4c6c7f8f93ca0	8x1	EX饰品券	m:item_ticket_message:556072e0
 6ebf17d23f240e43	19.5x3	收集后可用于特别选拔的券。\n※9/24（周三）14:59后，\n　将转换为饰品券×1	m:item_ticket_message:1159780b
 58653e8ed8bf1ab8	9x5	2019年\n强袭魔女联动\n想要归去的天空中\n获得的券	m:item_ticket_message:8890713b
 78c9816f50eb8f81	17.5x5	2023年9月\n可在伊吕波薯 加拿大水獭抽签中\n使用的抽签券。\n※11/7（二）14:59后将按金币×500\n　进行转换	m:item_ticket_message:8922524c
-e3652e464ed764aa	8x3	装有Actress们\n服装的服袋	m:item_ticket_message:15474982
+e3652e464ed764aa	8x3	装有Actress\n服装的服袋	m:item_ticket_message:15474982
 53f3b6ecc97f29a3	19x2	收集后可用于特别选拔的券。\n※将于5/12（二）14:59消失	m:item_ticket_message:26878839
 b0656da235615f19	6.5x1	邀约券/SW	m:item_ticket_message:58701091
 6d8739b48dcfad8f	7.5x1	邀约券/GKPD	m:item_ticket_message:65103921
@@ -124,8 +124,8 @@ b0656da235615f19	6.5x1	邀约券/SW	m:item_ticket_message:58701091
 8d11fcca4f17aa70	13.5x5	可在1次免费 SW 泳装服袋选拔\nvol.1 中使用。\n※9/24（三） 15:00后将按\n　饰品券×1\n　进行转换	m:item_ticket_message:a0c5f8ce
 f8e34a9176c2e2a1	8x1	复刻饰品兑换券	m:item_ticket_message:a4f23306
 b3db21fb9ebb9c0c	19.5x5	2020年3月「死或生 Xtreme\nVenus Vacation × 机甲爱丽丝\n联动」纪念服袋。\n可在快乐泳装服袋选拔中使用。\n※4/14（二）14:59后将无法使用	m:item_ticket_message:a9e51f6e
-760867c34e4b9e56	17x3	装有Actress们服装的\n人气服袋。至于装了什么，\n打开后才能揭晓。	m:item_ticket_message:a13fc8f8
-bc9f2b0330e459ac	19.5x2	★4角色必得星探5周年版可使用1次的券	m:item_ticket_message:a70de424
+760867c34e4b9e56	17x3	装有Actress服装的\n人气服袋。至于装了什么，\n打开后才能揭晓。	m:item_ticket_message:a13fc8f8
+bc9f2b0330e459ac	19.5x2	★4角色必得选拔 5周年版\n可使用1次的券	m:item_ticket_message:a70de424
 704f587c77dd7fa6	5x1	猫咪勋章	m:item_ticket_message:a5080330
 d3e6055bbfef1cb6	7x5	2025年\n强袭魔女\n联动活动中\n获得的券	m:item_ticket_message:aa33320d
 4b6e3fb0f3f727ba	8x4	1次免费 SW\n泳装服袋选拔\nvol.2\n中可使用	m:item_ticket_message:ac011ed1
@@ -133,7 +133,7 @@ d3e6055bbfef1cb6	7x5	2025年\n强袭魔女\n联动活动中\n获得的券	m:item
 237d670d3d2fffc9	9x1	复刻精选券	m:item_ticket_message:ae4cea84
 6bb8af59c5593e2a	4.5x1	100硬币	m:item_ticket_message:afb6dab2
 460396293849ad9c	18x2	可以缩短贝壳解析等待时间的\n神奇电池。	m:item_ticket_message:b38a6716
-5bcc761954752556	9.5x4	★4角色必得\n星探\n5周年版\n可使用1次的券	m:item_ticket_message:b97cadd5
+5bcc761954752556	9.5x4	★4角色必得\n选拔\n5周年版\n可使用1次的券	m:item_ticket_message:b97cadd5
 3cd585995fd8c70f	21x5	2025年8月「强袭魔女\n×机甲爱丽丝联动活动」\n中获得的券。可在活动抽卡中使用。\n※9/30（二）14:59后将按金币×501\n　进行转换	m:item_ticket_message:b4427bfc
 bb6cdb218b661ace	7x4	2020年3月\nDOAXVV×\n机甲爱丽丝联动\n纪念服袋	m:item_ticket_message:b794569f
 7119aeff683cd815	13.5x5	可在1次免费 SW 泳装服袋选拔\nvol.2 中使用。\n※9/24（三） 15:00后将按\n　饰品券×1\n　进行转换	m:item_ticket_message:b2705720
@@ -142,7 +142,7 @@ bb6cdb218b661ace	7x4	2020年3月\nDOAXVV×\n机甲爱丽丝联动\n纪念服袋	
 df63644aaefe252d	5x1	SW抽卡券	m:item_ticket_message:bd03755c
 6af59ba7cea3614d	8x4	1次免费 SW\n泳装服袋选拔\nvol.1\n中可使用	m:item_ticket_message:beb4b13f
 6137ef3bd0dbcb63	20x4	2026年10月\n可在眼镜日饰品抽卡中使用的券。\n※10/26（一）14:59后将按金币×100\n　进行转换	m:item_ticket_message:bedec089
-7fac01aaa49c9ec9	10x3	装有Actress们\n服装的人气服袋	m:item_ticket_message:bf4e8109
+7fac01aaa49c9ec9	10x3	装有Actress\n服装的人气服袋	m:item_ticket_message:bf4e8109
 c8dcaff29c9405db	7x1	水獭抽签券	m:item_ticket_message:c00b3ad6
 aa69763392526db2	19x4	2025年万圣节中获得的糖果。\n可用于万圣节抽卡。\n※11/11（周二）14:59后，解析电池×1\n　进行转换	m:item_ticket_message:c3d68f03
 46d0d8ee7bfed201	7.5x1	邀约券/EXGV	m:item_ticket_message:c5a72828

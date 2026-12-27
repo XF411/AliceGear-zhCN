@@ -23,7 +23,7 @@ ea8edacc6260b78d	9.5x1	饰品 vol.13	m:gacha_message:0ba5eef0
 7bdef73ef0a47aa9	18x1	克拉商店 反照兔女郎 早鸟优惠	m:gacha_message:0c9c4fcf
 d379e1304d134b2c	12.5x1	卯兔 饰品自选	m:gacha_message:0c33bb88
 448554f724cbb489	6x3	琴村 朱音的\n服装\n3件套装	m:gacha_message:0c54b1a6
-aa0d5e45c6110034	15x1	5.5周年纪念 必得1名★4普通	m:gacha_message:0ca48e90
+aa0d5e45c6110034	15x1	5.5周年纪念 必得1名★4普通型	m:gacha_message:0ca48e90
 8db9340312aadc2b	13.5x1	AEGiS运动衫精选 vol.1	m:gacha_message:0cb66170
 3ada281238b9f011	13x1	克拉商店 便服 早鸟优惠	m:gacha_message:0cbe2d38
 52b2a869c59d3a6b	{0} 18x1	{0}Another PickUp 仁纪藤奏/云耀	m:gacha_message:0cca3758
@@ -102,7 +102,7 @@ fd53b31cd10cf9f0	{0} 11.5x1	{0}眼镜日 文嘉＆美幸	m:gacha_message:1c0967c
 66f21ebc655dff04	{0} 12.5x1	{0}东京偶像计划 EX选拔	m:gacha_message:1cab33e2
 aee3ecb37261a8b8	{0} 12x1	{0}Another 山野薰子/玄妙	m:gacha_message:1cc4ea33
 78f3858bda6e7643	10.5x1	成子坂饰品 vol.1～3	m:gacha_message:1cc80593
-7a6ccbb419201e06	{0} 10x1	{0}普通Actress	m:gacha_message:1cce897f
+7a6ccbb419201e06	{0} 10x1	{0}普通型Actress	m:gacha_message:1cce897f
 817c8e83d8267d95	7x1	礼包2020	m:gacha_message:1ccf8d8e
 fadb7db6bccd8d76	{0} 5x1	{0}节分	m:gacha_message:1cdf6591
 649219973cd5c44c	23x1	喂，小看Actress可是会见到地狱的啊？	m:gacha_message:1d0beeee
@@ -127,7 +127,7 @@ cf92193dde11aa72	20x3	「艾拉·伊尔玛塔·尤蒂莱南」\n「索穆斯空�
 13938603d80faf6a	13x1	赛车女郎精选 vol.1	m:gacha_message:1e03ce9e
 dac48de106f1e5cb	29x1	也罢，我就收下吧……在贵官眼里，我的评价就只有这种程度？	m:gacha_message:1e8f6704
 287599f599ba9f1d	14x1	克拉商店 居家服 早鸟优惠	m:gacha_message:1e29e021
-c6d5e17366e73466	19x1	动画纪念 普通★4 比良坂夜露 必得	m:gacha_message:1e11217e
+c6d5e17366e73466	19x1	动画纪念 ★4普通型 比良坂夜露 必得	m:gacha_message:1e11217e
 4f9072f0ec9617bd	11x1	艾玛·A 饰品自选	m:gacha_message:1e41325f
 748572a6de856eb0	17x1	我本来没打算这样的嘛	m:gacha_message:1e58008c
 1993a6229807d234	26x1	队长送的礼物，我非常高兴。我会好好珍惜的！	m:gacha_message:1ea95757
@@ -245,7 +245,7 @@ e59ff62e56707782	{0} 13.5x1	{0}战力增强PickUp 电击	m:gacha_message:3cba7c9
 540840dc2ed99de7	{0} 10x1	{0}煌上花音＆国枝诗穗	m:gacha_message:3dafa3a3
 fa3fad14b1cf07f6	6.5x3	神宫寺 真理的\n服装\n3件套装	m:gacha_message:3dbcab3b
 e414892d705b5b0d	10x3	【早鸟】新登场的\n竞速泳装\n2件套装	m:gacha_message:3dd3755d
-81fa8bcc6076e061	28x3	「传奇 飞行员 伊亚·雷托纳，前来就任」\n「我们是为战斗开发的量产人型通用AI终端」\n「这是作战参加请求，请确认」	m:gacha_message:3df41bfe
+81fa8bcc6076e061	28x3	「传奇 飞行员 伊亚·雷托纳，前来就任」\n「我们是为战斗开发的量产人型通用AI终端」\n「申请参加作战，请您确认」	m:gacha_message:3df41bfe
 d4b5d83ab9b9e29c	13.5x1	女服务生精选 vol.19	m:gacha_message:3e1d87df
 8d341c9a8b18a839	{0} 12x1	{0}强袭魔女	m:gacha_message:3e2a1223
 34b0bb95792537a7	39x1	承蒙关照，我是内里亚实验室的韭井加奈。请多多关照～	m:gacha_message:3e06cf3b
@@ -263,8 +263,8 @@ a311bbde5bd52df3	24.5x3	「我是宫南 光～！请～多关照～！」\n「�
 697cfdf6f52104a2	{0} 12x1	{0}桃学1年级生 PickUp	m:gacha_message:3f2442bb
 2f83c53141a1d737	19.5x1	年末中野巨奖梦 饰品自选	m:gacha_message:3f3322b9
 9e7117b3fbd119a4	16x1	我说不定又变强了	m:gacha_message:3f05979c
-b3b61d8f0c6b1067	{0} 5x1	{0}战斗教练	m:gacha_message:3f06204c
-faf58b6410c17023	30x1	传奇拉开序幕，胜利是送你的礼物。藤野弥生…a.k.a.王牌	m:gacha_message:3fa8add8
+b3b61d8f0c6b1067	{0} 5x1	{0}战斗训练	m:gacha_message:3f06204c
+faf58b6410c17023	30x1	传奇拉开序幕，胜利是送你的礼物。藤野弥生…a.k.a.Ace	m:gacha_message:3fa8add8
 ea2a4019051750f8	16x1	新维多利亚精选 vol.2	m:gacha_message:3fb6f841
 7db9e816e598fcdb	12x1	收到礼物，好高兴……	m:gacha_message:3fd2f014
 754071007dd7dacf	{0} 18x1	{0}Another PickUp 一条绫香/英俊	m:gacha_message:3ff240e2
@@ -434,7 +434,7 @@ bc8ce062f9f0e128	23x1	队长送给我的……好高兴，呵呵呵	m:gacha_mess
 6136365b3a1db751	7x1	成果相当不错	m:gacha_message:6dd24ca8
 399ba2661d95cdaf	16.5x1	克拉商店 SW 周年纪念礼服V	m:gacha_message:6deb3616
 5639fe1002a4848c	16x1	每周免费4次 四倍阳光选拔	m:gacha_message:6df195be
-4fc408ed6e480fc3	22x1	动画纪念 普通★4 丽塔·亨舍尔 必得	m:gacha_message:6e7bd5f1
+4fc408ed6e480fc3	22x1	动画纪念 ★4普通型 丽塔·亨舍尔 必得	m:gacha_message:6e7bd5f1
 40040c3d119ca7b7	32x1	我是桑妮亚·利特维亚克……是夜战魔女。请多关照	m:gacha_message:6e8e7905
 dff14dc761d91904	12.5x2	九炉铁 悠都的服装\n3件套装	m:gacha_message:6e8f1f7e
 7027a1df3acaf515	25x3	「我是特殊灾害对策机构EXCEEDS的队员，久濑 诗奈」\n「后方支援也请交给我」\n「状态不错！继续加油吧！」	m:gacha_message:6e9d1030
@@ -519,7 +519,7 @@ dd2822e6b1dc4665	{0} 8x1	{0}舞＆维吉尼亚	m:gacha_message:7f2a8398
 07355e28142e0fd5	{0} 18x1	{0}Another PickUp 须贺乙莉/仰望	m:gacha_message:7f4c2481
 e7dcd7f3c0d41ee0	29x3	「应远方同胞所求，奔赴…异邦之地吧」\n「我要超越我自己！」\n「来，请尽情观赏」	m:gacha_message:7f5acfd7
 68e3f84e17558d76	19.5x1	克拉商店 强袭魔女	m:gacha_message:7f5e99f8
-b0773f48db31853d	16x1	普通★4必得选拔 ver.重力	m:gacha_message:7f7dd705
+b0773f48db31853d	16x1	★4普通型必得选拔 ver.重力	m:gacha_message:7f7dd705
 cfb793157e725e3b	10.5x2	凤 加纯的服装\n3件套装	m:gacha_message:7f328a31
 7db11daff9b351f0	19.5x1	免费10+1连 夜露＆枫双PickUp	m:gacha_message:7f443a50
 54a2a0ab67d6cf2a	6x3	乐华 明瑠的\n服装\n3件套装	m:gacha_message:7ff67220
@@ -545,7 +545,7 @@ c937148c8f32a1dc	{0} 13x1	{0}战力增强 冷冻 妮娜＆司	m:gacha_message:8b
 a7688d1fa8b1385f	{0} 13x1	{0}年末中野巨奖梦	m:gacha_message:8bb684aa
 281e5566f7fa66c2	6.5x3	桑蒂·R的\n服装\n3件套装	m:gacha_message:8bb95633
 0264bd02ebab256e	14x1	AEGiS运动衫精选 vol.16	m:gacha_message:8bc9c592
-e2e6c3c29e54b9ed	{0} 11.5x1	{0}红莉栖＆铃羽 普通	m:gacha_message:8c0ace33
+e2e6c3c29e54b9ed	{0} 11.5x1	{0}红莉栖＆铃羽 普通型	m:gacha_message:8c0ace33
 62166043e03f47af	{0} 18.5x1	{0}初音未来【ORBIT】＆初音未来【胡蝶】	m:gacha_message:8c28acc4
 6c17b8fcc373f4dd	14x1	AEGiS运动衫精选 vol.12	m:gacha_message:8ca4018b
 c7816186a242d0e3	8.5x1	[D]宫藤芳佳套组	m:gacha_message:8cbabbaf
@@ -655,7 +655,7 @@ d366dd0ff92d50d9	16.5x3	「桃荫学园综合高中夏服」2件套组\n\n小芦
 183fadafe156eecb	18x1	连、连我自己都吓了一跳……	m:gacha_message:9e083ce1
 16e158f8ed95dcb3	16.5x1	年末战士工匠 饰品自选	m:gacha_message:9e831de0
 952f2d5f435cad44	11.5x1	尾长晶乃 饰品自选	m:gacha_message:9e5352a4
-c89b178602b2cd5d	20x1	动画纪念 普通★4 兼志谷星 必得	m:gacha_message:9e034185
+c89b178602b2cd5d	20x1	动画纪念 ★4普通型 兼志谷星 必得	m:gacha_message:9e034185
 16e7e0e684236d8c	{0} 12.5x1	{0}Factor 直美＆安里	m:gacha_message:9ead90b7
 19516c33e864b80e	18x1	安洁莉卡·格拉兹诺娃。请多关照。	m:gacha_message:9ed0dd22
 46431303b81f0f05	18.5x1	三连星☆烈焰 饰品自选	m:gacha_message:9edc57ac
@@ -669,7 +669,7 @@ de4646b7a45e147e	{0} 13.5x1	{0}战力增强EX电击 夜露＆美幸	m:gacha_mess
 4bab02f2728d47c9	22x3	「我是桑蒂·拉娜。请多关照」\n「为了队长，今后我也会努力」\n「我还能变得更强……有这种感觉」	m:gacha_message:09fce62e
 57cdd4ac6b617d76	11x1	浑身都是劲儿啊	m:gacha_message:10a5b8ed
 7d9381b57e308541	16x1	我还有很大的成长空间～！	m:gacha_message:10c1d428
-ead01b11aa116f35	18x1	动画纪念 普通★4 日向琳 必得	m:gacha_message:10caa94c
+ead01b11aa116f35	18x1	动画纪念 ★4普通型 日向琳 必得	m:gacha_message:10caa94c
 b70cb3d3e2b70040	14x1	赛车女郎β精选 vol.3	m:gacha_message:10d2d881
 929abd4551096285	{0} 5x1	{0}妹妹	m:gacha_message:10d3a612
 9885956e0666c948	60.5x1	站这儿是吧，好。来栖——哈？先拍侧面？随便啦……嗯，好，来栖 真希菜，全心全意参加义工活动～	m:gacha_message:10d8bd95
@@ -696,7 +696,7 @@ e9bc8cc32d07a1cf	8.5x1	[A]依城惠理套组	m:gacha_message:14ee159a
 565148ded642b4d3	14x1	AEGiS运动衫精选 vol.11	m:gacha_message:15ad5031
 91bc10bfa75da12b	10x1	[G]艾莉卡·H套组	m:gacha_message:15b3ea15
 62ac265acb060885	12x1	我渐渐掌握诀窍了	m:gacha_message:15c2bb5e
-89ef25fcbc1ac7e8	11.5x1	战斗教练 饰品自选	m:gacha_message:15ca80c4
+89ef25fcbc1ac7e8	11.5x1	战斗训练 饰品自选	m:gacha_message:15ca80c4
 8c4ee326c81c4490	16.5x1	跳鲣队 饰品自选	m:gacha_message:15e8e233
 7773aa39e65c4b44	12.5x2	州天顷 椎奈的服装\n4件套装	m:gacha_message:15ef811b
 6a7ef204e811e967	{0} 8.5x1	{0}鸟龙 晶乃＆龙子	m:gacha_message:16b7be4a
@@ -755,7 +755,7 @@ f0dfc6604342d28a	11.5x1	Another★4必得选拔	m:gacha_message:29cfd14c
 15a6c835d9706d55	13.5x1	女服务生精选 vol.11	m:gacha_message:30c60fed
 79455109463e0e62	{0} 16.5x1	{0}神秘 双PickUp	m:gacha_message:31aa1ee8
 1326068e25fa2a11	26x3	「我是二阶堂 司。今后请多关照」\n「我不会止步于此。还要更上一层楼」\n「怎么了？那样盯着我看……」	m:gacha_message:31ba407f
-2f35abea7bc87ede	19x1	必得1名★4普通角色10+1连选拔	m:gacha_message:31c4a720
+2f35abea7bc87ede	19x1	必得1名★4普通型角色10+1连选拔	m:gacha_message:31c4a720
 d41e440f774ac6fd	12.5x1	波佐见利佳 饰品自选	m:gacha_message:31c72d7d
 76caf602d2578ae5	{0} 14.5x1	{0}恋爱冒险 PickUp	m:gacha_message:31ccb9f1
 59120d6e33bbe03e	7.5x1	[D]莎朵霓套组	m:gacha_message:31daf22b
@@ -813,7 +813,7 @@ e4c8b2195b94f125	17.5x1	免费10+1连 歌尔特露特＆艾莉卡	m:gacha_messag
 8c60a3774fe0d18a	14x1	我是万场盟华～。多关照哒～	m:gacha_message:42e8de8c
 4013723e36360f69	6x3	美纱希的\n服装\n3件套装	m:gacha_message:42eb5a32
 d60abae3f10d3f02	8x3	牧濑 红莉栖的\n特别服装\n4件套装	m:gacha_message:43bd5d3d
-5867ca3574be6d6c	7.5x1	彩球抽卡1	m:gacha_message:43ec5e98
+5867ca3574be6d6c	7.5x1	花球抽卡1	m:gacha_message:43ec5e98
 3616c54db24f54c6	{0} 15x1	{0}星月美纪 莎朵霓 PickUp	m:gacha_message:44c823b4
 19380a94a398e7d1	8x1	[A]莉莉·S套组	m:gacha_message:44d16ec7
 d18895ae4a1da144	7x3	[早鸟]新登场的\nAEGiS第3种夏服\n4件套装	m:gacha_message:44db61a4
@@ -923,7 +923,7 @@ e41649487be2f8d3	7.5x1	BU角色 由芽美	m:gacha_message:66eb4178
 f11fc9976c90f147	30x1	桃歌酱到底会变得多强呢……连自己都害怕～	m:gacha_message:67a2887b
 5d78916f506d607f	19x1	感觉我突破了自己的壳！	m:gacha_message:67c6e4be
 b385fad3b54b6d89	15x1	我也得拿出真本事了	m:gacha_message:67cbbd8e
-4d668a4d3a44a519	19x1	动画纪念 普通★4 神宫寺真理 必得	m:gacha_message:67cd99da
+4d668a4d3a44a519	19x1	动画纪念 ★4普通型 神宫寺真理 必得	m:gacha_message:67cd99da
 f7a123436943778d	14x1	赛车女郎β精选 vol.2	m:gacha_message:67d5e817
 f5587609a9e2245b	13x1	赛车女郎精选 vol.8	m:gacha_message:67df763a
 5d9a1e8119b3a3d9	20.5x3	「你好！我是蛙坂 来弥！」\n「要不要给你看看新忍术？」\n「今后也很信赖你哦！忍忍！」	m:gacha_message:67e0e7f9
@@ -937,7 +937,7 @@ bacf11eee2ebdb0a	7.5x1	[B]吾妻枫套组	m:gacha_message:69b548e9
 e8d550e7ca0b0214	9x1	复刻活动兑换所	m:gacha_message:69ddbe89
 efb7f191d2500e03	11.5x2	蛙坂 来弥的服装\n4件套装	m:gacha_message:69e2db67
 825d85485f83b5d1	{0} 15x1	{0}暑假双PickUp电击	m:gacha_message:69f1e035
-6759006a77f47725	18x1	动画纪念 普通★4 百科文嘉 必得	m:gacha_message:070a103f
+6759006a77f47725	18x1	动画纪念 ★4普通型 百科文嘉 必得	m:gacha_message:070a103f
 cc0d1ac0a91df370	14x1	呀～，超开心的～	m:gacha_message:70a7187a
 12424145dbfdf544	{0} 3x1	{0}轰雷	m:gacha_message:70b100f1
 9f3d7cf89e72a6b1	10.5x1	Big up！好开心YO！	m:gacha_message:70b55680
@@ -989,7 +989,7 @@ ecbdd543ec340668	15x1	岁末年初 关东煮 饰品自选	m:gacha_message:82a361
 fdbaf38156bee2c0	{0} 19x1	{0}Another PickUp 比良坂夜露/勇跃	m:gacha_message:082cb0d0
 07138086bcc3679c	16x3	「祭品的圣衣」67件套组\n\n过去登场过的67名Actress的份	m:gacha_message:82d26648
 fcc0233ec9463c03	{0} 19x1	{0}Another PickUp 州天顷椎奈/玉响	m:gacha_message:83a8a00f
-1c35071eca59fc0c	24x3	「传奇 试飞员·Ti2，前来就任」\n「我的搭乘机是银鹰·传奇」\n「作战参加请求，请确认」	m:gacha_message:83b87255
+1c35071eca59fc0c	24x3	「传奇 试飞员·Ti2，前来就任」\n「我的座机是传奇银鹰」\n「申请参加作战，请确认」	m:gacha_message:83b87255
 324dd9bfae395ae6	10.5x2	王 红花的服装\n2件套装	m:gacha_message:83bff3c1
 7c7fca5a896c0880	15x1	黄金周 Another★4必得选拔	m:gacha_message:83c619c7
 9147e43bfcdda328	17x1	老身的女人味更上一层楼了吧？	m:gacha_message:83dc2d84
@@ -1009,10 +1009,10 @@ ca0007df256c0cda	{0} 13.5x1	{0}君影唯 双PickUp	m:gacha_message:85eedaa0
 575cb0acdbfc210c	12.5x1	啦啦队精选 vol.19	m:gacha_message:86a1e0ba
 cc7f1f907e07734f	{0} 15.5x1	{0}幡谷女子协会双人 盟华＆裕美	m:gacha_message:86a6e6db
 f0c516a409425c01	{0} 9x1	{0}天野望＆芹泽莲华	m:gacha_message:86b417b1
-65f03e33c3d2450b	17.5x1	新手起步 10+1连 选拔	m:gacha_message:86c85f13
+65f03e33c3d2450b	17.5x1	开局冲刺 10+1连选拔	m:gacha_message:86c85f13
 aaf5bb5389838219	6x3	王 红花的\n服装\n2件套装	m:gacha_message:86e721a9
 4cead82b19f1210d	7.5x1	[B]君影唯套组	m:gacha_message:86ed2eca
-d270dc36f72fa42c	16x1	普通★4必得选拔 ver.电击	m:gacha_message:087ae793
+d270dc36f72fa42c	16x1	★4普通型必得选拔 ver.电击	m:gacha_message:087ae793
 0a82f6abbe1abf93	{0} 6x1	{0}红白馒兽	m:gacha_message:87ba4729
 84fde702f88e7c18	30x1	我是神宫寺 真理哦，为了抓拍可爱的女孩，愿意倾尽身心！	m:gacha_message:87cbec63
 84fc546851bf693b	15.5x1	复刻活动兑换所 阳光	m:gacha_message:87d3dfa5
@@ -1084,7 +1084,7 @@ bf81c36294fe6340	21.5x3	「来栖 真希菜，全心全意参加义工活动～�
 9cfdc662953884fd	17x1	谢谢！你可真会让人开心呢	m:gacha_message:177b77b9
 0b8253352d1c9df9	8.5x1	[B]桃荫综合套组	m:gacha_message:187f01f3
 6fb1993190a61342	13x1	赛车女郎精选 vol.5	m:gacha_message:196e0a87
-f748f8bcedaf7674	19x1	动画纪念 普通★4 金潟直美 必得	m:gacha_message:197ce567
+f748f8bcedaf7674	19x1	动画纪念 ★4普通型 金潟直美 必得	m:gacha_message:197ce567
 f112a5c65aeef165	30.5x1	嗯～……啊，那个，我是乐华 明瑠，请多关照	m:gacha_message:224b3bac
 cec2993be40fcc78	6x3	成海 遥香的\n服装\n2件套装	m:gacha_message:226a3cfd
 ea29471d2181dfaf	6x3	山田的\n服装\n5件套装	m:gacha_message:233c3bf2
@@ -1106,7 +1106,7 @@ d8ea68c9a28f26c9	13.5x1	兼志谷星 饰品自选	m:gacha_message:279e9b36
 3933c1d57ff1ff5e	19.5x1	白色情人节纪念 1件免费 反照兔女郎	m:gacha_message:279fdd84
 09a9d50aa6e9c073	{0} 13x1	{0}8bit ANNIVERSARY 吾妻 枫	m:gacha_message:286bcb2f
 4311be5441123b6a	9x1	饰品 vol.7	m:gacha_message:287cab2d
-cbd3152a2499b846	16.5x1	饰品抽卡 苏格兰折耳猫	m:gacha_message:288fd7ff
+cbd3152a2499b846	16.5x1	饰品抽卡 康塞蒂娜	m:gacha_message:288fd7ff
 a0afb863b3a8670f	11.5x1	泳装服袋选拔 vol.13	m:gacha_message:292e364c
 bb602dbabed314a7	21x1	有待跨越的高墙……太让人燃起来了！	m:gacha_message:305dd0ec
 5e5c5cf2c02ba386	19x1	我也不能落在后面	m:gacha_message:307fb21b
@@ -1212,7 +1212,7 @@ dfa5c70284cd39c9	{0} 13.5x1	{0}Factor 维吉尼亚＆舞	m:gacha_message:663d540
 93c2e7b9cffff466	22.5x3	「仁纪藤 奏，会全力以赴！」\n「风纪乱则心乱」\n「队长！下次一起骑摩托兜风吧！」	m:gacha_message:693b6fcb
 462d1ff5846d9533	10x1	我还能继续！	m:gacha_message:695f301a
 d28ab6c54bca218d	{0} 14.5x1	{0}忍忍 双PickUp	m:gacha_message:698dcb50
-6b1ea9e0f007a0a4	19x1	动画纪念 普通★4 宇佐元杏奈 必得	m:gacha_message:700d20a9
+6b1ea9e0f007a0a4	19x1	动画纪念 ★4普通型 宇佐元杏奈 必得	m:gacha_message:700d20a9
 3a2f3c468391babb	10x2	千春的服装\n3件套装	m:gacha_message:700f8fb7
 fede8732186ca682	13.5x1	赛车女郎精选 vol.10	m:gacha_message:701fcf49
 928ac1c624d42b71	10.5x1	游马勇 饰品自选	m:gacha_message:705d3388
@@ -1241,7 +1241,7 @@ d9760fdfbe072354	11x1	嗯，我感觉到成效了	m:gacha_message:801aa57c
 a4d464d5943d0caa	11x1	挑战 饰品 vol.1～3	m:gacha_message:811f3d2a
 522d27235f131089	12x1	好高兴！我会好好珍惜的！	m:gacha_message:830b4a0c
 4c80fdc994f9b2e7	12.5x2	文岛 明日翔的服装\n3件套装	m:gacha_message:0835baa7
-114330260c0565be	22x1	传奇　试飞员·Ti2，前来报到	m:gacha_message:842b54c8
+114330260c0565be	22x1	传奇 试飞员·Ti2，前来就任	m:gacha_message:842b54c8
 c25b6e864e01f094	8.5x1	[H]坂本美绪套组	m:gacha_message:850cf784
 24c5c3b28b594b84	9x5	换装素体\n\n新增的\n4名FA Girl的\n服装套组	m:gacha_message:854b3046
 292bf62861a43d23	13x1	赛车女郎精选 vol.2	m:gacha_message:870a9f24
@@ -1274,7 +1274,7 @@ d32b68920456cbce	{0} 12x1	{0}Another 小鸟游怜/苍穹	m:gacha_message:951b96a
 1cff20f3bd45b7be	25x3	「目标确认……金潟 直美，出击」\n「就让你尝尝我的潜力啦」\n「训练也在努力哈～」	m:gacha_message:953b6166
 38a6a0963d799c6b	19x1	1件免费克拉商店 万圣节服装	m:gacha_message:959d6363
 c8377bc87b72f6e3	12x1	啦啦队精选 vol.5	m:gacha_message:960c9dd0
-6bb94b2d8aaf47cb	16x1	普通★4必得选拔 ver.冷冻	m:gacha_message:961e7230
+6bb94b2d8aaf47cb	16x1	★4普通型必得选拔 ver.冷冻	m:gacha_message:961e7230
 8d5f39e36c2dcfe0	11x1	哇，我会好好珍惜的	m:gacha_message:0969ee24
 5c82f23ac5be2e4a	22x1	正因为遇见了大家，我才能变得这么强	m:gacha_message:969f31a2
 e69b42eab09a21df	16x4	『强袭魔女』联动\n\n艾拉·J的服装\n2件套装	m:gacha_message:970cd08b
@@ -1416,7 +1416,7 @@ c84b8034dabdd87e	12x1	啦啦队精选 vol.7	m:gacha_message:7802fcfc
 9140d92931b6db73	14x1	猎头自选选拔	m:gacha_message:7998a575
 533546c6e55398c9	10.5x1	凤加纯 饰品自选	m:gacha_message:8025a7fc
 8e15f88a43192db1	28x3	「百科 文嘉，将为成子坂制作所尽心尽力」\n「一步一步，踏实地成长吧」\n「你叫我吗？我能做到的事，尽管交给我」	m:gacha_message:8064b095
-8c455fe5a3c0df45	19x1	动画纪念 普通★4 下落合桃歌 必得	m:gacha_message:8075b4dd
+8c455fe5a3c0df45	19x1	动画纪念 ★4普通型 下落合桃歌 必得	m:gacha_message:8075b4dd
 b4ff68b146137a0d	7x3	佐伯 律花的\n新服装\n2件套装	m:gacha_message:8226f45f
 d96a8284c271f978	13.5x2	绵木 蜜雪儿的服装\n2件套装	m:gacha_message:8286f5a3
 74ee3db3389d2d70	12.5x2	初音未来的新服装\n2件套装	m:gacha_message:8440aba4
@@ -1580,7 +1580,7 @@ d673d92c0be8fb5f	21.5x1	服装抽卡 卡尔斯兰军服 vol.2	m:gacha_message:77
 be65a5337ea13e22	13.5x1	黄金周 每天免费1次选拔	m:gacha_message:805827e5
 8d5ad8df072fdf84	26.5x1	我是弗兰切斯卡·鲁基尼。以后请多关照～	m:gacha_message:834690d1
 e448c0183d468e17	7.5x1	[B]彗圣紬套组	m:gacha_message:852519c3
-67bf23e12cfd5762	18x1	动画纪念 普通★4 四谷裕美 必得	m:gacha_message:871870c4
+67bf23e12cfd5762	18x1	动画纪念 ★4普通型 四谷裕美 必得	m:gacha_message:871870c4
 aa38ced2c7e20caf	12x1	妮可尔·F 饰品自选	m:gacha_message:874863e5
 337eb1ad9c658020	{0} 11.5x1	{0}妹妹 PickUp	m:gacha_message:879825de
 35ad40ca57923bd4	18x1	克拉商店 AEGiS第3种夏服 早鸟优惠	m:gacha_message:896263ed
@@ -1601,7 +1601,7 @@ a924f028ec2ee50c	{0} 12x1	{0}久濑诗奈＆高町奈叶	m:gacha_message:2621644
 7b578098c696b3e2	11x1	泳装服袋选拔 vol.3	m:gacha_message:3035070d
 ecdecafd917eb26f	14.5x1	普通选拔 ★4重复即得服袋	m:gacha_message:3053335a
 7fbf1b120db5116e	{0} 15x1	{0}1周年纪念 双PickUp	m:gacha_message:3284858a
-76d84337ce2cb690	17.5x1	高级自选选拔 普通	m:gacha_message:3450047e
+76d84337ce2cb690	17.5x1	高级自选选拔 普通型	m:gacha_message:3450047e
 e9900ba91dab47d5	21x1	哼哼哼……我说不定变得太强了哦	m:gacha_message:3575534f
 5573f31067f2cf1d	22x3	「我是牛込宣传的浮立 娜裘娅」\n「我是大学生。请多关照」\n「原来如此……你的嗜好很有意思呢」	m:gacha_message:3575605b
 d3a21c14937681f5	{0} 9x1	{0}成海遥香＆美纱希	m:gacha_message:03685964
@@ -1639,7 +1639,7 @@ d8b4c2f36051f45a	13.5x1	【Lv[0]】学生会PickUp	m:gacha_message:16986082
 c2895f2dc5c792c2	11.5x1	[A]牧濑红莉栖服装套组	m:gacha_message:20676764
 58e77ec618a5ae28	14.5x1	第六感 饰品自选	m:gacha_message:22361201
 cd6d2686da8c1183	11x1	这是饰品抽卡	m:gacha_message:24786213
-13f3adf0135a2a4e	34x1	钱是圆。遇见是缘。总有一天迎来大团圆！藤野弥生a.k.a.王牌！	m:gacha_message:25429370
+13f3adf0135a2a4e	34x1	钱是圆。遇见是缘。总有一天迎来大团圆！藤野弥生a.k.a.Ace！	m:gacha_message:25429370
 a48be5750bf85b26	8x1	我就收下吧	m:gacha_message:28124967
 f53104441605db1c	17x1	这个，给我的？太开心了嘛！	m:gacha_message:28347934
 94e44673487a909c	13x1	这个给我？谢谢～	m:gacha_message:31097826
@@ -1747,7 +1747,7 @@ c13e219ca27ba74f	11.5x1	新·中野 饰品自选	m:gacha_message:a00022c9
 cf7f3a0732cacba5	19x3	「请多多指导～！」\n「让你看看我在现场积累的经验」\n「我的成长空间还大着呢！」	m:gacha_message:a42c8f2a
 74bcbae447e67ae1	14x1	看来我也还能继续成长啊	m:gacha_message:a60cc626
 ca31e589af68ea6b	{0} 18x1	{0}Another PickUp 日向琳/奔放	m:gacha_message:a64ab7c6
-8f3bd1fbc9e55313	16x1	新手起步自选选拔	m:gacha_message:a071d93e
+8f3bd1fbc9e55313	16x1	开局冲刺自选选拔	m:gacha_message:a071d93e
 4aff9a7828af53b6	9x1	饰品 vol.2	m:gacha_message:a73c5e8d
 6731cc3bcd262c63	10x1	女学生 vol.3	m:gacha_message:a75ce636
 3518acbbbd526307	12.5x1	比良坂夜露 饰品自选	m:gacha_message:a78cfbcd
@@ -1807,7 +1807,7 @@ de19b6bed9cfd720	13.5x1	幡谷女子协会 饰品自选	m:gacha_message:aa9c99bc
 701b154c7919388f	10.5x1	克拉商店 早鸟优惠	m:gacha_message:aa9944c7
 cd85f2681e3b1358	{0} 12.5x1	{0}Factor 星＆文嘉	m:gacha_message:aaa99b49
 b605f6732c5062ba	{0} 16x1	{0}煌上花音 国枝诗穗 PickUp	m:gacha_message:aac64298
-136e8af7624e2537	14.5x1	纪念 10+1连 选拔	m:gacha_message:ab1e723c
+136e8af7624e2537	14.5x1	纪念 10+1连选拔	m:gacha_message:ab1e723c
 b9c0f821b1a3b8f6	10x1	我是小芦。请多关照。	m:gacha_message:ab8b7bb9
 9da06a801677f9a2	11x1	丽塔·H 饰品自选	m:gacha_message:ab08f43f
 ad5f152b62c4c9ac	18x3	「美好的相遇，中大奖！」\n「我是牛込宣传的华符 丸美」\n「我还有很大的成长空间～！」	m:gacha_message:ab11f5f8
@@ -1841,7 +1841,7 @@ fc399991ce87e6fc	11.5x1	BD护士精选 vol.11	m:gacha_message:ad113754
 f957ff31a9685c5a	{0} 9.5x1	{0}Stellar 相河爱花	m:gacha_message:adb785fa
 255d8602c8c89e91	10.5x1	BU角色 深沙希＆来弥	m:gacha_message:adb792dd
 37f2176c90a6b44e	18.5x1	马鞭草 CP组长 免费★4必得选拔	m:gacha_message:add06291
-ec629817080a543b	7.5x1	彩球抽卡3	m:gacha_message:ade23fb4
+ec629817080a543b	7.5x1	花球抽卡3	m:gacha_message:ade23fb4
 0328b52516b08729	{0} 9.5x1	{0}Another 加纯＆京	m:gacha_message:ae0bd92f
 e76108932fd0df4e	{0} 10.5x1	{0}远打赛 裕美＆桃歌	m:gacha_message:ae29bbd8
 a7c99bba4c1d724f	11.5x2	我龙 绘美的服装\n2件套装	m:gacha_message:ae42b113
@@ -1953,7 +1953,7 @@ a79b1565a4596c62	{0} 17.5x1	{0}东京偶像计划 Another	m:gacha_message:b14885
 4fb94cbc7c8f3bd9	43.5x1	我是拉斯克尔推广公司的君影 唯。唯也在当Actress，要来看哦～	m:gacha_message:b7022665
 a19fce836203f3e1	8.5x1	[B]大关小结套组	m:gacha_message:b7053457
 aef8f1440c7df13d	24x3	「嗯……驹添 绘传，会加油的」\n「有待跨越的高墙……太让人燃起来了！」\n「干劲都满得溢出来啦～！」	m:gacha_message:b7982250
-fe3c1a089e7a0823	{0} 11x1	{0}战斗教练PickUp	m:gacha_message:ba2e0e37
+fe3c1a089e7a0823	{0} 11x1	{0}战斗训练PickUp	m:gacha_message:ba2e0e37
 f1240d139a4ee7c4	18x1	1件免费克拉商店 周年纪念礼服	m:gacha_message:ba48e53d
 b0bdb4b091ffd95f	26x1	草木沉睡的暗夜里，黑猫的眼瞳闪闪发光……呵呵	m:gacha_message:ba74e30d
 23c3d8e8c0ec0bc5	32x1	※【饰品券】可在【饰品抽卡】中使用	m:gacha_message:ba0330aa
@@ -2188,7 +2188,7 @@ a84fcddb56069e9b	13.5x1	女服务生精选 vol.17	m:gacha_message:d9a5aad8
 5afdb921c89b5ac7	{0} 15x1	{0}#Gear动真格双人 七海＆麻驱理	m:gacha_message:d09da887
 5d13281ebfd9d70b	21x1	这样是不是离坂本少校近一点了呢？	m:gacha_message:d10bf6b0
 ba9ea11613f079e5	{0} 17x1	{0}Another PickUp 吾妻枫/皆传	m:gacha_message:d14d8750
-3eca54aec7489e5f	16x1	战女 免费普通★4角色必得	m:gacha_message:d16f8660
+3eca54aec7489e5f	16x1	战女 免费★4普通型角色必得	m:gacha_message:d16f8660
 47dcc5bfaeb167f0	27.5x3	「我是天狐 天。大家都叫我小天」\n「今后也请多关照！」\n「感觉我还能行！」	m:gacha_message:d16fa961
 b8cb435f1513b436	25x1	哦～！谢啦！可以多给我进贡哦！	m:gacha_message:d23c2993
 0265bd22639b8d8b	{0} 14x1	{0}帝国中野PickUp	m:gacha_message:d25bf2b9
@@ -2232,7 +2232,7 @@ d8e7f5ee47575a7e	6.5x3	常磐 胡桃的\n服装\n3件套装	m:gacha_message:d539
 1e220af20a585d14	16x1	请让我美丽地绽放吧……	m:gacha_message:d801379d
 bcea51724daffcbe	8.5x1	[K]煌上花音套组	m:gacha_message:d6243006
 2c1053245277e8e2	20.5x1	东京偶像计划 自选选拔	m:gacha_message:d8038613
-ad7000e547e6c0c6	14x1	免费 普通★4必得选拔	m:gacha_message:d8195544
+ad7000e547e6c0c6	14x1	免费 ★4普通型必得选拔	m:gacha_message:d8195544
 8dc59dc977d7c0f6	17.5x1	帝国中野双人 饰品自选	m:gacha_message:d8244960
 ba581d0d5edc6746	10.5x2	天狐 天的服装\n2件套装	m:gacha_message:d9458185
 cf4e51e0828ab72b	19x3	「我叫SOL 猛禽哦」\n「今后要一直～在一起」\n「欸欸，Master今天要做什么？」	m:gacha_message:da0bd1e8
@@ -2245,7 +2245,7 @@ a0efa1e432f6a11a	9x2	黄道兔女郎\n67件套装	m:gacha_message:da494e9d
 8ffb06f4908d8ab8	8.5x1	[A]芦原夏服套组	m:gacha_message:da4341fe
 2d3944db01652971	8x3	阿万音 铃羽的\n特别服装\n4件套装	m:gacha_message:dab40c87
 c3a45bc0772bd100	13.5x1	成子坂ORIGIN 饰品自选	m:gacha_message:dac071a9
-0aafcb1c0e6728c5	7.5x1	彩球抽卡2	m:gacha_message:dae50f22
+0aafcb1c0e6728c5	7.5x1	花球抽卡2	m:gacha_message:dae50f22
 7fe0fb8fccf8040d	{0} 5x1	{0}黑色	m:gacha_message:daf5735c
 6e3c60d746451d07	15x1	克拉商店 周年纪念礼服V	m:gacha_message:db1dfe13
 ff30c5e270bdce6f	22x3	「诶……那、那个，请、请多关照」\n「啊……，在。有什么事吗……」\n「不、不太……那个……好、好难为情……」	m:gacha_message:db1f6db2
@@ -2363,7 +2363,7 @@ d15ec8490e8099cc	19x1	不负期待，越过阻碍，奔向高处的舞台！	m:g
 aaccbc4dd49adcc6	8x1	免费11连选拔	m:gacha_message:e82ddb6b
 c3c76c89e17ad377	39.5x1	这个也不错啊……然后……这里这样……嗯……驹添 绘传，会加油的	m:gacha_message:e88b482e
 429673c20d32dcb6	26x1	有所领悟之后，才觉得我还差得远呢！	m:gacha_message:e90f0c77
-5e60c0cbca3a5487	{0} 17.5x1	{0}东京偶像计划 普通	m:gacha_message:e92b9522
+5e60c0cbca3a5487	{0} 17.5x1	{0}东京偶像计划 普通型	m:gacha_message:e92b9522
 26c2bd031bb37f8f	23x1	哼哼哼～，现在我觉得自己不会输给任何人！	m:gacha_message:e94d50e1
 e72ba56982230b6e	8.5x1	[L]煌上花音套组	m:gacha_message:e95a6a08
 52f11c86d9ebcb86	{0} 9.5x1	{0}AEGiS·英格兰	m:gacha_message:e95fc351
@@ -2395,7 +2395,7 @@ d759807aaf080c81	{0} 10x1	{0}Another 米娅/恭敬	m:gacha_message:e7955aec
 866cdfbc5794a86a	13.5x1	赛车女郎精选 vol.13	m:gacha_message:e9169ef3
 22e77431f8c38add	21.5x3	「我是御藏座 梓希。日后还请多多关照……」\n「还请手下留情」\n「唯有潜心精进而已」	m:gacha_message:e9290f30
 ddf848383f23621d	17.5x1	年末战士装订手 饰品自选	m:gacha_message:e9842d76
-d40a796693159bec	16x1	普通★4必得选拔 ver.燃烧	m:gacha_message:e11942a6
+d40a796693159bec	16x1	★4普通型必得选拔 ver.燃烧	m:gacha_message:e11942a6
 f3452d1993372de3	14.5x1	免费★4Factor必得选拔	m:gacha_message:e29302e9
 0d90ecf70962f5cd	11.5x1	千岛美幸 饰品自选	m:gacha_message:e44962f8
 346d49b8eb562855	23x1	我真的可以收下吗？谢谢你	m:gacha_message:e48737a3
@@ -2496,7 +2496,7 @@ d577c6fc09f02e07	28x3	「我是琴村 朱音。今后就交给队长了」\n「�
 ee171f795feecd59	12.5x1	啦啦队精选 vol.18	m:gacha_message:f1a6d02c
 c427d133893fd94e	6.5x3	宫南 光的\n服装\n2件套装	m:gacha_message:f1e0113f
 ed2579e95ad4f66d	8.5x1	[C]须贺乙莉套组	m:gacha_message:f1ea1e5c
-12109794be4c2caa	18x1	动画纪念 普通★4 蛙坂来弥 必得	m:gacha_message:f01f4052
+12109794be4c2caa	18x1	动画纪念 ★4普通型 蛙坂来弥 必得	m:gacha_message:f01f4052
 caf01b28aa997001	10.5x1	【Lv[0]】普通选拔	m:gacha_message:f1ff4d14
 aa0efba34941c974	18x1	岁末年初 汉堡 饰品自选	m:gacha_message:f2c99570
 0f626be8b38ebb3d	14.5x1	舞＆维吉尼亚 饰品自选	m:gacha_message:f2ddeb1d
@@ -2569,7 +2569,7 @@ e254c2b969a2d4b5	{0} 10x1	{0}成子坂PickUp	m:gacha_message:f730ad65
 345bfa3134e734e3	{0} 16.5x1	{0}兼志谷星 双PickUp	m:gacha_message:f478911e
 fc6a9d5f9538a444	{0} 14x1	{0}Another 阿德莱德/瑞花	m:gacha_message:f546521b
 e27ddddbd3201223	14x1	薇丝珀·D 饰品自选	m:gacha_message:f722976a
-ef1e038c8f6058dc	18x1	动画纪念 普通★4 新谷芹菜 必得	m:gacha_message:f772844b
+ef1e038c8f6058dc	18x1	动画纪念 ★4普通型 新谷芹菜 必得	m:gacha_message:f772844b
 e63e70d79241c308	{0} 13x1	{0}Another 九炉铁悠都/引导	m:gacha_message:f856306a
 b7c3a8d323f3086a	11.5x1	露莉安 饰品自选	m:gacha_message:f863329f
 d977879fee3bda90	13x1	可以吗？那我就不客气了	m:gacha_message:f5593458

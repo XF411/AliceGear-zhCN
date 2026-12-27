@@ -108,3 +108,6 @@ s:story_003018004N:36	    挺好的啊\\@\\n    	短句按场面单独译
 s:story_003018006N:128	    那就是——\\@\\n    	短句按场面单独译
 s:story_004021002BN:38	    拜托了！\\@\\n    	短句按场面单独译
 s:story_005001006N:22	    您这是什么意思？\\@\\n    	短句按场面单独译
+m:actress_message:068ed330	星探	人物名，不是抽卡
+m:assist_skill_affinity_tag_message:79ba628a	普通型	角色类型标签，和 Another 并列
+m:system_message:ab0bd327	普通型	角色筛选的类型选项

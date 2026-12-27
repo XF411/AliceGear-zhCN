@@ -3791,7 +3791,7 @@ a095e6ad8db845f4	5.5x1	神圣祈祷2	m:skill_message:538f3a24
 8f62df5cad47208c	9x1	射程强化/火箭炮蓄射4	m:skill_message:541d6452
 0659c9c7660282b4	25x5	专用手枪·神器红桃·MM系列\n横滑后进行点击时，\n生成具有部分敌弹消除功能和攻击性质的单元，\n使8m范围内的敌弹追踪性能无效化 持续3秒\n再次发动需要1秒冷却时间	m:skill_message:542ac1fd
 639964d631decacb	26x3	下身主动技能的使用次数增加2次，\n使用主动技能时恢复最大HP的7%\n该技能的射击攻击力上升25%，冷冻攻击力上升14%	m:skill_message:542e04bd
-e1365f9f7ddc34c1	8x1	FA Girl大师	m:skill_message:544af992
+e1365f9f7ddc34c1	8x1	FA Girl的Master	m:skill_message:544af992
 2410b83888fb3437	8x1	从压抑中解放G2	m:skill_message:545f1eab
 47786f0c572b6850	5x1	G之光UP2	m:skill_message:546cba72
 0f93927da8c615a7	7.5x1	急切之心【强行】3	m:skill_message:547a7854
@@ -4474,7 +4474,7 @@ c81d6f32739b1737	5.5x1	苍流连斩UP2	m:skill_message:7093d60c
 67198cbcb27a4cc4	4x1	勇猛心H3	m:skill_message:7195b2cb
 e926868b91f4c354	8.5x1	贯彻初衷【近战】2	m:skill_message:7213c679
 f10565e90dac6928	14x1	（暂定）Chroma最终伤害 +100%	m:skill_message:7234a33d
-1913a8f965a3b11c	6x1	永恒的交叉点	m:skill_message:7238d513
+1913a8f965a3b11c	6x1	永恒的十字路口	m:skill_message:7238d513
 7b6dfc1ad618a42c	23x2	一齐发射由复光式激光制导的光束\n发射弹数增加	m:skill_message:07240e53
 f55e54abe38fdce6	8x1	刚性冷却强化B/G1	m:skill_message:7252b165
 8b6b8a8796bbb6f5	26x2	冷冻属性的近战攻击主动技能使用次数上升\n适用于下身的武装技能	m:skill_message:07257d9f
@@ -7067,7 +7067,7 @@ fe0cce74b71da8db	7.5x1	冰爆弹UP1	m:skill_message:d03e84da
 91495cf1474672ed	8x1	圣火	m:skill_message:d4c13ed1
 df928165b21810d8	4.5x1	重力35%UP	m:skill_message:d4c789ea
 32bd0ef8a703ab58	22.5x5	1.专用★4单手剑·布都·拳系列及无手系列\n反击成功时，进行追加攻击\n「1」的效果再次发动需要15秒冷却时间\n2.战斗开始时填充25%的SP\n「2」的效果每次出击只能发动1次	m:skill_message:d4c791e6
-38e863b5cbd56244	8.5x1	单手剑G大师	m:skill_message:d4c84382
+38e863b5cbd56244	8.5x1	单手剑宗师	m:skill_message:d4c84382
 4d3e604680f2af88	27x4	展开糖果子弹，攻击接近的敌人\n环绕时命中附带攻击力和重力耐性下降效果，\n但效果值较低 使15m范围内的敌弹追踪性能无效化\n持续6秒	m:skill_message:d4d39d2f
 daea2fd2376cf2ee	4.5x1	防卫机制2	m:skill_message:d4de54cc
 612a77ee562ee16d	8x1	TEST04-AA 电击UP	m:skill_message:d4f0f03c
@@ -7626,7 +7626,7 @@ b32d7c44d3918acf	6.5x1	近战攻击强化4	m:skill_message:e4eb115e
 60f1454a03252825	27x3	召唤装填燃烧EN包的可变发射器的SP技能\n命中目标后瞬间燃烧，以业火引向清净\n可随时压缩剩余能量并一齐发射	m:skill_message:e5d0a761
 1f0b81296671c776	25.5x2	变更下身主动技能的功能形态\n该技能的射击攻击力上升20%，燃烧攻击力上升9%	m:skill_message:e5d313e1
 3fb2e722db84b270	21x2	使用能量弹时射击攻击力中幅上升\n此效果仅 一条 绫香 可发挥	m:skill_message:e5e99b27
-d9db18c16e7aaa38	5.5x1	智慧宫	m:skill_message:e5e7306e
+d9db18c16e7aaa38	5.5x1	阿尔·希克玛	m:skill_message:e5e7306e
 3d1fbdb885715575	8.5x1	导弹发射F	m:skill_message:e5edf2e5
 31f4e667fc1ddbbf	28x3	召唤具备机犬收纳功能的展开式退魔槌的SP技能\n据说其一挥可退魔、制恶行、招来幸运\n可随时压缩剩余能量并一齐释放	m:skill_message:e5f2c596
 73dcb143652a8da2	9.5x1	放射充能/T+	m:skill_message:e5fdd299

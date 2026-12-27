@@ -1,7 +1,7 @@
 h	sig	zh	ctx
 e9e91ba37f6b2182	{0} 8x3	【{0} 专用】\nL风味_1960\n装备部位：	m:accessory_message2:0a5e5f42
 1ebb4441fa176603	{0} 8x3	【{0} 专用】\nL风味_1904\n装备部位：	m:accessory_message2:0a7c3db5
-fb96f65909640383	{0} 20x5	【{0} 专用】\n格兰玛提卡故事的职业「盗贼」\n的耳环。由于获得活动的内容，\n「想一直戴在身上」，深受玩家欢迎。\n装备部位：耳	m:accessory_message2:0a086bc6
+fb96f65909640383	{0} 20x5	【{0} 专用】\n格兰玛提卡故事职业「盗贼」的耳环。\n因获取它的活动剧情，许多玩家都表示\n「想一直戴在身上」，人气很高。\n装备部位：耳	m:accessory_message2:0a086bc6
 62823862478372e1	{0} 8x3	【{0} 专用】\nS风味_1976\n装备部位：	m:accessory_message2:0b4c85c1
 014db9fac4027d14	{0} 19x5	【{0} 专用】\n圆圆的可爱茶色熊尾巴。\n采用特殊做法，整个水洗也不变形，\n蓬松的手感也不会消失。\n装备部位：腰	m:accessory_message2:0b500fda
 f032eedb61dd9248	8.5x1	饰品_1857	m:accessory_message2:0be69dbc
@@ -473,7 +473,7 @@ e5a5462b1462db97	{0} 8x3	【{0} 专用】\nS风味_1961\n装备部位：	m:acces
 8485d501ae73ee43	{0} 8x3	【{0} 专用】\nL风味_1996\n装备部位：	m:accessory_message2:ad65974f
 26f08abb5eca8735	{0} 20x5	【{0} 专用】\n能让脸部轮廓显得更利落的人气\n合成纤维口罩。可以反复清洗使用，\n因此成为话题。\n装备部位：口·鼻·脸颊	m:accessory_message2:ada91ef0
 a21926c5744935ce	{0} 20x5	【{0} 专用】\n手掌上长着眼睛的妖怪。这奇特的想法\n十分有趣。有时也像第三之眼那样，\n用来表现特殊的感知。\n装备部位：右手·左手	m:accessory_message2:ae1d38a9
-e5c3ddf1e0ff30ea	{0} 17x5	【{0} 专用】\n靠神奇力量浮着的天使之环。\n据说是感应到Actress们的放射\n才浮起来的，也不知是真是假。\n装备部位：头	m:accessory_message2:af09e3d7
+e5c3ddf1e0ff30ea	{0} 17x5	【{0} 专用】\n靠神奇力量浮着的天使之环。\n据说是感应到Actress的放射\n才浮起来的，也不知是真是假。\n装备部位：头	m:accessory_message2:af09e3d7
 fb40f9e4cfc631d9	8.5x1	饰品_1939	m:accessory_message2:af25cc8a
 b2d1967fdaf101da	8.5x1	饰品_1995	m:accessory_message2:af436b93
 ab726fc744b8bb36	{0} 16x2	【{0} 专用】\n装备部位：脸·头·前额·耳·发型	m:accessory_message2:afdfe18e

@@ -71,7 +71,7 @@ fd9fd92871f7026b	5.5x1	操作员B	m:actress_message:1b48a17f
 a3131590feba5cce	5x1	米良渊花浪	m:actress_message:1b68b833
 4fc39b3029be908f	3x1	整备士	m:actress_message:1bf9e493
 9b50278162f8a22f	5.5x1	锷目 由纪惠	m:actress_message:1bff6974
-1eca2b8299407761	20x5	文文她们吧，散发着一股吃过不少苦、\n让人想帮一把的气场，就想出份力呗。\n倒是我作为Actress还差了一截，\n所以真希望能好好锻炼锻炼我～\n这是正经履历书？　还有不录用的？	m:actress_message:1c4e0395
+1eca2b8299407761	20x5	像文文吧，挺操劳的，浑身散发着让人\n想帮一把的气场，就想出份力呗。\n倒是我当Actress还差着档次，\n真希望能好好锻炼锻炼我～\n这履历书是来真的？　还有不录用一说？	m:actress_message:1c4e0395
 aad2458481021d15	21x5	我来自银京府警察厅。我是新町田警察署\n负责缩短刑期计划的勘崎两子巡查。\n此次突然提出请求，承蒙各位接纳，\n衷心感谢。\n今后请多多关照。	m:actress_message:1c8d4162
 d2430a4502f3a864	5x1	拉布琉斯	m:actress_message:1c22e9bf
 0c2feb22cf95093a	6x1	没有	m:actress_message:1c417f86
@@ -155,7 +155,7 @@ b7caa9a84755033d	19x2	那么遥远的事我可想不了。\n因为我总是全�
 49ffb4ff94690850	2x1	妖狐	m:actress_message:2f3f4d36
 0ded25b73119c8ab	23x4	我是WWWA所属的问题解决专家，圭。\n人称可爱的甜蜜天使！\n有我出马，银河里的一切纷争\n立马解决！	m:actress_message:2f53a71c
 d59fe7e0f0d1d752	15x2	要应对SIN的话随时可以\n除此以外的事请找上级谈	m:actress_message:02f76ff8
-306b3ee763f972eb	20x5	灾害终结者，Actress说唱歌手。\n录用不亏雇了不差，其实梨也属于蔷薇科呀。\n毋庸置疑当之无愧，我的灵魂轰鸣如雷。\n气氛沸腾整个Town，VICE统统都Down。\nSAY YOU. SAI YOU.	m:actress_message:2f821481
+306b3ee763f972eb	20x5	灾害Stopper，Actress Rapper。\n录用不亏本，雇用没异议，其实蔷薇科里有梨。\n毋庸置疑舍我其谁，我的灵魂轰鸣如雷。\n气氛嗨翻整个Town，VICE统统都Down。\nSAY YOU. 录YOU.	m:actress_message:2f821481
 43d12429a4a75564	5.5x1	犬山 葵	m:actress_message:2fb92d24
 d948404a4c6b42af	3x1	吾妻京	m:actress_message:2fdc168d
 93940632b22a3484	15x1	海洋调查、潜水、制作模型	m:actress_message:2fff3372
@@ -204,7 +204,7 @@ c021addfb7e8a687	4.5x1	安行 佳苗	m:actress_message:3f2a1fff
 e66fae1d2b71797d	7.5x1	夜魔无道成员B	m:actress_message:3f7dcc70
 bf828b3657fbcba4	8x1	旭日之心	m:actress_message:3f38ee95
 e211a1641eb85d04	5x1	犯罪搜查官	m:actress_message:3f89ab79
-ddd36225cf4e6a75	5x1	自由职业者	m:actress_message:3f5818e4
+ddd36225cf4e6a75	5x1	打零工	m:actress_message:3f5818e4
 c533670f7e74d544	19x5	东京星区可是有大把稀有的VICE酱\n光顾的实绩，\n我一直超级期待的！\n不管哪个孩子我都不想错过，\n所以随时都可以叫我来哦！	m:actress_message:3f974648
 3b5fafad32ec5604	6.5x1	斯维塔·G	m:actress_message:3fac7fed
 5d51a2353fcb2abd	4.5x1	AEGiS职员	m:actress_message:3ffbac62
@@ -242,7 +242,7 @@ aafcea7be195232f	18x2	想成为能让大家开心的\n花店老板。	m:actress_
 6e8f1829c47e217f	4.5x1	副岛 彰浩	m:actress_message:4e1ac618
 153f5c34623a7cbd	21x5	我长期从事营业工作，\n擅长记住别人的长相、名字和特征。\n常跑现场的作风所练就的体力，\n我也很有自信。业务知识同样具备，\n我会尽全力做好支援。	m:actress_message:4e7bc4d6
 0d5d745cb45db4d3	5.5x1	边见 江里子	m:actress_message:4e9ca60a
-701410d4c5cc41e9	20x2	想着讨喜的衣服，\n也得自己先试过才行吧。	m:actress_message:4e74b8c5
+701410d4c5cc41e9	20x2	再讨喜的衣服，自己不先试试哪行啊，\n就是这么想的。	m:actress_message:4e74b8c5
 5a290536c3818120	12.5x1	当上主流偶像(^^♪	m:actress_message:04e97560
 faa39d96d4cbfb7d	20x1	文嘉酱。对当警察有兴趣吗？	m:actress_message:4eb7fa32
 b452911e10a9aceb	2x1	百合	m:actress_message:4eb496ab
@@ -282,7 +282,7 @@ cfa44328fa47198a	8x1	讲习中（临时资格证）	m:actress_message:5c1fdcee
 080a22ff59088d60	5x1	牧濑红莉栖	m:actress_message:5c19717e
 6de762db1e70910b	4x1	里什	m:actress_message:5cadf94a
 75c4f32ee52a8938	5.5x1	操作员C	m:actress_message:5ce8dbaf
-62c09e7bb6e7ed1d	18x2	网球、健身、露营、听音乐\n算不算爱好难说，但也最喜欢睡觉	m:actress_message:5cebe71c
+62c09e7bb6e7ed1d	18x2	网球、健身、露营、听音乐\n算不算爱好有点难说，但也超爱睡觉	m:actress_message:5cebe71c
 7654f90baac03a16	5x1	惠美子师父	m:actress_message:5cfa2ac5
 aee342ce44dbaec1	20x2	身为守护人类的星守，\n歼灭伊洛斯和VICE都是分内的职责。	m:actress_message:5d0c0544
 31b0fdbca95f2a07	4x1	小鸟游怜	m:actress_message:05d1d45e
@@ -301,7 +301,7 @@ ee75ed06d1f8c70d	4.5x1	妮可尔·F	m:actress_message:5e7077ff
 0dd4c132910d3b2d	18x2	在能回到有人偶之家的东京之前，\n承蒙关照。	m:actress_message:5eb05991
 43dc08ec608d3e45	2x1	空号	m:actress_message:5ede274c
 576bd206fb74f757	6.5x1	桃荫学园学生A	m:actress_message:5ee4597b
-07c1a4c5f2c80a48	20x5	我是都会流忍术的传人，不是我自夸，\n已经拿到了准一级皆传证书。\n如今一流企业雇用忍者\n乃是大势所趋。贵公司\n要不要也来一位呢？	m:actress_message:5f2a9c3a
+07c1a4c5f2c80a48	20x5	我是都会流忍术的传人，不是我自夸，\n已是准一级免许皆传。\n如今一流企业雇用忍者\n乃是大势所趋。贵公司\n要不要也来一位呢？	m:actress_message:5f2a9c3a
 d5f5770d3627f6f3	4.5x1	足土 龙子	m:actress_message:5f11a59f
 93f88db9f31bb988	19x1	做点心。我也喜欢吃。	m:actress_message:5f57bbc9
 17622e0364c74ec1	8x1	节目导演	m:actress_message:5f97c58d
@@ -319,7 +319,7 @@ b4da518fc75d38f7	4.5x1	东云 千惠	m:actress_message:6ac4d941
 feaf322639b84eda	9x1	夜露、星、文嘉	m:actress_message:6acc8cf9
 6b4d2d926e6b769a	7.5x1	新闻摄影师B	m:actress_message:6aece9e0
 40984df739522b3a	10x2	为未来的大海留下希望\n把模型变成真正的大海	m:actress_message:6af891b6
-827d1c3ceae5c05a	20x5	我以前就很感兴趣，所以努力\n考取了Actress的执照！\n全都是头一次接触，\n想必会给大家添麻烦，\n还请多多指导！	m:actress_message:6b4f8119
+827d1c3ceae5c05a	20x5	我以前就很感兴趣，所以努力\n考取了Actress的资格证！\n全都是头一次接触，\n想必会给大家添麻烦，\n还请多多指导！	m:actress_message:6b4f8119
 7e70c9dd5f9cdce5	15x1	吃点心和睡觉！	m:actress_message:6b32a6ea
 86d7df7e06cfc5b0	5x1	法尔纳兹	m:actress_message:6b57e1cf
 5066e87ea03a3dc1	7x1	维护人员	m:actress_message:6b236b33
@@ -372,7 +372,7 @@ ae5eafa14a1703f7	2x1	图书管理员	m:actress_message:7aae68a6
 b41450ff276ff60c	20x2	起初是因为听说可以免除学费。\n后来认真面对，则是为了重要的人。	m:actress_message:7ac0167b
 07b82203797a433f	4.5x1	嘉川 郭孝	m:actress_message:7aeb4a43
 9cb6b2838cadca42	3.5x1	到场者B	m:actress_message:7af26d07
-a78ac496e7c6fc66	20x5	一直以来画漫画、当助手，\n磨练出了坚持不懈的能力。现在我认为\n是多多学习的时期，好磨练把０变成\n１的能力。家务、做菜、按摩等我也\n很拿手。每一样都会全力以赴！	m:actress_message:7b8b604d
+a78ac496e7c6fc66	20x5	一直以来画漫画、当助手，\n练就了坚持不懈的毅力。为磨练从０到１的能力，\n我觉得现在正该多多学习。\n家务、做菜、按摩等也很拿手。\n每一样都会全力以赴！	m:actress_message:7b8b604d
 7af19255441ecf5a	7x1	卡巴利特宣传	m:actress_message:7b24c890
 6e997f7abad64000	3.5x1	樱木 隆	m:actress_message:7b61ea75
 d792933646dd4ed3	3.5x1	MAD先生	m:actress_message:7b731b1f
@@ -381,7 +381,7 @@ f3154af1900625aa	6.5x1	格斗游戏迷C	m:actress_message:7bc9b720
 0c7deacac47cefe0	15x2	看少女漫画、兜风，\n还有和真希菜一起玩！	m:actress_message:7c4dbce3
 8a8472ea172137c4	4.5x1	代田 和香	m:actress_message:7c4e8050
 b40c801f8900504f	5x1	来栖真希菜	m:actress_message:7c6e991c
-8fdec0aacd0eab6f	20x2	和动物待在一起。看它们哈哈喘气的样子，\n我就很开心。	m:actress_message:7c8efe14
+8fdec0aacd0eab6f	20x2	和动物待在一块儿。瞅它们呼哧呼哧的，\n我就老高兴了。	m:actress_message:7c8efe14
 20072337c1dc1a78	4.5x1	笼目 香苗	m:actress_message:7c9f33cd
 f997e527052f911a	5.5x1	苍滨 麻驱理	m:actress_message:7c66b0f1
 5d73ada9d8d5ab58	7.5x1	Cosplay参加者A	m:actress_message:07c731f1
@@ -472,7 +472,7 @@ b2cb1369450deb19	5.5x1	棚仓 香世子	m:actress_message:9b2eca4d
 19c6720f460ff9f7	19x2	培养出能放心托付后事的\n优秀部下。	m:actress_message:9b6d6194
 8f00b2a9c9574bab	7.5x1	山葡萄职员A	m:actress_message:9b14b47a
 e8ff05b445e2c01e	6.5x1	Hoshitsuki Miki	m:actress_message:009b26d4
-73cb8aa91781a25f	20x2	觉得要是能用作业用武装，装货之类的\n效率就会提高，所以努力考了下来。	m:actress_message:9b91070d
+73cb8aa91781a25f	20x2	觉得要是会用作业用武装，装货之类的\n效率就能提高，就努力考下了资格证。	m:actress_message:9b91070d
 9093ffc272437e3f	5.5x1	粒樱 杏子	m:actress_message:9b512963
 ba44cfa26a62d5a4	8.5x1	场景模型巨匠K先生	m:actress_message:9ba8aa5f
 33be636a8fb3adbd	4.5x1	蛙坂 真一	m:actress_message:09babcc8
@@ -489,7 +489,7 @@ bd853b9da8cc95ff	2x1	武神	m:actress_message:9cd013f5
 61c29c8b22c87610	5.5x1	九炉铁 悠都	m:actress_message:9cf82354
 7c4f4be2483fde09	2x1	占卜	m:actress_message:9d0e5cff
 0fd6001a3fa57953	6.5x1	西格丽德·A	m:actress_message:9d1f9126
-e79ab4605486311e	18x2	因为粉丝们都在等着我嘛。\n我要在电视上大～显身手！	m:actress_message:09d4c215
+e79ab4605486311e	18x2	因为粉丝们都在等着桃歌嘛。\n要在电视上大～显身手哦！	m:actress_message:09d4c215
 08c5197078968e7a	5.5x1	马仁屋 壮吾	m:actress_message:9d99f134
 84ed445f5210e22a	4x1	遮那假面	m:actress_message:9ddc6c2d
 c10fb17d1bb082c2	20x2	唱歌。演奏乐器。听音乐。\n泡录音室也行，在家用电脑干活也喜欢。	m:actress_message:9ddfef62
@@ -515,12 +515,12 @@ f690dc123c7235da	9x1	莉莉安·丝绸	m:actress_message:9fea2f32
 033a8f8eef156db8	3.5x1	来宾A	m:actress_message:11e33853
 074eb50ac38f4b52	4x1	须贺乙莉	m:actress_message:12bc3f3d
 ff85f801e5b64d76	4.5x1	大垣 千明	m:actress_message:12d90494
-6a8700cb416981eb	20x5	负责人敬启：\n春寒料峭之际，您近来可好？\n想象着自己成为Actress的样子，\n我的心就雀跃不已。希望能够实现。\n谨此。	m:actress_message:12e23d31
+6a8700cb416981eb	20x5	敬启者，负责人阁下：\n春寒料峭之际，您近来可好？\n想象着自己成为Actress的样子，\n我的心就雀跃不已。希望能够实现。\n谨启。	m:actress_message:12e23d31
 ab8754a2da196c83	5.5x1	新居目 安里	m:actress_message:13b8d6f4
 1ddb73bd4e7fe83f	5.5x1	伊桑·G	m:actress_message:13c735da
 eaa98ff4029436b0	7.5x1	Usamoto Anna	m:actress_message:13e39b55
 cee3521204b85ffd	4.5x1	泷 亚里沙	m:actress_message:14bf8c70
-45d31e1438aac0fb	19x2	因为顶尖职业选手中，\n也有人边当Actress边取得成绩。	m:actress_message:14d1f2ad
+45d31e1438aac0fb	19x2	因为顶尖职业选手里，\n也有一边当Actress一边打出成绩的前辈。	m:actress_message:14d1f2ad
 6935e29cb71daf33	5.5x1	荒草 玲利花	m:actress_message:15b34c54
 bd8ba30f3c350f49	18x2	听音乐、看电视剧、游戏（一点点）\n收集扭蛋玩具	m:actress_message:15e7a368
 dd3d4689d6f536b7	5.5x1	日乃原 沙映	m:actress_message:15f66eb1
@@ -577,7 +577,7 @@ fd2f41bf2b992795	4x1	冈村实果	m:actress_message:28add506
 4a1f96d55cd861b9	5x1	佐士原七海	m:actress_message:28f1d44c
 9af494bab5731221	20x5	我原本没什么值得自豪的长处，\n但一次美好的相遇让我得以帮上别人。\n这次我也想借此良缘，\n和新伙伴们一起努力。\n还请多多关照。	m:actress_message:28faad2b
 6aa7bba949a0f2e8	5.5x1	须贺 由芽美	m:actress_message:29a046ee
-4802b9466bc5f8e8	21x2	因为在为画漫画查资料的过程中，\n觉得前方展开的世界非常有魅力。	m:actress_message:29b1db1d
+4802b9466bc5f8e8	21x2	因为画漫画查资料的时候，\n发现那后面的世界实在太有魅力了。	m:actress_message:29b1db1d
 44919ef15b277992	3x1	年轻男子	m:actress_message:29dfa5c0
 cc7d1cf806529e05	6.5x1	桃荫学园学生B	m:actress_message:29e369ed
 93f244151fdfbee9	15x1	披萨好吃。仅此而已。	m:actress_message:30a1bd47
@@ -595,7 +595,7 @@ aa947bdd4b593db5	5.5x1	绀堂 地卫理	m:actress_message:33ddcffc
 adc3683d297ed741	20x2	想成为护士，和姐姐一起\n帮助很多很多的人	m:actress_message:33e1870b
 a75a65a14bbaa661	5.5x1	仁纪藤 裕子	m:actress_message:33f5ff5d
 5e954ccf1fceabdf	4.5x1	相河 爱花	m:actress_message:34a57656
-5ba72024056d3276	21x2	因为觉得能用上爷爷亲传的本领。\n枪就交给我吧，我也会用山刀。	m:actress_message:34b4eba5
+5ba72024056d3276	21x2	因为觉得爷爷亲传的本事能派上用场。\n打枪就交给我吧。猎刀我也使唤得来。	m:actress_message:34b4eba5
 8bfec8b9a061e9d6	3.5x1	蛙坂 幸	m:actress_message:34da9578
 4a36bb6ddaff47e3	5.5x1	操作员A	m:actress_message:34f2a5d9
 4e3ab6794aac02f5	20x5	我作为Actress虽然是新人，\n但与金潟直美私下也交情甚好，\n若能将我们一同录用，\n相信可以互相切磋，\n取得良好的成果。	m:actress_message:35ff9d93
@@ -612,11 +612,11 @@ b052f857744b1d0b	7x1	机场广播	m:actress_message:38d4c647
 4c299b9330151ee0	4.5x1	南田 香奈	m:actress_message:0039e849
 e60eecbe06e4a506	6.5x1	Onaga Akino	m:actress_message:39ee5986
 4fdb6f6cdc06a452	4.5x1	依城 惠理	m:actress_message:40c91b92
-4bc6d6506f6635a2	19x2	因为我想穿上可爱的Actress装甲，\n守护大家。	m:actress_message:40d88661
+4bc6d6506f6635a2	19x2	因为我想穿上Actress可爱的裙子，\n守护大家。	m:actress_message:40d88661
 9617b9c12cf9e3f5	4.5x1	乡田 寿里	m:actress_message:40e12b33
 2801dbf43585ddb8	5.5x1	三江原 真羽	m:actress_message:41a8c9f2
 95ac6b8e148f3820	4x1	万场盟华	m:actress_message:41cdf25b
-386033baaba6adc4	17x2	别看人家这样，其实很顾家的哟☆\n也很喜欢做菜。	m:actress_message:41eed7a4
+386033baaba6adc4	17x2	别看人家这样，其实很贤惠的哦☆\n也很喜欢做菜。	m:actress_message:41eed7a4
 81725b872d33901e	5x1	渗透特工	m:actress_message:41ff1a7d
 a523ff6ec4065ebc	19x3	莎朵霓讨厌寂寞。\n喜欢有哥哥和大家在的地方。\n成子坂的大家在哪里？	m:actress_message:42fe1f1f
 8222259493f29533	6x1	撰稿人同行	m:actress_message:43db17f4
@@ -626,7 +626,7 @@ cfbb0195b288397b	8x1	实况播报员	m:actress_message:43e169c3
 f1594222cae4a2f5	10x2	没有特别的爱好\n硬要说的话就是摄影	m:actress_message:45c43624
 b8d5764785d85828	6x1	琪亚拉·J·W	m:actress_message:45f8bdf5
 ceb52c6bd334da6e	8x1	半熟蛋、炖菜	m:actress_message:45fb8146
-fa9ed7c2b870cdd9	20x5	我对运动神经很有自信，吸收新东西\n也快得像海绵。虽然受过伤，但已经\n痊愈，反倒学会了在限制中寻找\n自己能做的事，所以我想，\n因祸得福也是我的拿手好戏。	m:actress_message:46eb49fd
+fa9ed7c2b870cdd9	20x5	我对自己的运动神经很有自信，学起新东西\n也快得像海绵吸水。虽然受过伤，但早就好了，\n反倒学会了在种种限制里\n想办法找到自己能做的事。所以我觉得，\n因祸得福也是我的拿手好戏。	m:actress_message:46eb49fd
 6aa43dc9030b5c7b	19x2	因为我生在一个要求子女\n以Actress之身尽责的家庭。	m:actress_message:47a03fcb
 9f598ed9d1d00371	6.5x1	体育记者B	m:actress_message:047b6d24
 fc445630cf3badc7	3x1	秘夜	m:actress_message:47ce4116
@@ -679,7 +679,7 @@ f76d94bc53a10e94	3x1	萝拉	m:actress_message:63fb2c19
 aaab3fa20edd5038	11x1	法蒂玛·贝特罗拉姆	m:actress_message:64acb553
 820fb9e87b52e168	3x1	莎朵霓	m:actress_message:64b95478
 7345196693b2c274	8.5x1	Mitsurugi Fuuran	m:actress_message:64e219d9
-08e0c2fddc4b9f41	14x2	化妆品、美甲之类的美容全般\n还有去健身房活动身体啥的	m:actress_message:064ead74
+08e0c2fddc4b9f41	14x2	美妆、美甲，跟变美有关的都爱\n还有去健身房活动身体啥的	m:actress_message:064ead74
 7f757f2b4327595c	3x1	面试官	m:actress_message:65d88618
 83070143116fe11e	5x1	下落合桃歌	m:actress_message:066d888b
 5b386826253632ab	8x1	拉托娅·利根川	m:actress_message:66e2badf
@@ -827,7 +827,7 @@ a3d6c14e9c368c9a	5x1	改过自新的男子	m:actress_message:223ce0ee
 77112ece37984dd9	17x2	我喜欢推理小说，经常读。\n歌的话，唱和听我都喜欢。	m:actress_message:223ee29e
 69b9d6469e06de8a	4.5x1	幡上 恭介	m:actress_message:241e742c
 c313023d5f90cb68	4x1	炸串公	m:actress_message:245b56c9
-3defd87c70597725	21x2	想通过漫画传递体育的魅力。\n要是能创造与好事物相遇的契机就好了。	m:actress_message:248c6c68
+3defd87c70597725	21x2	想通过漫画传递体育的魅力。\n希望能给大家一个遇见好东西的契机。	m:actress_message:248c6c68
 0fa76f3c9c5d4785	5.5x1	八神 疾风	m:actress_message:0258c725
 809fd4c2def571b3	18x2	读书。看地图。参拜神佛，游览名胜。\n盆栽。收集古书、根付、妖怪周边。	m:actress_message:262bb47c
 744fd8cb221bb0c7	5x1	雪人	m:actress_message:266bfef5
@@ -897,7 +897,7 @@ b053ae8e1c1f1ab5	4x1	淡藤编生	m:actress_message:582f7eef
 aedf4e2c8de4a13b	‰ 20x2	为了守护可爱的女孩子们，\n伊洛斯和VICE我都会全部打倒的哦～‰	m:actress_message:606c2cf4
 cc1c045fbf83e12d	4.5x1	相庭 世那	m:actress_message:0608b322
 60ec235b01c5198c	6.5x1	丛云工业 社长	m:actress_message:611c6367
-1a47b3a0bc85defe	20x2	看漫画、画漫画。体育也是既爱看\n又爱自己做。擅长自由体操。	m:actress_message:618bceac
+1a47b3a0bc85defe	20x2	看漫画，也画漫画。体育也是又看又练。\n擅长自由体操。	m:actress_message:618bceac
 632ddf869772a4cc	4x1	池谷教授	m:actress_message:619a0375
 d1e4b8c7b4316ae8	20x4	我认为自己已具备Actress战斗\n所需的知识与技术，达到新人水准。\n为有效发挥这项能力，\n请务必让我在贵公司工作。	m:actress_message:624ab58a
 f2383776d8ef3a3e	17x3	我没什么特别要说的。\n要在这里叨扰一阵子。\n请多关照。	m:actress_message:629b0617
@@ -911,13 +911,13 @@ ad25b469f64ff47c	5.5x1	E·扎哈罗夫	m:actress_message:636fbd61
 f2afeaf1024cceaa	20x2	我喜欢跳舞、跑步，喜欢活动身体。\n也喜欢模型枪和做模型。	m:actress_message:659e984e
 0a6d1862c84e8476	4.5x1	假面男子D	m:actress_message:664d6b53
 09fb03dc58cce4d9	20x5	本来还担心能不能做好～，觉得有点\n麻烦～，不过试了试，意外地很开心。\n饭很好吃，又不用花生活费，\n千春觉得在这边生活也不错。\n会和真希菜一起加油的！	m:actress_message:664d1202
-402f78c7ab80c8e7	20x4	爷爷是又鬼，所以我从小受他锻炼。\n周围的人都说我枪法好。我还能\n和动物说话。可能稍微带点口音，\n这一点还请多多包涵。	m:actress_message:668e50f5
+402f78c7ab80c8e7	20x4	爷爷是又鬼猎人，把我给练出来了。\n周围人都念叨我枪打得好。跟动物我也能唠嗑。\n口音兴许有那么一丁点儿，\n这点还请多担待。	m:actress_message:668e50f5
 c7c01a98dead0d8b	16x2	泡暖～乎乎的澡。\n入浴。泡汤。沐浴。	m:actress_message:685f49a2
 8ad069da11b70132	5x1	新居目安里	m:actress_message:687c6c5d
 7c6341c7b3aaca77	3.5x1	女学生A	m:actress_message:689f37e6
 d3cbf29729b4dc34	5x1	SIN成员B	m:actress_message:693d188d
 d8e08f43ac359f98	18x1	我喜欢唱歌和跳舞！	m:actress_message:714f2ff8
-60b094926805dc2d	14x1	立志成为Actress的理由【BU】	m:actress_message:716aa797
+60b094926805dc2d	14x1	想成为Actress的理由【BU】	m:actress_message:716aa797
 38060c795e9da736	4x1	寿武希子	m:actress_message:716c0a07
 30e02498504adb6a	8x1	米拉娜·尤里耶夫	m:actress_message:718f51bc
 e84464e8d405e60f	2x1	ZERO	m:actress_message:719e0e75
@@ -974,7 +974,7 @@ d98162dedaaac409	7.5x1	男玩家A	m:actress_message:993b6fdd
 df2809e22b909dd0	4.5x1	猿渡 佳枝	m:actress_message:995d144b
 5b99e645bd05ad7a	20x2	和村尾、君影一起组成\n能让杂志做专题的队伍。	m:actress_message:1038c2d6
 22f91ad734dc3607	4x1	玉玉	m:actress_message:1120c558
-204e8932dcac5fdf	18x2	受Factory Advance委托，\n为收集数据前来进行实地测试。	m:actress_message:1378f89a
+204e8932dcac5fdf	18x2	受Factory Advance委托，\n为收集数据前来进行实地试验。	m:actress_message:1378f89a
 e3da5de08377373d	6x1	头号高手	m:actress_message:1390e655
 fc4a2dfdc1ee61ab	4.5x1	芹泽 莲华	m:actress_message:1411dcc3
 fb4d157d5a09975e	3.5x1	神秘男子A	m:actress_message:1446b0b0
@@ -1000,7 +1000,7 @@ e4920ea4ebb56761	4.5x1	楠 明日叶	m:actress_message:2971f573
 682c2251f2fce077	20x2	夜露酱穿的夹克好可爱呀～，\n千春是这么想的～。玩偶也好可爱～	m:actress_message:3477a952
 1f7ac4a2eb5d1821	6x1	说唱、读书	m:actress_message:3582ba60
 d679288eb8429b63	21x5	凭借在AEGiS的工作经验，\n我想在事务手续方面尤其能为您效劳。\n此外，我的身体还算强健，\n稍微勉强一些也无妨，\n无论何事，都请您尽管吩咐。	m:actress_message:3643c146
-cb6f67d9b7174099	19x2	有人遇到困难，我可不能不管。\n请让我把它们全都打倒！	m:actress_message:3708b770
+cb6f67d9b7174099	19x2	有人遇到困难，我可不能不管。\n请让我统统打倒！	m:actress_message:3708b770
 0051c1a91df2c292	3x1	主治医生	m:actress_message:3766c9ad
 50dddebce472e1c1	7.5x1	Tsubuzaki Anko	m:actress_message:3793d4bf
 444cd6e5c035dc95	19x2	想做出能让很多人\n热议的商品。	m:actress_message:3846de03
@@ -1113,13 +1113,13 @@ b59e9d98c404f11b	17x2	我想试试站在\n人前的工作！	m:actress_message:3
 88821be451bef37f	8x1	共鸣指环	m:actress_message:38345cf6
 a0b6c8d642e0be13	4.5x1	若佐 令香	m:actress_message:039745f6
 7b7fc01029479af0	16x1	因为听了介绍，觉得很有意思！	m:actress_message:39753a49
-60ff983ddf691ba3	20x2	和动物在一起，我就感到安心舒适，\n所以将来想疼爱着动物过日子。	m:actress_message:39895cd0
+60ff983ddf691ba3	20x2	跟动物在一块儿，我心里就老得劲了，\n所以将来想侍弄着动物过日子。	m:actress_message:39895cd0
 6d43cd0216e834a7	5x1	摄影参加者	m:actress_message:40674b21
 7da7b2195c259f2d	3x1	粉丝	m:actress_message:41281bfa
 1a0fa786e9af2d95	6x1	特工	m:actress_message:41797a6f
-f7409367a8fb33ad	4x1	没有特别的爱好	m:actress_message:42528b71
+f7409367a8fb33ad	4x1	没什么特别的	m:actress_message:42528b71
 4bccd917c30ac3f1	19x2	想让大家都觉得\n「最快的赛艇选手就是佐士原」。	m:actress_message:42868d63
-983c1b3fd26753ee	11x1	果然还是要进军海外吧？	m:actress_message:43490fb0
+983c1b3fd26753ee	11x1	还得是进军海外吧？	m:actress_message:43490fb0
 284379a0b74bce19	3.5x1	坂白 聪	m:actress_message:44373f26
 73c8b361b7076a3b	8x1	乡湾育英高中学生	m:actress_message:44721dc3
 3fac972c5d1e0a04	6x1	衣板南初中	m:actress_message:51226b9b
@@ -1186,7 +1186,7 @@ d22eb0f10222fbcf	6.5x1	詹姆斯·L	m:actress_message:315792c6
 33e06eff27a54fe0	5x1	妈妈	m:actress_message:351517ab
 beee867bb028ea88	6x1	行星尼奥吉	m:actress_message:355309fd
 39e4ce01b9620c38	8x1	波尔奇尼伯爵	m:actress_message:359377b9
-9a04072c4b50b263	19x5	我在与苍以及其他FA Girl\n共同生活的过程中，学到了许多感情。\n在这次实地测试中，我也想向\n成子坂制作所的各位学习很多东西，\n请多多关照。	m:actress_message:414243ca
+9a04072c4b50b263	19x5	我在与苍以及其他FA Girl\n共同生活的过程中，学到了许多感情。\n在这次实地试验中，我也想向\n成子坂制作所的各位学习很多东西，\n请多多关照。	m:actress_message:414243ca
 00fd58363f82d3d9	5.5x1	新闻部 部员	m:actress_message:461332af
 e0859d99b2822f69	8.5x1	军事迷B	m:actress_message:479244b7
 a9e44e55fb77d146	7x1	蜜雪儿的爸爸	m:actress_message:507219e8
@@ -1233,7 +1233,7 @@ deef04f55ff5a977	4.5x1	鹤见 知爱	m:actress_message:3186215b
 72811331fa254610	3x1	来弥	m:actress_message:8153435f
 cb7b5ddbfd74bc77	18x2	各种体育运动（特别是长曲棍球）\n也最喜欢和Actress亲密接触！	m:actress_message:8366830f
 a3ca36e52f0736f3	4x1	妈妈	m:actress_message:8489976e
-0707438c09df1dc3	12x2	插画师……\n不，我要成为「神画师」！	m:actress_message:8668512c
+0707438c09df1dc3	12x2	插画师……\n不，我要成为「神绘师」！	m:actress_message:8668512c
 eee5a4edbfde29c5	19x2	小时候，在我眼中闪闪发光的人\n全都是Actress。我很憧憬她们。	m:actress_message:9681657c
 a925bdeebe8410c5	11x1	画图纸、整备武装。	m:actress_message:11234617
 85167bc6da5fb265	4.5x1	吠崎 电治	m:actress_message:11655841
@@ -1261,7 +1261,7 @@ f56c6876f0c2d854	21x5	我从AEGiS·法兰西岛借调而来，\n成为登记Actr
 cbefd235d88c3b35	19x3	我作为夜战魔女执行过夜间巡逻，\n很习惯夜间战斗。\n我会努力帮上忙的。	m:actress_message:51571103
 6e38b711a0aea057	3.5x1	参加者A	m:actress_message:52133684
 c9848d2665243f80	4x1	可疑男子	m:actress_message:52561461
-081c839e5bb62e84	20x5	我也许没有什么特别的才能，\n但自认为已经习惯了努力。\n无论怎样安排我都没有关系，\n也不会对待遇有所抱怨。\n还请多多关照。	m:actress_message:58522590
+081c839e5bb62e84	20x5	我也许没有什么特别的才能，\n但自认为已经习惯了努力。\n怎么对待我都没有关系，\n我也不会抱怨待遇。\n还请多多关照。	m:actress_message:58522590
 e28b82fb154a0c9c	17x4	我是EXCEEDS所属的调查员。\n驱除侵略种让我习惯了动武，\n战斗就请交给我吧！\n请多多支持！	m:actress_message:58916767
 4375e66114db2f10	3.5x1	若叶 昂	m:actress_message:60025229
 14e429b4729e7aaa	13x2	阅读战术书和历史书。\n和诺艾尔交谈。	m:actress_message:62379279
@@ -1382,8 +1382,8 @@ b0816ced70ec6122	4.5x1	远贺 八岁	m:actress_message:abd8e19e
 15e2d0cb5f0280f1	5x1	红胁蓝尾鸲	m:actress_message:ad55a4d0
 73d0ab8933a6f89a	6x1	抢包贼	m:actress_message:ad380968
 81b13f12597c4ade	5.5x1	御藏座 咲咲	m:actress_message:adbe697a
-8656d5ed752ba91d	21x5	我想故乡那边已经联系过您了，\n但我也想说说自己的想法。\n我不认为自己逊色于东京的Actress。\n论战斗力，能与我比肩的人并不多。\n我必定完成自己的职责。	m:actress_message:add28350
-eecf205cb3ed4ab6	21x5	我不太擅长在人前露面。\n也许会因此给大家添麻烦，\n但我想尽全力做好自己能做的事。\n不好意思，请多多关照。	m:actress_message:ae6edf85
+8656d5ed752ba91d	21x5	我想故乡那边已经联系过您了，\n但我也想说说自己的想法。\n我不认为自己逊色于东京的Actress。\n论战斗力，能与我比肩的人并不多。\n我必定不辱使命。	m:actress_message:add28350
+eecf205cb3ed4ab6	21x5	我不太擅长在人前露面。\n也许会因此给大家添麻烦，\n但我想尽全力做好自己能做的事。\n对不起。还请多多关照。	m:actress_message:ae6edf85
 47b2de35afa30314	19x2	制作模型、打工、开发菜谱\n还想把每天早晨散步也变成爱好。	m:actress_message:ae13f876
 27de3e8cc08678cd	5x1	苍滨麻驱理	m:actress_message:ae65a6e2
 0842d84ce68d3a00	3x1	女孩	m:actress_message:ae8455bd
@@ -1410,7 +1410,7 @@ b3ba3d20f3eb390e	4.5x1	罗莎·R	m:actress_message:b3c447e0
 a87c71540526b4bc	5x1	占卜师奈奈	m:actress_message:b4cc2bea
 a2c8d90431523902	3x1	千春	m:actress_message:b4da85dc
 28b13a36f755b6a9	6x1	小号	m:actress_message:b5a44638
-4a537c216c050bc2	19x2	我希望能让世界变成\n难过时也不必独自哭泣的样子。	m:actress_message:b5b6b752
+4a537c216c050bc2	19x2	要是能让这个世界变成\n难过时不必独自哭泣的地方就好了。	m:actress_message:b5b6b752
 951293b1dcaa5958	5x1	社团主	m:actress_message:b5e7ede1
 5f9bf12f0507c077	5.5x1	Kanaya Neri	m:actress_message:b6aeac26
 692aa322478d1554	17x1	靠版税过日子或者嫁入豪门都不错呢～	m:actress_message:b6c9a970
@@ -1464,7 +1464,7 @@ c5c461bde848ee19	5.5x1	仁纪藤 真史	m:actress_message:b5618df3
 fc2b27a6ab25a9e4	4.5x1	大关 小结	m:actress_message:b23104f8
 88edd889b7a835ed	5.5x1	佐佐良 望美	m:actress_message:b71253f5
 2e47aea145b5f5b4	6.5x1	高中生/模特	m:actress_message:b76054ee
-ae1b8680e0fc71d9	21x2	因为我想穿上所长调校的装甲，\n像小学时看到的杏奈酱那样大显身手。	m:actress_message:b84842d0
+ae1b8680e0fc71d9	21x2	因为我想穿上所长调校的防具，\n像小学时看到的杏奈酱那样大显身手。	m:actress_message:b84842d0
 fc86a51c10f2857c	20x4	如果能通过打倒很多VICE，\n多少帮到有困难的人，\n那就太好了。（在此填写自我介绍）\n我也喜欢布丁。	m:actress_message:b90334e6
 61205722bfb85474	19x2	作为有经验的Actress，\n来支援年轻的Actress们。	m:actress_message:b220990b
 5961c23d2eb6cb00	3.5x1	同学A	m:actress_message:b266688b
@@ -1478,7 +1478,7 @@ e591573c27609b06	8.5x1	依城 纪（翻译）	m:actress_message:ba55e20b
 17dd14a46b667482	9.5x1	希尔菲II Mode-B	m:actress_message:ba107f12
 0249572bbda02c74	5x1	虚拟歌手	m:actress_message:baa18502
 1258785801ab7ef0	3.5x1	桥田 至	m:actress_message:babe2fa1
-24dcb53cd325023e	19x5	已经受了大家不少关照，\n首先想把这份人情还上呗。\n论气势和力气，我很有自信。\nActress的成绩也还算可以，\n就好好期待着吧！	m:actress_message:babf6833
+24dcb53cd325023e	19x5	已经受了大家不少关照，\n首先想把这份人情还上嘛。\n论气势和力气，我很有自信。\n当Actress的成绩也还算可以，\n就好好期待着吧！	m:actress_message:babf6833
 3fd77d14a3991bed	3x1	高间涌	m:actress_message:bac2334c
 68583d35b245ba0c	5x1	教练科室长	m:actress_message:bad38219
 93b5ef277f67409e	6.5x1	兼志谷 阿妮卡	m:actress_message:bb1c00ca
@@ -1570,7 +1570,7 @@ c7de3cfc440a9b32	19x3	Actress里似乎也有很多有骨气的\n有趣家伙嘛�
 f74ef8cfb57896e5	4.5x1	廓尔喀兵B	m:actress_message:c54f655a
 675732ee334fafab	4.5x1	一条 纱香	m:actress_message:c58c27ad
 60c1ebcb853380e5	4.5x1	小羽 时子	m:actress_message:c59ed6c7
-abc153e4e4358e8b	19x2	在为当营养管理师而学习时\n发现有适性，就成为了Actress。	m:actress_message:c64cf4cf
+abc153e4e4358e8b	19x2	在为当管理营养师而学习时\n发现有适性，就成为了Actress。	m:actress_message:c64cf4cf
 ecac23a00de57bb7	5.5x1	神宫寺 真理	m:actress_message:c65d693c
 c2d7b157749d96da	18x2	希望通过熟练使用武装、与VICE战斗，\n让自己变得更强。	m:actress_message:c69d4752
 534d722cea7ef5a6	6x1	旁白	m:actress_message:c73cbb5c
@@ -1619,7 +1619,7 @@ d03110630b31d1eb	17x2	我想创造一个没有纷争、\n大家都能笑着生�
 d840db6fe3389f41	3x1	女仆	m:actress_message:ca7b0aa2
 60a9d9d92d7f86ae	11.5x1	我要成为SOL的顶点！	m:actress_message:ca987e3f
 e815ee1d905b4d1c	5x1	电视声音	m:actress_message:cab84855
-dce99388470a3ffa	18x5	我是大流士宇宙军所属、\n方程式爆裂银鹰的驾驶员\n伊芙莉·哈德！\n要是有我能协助的事，\n尽管说！	m:actress_message:cac65315
+dce99388470a3ffa	18x5	我是大流士宇宙军所属、\n方程式爆裂银鹰的飞行员\n伊芙莉·哈德！\n要是有我能协助的事，\n尽管说！	m:actress_message:cac65315
 616fc18ff729f3a7	8x1	汽雾骑士	m:actress_message:cacdc859
 7919e60361cc5aff	4.5x1	天王寺 绹	m:actress_message:cad4db2e
 482f6cdbe736d03e	4.5x1	女学生A	m:actress_message:cafd6ab0
@@ -1637,7 +1637,7 @@ cc869b296a912737	4x1	班主任	m:actress_message:cb32e863
 8c929ffd10947f21	7x1	夏尔志都子	m:actress_message:cc1d8246
 c4dc14d60bef6198	7.5x1	Merabuchi Kanami	m:actress_message:cc6eff46
 e2d0fc82ae327d15	5.5x1	二阶堂 若叶	m:actress_message:cc9be254
-e87485dc38c3543e	9x1	还不清楚。	m:actress_message:cc09fa10
+e87485dc38c3543e	9x1	还不知道。	m:actress_message:cc09fa10
 54f4ace2e3c1918d	4.5x1	江府 友香	m:actress_message:cc16eb94
 f9b4327f0835cf7f	6.5x1	兼志谷 星	m:actress_message:cc35b2e7
 df1bffe581197dc2	5.5x1	高町 奈叶	m:actress_message:ccf6f010
@@ -1674,7 +1674,7 @@ a6c339b660e0c670	4x1	源内苍	m:actress_message:d2c8912e
 e0f54fc0ca050427	10x1	塞巴斯蒂安·吉雅	m:actress_message:d3db25dc
 f756e10119bb8ef6	5.5x1	早乙女 瑠衣	m:actress_message:d3ed0cea
 f346a93e82df44a7	8.5x1	东京星区市民B	m:actress_message:d3fffd80
-b49cab195d466fd2	20x5	居上位者，有义务守护下面的人。\n而我有自信尽到这份义务。\n所以，请给我机会。\n这样你就会发现，\n录用我的判断是正确的。	m:actress_message:d4ae8ce5
+b49cab195d466fd2	20x5	居上位者，有义务守护平民百姓。\n而我有自信尽到这份义务。\n所以，请给我机会。\n这样你就会发现，\n录用我的判断是正确的。	m:actress_message:d4ae8ce5
 715ac53376b03ccc	3.5x1	藤野 极	m:actress_message:d4b6e1c5
 78695045e36c18fe	4x1	兵卒A1	m:actress_message:d4bb3d01
 413b2f5ec8781119	6x1	美术人员	m:actress_message:d4c266cf
@@ -1923,7 +1923,7 @@ f459494eac652933	7x1	记者	m:actress_message:f0c02e3e
 b63ae10a27afb0be	18x3	蜜蜜想给成子坂的大家\n都做玩偶！做好了就拿过来，\n请好好期待哦♪	m:actress_message:f0dec30f
 b568204fee8ee47c	6x1	迷路的女孩	m:actress_message:f1fbcbe4
 aa90c50adfe2e962	5.5x1	神田 和纱	m:actress_message:f2c1f723
-1ad94732f783eabe	10x1	终身现役的操作员	m:actress_message:f2d58f75
+1ad94732f783eabe	10x1	终身现役的干员	m:actress_message:f2d58f75
 51861aa9e65d9c4b	4.5x1	一条 绫香	m:actress_message:f2e9c782
 b3bef3587bb8b821	8x1	泡牛郎店	m:actress_message:f3ce0bb4
 b8498f21a563341b	4x1	二子玉舞	m:actress_message:f3ed2e4b

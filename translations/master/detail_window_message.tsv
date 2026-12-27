@@ -53,7 +53,7 @@ c6781a0190070d96	4x1	收藏	m:detail_window_message:a0cf18dd
 52d632199a54d74e	7x1	查看履历书	m:detail_window_message:a34fac5a
 add7f9ea76ea9e91	{0} {1} {2} 8.5x1	{0}年{1}月{2}日 登记	m:detail_window_message:a787f88c
 b6094aa8e4940249	5x1	武装技能	m:detail_window_message:a0213290
-26ffaa943836a3bd	4x1	解放上限	m:detail_window_message:acdb9ff8
+26ffaa943836a3bd	4x1	上限解放	m:detail_window_message:acdb9ff8
 9f51fa21ee76e59e	{0} 6.5x1	Rank.{0}解锁	m:detail_window_message:b12eac9b
 1149c3156a79b68e	5x1	技能详情	m:detail_window_message:b732aed2
 e17b106b3cc8b3f5	4x1	武装类别	m:detail_window_message:b1266409

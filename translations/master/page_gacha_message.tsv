@@ -31,7 +31,7 @@ b015a26580d61a73	1.5x1	2次	m:page_gacha_message:18e0ecd2
 79b1980ab648a329	7x1	没有设置保底	m:page_gacha_message:21d4c15d
 7c0c61a97c853d5f	17x1	请确认提供的服装	m:page_gacha_message:23d4fd22
 49f546f9ec11f93c	2x1	10次	m:page_gacha_message:27f2aea5
-4b8bc4bb1c7d7d6f	{0} {1} 23x16	※注意※\n提供角色及各稀有度的提供概率，\n请查看「角色提供概率」。\n\n此选拔不影响选拔等级。\n\n点击「确定」按钮确定结果之前，\n可以重新抽取。\n\n确定结果之前不会消耗克拉，\n也不会获得角色。\n\n＜{0}＞\n将使用{1}个克拉\n进行选拔\n确定吗？	m:page_gacha_message:36bb4cd5
+4b8bc4bb1c7d7d6f	{0} {1} 23x16	※注意※\n可获得的角色及各稀有度的出现概率，\n请查看「角色提供概率」。\n\n此选拔不影响选拔等级。\n\n点击「确定」按钮确定结果之前，\n可以重新抽取。\n\n确定结果之前不会消耗克拉，\n也不会获得角色。\n\n＜{0}＞\n将使用{1}个克拉\n进行选拔\n确定吗？	m:page_gacha_message:36bb4cd5
 a98769818a4418d6	4x1	取消选择	m:page_gacha_message:46bf6a3b
 f81b2fc4c54e0ea7	{0} {1} 7x1	已选择{0}/{1}件	m:page_gacha_message:058f7649
 71be63220d91c04e	{0} 4x1	兑换{0}件	m:page_gacha_message:61d79b4d
@@ -69,7 +69,7 @@ c8817058c0aa4b8c	{0} {1} 22x4	※此选拔不影响选拔等级\n\n＜{0}＞\n�
 49edb388a98e25c5	{0} {1} {2} 10.5x4	＜{0}＞\n剩余{1}次免费\n将免费获得{2}\n确定吗？	m:page_gacha_message:942280eb
 1c4e31b6db5bac99	9x1	选择角色	m:page_gacha_message:32250606
 3e05462720bb8d4b	{0} {1} {2} 19.5x3	＜{0}＞\n{2}\n是否消耗克拉 × {1}进行选拔？	m:page_gacha_message:a0e35751
-0e47c1fd44535505	4x1	星探	m:page_gacha_message:a679dfa3
+0e47c1fd44535505	4x1	选拔	m:page_gacha_message:a679dfa3
 fc5cfce9f8650e85	{0} 3x1	共{0}种	m:page_gacha_message:a3690b2b
 c99e4828c55a9d73	{0} {1} {2} 20x11	※注意※\n点击「确定」按钮确定结果之前，\n可以重新抽取。\n\n确定结果之前不会消耗道具，\n也不会获得服装。\n\n＜{0}＞\n将使用{2}个{1}\n进行抽取\n确定吗？	m:page_gacha_message:a6599cb2
 c3b6790a8f5a2dba	3.5x1	兑换1件	m:page_gacha_message:a75514cf
@@ -87,7 +87,7 @@ f54d67e58ad835d9	6x1	批量兑换	m:page_gacha_message:b562873c
 4f4f2c4bd11c8f4a	10x1	角色提供概率	m:page_gacha_message:bc6a75bf
 3cf1c2c11e47b56d	{0} {1} 20x9	※此选拔不影响选拔等级，\n会按稀有度提供规定数量的角色\n\n★4…1名\n★3…2名\n★2…2名\n\n＜{0}＞\n是否消耗克拉 × {1}进行选拔？	m:page_gacha_message:bdfe995f
 d2e8cf806b4aaa7d	6x1	饰品	m:page_gacha_message:beaeb8e5
-0def49a54aaa340d	20x10	※注意※\n此选拔不影响选拔等级，\n会按稀有度提供规定数量的角色\n\n提供角色及各稀有度的提供概率，\n请查看「角色提供概率」\n\n可选择的★4…1名\n★3…2名\n★2…8名	m:page_gacha_message:bf3e048c
+0def49a54aaa340d	20x10	※注意※\n此选拔不影响选拔等级，\n会按稀有度提供规定数量的角色\n\n可获得的角色及各稀有度的出现概率，\n请查看「角色提供概率」\n\n可选择的★4…1名\n★3…2名\n★2…8名	m:page_gacha_message:bf3e048c
 48103ef9569673c1	13x1	请选择兑换对象	m:page_gacha_message:bfab02de
 6648553f6f3f0ce3	11x1	选拔等级重置	m:page_gacha_message:c2bb1ace
 b1052fca09d21edb	{0} 22x4	※此选拔不影响选拔等级\n\n＜{0}＞\n是否进行？	m:page_gacha_message:c3f0a5b5
@@ -103,7 +103,7 @@ b86c2dc3e749e851	1.5x1	3次	m:page_gacha_message:cc577a64
 8de4da336194fb81	{0} {1} 8x1	消耗{0}×{1}获取	m:page_gacha_message:d4a95a8f
 75ef1a32892b2e7f	{0} {1} 20x8	※此选拔不影响选拔等级，\n会按稀有度提供规定数量的角色\n\n★4…1名\n★3…10名\n\n＜{0}＞\n是否消耗克拉 × {1}进行选拔？	m:page_gacha_message:d48f5c91
 6bad84fe78a9e711	7x1	教程	m:page_gacha_message:d492e56b
-035fb5107f9b38bc	20x10	※注意※\n此选拔不影响选拔等级，\n会按稀有度提供规定数量的角色\n\n提供角色及各稀有度的提供概率，\n请查看「角色提供概率」\n\n可选择的★4…1名\n★3…3名\n★2…7名	m:page_gacha_message:db1cac7e
+035fb5107f9b38bc	20x10	※注意※\n此选拔不影响选拔等级，\n会按稀有度提供规定数量的角色\n\n可获得的角色及各稀有度的出现概率，\n请查看「角色提供概率」\n\n可选择的★4…1名\n★3…3名\n★2…7名	m:page_gacha_message:db1cac7e
 084d38fa41463a66	{0} 9.5x1	已获得{0}！	m:page_gacha_message:dbe60e19
 497d110fb2f84734	6x1	兑换点	m:page_gacha_message:ddb1d9dd
 fbbdf88d85bd6421	5x1	重复奖励：	m:page_gacha_message:df13cb3d

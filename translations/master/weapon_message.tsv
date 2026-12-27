@@ -274,7 +274,7 @@ fa53f7bddb1d55d3	8x1	勇气NKsS	m:weapon_message:2ad9b394
 6577f951bbebcf71	11.5x1	战斗餐具S	m:weapon_message:2af20e9c
 0d70305e25bbb02f	19.5x2	【相河爱花 专用】通过简化导弹装填，\n提升了速射性的定制款。	m:weapon_message:2b3aeb8f
 254d2012baf44e64	9.5x1	卡斯托尔·六S	m:weapon_message:2b5af40d
-d83924be8b840450	19.5x3	【阿德莱德 专用】瑞士星区群的\nActress们至今用它立下\n众多战果的斧枪。	m:weapon_message:2b5b78ff
+d83924be8b840450	19.5x3	【阿德莱德 专用】瑞士星区群的\nActress至今用它立下\n众多战果的斧枪。	m:weapon_message:2b5b78ff
 2e47539a1cabf3d1	9x1	德尔斐清扫者	m:weapon_message:2b8fa10f
 20bb107bf656d305	13x1	杰梅雷·德菲尼RZ	m:weapon_message:2b9c4773
 47f9f8e1eaa67f3a	12x1	试制二三式自动步枪AMs2型	m:weapon_message:2b010b64
@@ -885,7 +885,7 @@ e2ef1ed86e0bf0c8	20x3	【叶屋宁里 专用】在『铃兰』的\n废案型号�
 1128bcd16b13f012	19.5x3	【SOL 猛禽 专用】为便于操控，\n将光束枪刃轻量化而成。	m:weapon_message:6e999005
 c9aa7145b0928bf1	7.5x1	TNF斯特鲁尔α	m:weapon_message:6ea429ba
 7c4e97de692aab9d	8x1	军用匕首	m:weapon_message:6ea47063
-658e0bb183109d88	27.5x3	【藤野弥生 专用】\n原本想有个书本型的样子，1页1页地慢慢制作，\n听隔壁队伍说开发了新的OS，便一拍即合搭载了上去。	m:weapon_message:06eb0b75
+658e0bb183109d88	27.5x3	【藤野弥生 专用】\n既然是书本型，原打算1页1页慢慢制作，但听隔壁团队说\n开发出了新的OS，便大呼「就是它！」搭载了上去。	m:weapon_message:06eb0b75
 721dccb896543a4a	17x3	将MP40冲锋枪调整得人人都能使用的\n武装。以抑制威力为代价，\n提高了连射速度。	m:weapon_message:6ece484f
 b09f9ac6e1b2a2b2	19.5x2	【百科文嘉 专用】装入特殊机构，\n提高了能量转换效率的双手剑。	m:weapon_message:6ed86a0a
 7407303efb78b599	20x3	【艾莉卡 专用】仿照魔女携带的机关枪\n开发的武装。耐泥沙灰尘，\n不易卡弹。	m:weapon_message:6ed4307e
@@ -2148,7 +2148,7 @@ b7ba4abc8b45753d	8.5x1	MD步枪改-粘接	m:weapon_message:329f3466
 a4d70f81aed3c068	6x1	塔扇	m:weapon_message:347a7b0e
 4df8f6858ad294b5	28x2	御成屋制的授权生产型号。细节做工\n与原版型号有不少差异。定制品也很多。	m:weapon_message:347b6a63
 9f7ce8f50d6a2228	8x1	换能器	m:weapon_message:347c49c8
-231674e63e756517	20x3	【藤野弥生 专用】原本想有个书本型的\n样子，1页1页地慢慢制作，听隔壁队伍说\n开发了新的OS，便决定搭载。	m:weapon_message:348b77d7
+231674e63e756517	20x3	【藤野弥生 专用】既然是书本型，\n原打算1页1页慢慢制作，但听隔壁团队说\n开发出了新的OS，便决定搭载上去。	m:weapon_message:348b77d7
 28573253bd404077	9.5x1	绿宝石S发射器M2	m:weapon_message:348fe3cc
 efa266ad92757e78	8x1	海象MHsMk3	m:weapon_message:352c13be
 50698827b906aea1	7.5x1	齐柏林OKs	m:weapon_message:356a45ce
@@ -3297,7 +3297,7 @@ b2806a591082f8ae	30x3	【比良坂夜露 专用】\n保持毁灭者威力不变�
 62234ddb0c8bf98a	7.5x1	MT切割刀1mm	m:weapon_message:a7f21949
 f6342aa65b4fb7ee	30x3	与AIT用的LSHB-002 DSW采用相同框架的单手剑。\n改用能量传导率较低的材料，调整得可长时间使用。\n与依赖AIT运算能力的原版相比，输出偏低。	m:weapon_message:a8a39834
 c5c847a1d0b857b9	8x1	龙爪	m:weapon_message:a8f149e4
-fdc5c51f372ac3d4	30x3	【阿德莱德 专用】\n瑞士星区群的Actress们至今用它立下众多战果的斧枪。\n虽经细微的现代化改修，仍保留着传统的形状。	m:weapon_message:a8f00995
+fdc5c51f372ac3d4	30x3	【阿德莱德 专用】\n瑞士星区群的Actress至今用它立下众多战果的斧枪。\n虽经细微的现代化改修，仍保留着传统的形状。	m:weapon_message:a8f00995
 fc9263a9b9d2a9a5	9.5x1	爆炸锤SA1	m:weapon_message:a8f1165f
 94a88d4cbdd19c39	10x1	青绿卫士Sr.2	m:weapon_message:a8fa620c
 3d9228d0c16d9bae	30x2	将固定式机关枪小型轻量化，使单人也能操作的产物。\n虽然沉重、难以操控，但威力很高。原本推荐架在枪架上使用。	m:weapon_message:a9ac52da

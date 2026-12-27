@@ -22,7 +22,7 @@ d501103c7352aa7d	5x1	最后的赌注	m:actress_scenario_message:0cb4b9aa
 71f8e334f7345fa3	8x1	承蒙关照	m:actress_scenario_message:0deaee4d
 042e2bc7689c8e03	13.5x1	（几乎是）FA Girl　寿 武希子	m:actress_scenario_message:0df880d9
 7d52413fa69acd6f	12x1	中野唯一的惊喜	m:actress_scenario_message:0e00d29e
-55bbd7a6960a981b	11x1	不是面粉啦～	m:actress_scenario_message:00e6f09e
+55bbd7a6960a981b	11x1	不是小面团啦～	m:actress_scenario_message:00e6f09e
 2c3412b004b90571	7x1	短暂的安息	m:actress_scenario_message:0e57d14f
 89144fd3f5292efc	12x1	本职是卡车司机	m:actress_scenario_message:0eb53c69
 3e951b05ce124f8b	2x1	声闻	m:actress_scenario_message:0ec3f281
@@ -78,7 +78,7 @@ be5d6831ad452819	8x1	永别了，诺艾尔	m:actress_scenario_message:1fec86f0
 18f88f83d64c82aa	6x1	蛙坂来来世世	m:actress_scenario_message:2ad43bc6
 20110118dcbc53dd	3x1	猛蚁	m:actress_scenario_message:2ae2bd8a
 5ed36de8088b9148	6x1	蓝月亮	m:actress_scenario_message:2af0d31e
-1670b3b071de4849	13.5x1	Actress的营养管理师 横纲	m:actress_scenario_message:2b9e74e4
+1670b3b071de4849	13.5x1	Actress的管理营养师 横纲	m:actress_scenario_message:2b9e74e4
 b85e8837cf2386f5	2x1	瓦解	m:actress_scenario_message:2b1839be
 a20bb4a85627a6fd	10x1	新商品检查员茉梨	m:actress_scenario_message:2bae84f9
 47cd4e9a84f00607	11x1	铁与机油与老爹	m:actress_scenario_message:2bbcea6d
@@ -86,7 +86,7 @@ c6cdee25cf941367	2x1	友情	m:actress_scenario_message:2c9ad129
 d68a54acd6c81020	2x1	布告	m:actress_scenario_message:2c75fda7
 ef12c2557ce1e684	8x1	高级定制	m:actress_scenario_message:2c679333
 af32eeb8591a618e	8x1	即使相隔遥远	m:actress_scenario_message:2ca4b32c
-60843765c7f0049a	14.5x1	Actress的营养管理师 序之口	m:actress_scenario_message:2cf3b0fd
+60843765c7f0049a	14.5x1	Actress的管理营养师 序之口	m:actress_scenario_message:2cf3b0fd
 aa69ab982ad40770	5x1	怜的报恩	m:actress_scenario_message:2d3fed70
 66e66b9ad8cdef24	11x1	要好好上课	m:actress_scenario_message:2d5e3850
 ab4bddbc84ed9675	10x1	T台仍在继续	m:actress_scenario_message:2d39c4d4
@@ -141,7 +141,7 @@ edae87491f338d50	10x1	天上天下，裕美独尊	m:actress_scenario_message:3fe
 5d58e4a0599b743a	10x1	青出于蓝……	m:actress_scenario_message:3ffc8c76
 b79150fcb5dff439	7x1	星币５	m:actress_scenario_message:4a0aba91
 3c395a1fc5332183	5x1	胜利的代价	m:actress_scenario_message:4a8cf7cb
-8c3999bb592c1117	6x1	中野的保安官<警长>	m:actress_scenario_message:4a9e995f
+8c3999bb592c1117	6x1	中野的警长	m:actress_scenario_message:4a9e995f
 0c93cee206947af6	11x1	说到两人的假日	m:actress_scenario_message:4ab295ce
 80e31f4f13fbf1c8	7x1	３个人所以最强	m:actress_scenario_message:4b2fe236
 cd1bae358efaeb0a	4x1	决战前夜	m:actress_scenario_message:4b3d8ca2
@@ -189,7 +189,7 @@ aa6100b5397700ef	5x1	总有一天	m:actress_scenario_message:05b780f1
 9bac251d245ad67a	10x1	欢迎！来到最前线	m:actress_scenario_message:5beb2f57
 90ee9b9cf17e9705	2x1	凋落	m:actress_scenario_message:5c1f0928
 6e692651dc5a5615	6x1	模拟战斗训练	m:actress_scenario_message:5c52dfd1
-49166cf9a3c5047c	13.5x1	Actress的营养管理师 大关	m:actress_scenario_message:5c994472
+49166cf9a3c5047c	13.5x1	Actress的管理营养师 大关	m:actress_scenario_message:5c994472
 850db4695ef6c43d	11x1	穿上专用套装变成什么？	m:actress_scenario_message:05cc8fb1
 4134cc6700ed57a2	4x1	社交达人	m:actress_scenario_message:5cd50e80
 f6f044d20e4aac2c	5.5x1	祝 出演！	m:actress_scenario_message:5d0aa192
@@ -236,7 +236,7 @@ bf23d2e6572e8f7c	7x1	农活与料理	m:actress_scenario_message:6d1e1a92
 c7c3cd02ff86d88d	6x1	憧憬无穷无尽	m:actress_scenario_message:6d79e616
 96bc65c87e8ff998	6x1	潘多拉的盒子	m:actress_scenario_message:6d2077df
 d4e2858273601f92	10x1	完美的自我介绍!?	m:actress_scenario_message:6dbac609
-0df673d111513db4	8x1	直到夜的静寂——	m:actress_scenario_message:6dffab4c
+0df673d111513db4	8x1	在静谧的夜里——	m:actress_scenario_message:6dffab4c
 23e264fc5e809433	11x1	不要畏惧去抓住它	m:actress_scenario_message:6e1d73d6
 cc409b213fe56176	9x1	Actress出道	m:actress_scenario_message:6e2bf59a
 bab6e1b49e25a579	5x1	边界的夹缝	m:actress_scenario_message:6e50fada
@@ -320,7 +320,7 @@ f3ae9be5929fc953	5x1	专用的规格	m:actress_scenario_message:8eefba27
 bdb2295361e81023	8x1	若没有翅膀……	m:actress_scenario_message:8f37a09a
 7ce38269a6d7adaf	3x1	天狗故事	m:actress_scenario_message:8fa38354
 b941f2de0f590481	5x1	同类相求	m:actress_scenario_message:8fcd572f
-31baad2cf9ad2372	8x1	我行我素的少女	m:actress_scenario_message:8fe6ee11
+31baad2cf9ad2372	8x1	自有步调的少女	m:actress_scenario_message:8fe6ee11
 ec8c46155a8d6565	8x1	丸美，谈论爱	m:actress_scenario_message:9a2e24c9
 b2b71ee3366cbb56	11x1	想要传达谢意	m:actress_scenario_message:9a3bfff2
 997a6c94de02628a	14x1	虽然只会做简单的	m:actress_scenario_message:9a3dd656
@@ -402,7 +402,7 @@ fe2c2d4baa7ae134	11x1	因为不是孤单一人	m:actress_scenario_message:29a2c0
 52c7fae0c178a02a	14x1	虽然不同，却在一起	m:actress_scenario_message:29cba146
 8d4830de8de1953c	9x1	专业人士	m:actress_scenario_message:29d9cfd2
 9171bb1b54ceb867	9x1	欢迎来到拉斯克尔	m:actress_scenario_message:30cc26d3
-7c6641374a347b65	10x1	铁与油与哽咽的姑娘	m:actress_scenario_message:30d0da5f
+7c6641374a347b65	10x1	铁与机油与呛到的姑娘	m:actress_scenario_message:30d0da5f
 571018a4ada9d79e	4x1	胡萝卜	m:actress_scenario_message:30e0250a
 b9813d1f9b210459	10x1	庆祝专用套装	m:actress_scenario_message:31d98e69
 f56d8d51156bb1c7	4x1	夜魔无道	m:actress_scenario_message:32bb6df8
@@ -786,7 +786,7 @@ ec20c839fb4f5d6f	4x1	驻外武官	m:actress_scenario_message:8754ac23
 814d237355d625d4	5x1	第二人生	m:actress_scenario_message:8785e2a8
 49a67b441d5cf796	3.5x1	AIT的心	m:actress_scenario_message:09188bdf
 2ba449ef43b0081e	4x1	遥远的记忆	m:actress_scenario_message:9209d93e
-c7b41116a8f05c6e	7x1	女神大师	m:actress_scenario_message:9258f34b
+c7b41116a8f05c6e	7x1	女神Master	m:actress_scenario_message:9258f34b
 22ff7d3a0b70dbb6	2x1	破颜	m:actress_scenario_message:9314ca38
 ed84327f31052197	2x1	愚者	m:actress_scenario_message:9343c9e9
 f636c65b39d915a6	10x1	移动途中做什么？	m:actress_scenario_message:09411a16
@@ -924,7 +924,7 @@ ba90610c9ebc061e	6x1	休日在银座	m:actress_scenario_message:a6cbbfc9
 45c59712c6c6f44e	2x1	无穷	m:actress_scenario_message:a7e07576
 ab52500ca997d495	6x1	让梦沉睡	m:actress_scenario_message:a8d0dfd3
 e056ae0f2dd29929	2x1	家人	m:actress_scenario_message:a08db16f
-98a40d9cbf5bac76	5x1	锵锵♪	m:actress_scenario_message:a8eebdd6
+98a40d9cbf5bac76	5x1	噔噔～♪	m:actress_scenario_message:a8eebdd6
 8d28c9d693c49c17	10x1	初次见面队长	m:actress_scenario_message:a9a284a5
 e75a5fa9992d0717	12x1	这就是弥生风格YO	m:actress_scenario_message:a9be7829
 b7708510c9410ab5	4x1	引擎	m:actress_scenario_message:a9e974b0
@@ -938,7 +938,7 @@ cad8d0db50ff899f	12x1	计划T ～始动篇～	m:actress_scenario_message:a61af14
 e9ec09e3d7501f04	6x1	孔雀，振翅	m:actress_scenario_message:a070f375
 0cdae61e5e35b823	14x1	世界上唯一的惊……喜？	m:actress_scenario_message:a82d9dc9
 bbbed67cde17cea5	5x1	防卫政策课	m:actress_scenario_message:a83ff35d
-e3d674caa87c9677	8x1	作为仆人	m:actress_scenario_message:a155abd2
+e3d674caa87c9677	8x1	作为女仆	m:actress_scenario_message:a155abd2
 a2cbbb7b08b6fd2c	12x1	无火之处有尾长	m:actress_scenario_message:a207b85e
 d1b48921ce08daf5	6x1	接待	m:actress_scenario_message:a215d6ca
 640119a7a6cf8e10	10.5x1	都会流忍术 二之卷	m:actress_scenario_message:a281f504
@@ -1007,7 +1007,7 @@ b4441faf6bb43619	5x1	命运的红莲	m:actress_scenario_message:b03fb2e6
 dc9c4178d704d308	10x1	能干的女人不好当啊	m:actress_scenario_message:b4cbfed0
 bebdfb2a06c7bffb	4x1	幼女部队	m:actress_scenario_message:b4cdd774
 2f401b6b3072f211	9x1	秘密的入浴时间	m:actress_scenario_message:b4dfb9e0
-96f4515b02cf94ce	13.5x1	Actress的营养管理师 幕下	m:actress_scenario_message:b5fae147
+96f4515b02cf94ce	13.5x1	Actress的管理营养师 幕下	m:actress_scenario_message:b5fae147
 cde0925906b383fd	6x1	相似的两人	m:actress_scenario_message:b6ba9c5f
 df1862ef0542a6c7	13x1	好样的！帝国中野剧团	m:actress_scenario_message:b6bcb5fb
 66a61180901f4370	9x1	遮那假面，落败!?	m:actress_scenario_message:b6f16302
@@ -1089,7 +1089,7 @@ d01cb6fa257809cf	10x1	柯尼斯堡的桥	m:actress_scenario_message:bf56898a
 24694ad6a7e0b56d	7x1	逼和	m:actress_scenario_message:c01eb934
 ca5d51dc9717e05a	5x1	正义与剑与	m:actress_scenario_message:c1f65394
 9e6a659a4bb2d3b0	7x1	原宿，再度	m:actress_scenario_message:c2aad200
-f90bc33862ffca21	13.5x1	Actress的营养管理师 十两	m:actress_scenario_message:c2fdd1d1
+f90bc33862ffca21	13.5x1	Actress的管理营养师 十两	m:actress_scenario_message:c2fdd1d1
 9dd9b013b1c81b99	6x1	善于切换	m:actress_scenario_message:c3b1e8a2
 932fede77e2dcecf	5x1	通往改革之路	m:actress_scenario_message:c3cae7e2
 d7fced8a4e08e18e	9x1	数码烹饪	m:actress_scenario_message:c3d88976
@@ -1199,7 +1199,7 @@ db0943e1e022756c	7x1	决战在宇宙！	m:actress_scenario_message:d9bded72
 a1a8d65c45ba3058	9x1	槌之子在哪里～？	m:actress_scenario_message:d11dc1d4
 dccbaaacef769986	7x1	奖金女王的挑战	m:actress_scenario_message:d19b8c8e
 4f729024a559ca29	10x1	即使不像我……	m:actress_scenario_message:d24fd258
-e8bafb84e4e6b708	10x1	玛丽是仆人！	m:actress_scenario_message:d28cf247
+e8bafb84e4e6b708	10x1	玛丽是女仆！	m:actress_scenario_message:d28cf247
 6dd9e6756293e65c	7x1	厉害的特训	m:actress_scenario_message:d45edf2f
 9e829d05ba41c966	10x1	回响津轻的枪声与歌声	m:actress_scenario_message:d52c8459
 bc2ac9ba2c732354	10x1	顶级偶像·诗穗	m:actress_scenario_message:d63bfa90

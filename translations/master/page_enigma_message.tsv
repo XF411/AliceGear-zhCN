@@ -34,7 +34,7 @@ dac0514e3df46f85	11x1	技能等级已达上限	m:page_enigma_message:9d416bb4
 356683fe6a82695f	6x1	获得奖励	m:page_enigma_message:56bdc097
 7599f09ca654bee7	6.5x1	Factor★4	m:page_enigma_message:58bfea8c
 67b428e1c4ea6fbb	15x1	请先解放兑换项目	m:page_enigma_message:64f8b692
-55479b25fc60763b	{0} {1} 8.5x1	普通★{0} / {1}	m:page_enigma_message:66d1208d
+55479b25fc60763b	{0} {1} 8.5x1	★{0}普通型 / {1}	m:page_enigma_message:66d1208d
 17e8119da8f0d3ef	8x1	单元格解放奖励	m:page_enigma_message:67abd838
 6397ea4a660255f1	</color> <color=#ff0000ff> 17x1	<color=#ff0000ff>※数值已计入技能效果加成</color>	m:page_enigma_message:69b68032
 dd41d8743173f4aa	9.5x1	技能栏解放！	m:page_enigma_message:73cf30f1
@@ -49,7 +49,7 @@ a7c7567e6ddab82a	8x1	技能等级MAX！	m:page_enigma_message:952cd48b
 682b11485d6fec1a	9x1	技能栏扩展	m:page_enigma_message:3223c2f0
 cf5e11d3ddc1941f	6x1	库存不足	m:page_enigma_message:86916aba
 2dda3dbe6eeedff4	12x1	将一键解放上述单元格	m:page_enigma_message:800103b6
-85f8f43c2bbfa3ec	5.5x1	普通★4	m:page_enigma_message:8805772e
+85f8f43c2bbfa3ec	5.5x1	★4普通型	m:page_enigma_message:8805772e
 6939dcafc5642d88	4x1	解放格数	m:page_enigma_message:8819894a
 10c7ba5efacbbe18	11x1	灵感解放	m:page_enigma_message:48616419
 b232504a64da4de2	2x1	兑换	m:page_enigma_message:a0510e3b

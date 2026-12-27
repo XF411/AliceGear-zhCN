@@ -25,7 +25,7 @@ b03ca80779161cb1	14x1	已解除全部武装的锁定	m:page_recycle_message:6a5a
 733dbe8b66720867	8x2	装备中\n无法选择	m:page_recycle_message:11a20333
 59ac572da10c6a24	18x2	根据定期通行证的使用状态，\n解析预约最多可同时使用4台	m:page_recycle_message:13e689e9
 17d3e0b9c9be0eba	{0} {1} 7x1	剩余{0}小时{1}分	m:page_recycle_message:30df965c
-760cfa7c1bd6942e	8x1	一键充电奖励	m:page_recycle_message:071abf36
+760cfa7c1bd6942e	8x1	批量充电加成	m:page_recycle_message:071abf36
 19873b1d971bf450	1x1	分	m:page_recycle_message:84e5431f
 a9b45ae2150eb56c	4x1	充电完成	m:page_recycle_message:90defdb8
 80a993b5ee31342f	{0} 8x1	获得 {0} 金币	m:page_recycle_message:092a2717
@@ -34,7 +34,7 @@ a9b45ae2150eb56c	4x1	充电完成	m:page_recycle_message:90defdb8
 ec92cbc241daedf2	9x1	已中止预约	m:page_recycle_message:509f6fcb
 43451b981c687a64	4x1	一键出售	m:page_recycle_message:934cb36c
 58e1c4b2e41a4bd7	12x2	已达到最大LV\n无法强化	m:page_recycle_message:5552a909
-8707b853945da9ed	</color> <color=#3f58d9ff> {0} 17x2	因进行了一键解析，充电所需时间\n缩短了<color=#3f58d9ff>{0}%</color>	m:page_recycle_message:7842b746
+8707b853945da9ed	</color> <color=#3f58d9ff> {0} 17x2	因批量解析，充电所需时间\n缩短了<color=#3f58d9ff>{0}%</color>	m:page_recycle_message:7842b746
 748dc7b82479be8b	13x2	未达到最大LV\n无法改造	m:page_recycle_message:10670c89
 3cc5f7f5166ad79f	4x1	预约状态	m:page_recycle_message:41047ea7
 477e145ad0039daf	{0} 2x1	{0}分钟	m:page_recycle_message:42730ded
