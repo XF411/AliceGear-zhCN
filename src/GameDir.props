@@ -21,9 +21,12 @@
     <Reference Include="$(BepInExCore)\0Harmony.dll" />
     <Reference Include="$(Managed)\UnityEngine.dll" />
     <Reference Include="$(Managed)\UnityEngine.CoreModule.dll" />
+    <Reference Include="$(Managed)\UnityEngine.InputLegacyModule.dll" />
+    <Reference Include="$(Managed)\UnityEngine.JSONSerializeModule.dll" />
     <Reference Include="$(Managed)\UnityEngine.TextRenderingModule.dll" />
     <Reference Include="$(Managed)\UnityEngine.UI.dll" />
     <Reference Include="$(Managed)\UnityEngine.UIModule.dll" />
+    <Reference Include="$(Managed)\UnityEngine.UnityWebRequestModule.dll" />
     <Reference Update="@(Reference)" Private="$(CopyGameDlls)" />
   </ItemGroup>
   <ItemGroup>

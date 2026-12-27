@@ -37,6 +37,7 @@ namespace AliceGearZhCN.Tests
                 if (p.Contains("ECall")) Console.WriteLine("  只核对了存在：" + p.Substring(0, p.IndexOf(" 装不上")));
                 else Check(p, false);
 
+            Same("标题和主页要看的都在", "", string.Join("、", GameScreen.Missing));
             Scenario(); Literals(); ScriptTexts(); LineBreaks();
             Startup.Run(fixtures);
         }

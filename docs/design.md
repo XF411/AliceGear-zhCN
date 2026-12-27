@@ -104,6 +104,43 @@ ctx 的写法（译文文件、`overrides.tsv`、`denylist.tsv`、诊断日志�
 
 工具用法见 [tools/README.md](../tools/README.md)。
 
+## 新版本提示
+
+| 文件 | 管什么 |
+|---|---|
+| `UpdateList.cs` | 翻页、比版本、挑出缺的每一版。不用引擎，离线测试 |
+| `UpdateNotes.cs` | 发布说明变普通文字、拆段、断行。不用引擎，离线测试 |
+| `UpdateNotice.cs` | 什么时候查、什么时候弹 |
+| `GameScreen.cs` | 现在的画面能不能弹 |
+| `UpdateWindow.cs` | 窗口 |
+
+**查**：第一个场景载入后查一次 `https://api.github.com/repos/XF411/AliceGear-zhCN/releases`，每页 100 条，翻到当前版本或翻完为止，最多 10 页，每页限时 10 秒。哪一页没取到就整个当没查到，日志里留一行，不弹窗。自己设的请求头只有 `Accept` 和写着 `AliceGearZhCN` 的 `User-Agent`；引擎另外会带上 `X-Unity-Version`（所有玩家都一样的引擎版本号），去不掉。配置里关掉就不发请求。
+
+当前版本取自插件 DLL 的 `InformationalVersion`，所以打包时必须把版本号传给插件（`-p:Version=`）。漏了会变成 `0.1.0`，当成正式版，测试版就都不提示了。
+
+**说明怎么写**：发布说明里有标题叫“更新内容”的，只显示那一节；没有就显示整篇，去掉 64 位校验值和只剩校验值的小节。只认标题、列表、加粗、代码、链接，其余原样显示。
+
+**什么时候弹**（对照 1.109.1 的代码）：
+
+- 标题画面：场景 `title`，`TitleUI.isStart_` 为真（在等“点击开始”），没有对话框和小窗。名字对不上时只看场景名。
+- 主页：场景 `game`，页面树最里层是 `HomeTop.MainPage`，数据读完，登录奖励和公告那一串弹完，黑幕已拉开，没有小窗、全屏窗、新手引导。名字对不上就不在主页弹。
+- 两处都要：`EventSystem` 开着（载入、通信、切页面时游戏会关掉它），没有报错框，前台窗口是游戏而且没有最小化，日常助手没在动手。满足半秒才弹，不满足马上藏，藏起来就是整个停用。答过一次，这次启动就不再弹。
+- 日常助手（`aga.assistant`）没有给别的插件用的接口，按名字读它插件类的私有字段 `runner` 和 `resident` 的 `Busy`。读不到就当它在忙。
+
+**挡点击**：窗口用 Overlay 画布，排序 30000；游戏的画布画在相机上，最高 100，都在下面。标题画面只有 UGUI 按钮。主页的镜头、点角色、横幅和标签虽然直接读鼠标（`FingerInput`），但都要先由 UGUI 射线点中自己的区域才理会，所以一块全屏挡板就够。
+
+**常驻**：自己建 `DontDestroyOnLoad` 的物体，全部标 `HideAndDontSave`。游戏弹报错框时 `ServiceLocatorRoot.pause` 会把 `FindObjectsOfType` 找得到的脚本都停用，标了就找不到。
+
+**本插件自己的挂点**：`Text.OnEnable` 只在第一次启用时看一眼，那时字还没填，不会改到；`FontPatcher` 跳过动态字体；断行修正只管 `UITextEx`。
+
+实机核对：
+
+```
+dotnet build src/Plugin -c Release -p:DefineConstants=UPDATE_TEST -p:Version=0.1.0-beta.3 -o 别的文件夹
+```
+
+这样编出来的插件不联网，读插件旁边 `update-test` 文件夹里的 `1.json`、`2.json`……（内容和接口返回的一样），没有那个文件就当没取到。正式编译里没有这段代码，**这个版本不能发出去**。
+
 ## 译文规则
 
 - 占位符 `{0}`、标签、`\@`、JSON 结构、`‰ ¤ § ℡ ¶ ∂` 等特殊字符原样保留。剧情里的 `\@` 丢了，这句就不显示。

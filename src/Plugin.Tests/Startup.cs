@@ -25,8 +25,9 @@ namespace AliceGearZhCN.Tests
             setPaths.Invoke(null, args);
 
             var log = Start(root, dir);
-            Check("没有包时只写一行日志：" + string.Join("｜", log), log.Count == 1 && log[0].Contains("什么也不做"));
+            Check("没有包时只写一行日志：" + string.Join("｜", log), log.Count == 1 && log[0].Contains("没有启用"));
             Check("配置文件是中文的", File.ReadAllText(Path.Combine(root, "t.cfg")).Contains("翻译文字 = true"));
+            Check("默认检查新版本", File.ReadAllText(Path.Combine(root, "t.cfg")).Contains("启动时检查新版本 = true") && Waiting() == 1);
             Check("没开诊断就不建目录", !Directory.Exists(Path.Combine(root, "BepInEx/AliceGearZhCN")));
 
             File.Copy(Path.Combine(fixtures, "broken.pack"), Path.Combine(dir, "zh.pack"));
@@ -39,8 +40,17 @@ namespace AliceGearZhCN.Tests
             log = Start(root, dir);
             Check("正常启动：" + string.Join("｜", log), log.Any(l => l.Contains("译文 510 条")) && log.Any(l => l.Contains("挂点自检：消息表 16/16")) && !log.Any(l => l.StartsWith("Error")));
             Check("打开诊断后有记录文件", File.Exists(Path.Combine(root, "BepInEx/AliceGearZhCN/missing.tsv")));
+            int before = Waiting();
+            File.WriteAllText(Path.Combine(root, "t.cfg"), File.ReadAllText(Path.Combine(root, "t.cfg")).Replace("启动时检查新版本 = true", "启动时检查新版本 = false"));
+            CloseDiagnostics(null);
+            Start(root, dir);
+            Same("关掉以后不等场景，也就不会发请求", before, Waiting());
             CloseDiagnostics(root);
         }
+
+        /// <summary>在等场景载入、准备去查新版本的有几个。</summary>
+        static int Waiting() => ((Delegate)AccessTools.Field(typeof(UnityEngine.SceneManagement.SceneManager), "sceneLoaded").GetValue(null))?
+            .GetInvocationList().Count(d => d.Method.DeclaringType == typeof(UpdateNotice)) ?? 0;
 
         static List<string> Start(string root, string dir)
         {

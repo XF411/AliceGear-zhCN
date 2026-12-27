@@ -29,6 +29,7 @@ namespace AliceGearZhCN.Tests
             Translator.Pack = TextPack.Load(Path.Combine(dir, "zh.pack"));
             if (Arg("--game-asm") != null) GameAssembly.Run(Arg("--game-asm"), dir);
             else Console.WriteLine("（没给 --game-asm，跳过游戏程序集上的挂点核对）");
+            Updates.Run();
             Console.WriteLine($"通过 {passed}，失败 {failed}");
             return failed == 0 ? 0 : 1;
         }
@@ -154,12 +155,12 @@ namespace AliceGearZhCN.Tests
             CloseDiagnostics(Path.GetDirectoryName(file));
         }
 
-        /// <summary>关掉诊断记录，删掉本次测试在临时目录里建的文件夹。</summary>
+        /// <summary>关掉诊断记录，删掉本次测试在临时目录里建的文件夹；还要接着用就传 null。</summary>
         public static void CloseDiagnostics(string temp)
         {
             ((StreamWriter)HarmonyLib.AccessTools.Field(typeof(DiagLog), "file").GetValue(Translator.Missing)).Dispose();
             Translator.Missing = null;
-            Directory.Delete(temp, true);
+            if (temp != null) Directory.Delete(temp, true);
         }
     }
 }

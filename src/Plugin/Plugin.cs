@@ -29,6 +29,7 @@ namespace AliceGearZhCN
         {
             try { Setup(); }
             catch (Exception e) { Logger.LogError("汉化没有启动，游戏照常显示日文：" + e); }
+            UpdateNotice.Begin(Config, Logger.LogInfo);
         }
 
         void Setup()

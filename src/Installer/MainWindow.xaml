@@ -63,6 +63,6 @@
     </DockPanel>
 
     <TextBlock Margin="0,20,0,0" Foreground="#55636F" FontSize="12" TextWrapping="Wrap" LineHeight="19"
-               Text="非官方汉化补丁，要先装好原版游戏。运行时会修改游戏客户端，可能违反游戏条款，账号风险自负。不改游戏原文件，不联网，随时可以卸载。" />
+               Text="非官方汉化补丁，要先装好原版游戏。运行时会修改游戏客户端，可能违反游戏条款，账号风险自负。不改游戏原文件，随时可以卸载。启动游戏时会向 GitHub 查一次有没有新版本，不上传任何内容，可以关掉。" />
   </StackPanel>
 </Window>

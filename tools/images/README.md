@@ -14,7 +14,7 @@
 
 | 相对目录 | 插件编译所需 | 离线测试还需 |
 |---|---|---|
-| `alice_main_Data/Managed` | `UnityEngine.dll`、`UnityEngine.CoreModule.dll`、`UnityEngine.TextRenderingModule.dll`、`UnityEngine.UI.dll`、`UnityEngine.UIModule.dll` | 同版本的其余 `UnityEngine*.dll` 和 `netstandard.dll` |
+| `alice_main_Data/Managed` | `UnityEngine.dll`、`UnityEngine.CoreModule.dll`、`UnityEngine.InputLegacyModule.dll`、`UnityEngine.JSONSerializeModule.dll`、`UnityEngine.TextRenderingModule.dll`、`UnityEngine.UI.dll`、`UnityEngine.UIModule.dll`、`UnityEngine.UnityWebRequestModule.dll` | 同版本的其余 `UnityEngine*.dll` 和 `netstandard.dll` |
 | `BepInEx/core` | `BepInEx.dll`、`0Harmony.dll` | 原包此目录内的其余 DLL，包括 Mono.Cecil 和 MonoMod 依赖 |
 
 以上只需要未改动的引用文件。不要复制游戏业务程序集、存档、账号配置或其他插件。如果只提供第二列，插件和安装器可以编译，但测试程序可能在打印结果前退出。补齐后重新编译 Plugin.Tests。
