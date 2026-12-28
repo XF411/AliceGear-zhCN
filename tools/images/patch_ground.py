@@ -1,7 +1,9 @@
 """算出擦掉日文以后的补底：每个像素从同一张原图的哪里照抄。只输出相对位置，不输出颜色。
 
 grounds.json 按贴图名写清三件事，坐标都是原图像素、左上角为原点。
-  clear   擦哪里。in 是范围，pick 按颜色挑出笔画（不写就整块擦），grow 往外扩几格
+  clear   擦哪里。in 是范围，不写 pick 就整块擦。pick 按颜色找出字在哪里，grow 往外扩几格，再把每行抹成一条，
+          免得从擦掉的形状里还能认出原来的字。band 是抹平时左右各看几格，默认是行高的一半；
+          字间的底图要留着给别处抄时写小一点，0 是不抹
   keep    擦的范围里不许动的地方
   ground  拿什么补，按顺序做。shift 平移照抄，可以给一串位移，前一个抄不到再用后一个，适合网格；smooth 由四周平滑接过来，
           其余按纹理找最像的地方抄，from 和 not 限定取样范围；seam 为 true 时把接缝的色差摊开
@@ -50,6 +52,25 @@ def grow(mask, n):
     return mask
 
 
+def band(mask, n=None):
+    """把每行字的擦除范围抹成一条：各列都从附近最高处擦到最低处，笔画之间和字与字之间全部填平。"""
+    out = np.zeros_like(mask)
+    rows = np.flatnonzero(np.diff(np.pad(mask.any(1), 1).astype(int)))
+    for a, b in zip(rows[::2], rows[1::2]):
+        line, h = mask[a:b], b - a
+        used = line.any(0)
+        top, low = np.where(used, line.argmax(0), h), np.where(used, h - line[::-1].argmax(0), 0)
+        k = n or max(4, h // 2)
+        near = np.lib.stride_tricks.sliding_window_view
+        top = near(np.pad(top, k, constant_values=h), 2 * k + 1).min(1)
+        low = near(np.pad(low, k), 2 * k + 1).max(1)
+        y = np.arange(h)[:, None]
+        # 两头不往外伸，只填中间。
+        x = np.flatnonzero(used)
+        out[a:b, x[0]:x[-1] + 1] = ((y >= top) & (y < low))[:, x[0]:x[-1] + 1]
+    return out
+
+
 def picked(rgb, rule):
     low, high = rgb.min(2), rgb.max(2)
     kind, *v = rule
@@ -65,9 +86,10 @@ def picked(rgb, rule):
 
 
 def hole_of(pixels, spec):
+    """要擦的范围，以及其中真正有旧字的地方。"""
     size = (pixels.shape[1], pixels.shape[0])
     rgb = pixels[..., :3].astype(int)
-    hole = np.zeros(pixels.shape[:2], bool)
+    hole, ink = np.zeros((2, *pixels.shape[:2]), bool)
     for item in spec["clear"]:
         zone = area(size, shapes_of(item["in"]))
         part = zone
@@ -76,18 +98,21 @@ def hole_of(pixels, spec):
             for rule in item["pick"]:
                 part |= picked(rgb, rule)
             part = grow(part & zone, item.get("grow", 2)) & zone
-        hole |= part
-    return hole & ~area(size, shapes_of(spec.get("keep", [])))
+        ink |= part
+        hole |= band(part, item.get("band")) & zone if "pick" in item and item.get("band") != 0 else part
+    keep = area(size, shapes_of(spec.get("keep", [])))
+    return hole & ~keep, ink & ~keep
 
 
 def texture(img, known, conf, off, todo, good, step, reach, size):
-    """从外圈往里补，先补周围线索最多、线条最清楚的地方。"""
+    """从外圈往里补，先补周围线索最多、线条最清楚的地方。known 是颜色可信的地方，擦掉的字间空隙也算，补出来好和原来一样。"""
     h, w = known.shape
     r = size // 2
     gray = img.mean(2)
-    left = int((todo & ~known).sum())
+    todo = todo.copy()
+    left = int(todo.sum())
     while left:
-        edge = todo & ~known & grow(known, 1)
+        edge = todo & grow(known, 1)
         ys, xs = np.where(edge)
         if not len(ys):
             raise ValueError("要补的地方和已知底图不相连")
@@ -116,12 +141,12 @@ def texture(img, known, conf, off, todo, good, step, reach, size):
         b = np.unravel_index(int(np.argmin(cost)), cost.shape)
         dy, dx = int(cy[b[0]]) - y, int(cx[b[1]]) - x
         ty, tx = np.meshgrid(np.arange(max(0, y - r), min(h, y + r + 1)), np.arange(max(0, x - r), min(w, x + r + 1)), indexing="ij")
-        need = (todo & ~known)[ty, tx]
+        need = todo[ty, tx]
         ty, tx = ty[need], tx[need]
         img[ty, tx] = img[ty + dy, tx + dx]
         gray[ty, tx] = img[ty, tx].mean(1)
         off[ty, tx] = dx, dy
-        known[ty, tx] = True
+        known[ty, tx], todo[ty, tx] = True, False
         conf[ty, tx] = weight[best]
         left -= len(ty)
 
@@ -129,16 +154,18 @@ def texture(img, known, conf, off, todo, good, step, reach, size):
 def solve(pixels, spec):
     h, w = pixels.shape[:2]
     size = (w, h)
-    hole = hole_of(pixels, spec)
+    hole, ink = hole_of(pixels, spec)
     img = pixels[..., :3].astype(np.float32)
-    known = ~hole
+    known, done = ~ink, ~hole
     conf = known.astype(np.float32)
     off = np.zeros((h, w, 2), np.int32)
     kind = np.zeros((h, w), np.uint8)
     for item in spec.get("ground", []) + [{}]:
-        zone = hole & ~known & (area(size, shapes_of(item["in"])) if "in" in item else True)
+        zone = ~done & (area(size, shapes_of(item["in"])) if "in" in item else True)
         if not zone.any():
             continue
+        if not item:
+            print("  有", int(zone.sum()), "格没写怎么补，全图找相似的抄，出图后要看一眼")
         copy = 2 if item.get("seam") else 1
         clean = ~hole & ~area(size, shapes_of(item.get("not", [])))
         if "from" in item:
@@ -146,20 +173,20 @@ def solve(pixels, spec):
         if item.get("smooth"):
             kind[zone] = 3
             # 只为后面的纹理匹配提供一个大致颜色，运行时会重新算。
-            mean = img[known & grow(zone, 3)].mean(0)
-            img[zone], known[zone], conf[zone] = mean, True, .1
+            mean = img[done & grow(zone, 3)].mean(0)
+            img[zone], known[zone], done[zone], conf[zone] = mean, True, True, .1
             continue
         if "shift" in item:
             moves = item["shift"]
             for dx, dy in moves if isinstance(moves[0], list) else [moves]:
-                ys, xs = np.where(zone & ~known)
+                ys, xs = np.where(zone & ~done)
                 ok = (ys + dy >= 0) & (ys + dy < h) & (xs + dx >= 0) & (xs + dx < w)
                 ys, xs = ys[ok], xs[ok]
                 ok = clean[ys + dy, xs + dx]
                 ys, xs = ys[ok], xs[ok]
                 img[ys, xs] = pixels[ys + dy, xs + dx, :3]
                 off[ys, xs] = dx, dy
-                known[ys, xs], conf[ys, xs], kind[ys, xs] = True, .7, copy
+                known[ys, xs], done[ys, xs], conf[ys, xs], kind[ys, xs] = True, True, .7, copy
             continue
         block = item.get("size", 9)
         good = clean.copy()
@@ -168,7 +195,7 @@ def solve(pixels, spec):
                 g = np.pad(good, 1)
                 good = good & (g[2:, 1:-1] & g[:-2, 1:-1] if axis == 0 else g[1:-1, 2:] & g[1:-1, :-2])
         texture(img, known, conf, off, zone, good, item.get("step", 4), item.get("reach", 120), block)
-        kind[zone] = copy
+        kind[zone], done[zone] = copy, True
     return off, kind
 
 

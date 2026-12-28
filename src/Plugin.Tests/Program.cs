@@ -21,7 +21,7 @@ namespace AliceGearZhCN.Tests
         {
             Console.OutputEncoding = Encoding.UTF8;
             Translator.LogError = s => Check("补丁不该出错：" + s, false);
-            Hashes(); Texts(); Allocations(); Fonts(); Diagnostics(); Patches.Run();
+            Hashes(); Texts(); Allocations(); Fonts(); Diagnostics(); Patches.Run(); Jobs.Run();
             string Arg(string name, int k = 1) { int i = Array.IndexOf(args, name); return i < 0 ? null : Path.GetFullPath(args[i + k]); }
             if (Arg("--text") != null) PackCheck.Text(Arg("--text"), Arg("--text", 2));
             if (Arg("--images") != null) PackCheck.Images(Arg("--images"));

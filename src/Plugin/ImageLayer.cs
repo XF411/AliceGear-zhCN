@@ -4,7 +4,7 @@ using System.IO.Compression;
 
 namespace AliceGearZhCN
 {
-    // 左上角坐标。只含中文和排版效果，不存原画、底图或日文字形。
+    // 左上角坐标。只含中文和排版效果，不存原画、底图或日文字形。补底层只记擦哪一片、从哪里抄，擦的范围已抹平，认不出原来的字。
     internal sealed class ImageLayer
     {
         internal readonly int X, Y, Width, Height;

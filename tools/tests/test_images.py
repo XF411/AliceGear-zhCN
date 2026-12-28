@@ -61,6 +61,10 @@ class Images(unittest.TestCase):
                 self.assertEqual(len(data), 4*w*h)
                 self.assertTrue(any(data[3::4]))
                 erased = {(x+i % w, y+i//w) for i in range(w*h) if data[4*i+3]}
+                # 照着笔画擦，横着数会有很多窄缝，从数据里就能认出日文。抹成条以后应该几乎没有。
+                shape = bytes(map(bool, data[3::4]))
+                gaps = sum(len(g) for i in range(h) for g in re.findall(rb"\x01(\0{1,12})(?=\x01)", shape[i*w:i*w+w]))
+                self.assertLess(gaps/len(erased), .03, "擦除范围太贴着笔画，见 patch_ground.py 的 band")
                 for i in range(w*h):
                     kind = data[4*i+3]
                     bits = int.from_bytes(data[4*i:4*i+3], "little")

@@ -1,17 +1,25 @@
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Security.Cryptography;
+using System.Threading;
 using UnityEngine;
 using UnityEngine.Rendering;
 using Object = UnityEngine.Object;
+using ThreadPriority = System.Threading.ThreadPriority;
 
 namespace AliceGearZhCN
 {
     // 只在游戏已经加载的纹理上工作。保留 Sprite、材质、UV、九宫格和按钮状态之间的共享关系。
+    // 主线程只管找图、读回和上传，核对、补底、叠字都在后台算，算好之前画面上是原图。
     internal sealed class ImagePatcher
     {
+        const int Limit = 3;    // 同时在算的张数，也限制占用的内存
+
         readonly Dictionary<string, ImageRule> rules;
         readonly Dictionary<int, WeakReference> seen = new Dictionary<int, WeakReference>();
+        readonly Queue<ImageJob> waiting = new Queue<ImageJob>();
+        readonly List<ImageJob> running = new List<ImageJob>();
         readonly Action<string> log;
         float next;
 
@@ -24,8 +32,20 @@ namespace AliceGearZhCN
 
         internal void Tick()
         {
-            if (Time.unscaledTime < next) return;
-            next = Time.unscaledTime + 0.4f;
+            if (Time.unscaledTime >= next)
+            {
+                next = Time.unscaledTime + 0.4f;
+                Find();
+                return;
+            }
+            if (waiting.Count == 0 && running.Count == 0) return;
+            // 一帧里做满 4 毫秒就停，剩下的下一帧接着来。
+            long stop = Stopwatch.GetTimestamp() + Stopwatch.Frequency / 250;
+            while (Step() && Stopwatch.GetTimestamp() < stop) { }
+        }
+
+        void Find()
+        {
             if ((SystemInfo.copyTextureSupport & CopyTextureSupport.Basic) == 0) return;
             if (seen.Count > 2048)
             {
@@ -35,7 +55,6 @@ namespace AliceGearZhCN
                 foreach (var id in dead) seen.Remove(id);
             }
             var textures = Resources.FindObjectsOfTypeAll<Texture2D>();
-            int processed = 0;
             foreach (var t in textures)
             {
                 if (!t) continue;
@@ -58,10 +77,28 @@ namespace AliceGearZhCN
                     if (!chroma) continue;
                 }
                 seen[id] = new WeakReference(t);
-                try { Apply(rule, t, chroma); }
-                catch (Exception e) { log("图片汉化跳过 " + rule.Name + " " + e.Message); }
-                if (++processed >= 3) { next = 0; break; }
+                waiting.Enqueue(new ImageJob(rule, t, chroma));
             }
+        }
+
+        // 上传一张算好的，没有就读回下一张交给后台。没事可做时返回 false。
+        bool Step()
+        {
+            int i = running.FindIndex(j => j.Done);
+            if (i < 0 && (waiting.Count == 0 || running.Count >= Limit)) return false;
+            var job = i < 0 ? waiting.Dequeue() : running[i];
+            if (i >= 0) running.RemoveAt(i);
+            if (job.Lost) return true;  // 游戏已经收走这张图
+            try
+            {
+                if (i >= 0) { Upload(job); return true; }
+                job.Pixels = Read(job.Texture);
+                if (job.Chroma) job.ChromaPixels = Read(job.Chroma);
+                new Thread(job.Run) { IsBackground = true, Priority = ThreadPriority.BelowNormal }.Start();
+                running.Add(job);
+            }
+            catch (Exception e) { log("图片汉化跳过 " + job.Rule.Name + " " + e.Message); }
+            return true;
         }
 
         // PC 版大量 UI 没开 Read/Write，先在临时目标上只读回第一层。还原渲染状态。
@@ -87,7 +124,7 @@ namespace AliceGearZhCN
         }
 
         // 与构建时一致，底行在前。RGB565 和 4444 还原到原始位深，消除显卡展开低位的舍入差异。
-        static byte[] Encode(Color32[] p, TextureFormat fmt)
+        internal static byte[] Encode(Color32[] p, TextureFormat fmt)
         {
             int step = fmt == TextureFormat.Alpha8 ? 1 : fmt == TextureFormat.RGB24 ? 3 : fmt == TextureFormat.RGBA32 ? 4 : 2;
             var raw = new byte[p.Length * step];
@@ -115,18 +152,18 @@ namespace AliceGearZhCN
             return raw;
         }
 
-        static string Digest(Color32[] p, TextureFormat fmt)
+        internal static string Digest(Color32[] p, TextureFormat fmt)
         {
             using (var sha = SHA256.Create())
                 return BitConverter.ToString(sha.ComputeHash(Encode(p, fmt))).Replace("-", "").ToLowerInvariant();
         }
 
-        static Texture2D Stage(Texture2D original, Color32[] pixels)
+        static Texture2D Stage(Texture2D original, byte[] raw)
         {
             var tmp = new Texture2D(original.width, original.height, original.format, false, true);
             try
             {
-                tmp.LoadRawTextureData(Encode(pixels, original.format));
+                tmp.LoadRawTextureData(raw);
                 tmp.Apply(false, true);
                 return tmp;
             }
@@ -196,7 +233,7 @@ namespace AliceGearZhCN
             }
         }
 
-        static void Draw(ImageLayer l, Color32[] main, Color32[] chroma, int w, int h)
+        internal static void Draw(ImageLayer l, Color32[] main, Color32[] chroma, int w, int h)
         {
             var a = l.Inflate();
             if (l.Mode == 41)
@@ -286,60 +323,49 @@ namespace AliceGearZhCN
             }
         }
 
-        // 场景背景板和车厢滚动字只上传文字区域覆盖的完整 BC1 或 BC3 块。
-        void ApplyCompressed(Texture2D t, ImageRule rule, Color32[] main)
+        // 场景背景板和车厢滚动字只压缩、上传文字区域覆盖的完整 BC1 或 BC3 块。整张压缩要三四十毫秒。
+        static void ApplyCompressed(Texture2D t, ImageLayer l, Color32[] main)
         {
+            int bottom = t.height - l.Y - l.Height;
+            var part = new Color32[l.Width * l.Height];
+            for (int y = 0; y < l.Height; y++)
+                Array.Copy(main, (bottom + y) * t.width + l.X, part, y * l.Width, l.Width);
             var format = t.format == TextureFormat.DXT1 ? TextureFormat.RGB24 : TextureFormat.RGBA32;
-            var tmp = new Texture2D(t.width, t.height, format, t.mipmapCount > 1, true);
+            var tmp = new Texture2D(l.Width, l.Height, format, t.mipmapCount > 1, true);
             try
             {
-                tmp.SetPixels32(main);
+                tmp.SetPixels32(part);
                 tmp.Apply(true, false);
                 tmp.Compress(false);
                 tmp.Apply(false, false);
-                if (tmp.format != t.format || tmp.mipmapCount != t.mipmapCount)
-                    throw new NotSupportedException("设备不支持同格式压缩");
-                foreach (var l in rule.Layers)
+                if (tmp.format != t.format) throw new NotSupportedException("设备不支持同格式压缩");
+                for (int level = 0; level < t.mipmapCount; level++)
                 {
-                    for (int level=0; level<t.mipmapCount; level++)
-                    {
-                        int x=l.X >> level, y=(t.height-l.Y-l.Height) >> level;
-                        int width=l.Width >> level, height=l.Height >> level;
-                        if (height < 4 || width < 4 || ((x|y|width|height)&3) != 0) break;
-                        Graphics.CopyTexture(tmp, 0, level, x,y,width,height, t, 0, level, x,y);
-                    }
+                    int x = l.X >> level, y = bottom >> level, width = l.Width >> level, height = l.Height >> level;
+                    if (height < 4 || width < 4 || ((x | y | width | height) & 3) != 0) break;
+                    Graphics.CopyTexture(tmp, 0, level, 0, 0, width, height, t, 0, level, x, y);
                 }
-                log($"图片生效 {rule.Name} {rule.Layers.Length} 处");
             }
             finally { Object.Destroy(tmp); }
         }
 
-        void Apply(ImageRule rule, Texture2D t, Texture2D c)
+        void Upload(ImageJob job)
         {
-            var main = Read(t);
-            bool compressed = t.format == TextureFormat.DXT5 || t.format == TextureFormat.DXT1;
-            var hash = Digest(main, compressed ? TextureFormat.RGBA32 : t.format);
-            if (hash != rule.Digest) { log($"图片保留原版 {rule.Name} 内容变化 {hash}"); return; }
-            var chroma = c ? Read(c) : null;
-            if (c && Digest(chroma, c.format) != rule.Chrominance)
+            if (job.Problem != null) { log(job.Problem); return; }
+            if (job.Raw == null)
             {
-                log($"图片保留原版 {rule.Name} 色度变化");
-                return;
-            }
-            foreach (var layer in rule.Layers) Draw(layer, main, chroma, t.width, t.height);
-            if (compressed)
-            {
-                ApplyCompressed(t, rule, main);
+                foreach (var layer in job.Rule.Layers) ApplyCompressed(job.Texture, layer, job.Pixels);
+                log($"图片生效 {job.Rule.Name} {job.Rule.Layers.Length} 处");
                 return;
             }
             Texture2D one = null, two = null;
             try
             {
-                one = Stage(t, main);
-                if (c) two = Stage(c, chroma);
-                Graphics.CopyTexture(one, t);
-                if (c) Graphics.CopyTexture(two, c);
-                log($"图片生效 {rule.Name} {rule.Layers.Length} 处");
+                one = Stage(job.Texture, job.Raw);
+                if (job.Chroma) two = Stage(job.Chroma, job.ChromaRaw);
+                Graphics.CopyTexture(one, job.Texture);
+                if (two) Graphics.CopyTexture(two, job.Chroma);
+                log($"图片生效 {job.Rule.Name} {job.Rule.Layers.Length} 处");
             }
             finally
             {
