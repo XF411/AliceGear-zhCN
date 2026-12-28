@@ -13,14 +13,39 @@ namespace AliceGearZhCN.Setup
         const string Archive = "AliceGear-保留";
         readonly string root;
         readonly string stamp = DateTime.Now.ToString("yyyyMMdd-HHmmss");
-        readonly HashSet<string> retained = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        readonly Dictionary<string, string> retained = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+        readonly HashSet<string> kept = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         readonly List<string> notes = new List<string>();
 
         internal LocalFiles(string root) { this.root = root; }
         internal void Note(string s) => notes.Add(s);
+        internal void Keep(string path) => kept.Add(path);
+
+        // 同一目录的普通组件合并提示，引导入口和还原用的副本逐个给出位置。
+        void Summarize(IEnumerable<string> files, bool saved)
+        {
+            void Detail(string file) => notes.Add(saved ? "原来的 " + retained[file] + " 另存到了 " + file : "保留了现在的 " + file);
+            var startup = new[] { "winhttp.dll", "doorstop_config.ini", "BepInEx.dll", "AliceGearZhCN.dll" };
+            foreach (var group in files.GroupBy(Path.GetDirectoryName, StringComparer.OrdinalIgnoreCase))
+            {
+                var ordinary = new List<string>();
+                foreach (string file in group)
+                {
+                    string name = Path.GetFileName(file);
+                    if (startup.Contains(name, StringComparer.OrdinalIgnoreCase)
+                        || name.IndexOf(".zhcn-backup", StringComparison.OrdinalIgnoreCase) >= 0) Detail(file);
+                    else ordinary.Add(file);
+                }
+                if (ordinary.Count <= 5) ordinary.ForEach(Detail);
+                else notes.Add(saved ? "原来的 " + Path.GetDirectoryName(retained[ordinary[0]]) + " 另存到了 " + group.Key + "（" + ordinary.Count + " 个文件）"
+                    : "保留了现在的 " + group.Key + "（" + ordinary.Count + " 个文件）");
+            }
+        }
+
         internal string Report()
         {
-            if (retained.Count > 0) notes.Add("原来的文件另存到了下面的位置，可以在这里找回：\n" + string.Join("\n", retained));
+            Summarize(retained.Keys, true);
+            Summarize(kept, false);
             return notes.Count == 0 ? "" : "\n" + string.Join("\n", notes.Distinct());
         }
 
@@ -41,27 +66,34 @@ namespace AliceGearZhCN.Setup
                 if (s.Length == 0 || s.EndsWith(".") || s.Trim() != s || s.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0)
                     throw new SetupError("安装文件名无效，请重新下载：" + relative);
                 path = Path.Combine(path, s);
-                if (Link(path)) throw new SetupError("文件指向别处，已跳过。请先检查这个链接：" + path);
+                if (Link(path)) throw new SetupError("这个位置是链接，实际在别的地方，汉化没有做任何改动。请换成普通文件夹，再点一次：" + path);
             }
             return path;
         }
 
         // 防病毒扫描常在换入文件时短暂持有句柄。
-        internal static void Retry(Action step)
+        internal void Retry(string path, Action step)
         {
             for (int i = 0; ; i++)
             {
                 try { step(); return; }
-                catch (IOException e) when (i < 20 && ((e.HResult & 65535) == 32 || (e.HResult & 65535) == 33)) { }
+                catch (IOException e) when ((e.HResult & 65535) == 32 || (e.HResult & 65535) == 33)
+                {
+                    if (i == 20)
+                    {
+                        e.Data["LockedFile"] = path.Substring(root.Length + 1);
+                        throw;
+                    }
+                }
                 catch (UnauthorizedAccessException) when (i < 20) { }
                 Thread.Sleep(100);
             }
         }
 
-        static string HashOf(string path)
+        string HashOf(string path)
         {
             string hash = null;
-            Retry(() => hash = KnownFiles.Digest(File.ReadAllBytes(path)));
+            Retry(path, () => hash = KnownFiles.Digest(File.ReadAllBytes(path)));
             return hash;
         }
 
@@ -100,24 +132,37 @@ namespace AliceGearZhCN.Setup
                     if (!File.Exists(target)) break;
                 }
                 Directory.CreateDirectory(Path.GetDirectoryName(target));
-                if (move) Retry(() => File.Move(file, target));
-                else Retry(() => File.Copy(file, target));
+                if (move) Retry(file, () => File.Move(file, target));
+                else Retry(file, () => File.Copy(file, target));
                 if (HashOf(target) != hash) throw new SetupError("未能完整保存，请检查：" + target);
             }
             else if (move) Delete(relative);
-            retained.Add(target);
+            retained[target] = name;
         }
 
         internal void Delete(string relative)
         {
             string file = At(relative);
             if (!File.Exists(file)) return;
-            Retry(() =>
+            Retry(file, () =>
             {
                 var attrs = File.GetAttributes(file);
                 if ((attrs & FileAttributes.ReadOnly) != 0) File.SetAttributes(file, attrs & ~FileAttributes.ReadOnly);
                 File.Delete(file);
             });
+        }
+
+        // 已知写入内容的连续前缀才是上次写到一半的临时件。未知同名文件和备份仍另存。
+        internal void Interrupted(string relative, byte[] content)
+        {
+            var part = relative + ".zhcn-new";
+            var path = At(part);
+            if (!File.Exists(path)) return;
+            var count = new FileInfo(path).Length;
+            if (content != null && count >= 32 && count <= content.Length &&
+                File.ReadAllBytes(path).SequenceEqual(content.Take((int)count)))
+                Delete(part);
+            else Save(part, true);
         }
 
         internal void Write(string relative, byte[] bytes)
@@ -126,7 +171,8 @@ namespace AliceGearZhCN.Setup
             string digest = KnownFiles.Digest(bytes);
             var tmp = At(relative + ".zhcn-new");
             Directory.CreateDirectory(Path.GetDirectoryName(path));
-            if (File.Exists(tmp) && HashOf(tmp) != digest) Save(relative + ".zhcn-new", true);
+            if (File.Exists(tmp) && HashOf(tmp) != digest)
+                Interrupted(relative, relative.EndsWith(".zhcn-backup", StringComparison.OrdinalIgnoreCase) ? null : bytes);
             if (Hash(relative) == digest)
             {
                 if (File.Exists(tmp)) Delete(relative + ".zhcn-new");
@@ -141,7 +187,7 @@ namespace AliceGearZhCN.Setup
                 }
             }
             if (HashOf(tmp) != digest) throw new SetupError("写入后文件内容异常，请检查磁盘和防病毒软件：" + path);
-            Retry(() =>
+            Retry(path, () =>
             {
                 if (!File.Exists(path)) File.Move(tmp, path);
                 else

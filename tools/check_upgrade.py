@@ -34,6 +34,21 @@ def tree(folder):
     return {str(f.relative_to(folder)): digest(f) for f in folder.rglob("*") if f.is_file()}
 
 
+def verify_history(known, fields, installed):
+    # 只检查临时目录中这一版刚装好的文件，不能拿日志、玩家改过的词包补登记。
+    rows = set()
+    for line in known.splitlines():
+        entry, sep, _ = line.partition(" # ")
+        if sep and not line.startswith("#") and len(entry) > 65:
+            rows.add((entry[65:].replace("/", "\\").casefold(), entry[:64].lower()))
+    expected = fields["Loader"] + fields["Plugin"]
+    verify(str(DLL) in expected and str(CORE) in expected, "历史包未安装完整的插件和引导")
+    for name in expected:
+        item = name.replace("/", "\\").casefold(), installed.get(name)
+        verify(item in rows, "旧安装包的文件在历史摘要表中没有对应条目 " + name)
+    return len(expected)
+
+
 def stage(src, folder, assistant=False):
     target = folder / ("AliceGearAssistant.exe" if assistant else "安装汉化.exe")
     (folder / "local").mkdir(parents=True, exist_ok=True)
@@ -151,6 +166,9 @@ def main():
             key = f"旧版{i}"
             start(key + "直接覆盖、重装、回退、再次升级", True)
             run(key)
+            fields = json.loads((game / RECORD).read_text(encoding="utf-8-sig"))
+            known = Path(__file__).resolve().parents[1] / "src/Installer/known-files.txt"
+            report["inputs"][key]["verified"] = verify_history(known.read_text(encoding="utf-8-sig"), fields, tree(game))
             save(game / CFG, "[汉化]\n翻译图片 = false\n修正中文换行 = false\n".encode())
             save(game / ZH / "本机备注.txt", b"custom")
             save(game / "BepInEx/plugins/third/other.dll", b"third party")

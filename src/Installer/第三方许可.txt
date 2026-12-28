@@ -12,9 +12,12 @@ UnityDoorstop 4.6.0    LGPL-2.1   https://github.com/NeighTools/UnityDoorstop/tr
 资源圆体 1.910         OFL 1.1    https://github.com/CyanoHao/Resource-Han-Rounded
                                   zhfont.pack 和 zhimages.pack 中的文字是用它渲染出来的位图字形，属于修改版，同样按 OFL 1.1 分发
 
-履历书中的部分字样由以下字体在构建时排印，安装包只含排好版的文字图层，不附字体文件。
+图片里的部分字样由以下字体在构建时排印，安装包只含排好版的文字图层，不附字体文件。
 小赖字体 3.126         OFL 1.1    https://github.com/lxgw/kose-font/releases/tag/v3.126
 悠哉字体 0.868         OFL 1.1    https://github.com/lxgw/yozai-font/releases/tag/v0.868
 霞鹜文楷 1.530         OFL 1.1    https://github.com/lxgw/LxgwWenKai/releases/tag/v1.530
+
+思源宋体 2.02          OFL 1.1    https://github.com/notofonts/noto-cjk/tree/main/Serif  （Noto Serif SC）
+马善政毛笔楷书         OFL 1.1    https://github.com/google/fonts/tree/main/ofl/mashanzheng
 
 各自的许可证原文附在后面。

@@ -14,6 +14,8 @@
 
 ## 在隔离副本复跑
 
+发下一版前把上次实际交付的安装器加入历史输入。用日常助手仓库的 `release/known-files.py` 从留存的原包生成清单，在仓库外核验每个来源及其 SHA-256，两边同步更新 `src/Installer/known-files.txt` 对应的共用表。用 `--check` 指向该表，另用 `--inventory` 保存核验结果。`check_upgrade.py` 在各旧版刚安装、尚未改文件时逐件核对引导和插件的相对路径与摘要，缺一项就停止。不要从玩家目录、待审样包或运行日志反推历史摘要。
+
 按[复建步骤](../tools/images/README.md)构建，使用同一套 PowerShell 变量。将合法留存的历史安装器、可选的助手放在仓库旁 `inputs` 下。文件名为示意，参数可接受对应产品的单文件 EXE 或原 ZIP。准备一个全新的仓库外输出目录，测试在临时模拟目录操作。不要把真实游戏目录当成输出目录。
 
 ```powershell
@@ -26,9 +28,23 @@ Get-FileHash -Algorithm SHA256 -Path ($old + @($pkg,$helper,$previous))
 & $py tools/check_upgrade.py --candidate $pkg --version 0.1.0-beta.3 --history $old --assistant $helper --old-assistant $previous --evidence ../checks/history
 & $py tools/check_repair.py --candidate $pkg --history $old --legacy-loader ../inputs/BepInEx_x64_5.4.21.0.zip --assistant $helper --evidence ../checks/repair
 & $py tools/check_parallel.py $pkg $helper ../checks/parallel
+$loaders = @('--legacy-loader','../inputs/BepInEx_x64_5.4.21.0.zip','--compatible-loader','../inputs/BepInEx-5.4.23.4','--bundled-loader','../inputs/BepInEx_win_x64_5.4.23.6.zip')
+& $py tools/check_download.py --candidate $pkg --history $old @loaders --evidence ../checks/download
+& $py tools/check_overlay.py --candidate $pkg --assistant $helper @loaders --evidence ../checks/overlay
 ```
 
-`repair.json` 核实真实旧组件缺件修复、手动放置的各代文件和 20 组交叉装卸。完整预装要在原路径逐项比对，残缺旧包允许另存原件。首步在助手检测到旧互操作库损坏时可拒绝写入，此时目录必须不变。记录每组剩余文件并区分运行日志与引导。没有旧引导包时省略该命令中的 `--legacy-loader` 和 `--assistant`，只做手放测试。只测汉化时省略两项助手参数及最后的并发命令。更换旧助手版本须换输出目录，分别保留证据。新版本同时改版本参数与候选文件。检查以下项目。
+用两代官方引导复验原件归属。安装前关闭有效节的开关，并在独立节添加同名键。按两款单装、两种安装顺序和两种卸载顺序组成的六条路径验证每一步。最后卸载时逐字节比对原件。另起一组在工具安装后解压另一代完整引导，逐次卸载确认新放的整套文件及最初的禁用配置都有保留。两代有 11 个同路径同内容文件，不可仅凭这些文件逐件相同就认领整套。
+
+在 NTFS 上执行下载与覆盖检查。准备原始 x64 引导 5.4.21.0 与 5.4.23.6 两份 ZIP，另将真实 5.4.23.4 解到独立目录，使其中可直接找到 winhttp.dll 和 BepInEx/core。该测试仅读取与原包同名的组件。不要用另一版改名顶替。每次执行都使用新证据目录。
+
+- `download/results.json` 记录安装器及预装 DLL 带 Zone.Identifier 时的完整性、旧安装器直接升级、重装和卸载。模拟占用核心、依赖或启动配置，核实相对路径与重试提示，连续两次拒绝后重试也须恢复玩家原件。额外的旁备单独列出。
+- `overlay/results.json` 记录 MonoMod.Utils.dll、Mono.Cecil.dll 缺失或损坏，补齐后玩家又覆盖整包的情况。比较未覆盖、覆盖、覆盖后再次安装，核对两款工具四种顺序和玩家原件。单测历史版本时可省略 `--assistant`。当前核心属于玩家时，补齐的组件留在原位，坏件的原件仍可找到。若某版助手对缺件采取整套切换，按实际安装记录区分核心归属。
+
+单装还需核对两代缺少 MonoMod.Utils.dll 的情况，玩家自装的核心保持原样，卸载后补齐或修好的组件留在原处，提示应列出路径。同目录中超过五件的普通组件按目录汇总，核心、代理、启动配置和插件逐个列出。旁备超过五件时只列前五件和总数。旧核心配新格式配置，整套换代后卸载应放回原件。对已有新核心配旧配置，有无代理都检查可用的配置、原始备份摘要和卸载提示。若新格式配置只缺目标行，汉化补回该行，卸载时可按备份重算写入结果并还原。备份或现件变更后不能据安装前的默认值误还原。
+
+用带 UTF-8 BOM、独立节开关和非 UTF-8 注释的配置验证历史版本。新版单装只启用生效节，卸载应按原字节放回。旧版曾跨节改写配置，升级后不能仅凭旁件推断哪一处是玩家后来修改的。核对当前内容不再变化、原始旁件完整，提示应列出两份文件的完整路径。另测双装后和安装助手前分别编辑配置，按两种顺序卸载，逐步验摘要，按末次提示的路径读回字节。
+
+`repair.json` 核实真实旧组件缺件修复、手动放置的各代文件和 20 组交叉装卸。完整预装要在原路径逐项比对，残缺旧包允许另存原件。记录每组剩余文件并区分运行日志与引导。没有旧引导包时省略该命令中的 `--legacy-loader` 和 `--assistant`，只做手放测试。只测汉化时省略两项助手参数及最后的并发命令。更换旧助手版本须换输出目录，分别保留证据。新版本同时改版本参数与候选文件。检查以下项目。
 
 1. 查看 `matrix.json` 的输入摘要、每组步骤、退出码、清单及目录变化。核对真实历史包直升、同版重装、两种卸载顺序、回退再升和旧版手动安装。四件初始配置、日志和两份缓存逐字节比对。旧安装器造成的额外空日志要单列。
 2. 查看 `parallel.json` 的两种抢锁顺序、占用拒绝、解锁重试和最后文件树。并发测试会刻意维持互斥以验证超时。手动检查已禁用引导、其他节同名键、后装 DLL、安装后修改的用户词包、备份丢失或内容不一致等情形。

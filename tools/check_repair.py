@@ -44,7 +44,7 @@ def main():
             report['cases'].append({'title': title, 'steps': []})
             return g
 
-        def run(cmd, n=0, conflict=False):
+        def run(cmd, n=0):
             exe = helper if n == -1 else exes[n]
             command = [exe, '--' + cmd, '--game', game] if n == -1 else [exe, '--cli', cmd, game]
             verify(game.is_relative_to(root), '只允许操作新建的模拟目录')
@@ -55,7 +55,7 @@ def main():
             files = tree(game)
             report['cases'][-1]['steps'].append(dict(index=n, command=cmd, status=p.returncode, files=files, message=message))
             update()
-            verify(p.returncode == 0 or conflict and p.returncode == 4 and files == before, message)
+            verify(p.returncode == 0, message)
             if cmd == 'status':
                 verify('BepInEx Good' in message, message)
             return files
@@ -98,15 +98,59 @@ def main():
                         before = tree(game)
                         case['before'] = before
                         for step, name in enumerate(order):
-                            damaged = item is not None and item.endswith('HarmonyXInterop.dll')
-                            after = run('install' if step < 2 else 'uninstall', -1 if name == 'A' else 0,
-                                        step == 0 and name == 'A' and damaged)
+                            after = run('install' if step < 2 else 'uninstall', -1 if name == 'A' else 0)
                         case['left'] = [k for k in after if k not in before and not k.startswith('AliceGear-保留\\')]
+                        if item == CONFIG:
+                            verify(CONFIG not in after, '原来缺失的启动配置未被收走')
                         for k, v in before.items():
                             verify(after.get(k) == v or item is not None and any(
                                 p.startswith('AliceGear-保留\\') and p.endswith('\\' + k) and h == v
                                 for p, h in after.items()), '交接丢失原件 ' + k)
                         update()
+
+                short = b'[UnityDoorstop]\r\nenabled=true\r\ntargetAssembly=BepInEx\\core\\BepInEx.Preloader.dll\r\n'
+                for preset in (True, False):
+                    for order in ('AZAZ', 'AZZA'):
+                        game = fresh(f'旧配置短模板 {"预置" if preset else "已编辑"} {order}')
+                        for k, v in old.items():
+                            if k != CONFIG:
+                                save(game / k, v)
+                        if preset:
+                            save(game / CONFIG, short)
+                        before = tree(game)
+                        run('install', -1)
+                        run('install')
+                        verify((game / CONFIG).read_bytes() == short, '旧配置模板内容变化')
+                        expected = short if preset else short + b'[Custom]\r\nenabled=false\r\n'
+                        if not preset:
+                            save(game / CONFIG, expected)
+                        for operation in order[2:]:
+                            after = run('uninstall', -1 if operation == 'A' else 0)
+                        verify(all(after.get(k) == v for k, v in before.items()), '旧引导原件有改动')
+                        verify((game / CONFIG).read_bytes() == expected, '误删预置或已编辑的旧配置')
+
+                game = fresh('新配置模板保留错代的后盖短模板')
+                run('install')
+                entire = (game / CONFIG).read_bytes()
+                save(game / CONFIG, short)
+                run('uninstall')
+                verify((game / CONFIG).read_bytes() == short, '丢失后盖的短模板')
+                for preset, extra in [(True, b''), (True, b'[Custom]\r\nenabled=false\r\n'), (False, b'')]:
+                    game = fresh('旧代理下整份新配置' + ('预置其他节' if extra else '预置' if preset else '后盖'))
+                    for k, v in old.items():
+                        if k != CONFIG:
+                            save(game / k, v)
+                    if preset:
+                        save(game / CONFIG, entire + extra)
+                    run('install', -1)
+                    run('install')
+                    verify((game / CONFIG).read_bytes() == short, '未使用短模板')
+                    if not preset:
+                        save(game / CONFIG, entire)
+                    run('uninstall', -1)
+                    run('uninstall')
+                    verify((game / CONFIG).read_bytes() == entire + extra, '丢失整份新配置')
+                    verify(not (game / (CONFIG + '.zhcn-backup')).exists(), '整份新配置备份未收回')
 
             # 玩家在两款工具装好后再解压官方旧引导。相同字节的组件也属于这套引导。
             for first, last in [('Z', 'Z')] + ([
@@ -123,6 +167,149 @@ def main():
                     after = run('uninstall', -1 if name == 'A' else 0)
                     for k, v in original.items():
                         verify(after.get(k) == v, '后盖引导有缺损 ' + k)
+
+            # 在安装之前主动关闭的引导，由最后一个工具恢复。后装不同版本则原地保留。
+            game = fresh('取随包引导')
+            run('install')
+            current_loader = {str(p.relative_to(game)): p.read_bytes() for p in game.rglob('*')
+                              if p.is_file() and (p.parent == game and p.name not in ('alice_main.exe',)
+                              or p.parent == game / 'BepInEx' / 'core')}
+            verify(len(current_loader) == 22 and current_loader.get(CONFIG) and current_loader.get(PROXY), '未取得当前发行引导')
+            run('uninstall')
+            for version, base, key in [('旧', old, b'enabled=true'), ('随包', current_loader, b'enabled = true')]:
+                disabled = key.replace(b'true', b'false')
+                private = b'\r\n[Custom]\r\nenabled=false\r\n'
+                verify(key in base[CONFIG], '测试用的启动配置格式变化')
+                off = base[CONFIG].replace(key, disabled, 1) + private
+                orders = [('Z', 'Z')]
+                if args.assistant:
+                    orders += [('AZ', 'AZ'), ('AZ', 'ZA'), ('ZA', 'AZ'), ('ZA', 'ZA'), ('A', 'A')]
+                for first, last in orders:
+                    game = fresh(f'预装禁用{version}引导 {first} {last}')
+                    case = report['cases'][-1]
+                    for k, v in base.items():
+                        save(game / k, off if k == CONFIG else v)
+                    before = case['before'] = tree(game)
+                    for cmd, seq in [('install', first), ('uninstall', last)]:
+                        for pos, name in enumerate(seq):
+                            files = run(cmd, -1 if name == 'A' else 0)
+                            final = cmd == 'uninstall' and pos == len(seq)-1
+                            expect = off if final else base[CONFIG] + private
+                            verify((game / CONFIG).read_bytes() == expect, '启用、还原或其他节不符 ' + case['title'])
+                            verify(all(files.get(k) == h for k, h in before.items() if k != CONFIG),
+                                   '预装引导其他原件被改动 ' + case['title'])
+                    case['left'] = [k for k in files if k not in before]
+                    update()
+
+                    # 先原地重现禁用状态，再从相同的初始状态改用另一整套引导。
+                    game = fresh(f'预装禁用{version}后换代 {first} {last}')
+                    case = report['cases'][-1]
+                    for k, v in base.items():
+                        save(game / k, off if k == CONFIG else v)
+                    for name in first:
+                        run('install', -1 if name == 'A' else 0)
+                    replacement = old if base is current_loader else current_loader
+                    for k, v in replacement.items():
+                        save(game / k, v)
+                    before = case['before'] = tree(game)
+                    for name in last:
+                        after = run('uninstall', -1 if name == 'A' else 0)
+                        verify(all(after.get(k) == before[k] for k in replacement),
+                               '玩家后装的引导或配置未原样保留 ' + case['title'])
+                        verify(any(h == hashlib.sha256(off).hexdigest() for h in after.values()),
+                               '玩家最初的禁用配置没有保留 ' + case['title'])
+                    case['left'] = [k for k in after if k not in before]
+                    update()
+
+            # 玩家自装核心保留修好的组件，错代预装按能否核实实际写入版本分别处理。
+            missing = r'BepInEx\core\MonoMod.Utils.dll'
+            for label, base, skip, cfg, keep in [
+                ('旧引导缺工具库', old, missing, old[CONFIG], False),
+                ('当前引导缺工具库', current_loader, missing, current_loader[CONFIG], False),
+                ('旧引导配新开关', old, None, current_loader[CONFIG].replace(b'enabled = true', b'enabled = false', 1), False),
+                ('新核心配旧配置', current_loader, None, old[CONFIG], True),
+                ('新核心缺代理配旧配置', current_loader, PROXY, old[CONFIG], True),
+            ]:
+                game = fresh(label)
+                case = report['cases'][-1]
+                for k, v in base.items():
+                    if k != skip:
+                        save(game / k, cfg if k == CONFIG else v)
+                before = case['before'] = tree(game)
+                run('install')
+                run('install')
+                run('status')
+                verify('BepInEx Good' in case['steps'][-1]['message'], '修复后仍无法启动 ' + label)
+                after = run('uninstall')
+                for k, v in before.items():
+                    if keep and k == CONFIG:
+                        verify(after.get(k + '.zhcn-backup') == v and
+                               after.get(k) == hashlib.sha256(current_loader[CONFIG]).hexdigest() and
+                               CONFIG + '.zhcn-backup' in case['steps'][-1]['message'], '错代配置保留或提示不符 ' + label)
+                    else:
+                        verify(after.get(k) == v, '预装原件未放回 ' + k + ' ' + label)
+                if skip == missing:
+                    verify(after.get(skip) == hashlib.sha256(current_loader[skip]).hexdigest()
+                           and skip in case['steps'][-1]['message'] and '安装时补上的文件也留着' in case['steps'][-1]['message'],
+                           '未保留或未提示补上的组件 ' + label)
+                case['left'] = [k for k in after if k not in before]
+                update()
+
+            if args.assistant:
+                # 两种用户编辑时点。两款工具均要把原位文件和可直接打开的备份路径说清楚。
+                off = b"# mine\r\n[General]\r\nenabled=false\r\ntarget_assembly=BepInEx\\core\\BepInEx.Preloader.dll\r\n"
+                for phase in ('双装后', '助手前'):
+                    for ending in ('AZ', 'ZA'):
+                        game = fresh('配置编辑 ' + phase + ' 卸载 ' + ending)
+                        case = report['cases'][-1]
+                        config = game / CONFIG
+                        backup = game / (CONFIG + '.zhcn-backup')
+                        save(config, off)
+                        run('install')
+                        if phase == '双装后':
+                            run('install', -1)
+                            save(config, config.read_bytes() + b'# added\r\n')
+                            run('install', -1)
+                        else:
+                            save(config, off + b'# note\r\n')
+                            run('install', -1)
+                            run('install')
+                        edited = off.replace(b'false', b'true') + (b'# added\r\n' if phase == '双装后' else b'# note\r\n')
+                        for name in ending:
+                            run('uninstall', -1 if name == 'A' else 0)
+                            verify(config.read_bytes() == edited and backup.read_bytes() == off,
+                                   '配置或原备份丢失 ' + case['title'])
+                        message = case['steps'][-1]['message'].replace('<隔离目录>', str(root))
+                        for file, content in ((config, edited), (backup, off)):
+                            line = next((s for s in message.splitlines() if s.endswith(str(file))), '')
+                            verify(line and Path(line[line.index(str(file)):]).read_bytes() == content,
+                                   '未按提示找到实际文件 ' + case['title'] + ' ' + file.name)
+                        update()
+
+            # 旧版按整份 UTF-8 改开关，跨节启用并丢失 BOM。新版只保留有证据的文件。
+            original = (b"\xef\xbb\xbf[General]\r\ntarget_assembly = BepInEx/core/BepInEx.Preloader.dll\r\n"
+                        b"enabled = false\r\n[Mine]\r\nenabled = false\r\n# \xd6\xd0\xce\xc4\r\n")
+            for n in range(len(exes)):
+                game = fresh('多节与旧版启动配置 ' + str(n))
+                case = report['cases'][-1]
+                for k, v in current_loader.items():
+                    save(game / k, original if k == CONFIG else v)
+                case['before'] = tree(game)
+                path = game / CONFIG
+                side = game / (CONFIG + '.zhcn-backup')
+                run('install', n)
+                initial = path.read_bytes()
+                run('install')
+                current = path.read_bytes()
+                run('uninstall')
+                message = case['steps'][-1]['message'].replace('<隔离目录>', str(root))
+                if n == 0 or initial == original.replace(b'false', b'true', 1):
+                    verify(current == original.replace(b'false', b'true', 1)
+                           and path.read_bytes() == original and any(line.endswith(str(path)) for line in message.splitlines()), '多节配置未正确恢复')
+                else:
+                    verify(current == initial == path.read_bytes() and side.read_bytes() == original
+                           and all(any(line.endswith(str(f)) for line in message.splitlines()) for f in (path, side)), '旧版修改的多节配置或提示不符')
+                update()
 
         # 先实装提取各版本插件目录，再手放到另一全新游戏目录。没有安装记录，没有冒充记录。
         for n in range(len(exes)):

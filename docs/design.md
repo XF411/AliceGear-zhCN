@@ -93,6 +93,10 @@ ctx 的写法（译文文件、`overrides.tsv`、`denylist.tsv`、诊断日志�
 
 `AliceGearZhCN.dll`、`zh.pack`、`zhfont.pack` 和图片差分 `zhimages.pack` 放在同一个目录（`BepInEx/plugins/AliceGearZhCN/`）。配置在 `BepInEx/config/alicegear.zhcn.cfg`。
 
+**卸载时不放回、只留备份的情况**：玩家自己的 BepInEx 核心配着另一代写法的配置时，安装会换上能启动的配置；卸载后保留这份，原件在旁边的 `.zhcn-backup`，并在提示里写明位置。
+
+从旧测试版升级上来的，如果原来的 doorstop_config.ini 带 UTF-8 文件头（BOM），或者里面有自己加的节，卸载后保留旧版改过的那份，原件在旁边的 .zhcn-backup 里。
+
 归属以记录加内容判断。单独还原旧的安装记录，会把同版引导当成本工具装的。备份和恢复时将记录与当时的实际文件一起处理。详见[安装回归与共用引导](installer-checks.md)。
 
 打开诊断后，在 `BepInEx/AliceGearZhCN/` 里每次启动重写两个文件，每条原文只记一次：

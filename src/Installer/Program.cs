@@ -65,7 +65,8 @@ namespace AliceGearZhCN.Setup
                 {
                     case "status":
                         var loader = setup.Loader(out var problem);
-                        Console.WriteLine($"包 {Setup.Version}；已装 {setup.Installed ?? "无"}；BepInEx {loader}{(problem == null ? "" : "：" + problem)}；上次启动 {setup.LastRun()}{(setup.Installed == null || setup.Complete ? "" : "；汉化缺文件")}");
+                        var disabled = setup.Installed == null ? "" : setup.DisabledOptions();
+                        Console.WriteLine($"包 {Setup.Version}；已装 {setup.Installed ?? "无"}；BepInEx {loader}{(problem == null ? "" : "：" + problem)}；上次启动 {setup.LastRun(disabled)}{(disabled.Length == 0 ? "" : "；已关闭 " + disabled)}{(setup.Installed == null || setup.Complete ? "" : "；汉化缺文件")}");
                         break;
                     case "install": Console.WriteLine(setup.Install(share)); break;
                     case "uninstall": Console.WriteLine(setup.Uninstall()); break;
