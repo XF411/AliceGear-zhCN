@@ -1,7 +1,7 @@
 h	sig	zh	ctx
 c9c5f3bd348a30c8	{0} {1} {2:00} {3:00} 12x1	{0}/{1} {2:00}:{3:00}起开放	m:page_goout_message:3f8410af
 0d2163a50c1db951	12x1	请等待至开放日	m:page_goout_message:4badb48d
-0e560a38a28bbdc3	{0} 7x2	＜{0}＞\n，是否游玩？	m:page_goout_message:97b86a5c
+0e560a38a28bbdc3	{0} 7x2	要玩\n＜{0}＞吗？	m:page_goout_message:97b86a5c
 42ac12f8d604d404	5x1	施工中	m:page_goout_message:25318205
 4ce292431de1b30e	15x1	没有进行中的小游戏	m:page_goout_message:acf55a5c
 45f27bde8fc90190	6x1	已结束	m:page_goout_message:b636836e
