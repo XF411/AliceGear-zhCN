@@ -80,7 +80,7 @@ namespace AliceGearZhCN
         bool Matches(int width, int height, int mips, string format) =>
             Width == width && Height == height && Mips == mips && (Format == "Mask8" ? "Alpha8" : Format) == format;
 
-        // 同名的高清包与场景内置小图可能属于两名不同角色。先按规格分流，再由 Apply 校验像素摘要。
+        // 同名的高清包与场景内置小图可能属于两名不同角色。先按规格分流，再由 ImageJob 校验像素摘要。
         internal static bool Select(Dictionary<string, ImageRule> rules, string name, int width, int height,
             int mips, string format, out ImageRule result)
         {

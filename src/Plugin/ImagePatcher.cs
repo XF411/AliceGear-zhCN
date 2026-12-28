@@ -88,7 +88,12 @@ namespace AliceGearZhCN
             if (i < 0 && (waiting.Count == 0 || running.Count >= Limit)) return false;
             var job = i < 0 ? waiting.Dequeue() : running[i];
             if (i >= 0) running.RemoveAt(i);
-            if (job.Lost) return true;  // 游戏已经收走这张图
+            if (job.Lost || i >= 0 && !Same(job))
+            {
+                // 游戏已经收走这张图，或者换成了别的内容。图还在的话，下次重新认。
+                if (job.Texture) seen.Remove(job.Texture.GetInstanceID());
+                return true;
+            }
             try
             {
                 if (i >= 0) { Upload(job); return true; }
@@ -99,6 +104,12 @@ namespace AliceGearZhCN
             }
             catch (Exception e) { log("图片汉化跳过 " + job.Rule.Name + " " + e.Message); }
             return true;
+        }
+
+        bool Same(ImageJob job)
+        {
+            var t = job.Texture;
+            return ImageRule.Select(rules, t.name, t.width, t.height, t.mipmapCount, t.format.ToString(), out var rule) && rule == job.Rule;
         }
 
         // PC 版大量 UI 没开 Read/Write，先在临时目标上只读回第一层。还原渲染状态。
