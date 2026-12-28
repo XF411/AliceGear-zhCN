@@ -34,7 +34,7 @@ namespace AliceGearZhCN
                 throw new InvalidDataException("图片文字超出贴图范围");
             Mode = r.ReadUInt16();
             int size = r.ReadInt32();
-            if (Mode > 40 || (Mode == 1 && (Y == 0 || Y + Height >= height)) ||
+            if (Mode > 41 || (Mode == 1 && (Y == 0 || Y + Height >= height)) ||
                 (Mode == 2 && (X == 0 || X + Width >= width)) || size < 18 || size > Width * Height * 4 + 65536)
                 throw new InvalidDataException("无效图层");
             if ((budget -= size) < 0) throw new InvalidDataException("图片文字包过大");

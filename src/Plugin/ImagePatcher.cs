@@ -199,6 +199,11 @@ namespace AliceGearZhCN
         static void Draw(ImageLayer l, Color32[] main, Color32[] chroma, int w, int h)
         {
             var a = l.Inflate();
+            if (l.Mode == 41)
+            {
+                PatchInk.Draw(l.X, l.Y, l.Width, l.Height, main, a, w, h);
+                return;
+            }
             if (l.Mode == 29) AttachCaption(l, main, a, w, h);
             if (l.Mode == 39) JoinName(l, main, a, w, h);
             else if (l.Mode >= 31)

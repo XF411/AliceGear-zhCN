@@ -12,6 +12,7 @@ assert.equal(crypto.createHash('sha256').update(fs.readFileSync(fontPath)).diges
   'ee3f276c9f9ee77c726d4e9c88350a3de73fb297633c54d510971ee636dceb1e')
 assert(GlobalFonts.registerFromPath(fontPath, 'RHR'))
 const allRules = require('./rules.json')
+const patches = require('./patches.json')
 // 任何小批量检查都必须提供独立文件名。正式路径只在清单完整时写入。
 const partial = process.env.ZH_SAMPLE
 const output = path.join(root,'dist/zhimages.pack')
@@ -22,7 +23,7 @@ if (partial) {
 }
 const rules = allRules.filter(a=>!a.native && (!partial || new RegExp(partial).test(a.name)))
 assert(allRules.length && (partial || allRules.length>=1225),'图片规则不足，请核对完整清单')
-const sources=['rules.json','approved.json','styles.json','hands.json','lettering.cjs','award.cjs','dotmenu.cjs','render.cjs','prepare_faces.py']
+const sources=['rules.json','patches.json','approved.json','styles.json','hands.json','lettering.cjs','award.cjs','dotmenu.cjs','render.cjs','prepare_faces.py']
 const sha = data => crypto.createHash('sha256').update(data).digest('hex')
 const fingerprints = () => Object.fromEntries(sources.map(n=>[n,sha(fs.readFileSync(path.join(__dirname,n)))]))
 const before=fingerprints()
@@ -196,6 +197,25 @@ function u16(n) {
   b.writeUInt16LE(n)
   chunks.push(b)
 }
+// 补底层：只有相对位置，没有颜色。先画它，再叠中文。patch_ground.py 由本机原图算出来。
+function writePatch(r,{box:[x,y,w,h],map}) {
+  assert(['RGB565','ARGB4444'].includes(r.format) && x>=0 && y>=0 && x+w<=r.width && y+h<=r.height,r.name+' 补底范围')
+  const data=zlib.inflateSync(Buffer.from(map,'base64'))
+  assert.equal(data.length,4*w*h,r.name+' 补底数据')
+  const kind=(u,v)=>u<x||v<y||u>=x+w||v>=y+h?0:data[4*((v-y)*w+u-x)+3]
+  for(let i=0;i<w*h;i++) {
+    const k=data[4*i+3]
+    assert(k<=3,r.name)
+    if(k===0||k===3) { assert(!data[4*i]&&!data[4*i+1]&&!data[4*i+2],r.name); continue }
+    const bits=data.readUIntLE(4*i,3), u=x+i%w+(bits&4095)-2048, v=y+Math.floor(i/w)+(bits>>12)-2048
+    assert(u>=0&&v>=0&&u<r.width&&v<r.height&&kind(u,v)===0,r.name+' 补底取样')
+  }
+  u16(x); u16(y); u16(w); u16(h); u16(41)
+  const packed=zlib.gzipSync(data,{level:8}), size=Buffer.alloc(4)
+  size.writeUInt32LE(packed.length)
+  chunks.push(size,packed)
+}
+for(const name of Object.keys(patches)) assert(allRules.some(r=>r.name===name),name+' 没有对应的字层')
 str('AGUI4')
 u16(rules.length)
 const names=new Set()
@@ -205,7 +225,9 @@ for (const r of rules) {
   names.add(r.name)
   assert(/^[a-f0-9]{64}$/.test(r.hash))
   str(r.name); str(r.format); str(r.hash); str(r.chroma||'')
-  u16(r.width); u16(r.height); u16(r.mips||1); u16(r.layers.length)
+  const patch=patches[r.name]
+  u16(r.width); u16(r.height); u16(r.mips||1); u16(r.layers.length+(patch?1:0))
+  if (patch) writePatch(r,patch)
   const masks=new Map()
   for (const l of r.layers) {
     const {x,y,w,h}=l

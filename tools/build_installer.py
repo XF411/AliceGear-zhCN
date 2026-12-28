@@ -54,15 +54,17 @@ def text(s):
 
 def checked_images(dist=DIST, folder=ROOT / "tools/images"):
     """校验即将嵌入的同一份字节。拒绝过期、漏图、混版和中途截断的包。"""
+    import base64
     import gzip
     import json
     import struct
+    import zlib
     def require(ok, label):
         if not ok:
             raise ValueError("图片包校验失败，请完整重新渲染：" + str(label))
     data = (dist / "zhimages.pack").read_bytes()
     meta = json.loads((dist / "zhimages.pack.json").read_text(encoding="utf-8"))
-    for name in ("rules.json", "approved.json", "styles.json", "hands.json", "lettering.cjs", "award.cjs", "dotmenu.cjs", "render.cjs", "prepare_faces.py"):
+    for name in ("rules.json", "patches.json", "approved.json", "styles.json", "hands.json", "lettering.cjs", "award.cjs", "dotmenu.cjs", "render.cjs", "prepare_faces.py"):
         require(hashlib.sha256((folder / name).read_bytes()).hexdigest() == meta["sources"][name], name)
     require(hashlib.sha256(data).hexdigest() == meta["sha256"], "SHA-256")
     rules = json.loads((folder / "rules.json").read_text(encoding="utf-8-sig"))
@@ -75,6 +77,7 @@ def checked_images(dist=DIST, folder=ROOT / "tools/images"):
     require(len(identity) == lock["required"] and meta["layers"] == lock["layers"] and
             hashlib.sha256("\n".join(identity).encode("utf-8")).hexdigest() == lock["ids"], "字层覆盖")
     require(sum(len(r["layers"]) for r in rules) == meta["layers"], "层数")
+    patches = json.loads((folder / "patches.json").read_text(encoding="utf-8"))
     buf = io.BytesIO(data)
 
     def number():
@@ -92,7 +95,12 @@ def checked_images(dist=DIST, folder=ROOT / "tools/images"):
         title = r["name"]
         for k in ("name", "format", "hash", "chroma"):
             require(string() == r.get(k, ""), title)
-        require([number() for _ in range(4)] == [r["width"], r["height"], r.get("mips", 1), len(r["layers"])], title)
+        patch = patches.get(title)
+        require([number() for _ in range(4)] == [r["width"], r["height"], r.get("mips", 1), len(r["layers"]) + bool(patch)], title)
+        if patch:
+            require([number() for _ in range(5)] == patch["box"] + [41], title)
+            require(gzip.decompress(buf.read(struct.unpack("<I", buf.read(4))[0])) ==
+                    zlib.decompress(base64.b64decode(patch["map"])), title)
         for layer in r["layers"]:
             require([number() for _ in range(4)] == [layer[k] for k in "xywh"], title)
             require(number() == modes.index(layer.get("mode", "replace")), title)

@@ -138,7 +138,7 @@ def compare(rules, approved, atlas):
                         if re.search("[将誉令残欧怜冷芦海炉翔耀浅単画桜]", retained):
                             raise ValueError("保留了需改写的异形字")
                         original = row["日文"].replace("⏎", "")
-                        if re.fullmatch(r"ins1_\d+#3", key):
+                        if re.fullmatch(r"ins1_\d+#3|增-ins1_003-3", key):
                             original = original.replace("　", " ")
                         if key == "3282#1":
                             original = original.replace("...", "…")

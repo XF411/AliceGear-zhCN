@@ -91,6 +91,16 @@ node tools/images/render.cjs "资源圆体所在目录/ResourceHanRoundedCN-VF.o
 
 需要重新审校时，另备游戏原图切片索引、日中定稿表和同目录 `已定稿.txt` 摘要，运行 `python tools/images/check_copy.py <定稿表> <外部结果目录> --atlas <切片索引> --pack dist/zhimages.pack`。对照 `text`、分栏 `runs`、保留部分及实际绘制字段 `print`，再看运行时合成。图上字形是否完好、位置是否适合按钮、素材能否在当前版本实际触发，都需要看画面。更新定稿时先审查新增和撤回编号，再更新摘要及规则。安装回归见[双工具升级验证](../../docs/installer-checks.md)。
 
+### 重算补底
+
+`patches.json` 已经算好，平时不用管。改过 `grounds.json` 才需要重算。先在仓库外写一份原图清单，每行是 `贴图名<TAB>PNG 路径`，再运行：
+
+```powershell
+& $py tools/images/patch_ground.py ../inputs/sources.tsv 贴图名 --root ../inputs
+```
+
+不写贴图名就全部重算。参数写法见脚本开头的说明。
+
 ## 新增与校对
 
 1. 在本机用游戏正常取得对应版本的素材。游戏文件、拆包内容、截图和原文留在仓库外。先分清是动态文本、普通纹理、独立透明字图，还是材质共用的图集。动态文字改译文表。
@@ -99,6 +109,7 @@ node tools/images/render.cjs "资源圆体所在目录/ResourceHanRoundedCN-VF.o
 4. styles.json 按填色、描边、字重、倾斜、描边比例、阴影、辉光的次序定义样式。颜色用十六进制，斜杠分隔纵向渐变。角度单位为度。size 限制字号，leading 指定行距，wide 限制宽度拉伸。履历栏标题的 ruleFrom 指定细线的起始位置。图层可选择直接替换、横纵插值、保护非全不透明边缘的 badge、带多边形的 cut 或用于 RGB565、ARGB4444 的柔边 soft。cut 在包中以透明度 0 表示保留，以 1 表示清空。
 5. 精细排版可启用 typeset。box 指定相对清字区的字框，runs 按行或组件指定独立字框及样式。face 对应准备的四档字体，track 以百分之一字身为单位调整间距，slant 是水平错切量。marks 指定强调词和颜色，highlight 设置强调词底色，rim 增加外描边。soft 可通过 fade 设置横向与纵向羽化宽度、最小混合比例，通过 mask 限定多边形，保持原图透明度。美术样式和局部底色均由参数生成。
 6. 履历正文保留角色译表分句，按原栏目的起笔位置和高度排版。第一行的罗马字来自对应角色的 NAME_RO，经原图、RUBY 与 READING 校对，第二行中文名沿用项目译表。保留 y=143 分隔线。原注音压线时只在已核实的笔画范围内清边。标签继续使用印刷体。`hand` 选择手写字体，`pen` 启用笔迹变化，`drift` 按角色调整幅度，`paper` 用两项数字指定折痕下边和栏位底纹结束位置，按坐标重算纸纹。页眉、页脚、左右细字各自有字层。
-7. 运行 `python -m unittest discover -s tools/tests -p test_images.py`。编译 Plugin.Tests 后用 `src/Plugin.Tests/bin/Release/net472/Plugin.Tests.exe --images dist/zhimages.pack` 核对每一层实际能解压。最后在游戏里核对日志、各状态画面和同图集的相邻按钮。
+7. 日文压在照片、人物或花纹上时，用补底：擦掉的每个像素从同一张原图的干净处照抄，线条和底纹能接上。在 `grounds.json` 写清擦哪里、从哪里抄，运行 `patch_ground.py` 算出 `patches.json`，再把字层改成只叠字（`mode` 用 `poster`，`erase` 写 `[]`）。包里只有相对位置，没有原画的颜色，运行时才从玩家自己的贴图里取。只支持 RGB565 和 ARGB4444。算的时候要读本机原图，构建安装器时不用。
+8. 运行 `python -m unittest discover -s tools/tests -p test_images.py`。编译 Plugin.Tests 后用 `src/Plugin.Tests/bin/Release/net472/Plugin.Tests.exe --images dist/zhimages.pack` 核对每一层实际能解压。最后在游戏里核对日志、各状态画面和同图集的相邻按钮。
 
 运行时只替换已加载的内存纹理。每批最多处理三个新对象，首次显示可能短暂出现原文。色度图配对不唯一时不处理。更换 GPU、游戏更新或加载了别的画质版本，像素摘要不匹配时会记录“图片保留原版”。不要关闭指纹检查来兼容新版。

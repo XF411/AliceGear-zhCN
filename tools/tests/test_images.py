@@ -1,14 +1,17 @@
 """校对图片规则和可选的已构建差分包。不依赖游戏资源。"""
+import base64
 import gzip
 import json
 import re
 import struct
 import unittest
+import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SRC = ROOT / "tools/images"
 RULES = json.loads((SRC / "rules.json").read_text(encoding="utf-8-sig"))
+PATCHES = json.loads((SRC / "patches.json").read_text(encoding="utf-8"))
 PACK = ROOT / "dist/zhimages.pack"
 
 
@@ -43,6 +46,31 @@ class Images(unittest.TestCase):
                         self.assertTrue(x+w <= b["x"] or b["x"]+b["w"] <= x or
                                         y+h <= b["y"] or b["y"]+b["h"] <= y, a)
 
+    def test_patches(self):
+        """补底只记相对位置，取样处必须是原图没擦过的地方。"""
+        rules = {r["name"]: r for r in RULES}
+        grounds = json.loads((SRC / "grounds.json").read_text(encoding="utf-8"))
+        self.assertEqual(set(PATCHES), set(grounds))
+        for name, patch in PATCHES.items():
+            with self.subTest(name=name):
+                rule = rules[name]
+                self.assertIn(rule["format"], ("RGB565", "ARGB4444"))
+                x, y, w, h = patch["box"]
+                self.assertTrue(0 <= x < x+w <= rule["width"] and 0 <= y < y+h <= rule["height"])
+                data = zlib.decompress(base64.b64decode(patch["map"]))
+                self.assertEqual(len(data), 4*w*h)
+                self.assertTrue(any(data[3::4]))
+                erased = {(x+i % w, y+i//w) for i in range(w*h) if data[4*i+3]}
+                for i in range(w*h):
+                    kind = data[4*i+3]
+                    bits = int.from_bytes(data[4*i:4*i+3], "little")
+                    if kind in (0, 3):
+                        self.assertEqual(bits, 0)
+                        continue
+                    self.assertIn(kind, (1, 2))
+                    at = (x+i % w+(bits & 4095)-2048, y+i//w+(bits >> 12)-2048)
+                    self.assertTrue(0 <= at[0] < rule["width"] and 0 <= at[1] < rule["height"] and at not in erased, at)
+
     def test_lettering(self):
         styles = json.loads((SRC / "styles.json").read_text(encoding="utf-8-sig"))
         for rule in RULES:
@@ -70,12 +98,13 @@ class Images(unittest.TestCase):
                                         self.assertEqual(p["fragments"][1][1], box)
                                         self.assertEqual(p["fragments"][0][0], 2)
                                         continue
-                                    self.assertTrue(set(options[1]) <= {"face", "size", "fill", "track", "wide", "bold", "stroke", "thick"})
+                                    self.assertTrue(set(options[1]) <= {"face", "size", "fill", "track", "wide", "bold", "stroke", "thick",
+                                                                          "rim", "copyShadow", "slant", "dy", "left"})
                         if "box" in p:
                             x, y, w, h = p["box"]
                             if p.get("viewport"):
                                 # 旋转前的矩形可能在窗口外。至少要有有效交集，且旋转中心在窗内。
-                                if not layer["id"].startswith("新-tips") and not layer["id"].startswith("新-bgnr"):
+                                if not re.match("新-tips|[新增]-bgnr", layer["id"]):
                                     self.assertTrue(0 <= x+w/2 <= layer["w"] and 0 <= y+h/2 <= layer["h"])
                                 self.assertTrue(max(0, x) < min(layer["w"], x+w))
                                 self.assertTrue(max(0, y) < min(layer["h"], y+h))
@@ -110,7 +139,7 @@ class Images(unittest.TestCase):
                     self.assertEqual(name["y"], 144)
                 self.assertEqual(ruby["runs"][0]["text"], "读音")
                 if name.get("print"):
-                    self.assertIn(rule["name"], {"ins1_001", "ins1_012", "ins1_016", "ins1_018", "ins1_019"})
+                    self.assertIn(rule["name"], {"ins1_001", "ins1_003", "ins1_012", "ins1_016", "ins1_018", "ins1_019"})
                     self.assertEqual(name["print"], "姓名")
                     self.assertLessEqual(name["x"] + name["w"], 228)
                 else:
@@ -130,7 +159,7 @@ class Images(unittest.TestCase):
                     for part in layer.get("runs", [layer]):
                         if part.get("pen"):
                             self.assertIn(part["hand"], hands)
-        self.assertEqual(len(spellings), 22)
+        self.assertEqual(len(spellings), 23)
 
     def test_resume(self):
         for rule in RULES:
@@ -138,12 +167,14 @@ class Images(unittest.TestCase):
                 continue
             layers = rule["layers"]
             with self.subTest(name=rule["name"]):
-                fields = [l for l in layers if l.get("pen") and l.get("paper") and l["w"] > 340]
+                patched = rule["name"] in PATCHES  # 补底已经接好纸纹，字层不再自己画
+                fields = [l for l in layers if l.get("pen") and (patched or l.get("paper")) and l["w"] > 340]
                 self.assertEqual(len(fields), 4)
                 self.assertEqual(sum(l.get("angle") == 90 for l in layers), 2)
                 for field in fields:
-                    fold, end = field["paper"]
-                    self.assertTrue(0 <= fold < end <= field["h"])
+                    if not patched:
+                        fold, end = field["paper"]
+                        self.assertTrue(0 <= fold < end <= field["h"])
                     lines = field["text"].split("|")
                     self.assertTrue(all(line.strip() for line in lines))
                     for p in field.get("runs", [field]):
@@ -194,8 +225,12 @@ class Images(unittest.TestCase):
             for r in rendered:
                 for k in ("name", "format", "hash", "chroma"):
                     self.assertEqual(string(), r.get(k, ""))
+                patch = PATCHES.get(r["name"])
                 self.assertEqual([number() for _ in range(4)],
-                                 [r["width"], r["height"], r.get("mips", 1), len(r["layers"])])
+                                 [r["width"], r["height"], r.get("mips", 1), len(r["layers"])+bool(patch)])
+                if patch:
+                    self.assertEqual([number() for _ in range(5)], patch["box"]+[41])
+                    self.assertEqual(gzip.decompress(stream.read(number("I"))), zlib.decompress(base64.b64decode(patch["map"])))
                 masks = {}
                 for layer in r["layers"]:
                     self.assertEqual([number() for _ in range(4)], [layer[k] for k in "xywh"])
