@@ -64,7 +64,11 @@ namespace AliceGearZhCN.Setup
                     complete = installed == null || setup.Complete;
                     logged = File.Exists(setup.LogFile) && new FileInfo(setup.LogFile).Length > 0;
                 }
-                catch (Exception e) when (e is SetupError || e is IOException || e is UnauthorizedAccessException) { problem = e.Message; loader = LoaderState.Conflict; }
+                catch (Exception e) when (e is SetupError || e is IOException || e is UnauthorizedAccessException)
+                {
+                    problem = e.Data["LockedFile"] is string file ? file + " 正被别的程序占着。请关掉占用它的程序（或者重启电脑），再回到这个窗口。" : e.Message;
+                    loader = LoaderState.Conflict;
+                }
 
             install.Content = installed == null ? "安装汉化" : installed == Setup.Version ? "重新安装" : "更新汉化";
             install.IsEnabled = !working && dir != null && loader != LoaderState.Conflict;

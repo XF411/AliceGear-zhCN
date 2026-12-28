@@ -10,44 +10,36 @@ namespace AliceGearZhCN.Setup
     // 路径只能取自程序常量或内嵌包。旧记录中的字符串不能直接拿来做文件操作。
     internal sealed class LocalFiles
     {
-        const string Archive = "AliceGear-保留";
+        internal const string Archive = "AliceGear-保留";
         readonly string root;
         readonly string stamp = DateTime.Now.ToString("yyyyMMdd-HHmmss");
         readonly Dictionary<string, string> retained = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
-        readonly HashSet<string> kept = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        readonly HashSet<string> kept = new HashSet<string>(StringComparer.OrdinalIgnoreCase), restored = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         readonly List<string> notes = new List<string>();
 
         internal LocalFiles(string root) { this.root = root; }
         internal void Note(string s) => notes.Add(s);
         internal void Keep(string path) => kept.Add(path);
+        internal void Restored(string path) => restored.Add(path);
+        internal void Saved(string path, string name) => retained[path] = name;
 
         // 同一目录的普通组件合并提示，引导入口和还原用的副本逐个给出位置。
-        void Summarize(IEnumerable<string> files, bool saved)
+        IEnumerable<string> Summarize(IEnumerable<string> files, Func<string, string> lead)
         {
-            void Detail(string file) => notes.Add(saved ? "原来的 " + retained[file] + " 另存到了 " + file : "保留了现在的 " + file);
+            string Name(string file) => retained.TryGetValue(file, out var name) ? name : file;
             var startup = new[] { "winhttp.dll", "doorstop_config.ini", "BepInEx.dll", "AliceGearZhCN.dll" };
             foreach (var group in files.GroupBy(Path.GetDirectoryName, StringComparer.OrdinalIgnoreCase))
             {
-                var ordinary = new List<string>();
-                foreach (string file in group)
-                {
-                    string name = Path.GetFileName(file);
-                    if (startup.Contains(name, StringComparer.OrdinalIgnoreCase)
-                        || name.IndexOf(".zhcn-backup", StringComparison.OrdinalIgnoreCase) >= 0) Detail(file);
-                    else ordinary.Add(file);
-                }
-                if (ordinary.Count <= 5) ordinary.ForEach(Detail);
-                else notes.Add(saved ? "原来的 " + Path.GetDirectoryName(retained[ordinary[0]]) + " 另存到了 " + group.Key + "（" + ordinary.Count + " 个文件）"
-                    : "保留了现在的 " + group.Key + "（" + ordinary.Count + " 个文件）");
+                var ordinary = group.Where(f => !startup.Contains(Path.GetFileName(f), StringComparer.OrdinalIgnoreCase)
+                    && f.IndexOf(".zhcn-backup", StringComparison.OrdinalIgnoreCase) < 0).ToList();
+                foreach (string file in ordinary.Count > 5 ? group.Except(ordinary) : group) yield return lead(Name(file)) + file;
+                if (ordinary.Count > 5) yield return lead(Path.GetDirectoryName(Name(ordinary[0]))) + group.Key + "（" + ordinary.Count + " 个文件）";
             }
         }
 
-        internal string Report()
-        {
-            Summarize(retained.Keys, true);
-            Summarize(kept, false);
-            return notes.Count == 0 ? "" : "\n" + string.Join("\n", notes.Distinct());
-        }
+        internal string Report() => string.Concat(Summarize(restored, _ => "放回了安装前的 ").Concat(notes)
+            .Concat(Summarize(retained.Keys, name => "原来的 " + name + " 另存到了 "))
+            .Concat(Summarize(kept, _ => "保留了现在的 ")).Distinct().Select(s => "\n" + s));
 
         [DllImport("kernel32.dll", EntryPoint = "GetFileAttributesW", CharSet = CharSet.Unicode, ExactSpelling = true)]
         static extern uint Attributes(string path);
@@ -88,6 +80,14 @@ namespace AliceGearZhCN.Setup
                 catch (UnauthorizedAccessException) when (i < 20) { }
                 Thread.Sleep(100);
             }
+        }
+
+        internal byte[] Bytes(string relative)
+        {
+            string path = At(relative);
+            byte[] bytes = null;
+            Retry(path, () => bytes = File.ReadAllBytes(path));
+            return bytes;
         }
 
         string HashOf(string path)

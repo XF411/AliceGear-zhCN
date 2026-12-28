@@ -114,7 +114,7 @@ def main():
                     after = tree(game)
                     case['pass'] = case['identified'] and all(blocked) and rc == 0 and all(after.get(k) == h for k, h in before.items())
                     case['left'] = [key for key in after if key not in before and not key.startswith('AliceGear-保留\\')]
-                    if not case['pass'] or any(not key.endswith('.zhcn-backup') for key in case['left']):
+                    if not case['pass'] or case['left']:
                         failed += 1
                     (args.evidence / 'results.json').write_text(
                         json.dumps(results, ensure_ascii=False, indent=2), encoding='utf8')

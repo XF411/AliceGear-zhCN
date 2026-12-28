@@ -44,16 +44,15 @@ namespace AliceGearZhCN.Setup
         const string Assistant = @"BepInEx\plugins\AliceGearAssistant\AliceGearAssistant.dll";
         const string Preloader = @"BepInEx\core\BepInEx.Preloader.dll";
         // 不同发行版的代理字节不同，按实际读取的 UTF-16 配置键区分。
-        bool ReadsKey(string key) => Filled(Proxy) && Encoding.ASCII.GetString(
-            File.ReadAllBytes(At(Proxy))).Contains(string.Join("\0", key.ToCharArray()));
+        bool ReadsKey(string key) => Filled(Proxy) && Encoding.ASCII.GetString(disk.Bytes(Proxy)).Contains(string.Join("\0", key.ToCharArray()));
         bool NewProxy => ReadsKey("target_assembly");
         bool OldProxy => !NewProxy && ReadsKey("targetAssembly");
         const string Proxy = "winhttp.dll", Config = "doorstop_config.ini", Log = @"BepInEx\LogOutput.log";
         const string LoaderPart = "loader/", PluginPart = "plugin/", Fresh = ".zhcn-new", Backup = ".zhcn-backup";
         const string AntiVirus = "有文件不见了，可能是被杀毒软件隔离了。请检查隔离区或保护历史记录，确认安装包来源可靠后再重试。若再次被拦截，请停止安装，联系安装包提供者";
         // 依赖集合直接来自内嵌同一发行包，含 HarmonyXInterop 和附属程序集。
-        static bool Library(string file) => file.StartsWith(@"BepInEx\core\", StringComparison.OrdinalIgnoreCase)
-            && file.EndsWith(".dll", StringComparison.OrdinalIgnoreCase);
+        static bool Component(string file) => file.StartsWith(@"BepInEx\core\", StringComparison.OrdinalIgnoreCase);
+        static bool Library(string file) => Component(file) && file.EndsWith(".dll", StringComparison.OrdinalIgnoreCase);
         // 游戏和 BepInEx 运行后自己生成的，不在安装记录里
         static readonly string[] pluginLeftovers = { @"BepInEx\config\alicegear.zhcn.cfg", @"BepInEx\AliceGearZhCN\missing.tsv", @"BepInEx\AliceGearZhCN\visible.tsv" };
         static readonly string[] loaderLeftovers = { @"BepInEx\config\BepInEx.cfg", Log, @"BepInEx\cache\chainloader_typeloader.dat", @"BepInEx\cache\harmony_interop_cache.dat" };
@@ -110,35 +109,38 @@ namespace AliceGearZhCN.Setup
         public bool Complete => Installed == Version ? plugin.All(f => Intact(f.Key, f.Value)) :
             plugin.Keys.Where(n => n.EndsWith(".dll") || n.EndsWith(".pack") && (!n.EndsWith("zhimages.pack") || Read().Plugin.Contains(n))).All(Filled);
 
+        // 只读取磁盘程序集的名字和版本，不载入。不要在另一应用域重新载入带下载标记的安装器。
+        // 缺了、全零、截断的读不出来，返回 null。正被占着的先等，等不到就照占用报错，不能当成坏件。
+        AssemblyName Identity(string file)
+        {
+            AssemblyName name = null;
+            try { if (Filled(file)) disk.Retry(At(file), () => name = AssemblyName.GetAssemblyName(At(file))); }
+            catch (Exception e) when (e.Data["LockedFile"] == null && (e is BadImageFormatException || e is ArgumentException ||
+                                       e is FileLoadException || e is FileNotFoundException)) { }
+            return name;
+        }
+
         // 接受兼容的旧引导。组件残缺或身份不符时，先保存原件再装入完整依赖。
         bool Compatible(bool legacy)
         {
-            // 只读取磁盘程序集的名字和版本。不要在另一应用域重新载入带下载标记的安装器。
             Version core = null, preloader = null;
-            try
+            foreach (var path in loader.Keys.Where(Library))
             {
-                foreach (var path in loader.Keys.Where(Library))
+                bool present = Filled(path);
+                var actual = Identity(path);
+                if (present && actual?.Name != Path.GetFileNameWithoutExtension(path)) return false;
+                // 缺件会补随包 5.4.23.6，按补齐后的版本配对。
+                if (Same(path, Core)) core = actual?.Version ?? new Version(5, 4, 23, 6);
+                if (Same(path, Preloader))
                 {
-                    var bundled = loader[path];
-                    bool present = Filled(path);
-                    var actual = present ? AssemblyName.GetAssemblyName(At(path)) : null;
-                    if (present && actual.Name != Path.GetFileNameWithoutExtension(path)) return false;
-                    // 缺件会补随包 5.4.23.6，按补齐后的版本配对。
-                    if (Same(path, Core)) core = actual?.Version ?? new Version(5, 4, 23, 6);
-                    if (Same(path, Preloader))
-                    {
-                        preloader = actual?.Version ?? new Version(5, 4, 23, 6);
-                        var bytes = present ? File.ReadAllBytes(At(path)) : bundled;
-                        if (Encoding.ASCII.GetString(bytes).Contains("Doorstop") == legacy) return false;
-                    }
+                    preloader = actual?.Version ?? new Version(5, 4, 23, 6);
+                    if (Encoding.ASCII.GetString(present ? disk.Bytes(path) : loader[path]).Contains("Doorstop") == legacy) return false;
                 }
-                return core?.Major == 5 && core == preloader;
             }
-            catch (Exception e) when (e is BadImageFormatException || e is ArgumentException ||
-                                       e is FileLoadException || e is FileNotFoundException) { return false; }
+            return core?.Major == 5 && core == preloader;
         }
 
-        bool BadProxy => Filled(Proxy) && (!Is64Bit(At(Proxy)) || !NewProxy && !OldProxy);
+        bool BadProxy => Has(Proxy) && (!Is64Bit(disk.Bytes(Proxy)) || !NewProxy && !OldProxy);
 
         public LoaderState Loader(out string problem)
         {
@@ -148,7 +150,7 @@ namespace AliceGearZhCN.Setup
             if (problem != null) return LoaderState.Conflict;
             if (!Has(Core) && !Has(Proxy) && !Has(Config))
                 return Installed == null ? LoaderState.None : LoaderState.Broken;
-            var config = Filled(Config) ? new DoorstopConfig(File.ReadAllBytes(At(Config))) : null;
+            var config = Filled(Config) ? new DoorstopConfig(disk.Bytes(Config)) : null;
             if (config?.Conflict == true && (config.TargetDeclared || !In(Read().Loader, Config) && !In(Read(true).Loader, Config)))
             {
                 problem = "doorstop_config.ini 指向别的 mod 工具，或者内容坏了，没有动它。装着别的 mod 工具，请先用它自己的办法卸掉；没有的话，把这个文件移到别的文件夹。然后再点一次安装";
@@ -208,17 +210,16 @@ namespace AliceGearZhCN.Setup
         public string LogFile => At(Log);
         public string Folder => root;
 
-        static bool Is64Bit(string dll)
+        // 64 位，而且节表里写的内容都在文件里。0 字节和只剩半截的载入会失败，游戏打不开。
+        static bool Is64Bit(byte[] dll)
         {
-            using (var r = new BinaryReader(new FileStream(dll, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete)))
-            {
-                if (r.BaseStream.Length < 0x40) return false;
-                r.BaseStream.Position = 0x3C;
-                var header = r.ReadInt32();
-                if (header < 0 || header + 6 > r.BaseStream.Length) return false;
-                r.BaseStream.Position = header + 4;
-                return r.ReadUInt16() == 0x8664;
-            }
+            if (dll.Length < 0x40 || BitConverter.ToUInt16(dll, 0) != 0x5A4D) return false;
+            int header = BitConverter.ToInt32(dll, 0x3C);
+            if (header < 0 || header > dll.Length - 24 || BitConverter.ToUInt32(dll, header) != 0x4550
+                || BitConverter.ToUInt16(dll, header + 4) != 0x8664) return false;
+            int table = header + 24 + BitConverter.ToUInt16(dll, header + 20), count = BitConverter.ToUInt16(dll, header + 6);
+            return table + 40 * count <= dll.Length && Enumerable.Range(0, count).Select(i => table + 40 * i).All(at =>
+                (long)BitConverter.ToUInt32(dll, at + 16) + BitConverter.ToUInt32(dll, at + 20) <= dll.Length);
         }
 
         // ───── 安装 ─────
@@ -250,7 +251,7 @@ namespace AliceGearZhCN.Setup
                             throw new SetupError("检测到较早试验版未完成的操作。请先用原安装器重试，完成后再更新");
                         NotRunning();
                         // 在写入之前检查冲突和将要用到的目录。不能跟着别的程序留下的链接走。
-                        foreach (var p in loader.Keys.Concat(plugin.Keys).Concat(Extra).Concat(new[] { Record, Partner, Mirror, PartnerMirror, Assistant }))
+                        foreach (var p in loader.Keys.Concat(plugin.Keys).Concat(Extra).Concat(new[] { Record, Partner, Mirror, PartnerMirror, Assistant, LocalFiles.Archive }))
                         {
                             At(p);
                             At(p + Backup);
@@ -324,15 +325,23 @@ namespace AliceGearZhCN.Setup
                         ours = (!before.Conflict && Intact(file, before.Enable()))
                             || (template && (legacy || In(r.Loader, Core)));
                     }
+                    // 整套是我们装的，后来坏了的组件另存一份，照样放回原件。
+                    if (Library(file) && Identity(file) == null)
+                    {
+                        disk.Save(file);
+                        ours = true;
+                    }
                     if (!ours)
                     {
-                        disk.Note("保留了现在的 " + At(file) + "\n安装前的那份在 " + original);
+                        // 组件一留可能十几个，现件和旁边的备份到最后分别合并着说。
+                        if (Component(file) && original == At(file + Backup)) disk.Keep(At(file));
+                        else disk.Note("保留了现在的 " + At(file) + "\n安装前的那份在 " + original);
                         return;
                     }
                 }
                 else if (Has(file) && !Official(file)) disk.Save(file);
                 disk.Write(file, File.ReadAllBytes(original));
-                disk.Note("放回了安装前的 " + At(file));
+                disk.Restored(At(file));
             }
             if (Fingerprint(file + Backup) == digest) disk.Delete(file + Backup);
         }
@@ -342,8 +351,8 @@ namespace AliceGearZhCN.Setup
         bool Supplied(InstallRecord owner, string file, bool legacy)
         {
             if (!Same(file, Config)) return Official(file);
-            // 整套换代时核心最后才放回。中途重试时代理可能已经放回或收走。
-            if (In(owner.Loader, Core) && Intact(Core, loader[Core]))
+            // 整套换代时核心最后才放回。中途重试时代理可能已经放回或收走。核心后来不见了或坏了，整套也还是我们的。
+            if (In(owner.Loader, Core) && (Identity(Core) == null || Intact(Core, loader[Core])))
                 return In(owner.Loader, Config) && Intact(file, loader[Config]);
             // 玩家自己的核心按卸载前的代理识别模板。
             return In(owner.Loader, Config) && (legacy
@@ -353,8 +362,11 @@ namespace AliceGearZhCN.Setup
 
         void Merge(InstallRecord record, InstallRecord other)
         {
+            // 助手装的整套已经被玩家换掉，剩下同字节的文件也是玩家那套的，不能当成工具装的接过来。
+            // 只坏了核心一件不算换过，所以连预加载器一起看。
+            bool replaced = In(other.Loader, Core) && new[] { Core, Preloader }.All(f => Has(f) && !Official(f));
             foreach (var file in other.Loader)
-                if (Supplied(other, file, OldProxy) || In(other.Backup, file)) Add(record.Loader, file);
+                if (!replaced && Supplied(other, file, OldProxy) || In(other.Backup, file)) Add(record.Loader, file);
             foreach (var file in other.Backup)
             {
                 Add(record.Backup, file);
@@ -379,7 +391,7 @@ namespace AliceGearZhCN.Setup
             if (Filled(Assistant) && (!partner.Valid || !partner.Raw.ContainsKey("gameDir")))
                 disk.Note("日常助手还是旧版或缺少记录，请先更新日常助手，再卸载任一工具");
             var files = new Dictionary<string, byte[]>(StringComparer.OrdinalIgnoreCase);
-            var start = Filled(Config) ? new DoorstopConfig(File.ReadAllBytes(At(Config))) : null;
+            var start = Filled(Config) ? new DoorstopConfig(disk.Bytes(Config)) : null;
             bool legacy = OldProxy && start?.Legacy == true && !start.Conflict;
             // 旧代理调用 Main，新代理调用 Start。兼容性要按最终落盘的入口及整组依赖判定。
             // 缺旧代理时包里没有同代替代品，改用随包的配套引导，卸载时放回玩家的原件。
@@ -389,6 +401,9 @@ namespace AliceGearZhCN.Setup
                 legacy = false;
                 replace = !Compatible(false);
             }
+            // 上次整套换到一半：核心已是随包那份，还有组件停在原件，接着换完。
+            replace |= In(r.Loader, Core) && Intact(Core, loader[Core]) && r.Backup.Any(f => Library(f) && !Intact(f, loader[f]) &&
+                r.OriginalHashes.TryGetValue(f, out var hash) && Fingerprint(f) == hash);
             bool fresh = !Filled(Core);
             // 清单丢失时，本版及历史包中路径和内容都吻合的插件仍属汉化。
             // 不能把整套缺记录的包当成手装旧件，导致点卸载后 DLL 又被放回。
@@ -505,7 +520,7 @@ namespace AliceGearZhCN.Setup
         {
             var r = Read();
             bool hasPartner = Filled(Assistant);
-            bool more = Loader(out _) == LoaderState.Conflict || OtherPlugins();
+            bool taken = Loader(out _) == LoaderState.Conflict, more = taken || OtherPlugins();
             if (!r.Valid && !Has(Record) && !Has(Mirror) && !plugin.Keys.Any(Has))
                 return "没有安装汉化";
             // 安装过程中留下的临时件和损坏记录没有可信归属，另存而不当原件恢复。
@@ -515,7 +530,7 @@ namespace AliceGearZhCN.Setup
                 if (Has(file + Fresh))
                 {
                     if (!plugin.TryGetValue(file, out var data)) loader.TryGetValue(file, out data);
-                    disk.Interrupted(file, data);
+                    if (Same(file, Config)) disk.Delete(file + Fresh); else disk.Interrupted(file, data);
                 }
                 if (Has(file + Backup + Fresh)) disk.Save(file + Backup + Fresh, true);
             }
@@ -534,36 +549,55 @@ namespace AliceGearZhCN.Setup
             // 玩家后来整包换过引导时，新旧版可能共用相同文件。按单件摘要删会拆散玩家的引导。
             bool legacy = OldProxy;
             bool template = Supplied(r, Config, legacy);
-            bool changed = (In(r.Loader, Core) || Has(Core + Backup)) && Has(Core) && !Official(Core);
+            // 核心读不出来是我们的坏件，不算玩家换过。
+            bool changed = (In(r.Loader, Core) || In(r.Backup, Core)) && Identity(Core) != null && !Official(Core);
             // 玩家自己的核心可能与后来装入的版本共用同一个依赖项，连同修好的组件一起保留。
             bool ownCore = In(r.Loader, Core);
-            bool Component(string file) => file.StartsWith(@"BepInEx\core\", StringComparison.OrdinalIgnoreCase);
             var kept = r.Loader.Where(p => !ownCore && Component(p) && Has(p)).Select(At).ToArray();
             if (!hasPartner && kept.Length > 0)
             {
                 var paths = kept.Length > 5 ? At(@"BepInEx\core") + "（" + kept.Length + " 个文件）" : string.Join("\n", kept);
                 disk.Note("BepInEx 是你自己装的，留着没动。安装时补上的文件也留着，不影响使用：\n" + paths);
             }
-            if (!hasPartner && !more && !manual && !changed)
+            bool alone = !hasPartner && !more && !manual;
+            if (alone && changed)
             {
-                foreach (var path in r.Loader.Union(r.Backup).OrderBy(f => f == Proxy ? 0 : f == Core ? 2 : 1))
+                // 记录马上就删，留在旁边的旧备份以后会被当成玩家这一套的原件放回去。
+                foreach (var path in loader.Keys.Concat(Extra).Where(f => Has(f + Backup))) disk.Save(path + Backup, true, path);
+            }
+            else if (alone)
+            {
+                // 坏的代理放回去，游戏打不开。收进保留目录，当成没有这份备份。
+                if (In(r.Backup, Proxy) && Original(r, Proxy) is string old && !Is64Bit(File.ReadAllBytes(old)))
+                {
+                    if (Same(old, At(Proxy + Backup))) disk.Save(Proxy + Backup, true, Proxy); else disk.Saved(old, Proxy);
+                    r.Backup.Remove(Proxy);
+                }
+                // 玩家自己的核心要靠代理认配置，所以先还配置。整套是我们装的，先关掉入口，核心最后放回。
+                foreach (var path in r.Loader.Union(r.Backup).OrderBy(f => f == Config && !ownCore ? 0 : f == Proxy ? 1 : f == Core ? 3 : 2))
                 {
                     if (!ownCore && Component(path)) continue;
                     bool isSupplied = Same(path, Config) ? template : Official(path);
                     if (In(r.Backup, path)) { Restore(r, path, template, legacy); continue; }
                     if (!Has(path)) continue;
                     if (isSupplied) disk.Delete(path);
+                    else if (Same(path, Core)) disk.Save(path, true);
                     else disk.Keep(At(path));
                 }
+                var removed = new[] { Config, Proxy }.Where(f => !ownCore && In(r.Loader, f) && !In(r.Backup, f) && !Has(f)).ToArray();
+                if (removed.Length != 0 && Has(Core))
+                    disk.Note("安装时补上的 " + string.Join("、", removed) + " 已经收走，这套 BepInEx 现在不会启动。还要用它，请从它的官方包里把收走的文件放回游戏目录");
             }
-            if (changed) disk.Note("游戏里的 BepInEx 已经换过，没有动它");
-            else if (more || manual) disk.Note("还有别的插件在用 BepInEx，留着没动");
-            else if (!hasPartner && Has(Core) && kept.Length == 0)
+            // 没换成就卸，或者上次已经放回去了，核心都还是安装前那份。
+            if (changed) disk.Note(r.OriginalHashes.TryGetValue(Core, out var hash) && Fingerprint(Core) == hash
+                ? "BepInEx 是你自己装的，留着没动" : "游戏里的 BepInEx 已经换过，没有动它");
+            else if (more || manual) disk.Note(taken ? "BepInEx 可能有别的 mod 工具在用，留着没动" : "还有别的插件在用 BepInEx，留着没动");
+            else if (!hasPartner && !ownCore && Has(Core) && kept.Length == 0)
                 disk.Note("没有记录能确认 BepInEx 是汉化装的，留着没动，不影响游戏" +
                     (Has(Proxy) ? "。确定没有别的插件在用，可以把 winhttp.dll 移到别的文件夹，它就不再启动" : ""));
             if (!hasPartner)
             {
-                var backups = r.Backup.Where(p => (changed || manual || more || !ownCore && Component(p)) && Has(p + Backup)).Select(p => At(p + Backup)).ToArray();
+                var backups = r.Backup.Where(p => (changed || manual || more || Component(p)) && Has(p + Backup)).Select(p => At(p + Backup)).ToArray();
                 if (backups.Length != 0)
                     disk.Note("旁边文件名带 .zhcn-backup 的是安装前的文件，也都留着：\n" +
                         string.Join("\n", backups.Take(5)) + (backups.Length <= 5 ? "" : "\n等 " + backups.Length + " 个"));

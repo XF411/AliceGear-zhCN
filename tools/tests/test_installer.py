@@ -7,6 +7,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 import unittest
 import zipfile
@@ -22,6 +23,12 @@ SYSTEM = Path(os.environ["SystemRoot"]) / "System32"
 def cli(action, folder, *more):
     p = subprocess.run([EXE, "--cli", action, str(folder), *more], capture_output=True, encoding="utf-8", timeout=85)
     return p.returncode, p.stdout.strip()
+
+
+def variant(dll, stamp=1):
+    """内容不同、名字版本照样读得出来的同一个 DLL，当成别的发行版。只改 PE 头里的编译时间。"""
+    at = int.from_bytes(dll[0x3C:0x40], "little") + 8
+    return dll[:at] + stamp.to_bytes(4, "little") + dll[at + 4:]
 
 
 def tree(folder):
@@ -112,6 +119,237 @@ class Installer(unittest.TestCase):
                 self.assertEqual(str(p) in msg, count == 5, msg)
                 p.unlink()
             self.assertEqual(f"{folder}（{count} 个文件）" in msg, count == 6, msg)
+
+    CORE = "BepInEx/core/BepInEx.dll"
+
+    def replaced_loader(self, *broken):
+        """玩家自己的一套，核心和随包的不同，又坏了几个组件。安装时会整套换掉。返回换掉以前的目录。"""
+        self.loader()
+        (self.game / self.CORE).write_bytes(variant(self.files["loader/" + self.CORE]))
+        for name in broken:
+            path = self.game / "BepInEx/core" / name
+            path.write_bytes(bytes(path.stat().st_size))
+        before = tree(self.game)
+        self.install()
+        self.assertEqual((self.game / self.CORE).read_bytes(), self.files["loader/" + self.CORE])
+        self.assertGreater(len(self.beside()), 5)
+        return before
+
+    def wipe(self):
+        """回到只有游戏的目录。"""
+        for path in self.game.iterdir():
+            if path.name not in self.clean:
+                shutil.rmtree(path) if path.is_dir() else path.unlink()
+
+    def beside(self):
+        return [p for p in self.game.rglob("*.zhcn-backup") if "AliceGear-保留" not in p.parts]
+
+    def once(self, message):
+        """提示里的完整路径都真实存在，同一个只出现一句，写了个数的数得对。"""
+        lines = [line[line.index(str(self.game)):] for line in message.splitlines() if str(self.game) in line]
+        self.assertEqual(len(lines), len(set(lines)), message)
+        for line in lines:
+            path = Path(line.split("（")[0])
+            self.assertTrue(path.exists(), line)
+            if path.is_dir() and "AliceGear-保留" in path.parts:
+                self.assertIn(f"（{len([p for p in path.iterdir() if p.name != 'BepInEx.dll'])} 个文件）", line)
+
+    def test_backups_leave_with_the_record_after_loader_is_replaced(self):
+        """玩家换过整套以后卸载，旧备份不能留在旁边。留着的话，以后再装再卸会把旧的那套放回来。"""
+        self.replaced_loader("MonoMod.Utils.dll")
+        originals = {p: p.read_bytes() for p in self.beside()}
+        self.loader()
+        (self.game / self.CORE).write_bytes(variant(self.files["loader/" + self.CORE], 2))
+        theirs = {p: p.read_bytes() for p in self.game.rglob("*") if p.is_file() and p not in originals and PLUGIN.name not in p.parts}
+        message = self.uninstall()
+        self.assertIn("游戏里的 BepInEx 已经换过，没有动它", message)
+        self.assertNotIn("旁边文件名带", message)
+        self.once(message)
+        self.assertEqual(self.beside(), [])
+        for path, data in originals.items():
+            self.saved(Path(str(path)[:-len(".zhcn-backup")]), data)
+        for path, data in theirs.items():
+            self.assertEqual(path.read_bytes(), data, path)
+        # 后来换成随包同版的一套，再装再卸都不动它
+        self.loader()
+        good = tree(self.game)
+        self.install()
+        self.uninstall()
+        self.assertEqual(tree(self.game), good)
+
+    def test_backups_stay_beside_while_another_plugin_uses_the_loader(self):
+        self.replaced_loader("MonoMod.Utils.dll")
+        (self.game / self.CORE).write_bytes(variant(self.files["loader/" + self.CORE], 2))
+        (self.game / "BepInEx/plugins/other.dll").write_bytes(b"other")
+        beside = self.beside()
+        message = self.uninstall()
+        self.assertEqual(self.beside(), beside)
+        self.assertEqual(sum(line.endswith(".zhcn-backup") for line in message.splitlines()), 5, message)
+        self.assertIn(f"等 {len(beside)} 个", message)
+        self.once(message)
+
+    def test_uninstall_after_core_was_locked_during_install(self):
+        """核心被占着没换成就卸，说的是玩家自己那套，旁边也不留一模一样的备份。"""
+        before = self.replaced_loader("MonoMod.Utils.dll")
+        self.uninstall()
+        self.restored(before)
+        core = self.game / self.CORE
+        with core.open("rb"):
+            self.assertIn("BepInEx.dll 正被别的程序占着", cli("install", self.game)[1])
+        message = self.uninstall()
+        self.assertIn("BepInEx 是你自己装的，留着没动", message)
+        self.assertNotIn("已经换过", message)
+        self.once(message)
+        self.restored(before)
+
+    def test_damaged_core_of_ours_is_not_a_replacement(self):
+        """我们放的 BepInEx.dll 坏了，另存后照常卸载。"""
+        core = self.game / self.CORE
+        whole = self.files["loader/" + self.CORE]
+        for broken in (b"", bytes(len(whole)), whole[:len(whole) // 2], whole[:-1]):
+            with self.subTest(size=len(broken), zero=not any(broken)):
+                self.install()
+                core.write_bytes(broken)
+                message = self.uninstall()
+                self.assertNotIn("已经换过", message)
+                self.assertIn(str(self.saved(core, broken)), message)
+                self.restored(self.clean)
+                before = self.replaced_loader("MonoMod.Utils.dll")
+                core.write_bytes(broken)
+                message = self.uninstall()
+                self.assertIn("放回了安装前的 " + str(core), message)
+                self.once(message)
+                self.restored(before)
+                self.wipe()
+
+    def test_damaged_component_of_ours_gives_way_to_the_original(self):
+        before = self.replaced_loader("MonoMod.Utils.dll")
+        path = self.game / "BepInEx/core/MonoMod.Utils.dll"
+        path.write_bytes(self.files["loader/BepInEx/core/MonoMod.Utils.dll"][:1000])
+        message = self.uninstall()
+        self.assertIn(str(self.saved(path, self.files["loader/BepInEx/core/MonoMod.Utils.dll"][:1000])), message)
+        self.restored(before)
+
+    def test_damaged_proxy_backup_is_not_restored(self):
+        """早先的内部版会把坏的 winhttp.dll 留成备份，对方也可能移交过来。放回去游戏打不开。"""
+        self.loader(lambda n: n != "winhttp.dll")
+        before = tree(self.game)
+        proxy = self.game / "winhttp.dll"
+        side = self.game / "winhttp.dll.zhcn-backup"
+        whole = self.files["loader/winhttp.dll"]
+        other = variant(whole)
+        for backup, usable in ((b"", False), (bytes(len(whole)), False), (whole[:len(whole) * 4 // 5], False),
+                               (whole.replace(b"PE\0\0\x64\x86", b"PE\0\0\x4c\x01", 1), False), (other, True)):
+            for archived in (False, True):
+                with self.subTest(size=len(backup), usable=usable, archived=archived):
+                    self.install()
+                    record = self.game / PLUGIN / "installed.json"
+                    raw = json.loads(record.read_text(encoding="utf-8"))
+                    raw["Backup"] = ["winhttp.dll"]
+                    raw["OriginalHashes"] = {"winhttp.dll": hashlib.sha256(backup).hexdigest().upper()}
+                    record.write_text(json.dumps(raw), encoding="utf-8")
+                    # 卸到一半再来时，备份已经在保留目录里
+                    place = self.game / "AliceGear-保留/20260101-000000/winhttp.dll" if archived else side
+                    place.parent.mkdir(parents=True, exist_ok=True)
+                    place.write_bytes(backup)
+                    message = self.uninstall()
+                    self.once(message)
+                    self.assertFalse(side.exists())
+                    if usable:
+                        self.assertEqual(proxy.read_bytes(), backup)
+                        proxy.unlink()
+                    else:
+                        self.assertNotIn("放回了安装前的 " + str(proxy), message)
+                        self.assertIn("另存到了 " + str(self.saved(proxy, backup)), message)
+                        self.assertIn("安装时补上的 winhttp.dll 已经收走，这套 BepInEx 现在不会启动", message)
+                    self.restored(before)
+                    shutil.rmtree(self.game / "AliceGear-保留", ignore_errors=True)
+
+    def test_restored_files_are_grouped_by_folder(self):
+        broken = ("0Harmony.dll", "0Harmony20.dll", "HarmonyXInterop.dll", "Mono.Cecil.dll", "MonoMod.RuntimeDetour.dll", "MonoMod.Utils.dll")
+        for count in (5, 6):
+            before = self.replaced_loader(*broken[:count])
+            message = self.uninstall()
+            self.once(message)
+            self.assertIn("放回了安装前的 " + str(self.game / self.CORE), message)
+            for name in broken[:count]:
+                self.assertEqual("放回了安装前的 " + str(self.game / "BepInEx/core" / name) in message, count == 5, message)
+            self.assertEqual(f"放回了安装前的 {self.game / 'BepInEx' / 'core'}（6 个文件）" in message, count == 6, message)
+            self.restored(before)
+
+    def test_config_goes_back_after_being_locked(self):
+        """配置被占一次、两次，放开后再卸，结果都和没被占过一样。"""
+        config = self.game / "doorstop_config.ini"
+        core = self.game / self.CORE
+
+        def blocked(times):
+            for _ in range(times):
+                with config.open("rb"):
+                    code, out = cli("uninstall", self.game)
+                self.assertEqual(code, 1, out)
+                self.assertIn("卸载没有完成：doorstop_config.ini 正被别的程序占着", out)
+            return self.uninstall()
+
+        for times in (1, 2):
+            with self.subTest(times=times):
+                # 玩家自己的核心，代理和配置都是我们补的
+                self.loader(lambda n: n not in ("winhttp.dll", "doorstop_config.ini"))
+                before = tree(self.game)
+                self.install()
+                self.assertIn("安装时补上的 doorstop_config.ini、winhttp.dll 已经收走，这套 BepInEx 现在不会启动", blocked(times))
+                self.assertEqual(tree(self.game), before)
+                # 装的时候配置被占，留下的临时件是安装器自己的，不当成玩家的另存
+                config.write_bytes(self.files["loader/doorstop_config.ini"].replace(b"enabled = true", b"enabled = false", 1))
+                before = tree(self.game)
+                with config.open("rb"):
+                    self.assertEqual(cli("install", self.game)[0], 1)
+                self.assertNotIn(".zhcn-new", self.uninstall())
+                self.restored(before)
+                self.wipe()
+                # 整套都是我们装的，核心后来不见了
+                self.install()
+                core.unlink()
+                blocked(times)
+                self.assertEqual(tree(self.game), self.clean)
+
+    def test_busy_files_are_not_mistaken_for_damaged_ones(self):
+        """组件被别的程序占着一会儿，要等它放开，不能当成坏件把玩家的整套换掉。一直占着就说清是哪个文件。"""
+        self.loader()
+        (self.game / self.CORE).write_bytes(variant(self.files["loader/" + self.CORE]))
+        before = tree(self.game)
+        for name in (self.CORE, "BepInEx/core/0Harmony.dll", "winhttp.dll", "doorstop_config.ini"):
+            with self.subTest(file=name):
+                # 可写方式打开，安装器连读都读不了
+                with (self.game / name).open("r+b"):
+                    self.refused("install", "安装没有完成：" + str(Path(name)) + " 正被别的程序占着")
+                held = (self.game / name).open("r+b")
+                timer = threading.Timer(1, held.close)
+                timer.start()
+                self.install()
+                timer.join()
+                self.assertEqual({k: v for k, v in tree(self.game).items() if k in before}, before)
+                self.assertEqual(self.beside(), [])
+                self.uninstall()
+                self.assertEqual(tree(self.game), before)
+
+    def test_interrupted_replacement_is_finished_next_time(self):
+        """整套换到一半被占住，再点一次要接着换完，不能新旧混着。"""
+        core = self.game / "BepInEx/core"
+        self.loader()
+        for name in ("BepInEx.dll", "0Harmony20.dll", "HarmonyXInterop.dll"):
+            (core / name).write_bytes(variant((core / name).read_bytes()))
+        # 坏的这件排在被占的前面，第二次点安装时它已经换好，剩下的光看好坏看不出还没换
+        (core / "0Harmony.dll").write_bytes(bytes(100))
+        before = tree(self.game)
+        with (core / "0Harmony20.dll").open("rb"):
+            self.assertIn("0Harmony20.dll 正被别的程序占着", cli("install", self.game)[1])
+        self.install()
+        for name, data in self.files.items():
+            if name.startswith("loader/"):
+                self.assertEqual((self.game / name[7:]).read_bytes(), data, name)
+        self.assertFalse(list(self.game.rglob("*.zhcn-new")))
+        self.uninstall()
+        self.restored(before)
 
     def test_fresh_install_and_uninstall(self):
         self.assertIn("已装 无；BepInEx None", cli("status", self.game)[1])
@@ -301,7 +539,7 @@ class Installer(unittest.TestCase):
             self.refused("install", "指向别的 mod 工具")
             self.assertEqual(tree(self.game), prior)
         before = tree(self.game)
-        self.uninstall()
+        self.assertIn("BepInEx 可能有别的 mod 工具在用，留着没动", self.uninstall())
         self.assertEqual(cfg.read_bytes(), body)
         self.assertEqual(tree(self.game / "BepInEx/core"), {
             k[len("BepInEx\\core\\"):]: h for k, h in before.items() if k.startswith("BepInEx\\core\\")})
@@ -328,7 +566,13 @@ class Installer(unittest.TestCase):
         (core / "0Harmony.dll").unlink()
         (core / "BepInEx.Preloader.dll").write_bytes(b"")
         (core / "BepInEx.dll").write_bytes(b"x" * 100)
-        (self.game / "winhttp.dll").write_bytes(b"")
+        # 0 字节或只剩半截的代理装卸都拒绝，移走以后才接着修
+        whole = (self.game / "winhttp.dll").read_bytes()
+        for rest in (b"", whole[:len(whole) * 4 // 5]):
+            (self.game / "winhttp.dll").write_bytes(rest)
+            self.refused("install", "winhttp.dll 汉化用不了")
+            self.refused("uninstall", "winhttp.dll 汉化用不了")
+        (self.game / "winhttp.dll").unlink()
         self.assertIn("BepInEx Broken", cli("status", self.game)[1])
         self.install()
         for n, data in self.files.items():
@@ -339,8 +583,7 @@ class Installer(unittest.TestCase):
         self.install()
         self.uninstall()
         self.assert_kept(self.clean, {self.saved(core / "BepInEx.dll", b"x" * 100): b"x" * 100,
-                                      self.saved(core / "BepInEx.Preloader.dll", b""): b"",
-                                      self.saved(self.game / "winhttp.dll", b""): b""})
+                                      self.saved(core / "BepInEx.Preloader.dll", b""): b""})
 
     def test_players_broken_loader(self):
         """玩家自己的 BepInEx 只补缺的；换掉的原件卸载时放回去。"""
@@ -980,6 +1223,14 @@ class Installer(unittest.TestCase):
         try:
             self.refused("install", "链接")
             self.assertEqual(tree(target), {"winhttp.dll": hashlib.md5(b"mine").hexdigest()})
+        finally:
+            link.rmdir()
+        # 要往保留目录里另存时才发现它是链接就晚了，得在动文件之前拒绝
+        self.install()
+        link = self.game / "AliceGear-保留"
+        subprocess.run(["cmd.exe", "/d", "/c", "mklink", "/J", str(link), str(target)], check=True, capture_output=True)
+        try:
+            self.refused("uninstall", "链接")
         finally:
             link.rmdir()
 
