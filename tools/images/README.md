@@ -9,6 +9,7 @@
 - 使用自己合法安装的游戏和 [BepInEx 5.4.23.6](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6)。可在仓库外另存只读引用目录，按下表保留相对结构。要运行下方的完整验证，请同时准备第三列。也可以给出已有这些文件的游戏目录。编译时显式指定该目录以免自动查找。
 - 另备官方原包 `BepInEx_win_x64_5.4.23.6.zip`，用于封装加载器。`tools/build_installer.py` 核对固定的 SHA-256。不要用已安装目录自行压缩代替。
 - [资源圆体 v1.910](../../fonts/README.md) 的 `ResourceHanRoundedCN-VF.otf` 和下节所列七个原始 TTF。使用同一套字体生成常规字形及图片字层。字库无需安装到系统。
+- 思源宋体 `NotoSerifSC-VF.ttf` 2.02，SHA-256 `a4aed9985a5916fbf6690456f8732a9fccd517938e353165d4142b4f11a39280`。新版 Windows 自带，在 `C:\Windows\Fonts`。没有的话另备同一版，用环境变量 `ZH_SERIF` 指定文件路径。版本不对时排图会停下并提示。
 - 使用 Windows x64、Visual Studio 的开发者 PowerShell、可编译 WPF 的 MSBuild（验收用 18.11.1.51303）、.NET SDK 10.0.404 和 .NET Framework 4.7.2 目标包。NuGet 需提供 `Microsoft.NETFramework.ReferenceAssemblies` 和 `Microsoft.NETFramework.ReferenceAssemblies.net472` 1.0.3。
 - 本次使用 Python 3.12.14、Node.js 24.14.0、npm 11.12.0。npm 锁文件固定 `@napi-rs/canvas` 1.2.1。首次安装工具依赖或还原包需要可用的包源或本地缓存。
 
@@ -30,6 +31,7 @@ $refs = (Resolve-Path '../inputs/refs').Path
 $loader = (Resolve-Path '../inputs/BepInEx_win_x64_5.4.23.6.zip').Path
 $rhr = (Resolve-Path '../inputs/ResourceHanRoundedCN-VF.otf').Path
 $env:ZH_HANDS = (Resolve-Path '../inputs/hands').Path
+# 系统里没有思源宋体时才需要：$env:ZH_SERIF = (Resolve-Path '../inputs/NotoSerifSC-VF.ttf').Path
 $ms = (Get-Command MSBuild.exe).Source
 $env:PYTHONUTF8 = '1'
 $env:AGZH_ROOT = $null
@@ -68,7 +70,7 @@ Get-FileHash -Algorithm SHA256 -Path dist/*.pack,dist/*beta.3.exe,dist/*beta.3.z
 
 ## 单独构建图片文字
 
-使用 Python 3、fontTools 4.69.1、Node.js 24 和与 [中文字形](../../fonts/README.md) 相同的资源圆体 v1.910。用项目根目录作为工作目录。先将以下四个 OFL 1.1 发行版的原始 TTF 存入 `dist/hands`，也可以用 `ZH_HANDS` 指定离线目录。无需安装字体。
+使用 Python 3、fontTools 4.69.1、Node.js 24 和与 [中文字形](../../fonts/README.md) 相同的资源圆体 v1.910。用项目根目录作为工作目录。先将以下四个 OFL 1.1 发行版的原始 TTF 存入 `dist/hands`，也可以用 `ZH_HANDS` 指定离线目录。思源宋体见上面的“本地输入”。
 
 - [小赖字体 3.126](https://github.com/lxgw/kose-font/releases/tag/v3.126) 的 Xiaolai-Regular
 - [悠哉字体 0.868](https://github.com/lxgw/yozai-font/releases/tag/v0.868) 的 Yozai-Light、Yozai-Regular、Yozai-Medium
@@ -109,7 +111,7 @@ node tools/images/render.cjs "资源圆体所在目录/ResourceHanRoundedCN-VF.o
 4. styles.json 按填色、描边、字重、倾斜、描边比例、阴影、辉光的次序定义样式。颜色用十六进制，斜杠分隔纵向渐变。角度单位为度。size 限制字号，leading 指定行距，wide 限制宽度拉伸。履历栏标题的 ruleFrom 指定细线的起始位置。图层可选择直接替换、横纵插值、保护非全不透明边缘的 badge、带多边形的 cut 或用于 RGB565、ARGB4444 的柔边 soft。cut 在包中以透明度 0 表示保留，以 1 表示清空。
 5. 精细排版可启用 typeset。box 指定相对清字区的字框，runs 按行或组件指定独立字框及样式。face 对应准备的四档字体，track 以百分之一字身为单位调整间距，slant 是水平错切量。marks 指定强调词和颜色，highlight 设置强调词底色，rim 增加外描边。soft 可通过 fade 设置横向与纵向羽化宽度、最小混合比例，通过 mask 限定多边形，保持原图透明度。美术样式和局部底色均由参数生成。
 6. 履历正文保留角色译表分句，按原栏目的起笔位置和高度排版。第一行的罗马字来自对应角色的 NAME_RO，经原图、RUBY 与 READING 校对，第二行中文名沿用项目译表。保留 y=143 分隔线。原注音压线时只在已核实的笔画范围内清边。标签继续使用印刷体。`hand` 选择手写字体，`pen` 启用笔迹变化，`drift` 按角色调整幅度，`paper` 用两项数字指定折痕下边和栏位底纹结束位置，按坐标重算纸纹。页眉、页脚、左右细字各自有字层。
-7. 日文压在照片、人物或花纹上时，用补底：擦掉的每个像素从同一张原图的干净处照抄，线条和底纹能接上。在 `grounds.json` 写清擦哪里、从哪里抄，运行 `patch_ground.py` 算出 `patches.json`，再把字层改成只叠字（`mode` 用 `poster`，`erase` 写 `[]`）。包里只有相对位置，没有原画的颜色，运行时才从玩家自己的贴图里取。只支持 RGB565 和 ARGB4444。算的时候要读本机原图，构建安装器时不用。
+7. 日文压在照片、人物或花纹上时，用补底：擦掉的每个像素从同一张原图的干净处照抄，线条和底纹能接上。在 `grounds.json` 写清擦哪里、从哪里抄。同一行字的擦除范围会自动抹成一条，免得数据里留下笔画的形状。再运行 `patch_ground.py` 算出 `patches.json`，把字层改成只叠字（`mode` 用 `poster`，`erase` 写 `[]`）。包里只有相对位置，没有原画的颜色，运行时才从玩家自己的贴图里取。只支持 RGB565 和 ARGB4444。算的时候要读本机原图，构建安装器时不用。
 8. 运行 `python -m unittest discover -s tools/tests -p test_images.py`。编译 Plugin.Tests 后用 `src/Plugin.Tests/bin/Release/net472/Plugin.Tests.exe --images dist/zhimages.pack` 核对每一层实际能解压。最后在游戏里核对日志、各状态画面和同图集的相邻按钮。
 
-运行时只替换已加载的内存纹理。每批最多处理三个新对象，首次显示可能短暂出现原文。色度图配对不唯一时不处理。更换 GPU、游戏更新或加载了别的画质版本，像素摘要不匹配时会记录“图片保留原版”。不要关闭指纹检查来兼容新版。
+运行时只替换已加载的内存纹理。读回和上传在主线程，核对、补底和叠字在后台线程，同时最多三张；算好之前显示原图，首次出现时可能闪过一下日文。色度图配对不唯一时不处理。更换 GPU、游戏更新或加载了别的画质版本，像素摘要不匹配时会记录“图片保留原版”。不要关闭指纹检查来兼容新版。
