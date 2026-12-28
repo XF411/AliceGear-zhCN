@@ -88,6 +88,8 @@ namespace AliceGearZhCN.Setup
         InstallRecord Read(bool assistant = false, bool mirror = false)
         {
             var file = assistant ? mirror ? PartnerMirror : Partner : mirror ? Mirror : Record;
+            // 正好停在替换记录的一瞬间，只剩写好的临时件。
+            if (file == Record && !Has(file) && Has(file + Fresh)) file += Fresh;
             if (!Filled(file) || new FileInfo(At(file)).Length > 1024 * 1024) return new InstallRecord();
             var bytes = "";
             disk.Retry(At(file), () => bytes = File.ReadAllText(At(file)));
@@ -378,6 +380,7 @@ namespace AliceGearZhCN.Setup
         void KeepRecord(InstallRecord r)
         {
             if (!r.Valid && Has(Record)) disk.Save(Record);
+            if (r.Valid && !Has(Record) && Has(Record + Fresh)) disk.Retry(At(Record), () => File.Move(At(Record + Fresh), At(Record)));
             if (Has(Mirror)) disk.Save(Mirror, true);
         }
 
@@ -525,12 +528,21 @@ namespace AliceGearZhCN.Setup
                 return "没有安装汉化";
             // 安装过程中留下的临时件和损坏记录没有可信归属，另存而不当原件恢复。
             KeepRecord(r);
+            // 早期的记录没有游戏目录，要靠插件原件作证。先补全再删插件，卸到一半再来才认得出。
+            if (r.Valid && !r.Raw.ContainsKey("GameDir"))
+            {
+                foreach (var path in r.Previous.Concat(r.Backup)) Original(r, path);
+                disk.Write(Record, Encode(r));
+            }
             foreach (var file in plugin.Keys.Concat(loader.Keys).Concat(new[] { Record }))
             {
                 if (Has(file + Fresh))
                 {
                     if (!plugin.TryGetValue(file, out var data)) loader.TryGetValue(file, out data);
-                    if (Same(file, Config)) disk.Delete(file + Fresh); else disk.Interrupted(file, data);
+                    // 放回原件时停下留的，原件别处还有一份。
+                    bool copy = r.OriginalHashes.TryGetValue(file, out var first) && Fingerprint(file + Fresh) == first &&
+                        (Fingerprint(file + Backup) == first || Fingerprint(file) == first || disk.Find(file, first) != null);
+                    if (Same(file, Config) || copy) disk.Delete(file + Fresh); else disk.Interrupted(file, data);
                 }
                 if (Has(file + Backup + Fresh)) disk.Save(file + Backup + Fresh, true);
             }
@@ -549,8 +561,10 @@ namespace AliceGearZhCN.Setup
             // 玩家后来整包换过引导时，新旧版可能共用相同文件。按单件摘要删会拆散玩家的引导。
             bool legacy = OldProxy;
             bool template = Supplied(r, Config, legacy);
-            // 核心读不出来是我们的坏件，不算玩家换过。
-            bool changed = (In(r.Loader, Core) || In(r.Backup, Core)) && Identity(Core) != null && !Official(Core);
+            // 核心读不出来时看预加载器：是玩家那一代的，就是玩家换过整套以后核心又坏了，不然是我们的坏件。
+            bool Foreign(string file) => Identity(file) != null && !Official(file);
+            bool changed = (In(r.Loader, Core) || In(r.Backup, Core)) && (Identity(Core) != null ? Foreign(Core) :
+                Has(Core) && Foreign(Preloader) && !(r.OriginalHashes.TryGetValue(Preloader, out var old) && Fingerprint(Preloader) == old));
             // 玩家自己的核心可能与后来装入的版本共用同一个依赖项，连同修好的组件一起保留。
             bool ownCore = In(r.Loader, Core);
             var kept = r.Loader.Where(p => !ownCore && Component(p) && Has(p)).Select(At).ToArray();
@@ -560,6 +574,7 @@ namespace AliceGearZhCN.Setup
                 disk.Note("BepInEx 是你自己装的，留着没动。安装时补上的文件也留着，不影响使用：\n" + paths);
             }
             bool alone = !hasPartner && !more && !manual;
+            var removed = new string[0];
             if (alone && changed)
             {
                 // 记录马上就删，留在旁边的旧备份以后会被当成玩家这一套的原件放回去。
@@ -568,9 +583,9 @@ namespace AliceGearZhCN.Setup
             else if (alone)
             {
                 // 坏的代理放回去，游戏打不开。收进保留目录，当成没有这份备份。
-                if (In(r.Backup, Proxy) && Original(r, Proxy) is string old && !Is64Bit(File.ReadAllBytes(old)))
+                if (In(r.Backup, Proxy) && Original(r, Proxy) is string bad && !Is64Bit(File.ReadAllBytes(bad)))
                 {
-                    if (Same(old, At(Proxy + Backup))) disk.Save(Proxy + Backup, true, Proxy); else disk.Saved(old, Proxy);
+                    if (Same(bad, At(Proxy + Backup))) disk.Save(Proxy + Backup, true, Proxy); else disk.Saved(bad, Proxy);
                     r.Backup.Remove(Proxy);
                 }
                 // 玩家自己的核心要靠代理认配置，所以先还配置。整套是我们装的，先关掉入口，核心最后放回。
@@ -584,7 +599,7 @@ namespace AliceGearZhCN.Setup
                     else if (Same(path, Core)) disk.Save(path, true);
                     else disk.Keep(At(path));
                 }
-                var removed = new[] { Config, Proxy }.Where(f => !ownCore && In(r.Loader, f) && !In(r.Backup, f) && !Has(f)).ToArray();
+                removed = new[] { Config, Proxy }.Where(f => !ownCore && In(r.Loader, f) && !In(r.Backup, f) && !Has(f)).ToArray();
                 if (removed.Length != 0 && Has(Core))
                     disk.Note("安装时补上的 " + string.Join("、", removed) + " 已经收走，这套 BepInEx 现在不会启动。还要用它，请从它的官方包里把收走的文件放回游戏目录");
             }
@@ -592,7 +607,7 @@ namespace AliceGearZhCN.Setup
             if (changed) disk.Note(r.OriginalHashes.TryGetValue(Core, out var hash) && Fingerprint(Core) == hash
                 ? "BepInEx 是你自己装的，留着没动" : "游戏里的 BepInEx 已经换过，没有动它");
             else if (more || manual) disk.Note(taken ? "BepInEx 可能有别的 mod 工具在用，留着没动" : "还有别的插件在用 BepInEx，留着没动");
-            else if (!hasPartner && !ownCore && Has(Core) && kept.Length == 0)
+            else if (!hasPartner && !ownCore && Has(Core) && kept.Length == 0 && removed.Length == 0)
                 disk.Note("没有记录能确认 BepInEx 是汉化装的，留着没动，不影响游戏" +
                     (Has(Proxy) ? "。确定没有别的插件在用，可以把 winhttp.dll 移到别的文件夹，它就不再启动" : ""));
             if (!hasPartner)

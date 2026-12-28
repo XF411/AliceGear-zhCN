@@ -296,7 +296,9 @@ class Installer(unittest.TestCase):
                 self.loader(lambda n: n not in ("winhttp.dll", "doorstop_config.ini"))
                 before = tree(self.game)
                 self.install()
-                self.assertIn("安装时补上的 doorstop_config.ini、winhttp.dll 已经收走，这套 BepInEx 现在不会启动", blocked(times))
+                message = blocked(times)
+                self.assertIn("安装时补上的 doorstop_config.ini、winhttp.dll 已经收走，这套 BepInEx 现在不会启动", message)
+                self.assertNotIn("不影响游戏", message)
                 self.assertEqual(tree(self.game), before)
                 # 装的时候配置被占，留下的临时件是安装器自己的，不当成玩家的另存
                 config.write_bytes(self.files["loader/doorstop_config.ini"].replace(b"enabled = true", b"enabled = false", 1))
@@ -311,6 +313,66 @@ class Installer(unittest.TestCase):
                 core.unlink()
                 blocked(times)
                 self.assertEqual(tree(self.game), self.clean)
+
+    def test_old_record_survives_a_blocked_uninstall(self):
+        """早期的记录没有游戏目录，要靠插件作证。卸到一半插件已经删了，再点一次也要认得出。"""
+        record = self.game / PLUGIN / "installed.json"
+        config = self.game / "doorstop_config.ini"
+        for own in (False, True):
+            for name in ("BepInEx/core/0Harmony.dll", "winhttp.dll", str(PLUGIN / "zh.pack")):
+                with self.subTest(own=own, busy=name):
+                    if own:
+                        self.loader()
+                        (self.game / self.CORE).write_bytes(variant(self.files["loader/" + self.CORE]))
+                        config.write_bytes(config.read_bytes().replace(b"enabled = true", b"enabled = false", 1))
+                    before = tree(self.game)
+                    self.install()
+                    old = json.loads(record.read_text(encoding="utf-8"))
+                    del old["GameDir"], old["OriginalHashes"]
+                    record.write_text(json.dumps(old), encoding="utf-8")
+                    with (self.game / name).open("rb"):
+                        cli("uninstall", self.game)
+                    if record.exists():
+                        self.uninstall()
+                    self.restored(before)
+                    self.wipe()
+
+    def test_record_caught_in_the_middle_of_a_swap(self):
+        """替换安装记录的一瞬间被结束，只剩写好的临时件，照样认得出是自己装的。"""
+        record = self.game / PLUGIN / "installed.json"
+        for again in (False, True):
+            with self.subTest(again=again):
+                self.install()
+                record.rename(str(record) + ".zhcn-new")
+                if again:
+                    self.install()
+                self.assertNotIn("没有记录", self.uninstall())
+                self.assertEqual(tree(self.game), self.clean)
+
+    def test_core_damaged_after_the_player_replaced_everything(self):
+        """玩家换过整套以后核心又坏了，剩下的都是玩家的，一件不能删。"""
+        core, preloader = self.game / self.CORE, "BepInEx/core/BepInEx.Preloader.dll"
+        for broken in (b"", bytes(5000)):
+            with self.subTest(size=len(broken)):
+                self.install()
+                self.loader()
+                core.write_bytes(broken)
+                (self.game / preloader).write_bytes(variant(self.files["loader/" + preloader]))
+                theirs = {n[7:]: (self.game / n[7:]).read_bytes() for n in self.files if n.startswith("loader/")}
+                self.assertIn("已经换过，没有动它", self.uninstall())
+                for name, data in theirs.items():
+                    self.assertEqual((self.game / name).read_bytes(), data, name)
+                self.wipe()
+
+    def test_blocked_restore_leaves_no_stray_copy(self):
+        """放回原件时被占住，留下的临时件是自己写的，再卸时直接清掉，不说成玩家的文件。"""
+        before = self.replaced_loader("MonoMod.Utils.dll")
+        with (self.game / "BepInEx/core/MonoMod.Utils.dll").open("rb"):
+            self.assertEqual(cli("uninstall", self.game)[0], 1)
+        self.assertTrue(list(self.game.rglob("*.zhcn-new")))
+        self.assertNotIn(".zhcn-new", self.uninstall())
+        self.assertFalse(list(self.game.rglob("*.zhcn-new")))
+        self.restored(before)
 
     def test_busy_files_are_not_mistaken_for_damaged_ones(self):
         """组件被别的程序占着一会儿，要等它放开，不能当成坏件把玩家的整套换掉。一直占着就说清是哪个文件。"""
