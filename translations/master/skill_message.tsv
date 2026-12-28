@@ -626,7 +626,7 @@ f9fa4f459629755f	9x1	言语风暴	m:skill_message:2e273261
 3d573c44c289da86	6.5x1	反击的转机2	m:skill_message:2e394585
 d797c5d10b027a90	27.5x2	生成可消除部分敌弹并具攻击性的单元，持续8秒\n恢复全体Actress的HP 持续15秒	m:skill_message:2e687213
 cf1b957bcc2c0785	27x2	召唤可远程操作的等离子释放型剪钳的SP技能\n神之手带来的锋利度能将任何物质一刀两断	m:skill_message:2ea4bdf1
-8527e24c0f0d1927	26.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，射击攻击力上升15%\nHP低于规定值时效果消失 此效果可与其他同类效果叠加\n「2」的效果满足条件时可再次发动	m:skill_message:2ea831b6
+8527e24c0f0d1927	26.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，射击攻击力上升15%\nHP降至规定值以下时效果消失 此效果可与其他同类效果叠加\n「2」的效果满足条件时可再次发动	m:skill_message:2ea831b6
 f6421f4df58b58c4	2.5x1	锐心2	m:skill_message:2eac7029
 bc065fe7656c13ed	26.5x3	冷冻攻击力和伤害耐性上升，并逐渐恢复HP\n持续8秒 每次发动SP最多可使用1次\n随Actress上限解放，使用次数最多增至2次	m:skill_message:2eae87b4
 0032e3bdf683b7fe	7.5x1	EN步枪防护1	m:skill_message:2eb2b11b
@@ -750,7 +750,7 @@ bbf66598e34af1d7	2.5x1	锐心1	m:skill_message:3c19dfc7
 5afc1513bbe63bf3	6x1	冷冻装甲追加	m:skill_message:3c31d12b
 7b9b7e105ed54259	7x1	卡斯帕里格	m:skill_message:3c33cef3
 78a37a1805079a8c	4.5x1	昏厥耐性3	m:skill_message:3c38ae89
-2536425cf2747f1b	23.5x2	HP在95%以上时，每秒填充0.5%的SP槽\nHP低于规定值时效果消失 每次出击只能发动1次	m:skill_message:3c42c4ed
+2536425cf2747f1b	23.5x2	HP在95%以上时，每秒填充0.5%的SP槽\nHP降至规定值以下时效果消失 每次出击只能发动1次	m:skill_message:3c42c4ed
 444445323b8434af	7.5x1	EN步枪防护2	m:skill_message:3c071ef5
 67fb9fa0ba4bdfc8	7.5x1	FNC进攻者	m:skill_message:3c78b745
 79c1e1379805f0fb	4x1	玄天一流	m:skill_message:3c80ab97
@@ -1163,7 +1163,7 @@ c94162266195e14e	9x1	固有魔法：未来预知'	m:skill_message:5a356566
 66ba410fbf8d4358	23.5x4	1.专用★4上身主动技能「烈焰火箭炮」\n的使用次数增加1次，伤害上升5%\n2.战斗开始时填充25%的SP\n各效果每次出击只能发动1次	m:skill_message:5aa73f9d
 6ed3dfbf91c1cca3	8x1	交替EDGE	m:skill_message:05aa1573
 274461c89a79beea	29x6	1.专用★4上身主动技能「灵魂指引」\n发动时，生成具有部分敌弹消除功能和攻击性质的\n单元，持续25秒\n2.特定大型VICE登场时，使后仰、击飞、麻痹、昏厥\n无效化，受到的伤害减少70%\n持续15秒，「2」的效果满足条件时可再次发动	m:skill_message:5ad2d67d
-4964ee51ddc4507a	26.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，射击攻击力上升15%\nHP低于规定值时效果消失 此效果可与其他同类效果叠加\n「2」的效果满足条件时可再次发动	m:skill_message:5ad8d111
+4964ee51ddc4507a	26.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，射击攻击力上升15%\nHP降至规定值以下时效果消失 此效果可与其他同类效果叠加\n「2」的效果满足条件时可再次发动	m:skill_message:5ad8d111
 7f6ebf6bc062ca30	26x3	装备锤，在战斗开始时或使用SP技能时，\n近战攻击的速度上升 持续12秒\n也适用于强化SP的近战攻击 满足条件时可再次发动	m:skill_message:5ad94c9c
 a368401fbe835687	7.5x1	隐藏的意志2	m:skill_message:5aecfbfe
 9362fb05928d96f9	7.5x1	节操术【永劫】3	m:skill_message:5af8fe9a
@@ -2342,7 +2342,7 @@ ace899b110e95614	7.5x1	生者与死者	m:skill_message:18fbb366
 3f4d46afd978ccee	26.5x4	使出无数斩击攻击\n哨兵波动效果期间，斩击的威力得到强化\n每次发动SP最多可使用2次\n随Actress上限解放，使用次数最多增至3次	m:skill_message:19aa8d04
 0c6519aa011a0732	29x4	1.专用★4下身主动技能「可爱奇迹S」\n的使用次数增加2次\n2.每次移动到偶数区域时，全体Actress的HP恢复15%\n 「2」的效果满足条件时可再次发动	m:skill_message:19b3ce3e
 71613d808305cb51	7.5x1	齐射U-S	m:skill_message:19b88556
-94f85ad883d06ccc	26.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，重力攻击力上升20%\nHP低于规定值时效果消失 此效果可与其他同类效果叠加\n各效果满足条件时可再次发动	m:skill_message:19c1c2fc
+94f85ad883d06ccc	26.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，重力攻击力上升20%\nHP降至规定值以下时效果消失 此效果可与其他同类效果叠加\n各效果满足条件时可再次发动	m:skill_message:19c1c2fc
 3fcb64a40d6b7228	27x4	射出具备加速功能的追踪飞鸠\n单元环绕一定时间后飞向敌人\n移动速度和前后垫步性能上升，使后仰、击飞、\n昏厥、麻痹无效化，并获得伤害耐性 持续8秒	m:skill_message:19c0674a
 10a545e08a7665e1	6x1	天之麻迦古弓	m:skill_message:19c996bc
 c8eb40669ae38ea3	9x1	电击耐性追加【重】	m:skill_message:19dc2f7b
@@ -2649,7 +2649,7 @@ c04d29f80a845690	8x1	强化形态变更NMs3	m:skill_message:42a2d5c5
 60bbce7fc226f8f6	6.5x1	近战防壁战术3	m:skill_message:42a3d570
 eb201016b6ab48e1	28x2	同场地内的Actress的冷冻耐性上升，微量恢复HP，\n高速移动不再消耗推进器 上升率提高 持续20秒	m:skill_message:42b5cbbb
 36b6e7812f0d3737	8x1	发射形态变更KSs3	m:skill_message:42bf8365
-4c2515c3645eb074	26.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，冷冻攻击力上升20%\nHP低于规定值时效果消失 此效果可与其他同类效果叠加\n各效果满足条件时可再次发动	m:skill_message:42c5eae2
+4c2515c3645eb074	26.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，冷冻攻击力上升20%\nHP降至规定值以下时效果消失 此效果可与其他同类效果叠加\n各效果满足条件时可再次发动	m:skill_message:42c5eae2
 7b8212d4ace667ba	8x1	热力快车UP1	m:skill_message:42c39176
 955b597355dfef6d	5x1	S性能强化3	m:skill_message:42dda967
 c8628ecdd24e6a66	9x1	射程强化/双枪蓄射3	m:skill_message:42e93bed
@@ -2711,7 +2711,7 @@ edfda4d287a6dcd6	5x1	雪迎的杞忧	m:skill_message:46ab9991
 7c210810d92b9a43	8x1	发射形态变更KMs1	m:skill_message:46c38cdf
 a2c8504d4b0a7704	8.5x1	激昂感【单手剑】2	m:skill_message:46c44ee3
 41d23683f2e6b591	5x1	G之光UP1	m:skill_message:46d9159c
-e6a439a90b7fa555	25.5x2	HP在50%以上且装备平衡武装时，机动性上升\nHP低于规定值时效果消失 每次出击只能发动1次	m:skill_message:46d80635
+e6a439a90b7fa555	25.5x2	HP在50%以上且装备平衡武装时，机动性上升\nHP降至规定值以下时效果消失 每次出击只能发动1次	m:skill_message:46d80635
 72926e3dc875aaa9	8x1	抗重力涂层	m:skill_message:46dbf4f9
 e74486487bbb72f0	23x3	SP槽达到100%时，恢复全体Actress\n最大HP的10%，并每秒恢复最大HP的1.4%\n持续5秒 此效果满足条件时可再次发动	m:skill_message:46e1f539
 04ca4f344077e1d7	8x1	刺击长枪	m:skill_message:46e07a09
@@ -3018,7 +3018,7 @@ dd2096b9193f9119	23x5	1.下身调校主动技能\n「弹幕射手」的使用次
 3536b69be966cc98	6.5x1	光弹输出强化4	m:skill_message:66da8433
 39a472ec805262f4	16x2	BU主动技能攻击类型「增益」的\n发动次数增加50%	m:skill_message:66f5bac6
 969e2a66b564fd49	25x1	从左右两侧连续发射适于扩散轰炸的小型导弹	m:skill_message:66f5cb4d
-315a45e8400b42d0	27.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，射击攻击力上升15%\n　HP低于规定值时效果消失 此效果可与其他同类效果叠加\n 「2」的效果满足条件时可再次发动	m:skill_message:67a03de9
+315a45e8400b42d0	27.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，射击攻击力上升15%\n　HP降至规定值以下时效果消失 此效果可与其他同类效果叠加\n 「2」的效果满足条件时可再次发动	m:skill_message:67a03de9
 aadf461a5399faec	8.5x1	五感觉醒【近战】2	m:skill_message:67acfe83
 836120b546df1b69	26x4	SP槽达到100%时，全体Actress的冷冻攻击力上升，\n受到的伤害减少25%，使15m范围内的敌弹追踪性能无效化，\n使后仰、击飞、麻痹、昏厥无效化\n持续10秒，满足条件时可再次发动	m:skill_message:67b738bd
 1a4789714d042557	21x6	★4专用单手剑奥迪尔系列及\n奥迪尔·独舞系列进行格挡时，\n发动追加斩击攻击，SP获得量增加，\n受到的伤害减少20%，\n使后仰、击飞、麻痹、昏厥无效化\n持续6秒，再次发动需要8秒冷却时间	m:skill_message:67be551b
@@ -3168,7 +3168,7 @@ b67d5b5d9854edf6	5x1	测试01-4	m:skill_message:78a0283e
 0e1b882f37d5705f	6.5x1	层叠之刃2	m:skill_message:78bcaff5
 d888b4eeeffbd6e4	26x3	下身主动技能的伤害随发动次数上升，\n初始10%，每次发动增加5%，第5次发动时最高上升30%\n第5次以后上述效果永久持续，可与其他类似效果叠加	m:skill_message:78c9b8e9
 5184b721e6e80e41	5.5x1	色彩UP1	m:skill_message:78c60163
-c392cd02eeb1429e	26.5x4	1.每次移动到奇数区域时，填充30%的SP槽\n2.HP在95%以上时，冷冻攻击力上升30%\nHP低于规定值时效果消失 此效果可与其他同类效果叠加\n各效果满足条件时可再次发动	m:skill_message:78cf8b92
+c392cd02eeb1429e	26.5x4	1.每次移动到奇数区域时，填充30%的SP槽\n2.HP在95%以上时，冷冻攻击力上升30%\nHP降至规定值以下时效果消失 此效果可与其他同类效果叠加\n各效果满足条件时可再次发动	m:skill_message:78cf8b92
 143b20ab6dee5780	26x3	SP槽达到100%时，全体Actress的重力攻击力上升，\n恢复最大HP的7%，持续10秒\n此效果满足条件时可再次发动	m:skill_message:78d1d9e1
 2de2a018a598dd6a	8x1	阻拦者	m:skill_message:078e7b3b
 67cea05289e91287	26x4	上身主动技能「丰花蔷薇」、\n衍生上身主动技能「玫瑰糖果」的\n使用次数增加2次，战斗开始时填充30%的SP\n各效果每次出击只能发动1次	m:skill_message:78eaa437
@@ -3544,7 +3544,7 @@ b03edccf10413f4a	5x1	闪击之雷光	m:skill_message:219b66c3
 c0817a2435bf2393	27x3	SP槽达到100%时，射击攻击力上升20%，\n使8m范围内的敌弹追踪性能无效化，获得伤害耐性\n持续15秒，满足条件时可再次发动	m:skill_message:224e4132
 dfaeceadbc51397f	28.5x3	专用★4下身主动技能「愚者群集之狂乱【鏖】」的\n使用次数增加1次，战斗开始时填充25%的SP\n各效果每次出击只能发动1次	m:skill_message:224ebfea
 4ca1ab3a3e56b543	22.5x3	受到会使HP归0的攻击时保留1点HP，2秒内屏蔽伤害，\n10秒内重力攻击力上升\n此效果每次出击只能发动1次	m:skill_message:227eb360
-d0a18a2eef86f35f	26.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，电击攻击力上升20%\nHP低于规定值时效果消失 此效果可与其他同类效果叠加\n「2」的效果满足条件时可再次发动	m:skill_message:230b2d24
+d0a18a2eef86f35f	26.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，电击攻击力上升20%\nHP降至规定值以下时效果消失 此效果可与其他同类效果叠加\n「2」的效果满足条件时可再次发动	m:skill_message:230b2d24
 bb75a1f1a9983ff9	7.5x1	区域强化EV/G1	m:skill_message:230e707b
 673e220d22c35625	5.5x1	SP迎击态势1	m:skill_message:230f167c
 777931471edf633c	18.5x3	总计为全体Actress恢复22%的HP，\n受到的伤害减少30% 持续15秒\n再次使用需要15秒冷却时间	m:skill_message:233d4fb2
@@ -3709,7 +3709,7 @@ e3ce2e00a3850d6d	5.5x1	阐明天理2	m:skill_message:430f535d
 fd0278d23f9b6065	26.5x3	受到会使HP归0的攻击时保留1点HP，4秒内屏蔽伤害，\n速度性能提升30%，高速移动的推进器消耗无效化\n持续20秒 此效果每次出击只能发动1次	m:skill_message:437a2af6
 c397ca072b65ee11	9x1	风险管理	m:skill_message:439c39b7
 20c3e99730b21e77	26.5x4	由飞鸠编队展开具有部分敌弹消除功能的\nENE护盾 效果时间10秒\n每次发动SP最多可使用1次\n随Actress上限解放，使用次数最多增至2次	m:skill_message:439db7f1
-5332e811aed44f18	26.5x3	1.每次移动到偶数区域时，恢复全体Actress20%的HP\n2.HP在50%以上且装备平衡武装时，机动性上升\nHP低于规定值时效果消失 「2」的效果每次出击只能发动1次	m:skill_message:439f90d0
+5332e811aed44f18	26.5x3	1.每次移动到偶数区域时，恢复全体Actress20%的HP\n2.HP在50%以上且装备平衡武装时，机动性上升\nHP降至规定值以下时效果消失 「2」的效果每次出击只能发动1次	m:skill_message:439f90d0
 a20ffd8de079c47f	10x1	山田之曾富腾【国誉】	m:skill_message:440bb30f
 a11c1f79c9618c97	9x1	薛定谔	m:skill_message:0441b7c2
 5e60fb737fea843d	9x1	爆炸强化/火箭炮蓄射2	m:skill_message:442d5497
@@ -3885,7 +3885,7 @@ a1a431ff0aa0ed17	20.5x2	战斗开始时，填充40%的SP槽\n此效果每次出�
 3893a0788c906d0d	7x1	流行猫咪	m:skill_message:0672d635
 ca61325dced4dc88	25x2	耐性：电击/特大幅升　重力/特大幅减　燃烧/小幅减\n　电击攻击力上升90%，但防御力下降10%	m:skill_message:673cfcaa
 08a824c80eda4a40	26.5x2	为同场地内的友军赋予6秒的伤害耐性，\n并恢复HP 持续15秒	m:skill_message:673d88a2
-86989ca575b00237	28x3	战斗开始时，填充60%的SP槽\nHP在50%以上且装备平衡武装时，机动性上升\nHP低于规定值时效果消失 各效果每次出击只能发动1次	m:skill_message:673f053e
+86989ca575b00237	28x3	战斗开始时，填充60%的SP槽\nHP在50%以上且装备平衡武装时，机动性上升\nHP降至规定值以下时效果消失 各效果每次出击只能发动1次	m:skill_message:673f053e
 6565ef57585141fb	12x2	步枪的后坐力减少\n此效果不可叠加	m:skill_message:676b5783
 0e5e4f523c83e079	5.5x1	C输出强化F2	m:skill_message:676bbff9
 f99db93ca3bd81d2	4x1	机斗步法	m:skill_message:678b5173
@@ -3898,7 +3898,7 @@ da24b7882e587ac0	7.5x1	修复盒Gβ	m:skill_message:684ffabc
 1e7968edb77d691c	7.5x1	蔓延的紧迫感3	m:skill_message:688fbb8b
 2a66d8e489494b46	8x1	破坏者弹幕	m:skill_message:691a2d52
 fdceb333348b24ff	24.5x3	每个区域开始时，步枪的站立射击与向前射击\n射程延长5m，后坐力减少60%，速度性能上升\n持续25秒，满足条件时可再次发动	m:skill_message:691d1219
-2171f710b7c57394	27.5x3	1.每次移动到奇数区域时，填充50%的SP槽\n2.HP在60%以上且装备平衡武装时，机动性上升\n　HP低于规定值时效果消失 「2」的效果每次出击只能发动1次	m:skill_message:693c3cee
+2171f710b7c57394	27.5x3	1.每次移动到奇数区域时，填充50%的SP槽\n2.HP在60%以上且装备平衡武装时，机动性上升\n　HP降至规定值以下时效果消失 「2」的效果每次出击只能发动1次	m:skill_message:693c3cee
 47f31724d181270f	5.5x1	180护盾	m:skill_message:693f5159
 1d1ee9cfa45370a7	24.5x2	将上身主动技能换装为支援形式\n可使用主动技能「防线B」	m:skill_message:693fa7dd
 fd80866c55969e1f	9.5x1	凝视之心【双枪】2	m:skill_message:694f285d
@@ -4879,7 +4879,7 @@ c39c8d8833d9486b	24.5x3	每次移动到奇数区域时，填充40%的SP槽\n装�
 bccf96c624b6d565	10x1	辉光效果	m:skill_message:86319d33
 cea75ae3e3d0201a	14x2	使异常状态「昏厥」无效化\n此效果不可叠加	m:skill_message:86551b4a
 8c1b11bb8effe6ee	8.5x1	过度充能S	m:skill_message:86621a57
-558978c2937e3316	26.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，电击攻击力上升20%\nHP低于规定值时效果消失 此效果可与其他同类效果叠加\n各效果满足条件时可再次发动	m:skill_message:87167cf9
+558978c2937e3316	26.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，电击攻击力上升20%\nHP降至规定值以下时效果消失 此效果可与其他同类效果叠加\n各效果满足条件时可再次发动	m:skill_message:87167cf9
 fb5c24d3c3f20052	8.5x1	EN狙击枪防护3	m:skill_message:87278fef
 e9b3cb2fe3581245	28x5	专用双手剑·罪人重剑系列\n依次攻击、下滑攻击、攻击、下滑攻击后产生的\n特殊回转攻击命中时，各效果最多分别发动4次\n1.填充10%的SP\n2.HP在50%以下时，恢复最大HP的10%	m:skill_message:87591c6a
 9d127c69da00415d	26x3	上身主动技能「死亡之墙」的\n使用次数增加1次，战斗开始时填充20%的SP\n各效果每次出击只能发动1次	m:skill_message:87602a7f
@@ -4895,7 +4895,7 @@ be730f9834fe9f04	10x1	狂怒激流	m:skill_message:89211f66
 186f576e12af7354	11x1	彼岸花降临	m:skill_message:90191bea
 ab369964985910e9	2x1	打击	m:skill_message:90194c9b
 26130870b2d6f13f	18.5x2	使用实弹时射击攻击力中幅上升\n此效果仅 二子玉 舞 可发挥	m:skill_message:90413b25
-059bb1ea8c2dc4d6	26.5x3	1.每次移动到奇数区域时，填充50%的SP槽\n2.HP在60%以上且装备平衡武装时，机动性上升\nHP低于规定值时效果消失 「2」的效果每次出击只能发动1次	m:skill_message:91382f46
+059bb1ea8c2dc4d6	26.5x3	1.每次移动到奇数区域时，填充50%的SP槽\n2.HP在60%以上且装备平衡武装时，机动性上升\nHP降至规定值以下时效果消失 「2」的效果每次出击只能发动1次	m:skill_message:91382f46
 b5226fbfaee16cdb	25.5x2	HP在30%以下时，电击攻击力与重力耐性增加\n持续30秒 此效果每次出击只能发动1次	m:skill_message:91859f39
 23a0cdcb8f6e1468	4.5x1	心头灭却1	m:skill_message:91958fdb
 48a15954e747eb49	26.5x3	向前方突进，进行斩击攻击\n每次发动SP最多可使用2次\n随Actress上限解放，使用次数最多增至3次	m:skill_message:92198c73
@@ -5899,7 +5899,7 @@ b762467a027e1d0f	17x2	恢复同场地内的Actress的HP，\n使猛毒的发生�
 2b49fa8814b60201	24.5x4	以腿部的爪刃使出近战斩击\n剩余4次时使用技能，会卸除下身装甲\n卸除后将舍弃爪刃，\n变为以多重能量弹进行射击攻击	m:skill_message:ae2093a8
 dcf2419d84163ca7	13.5x2	Enigma技能强化测试002\n强化等级1	m:skill_message:ae3404a0
 bd4544b4c4450231	8x1	强力破坏WM	m:skill_message:ae9767bf
-d86b62e303b9d1d2	27.5x3	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在50%以上且装备平衡武装时，机动性上升\n　HP低于规定值时效果消失 「2」的效果每次出击只能发动1次	m:skill_message:ae96688f
+d86b62e303b9d1d2	27.5x3	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在50%以上且装备平衡武装时，机动性上升\n　HP降至规定值以下时效果消失 「2」的效果每次出击只能发动1次	m:skill_message:ae96688f
 a4413a75078c20df	29x2	发射贯穿型光束与延时爆炸的火花炸弹\n爆风附加攻击力和电击耐性下降效果，但效果值较低	m:skill_message:ae210809
 1c4e2d9538c734d0	17.5x1	近战武器的近战攻击力上升10%	m:skill_message:aea307d6
 af59a1af6099a2bb	6.5x1	对胜利的执念2	m:skill_message:aeb37591
@@ -6418,7 +6418,7 @@ d5028dde72fc1f48	8x1	实弹输出强化SRs4	m:skill_message:be61b715
 6fa02195ad2eac0c	6.5x1	冥府之邀1	m:skill_message:be725e15
 1303cc749d6183da	10x1	龙卷巨镰	m:skill_message:be1619a1
 16ab269eeea0fe54	25x2	上身主动技能「桃心射击」的\n使用次数增加1次	m:skill_message:be4426ac
-72be6c1ca38ad4e0	26.5x4	1.每次移动到奇数区域时，填充30%的SP槽\n2.HP在95%以上时，电击攻击力上升25%\nHP低于规定值时效果消失 此效果可与其他同类效果叠加\n各效果满足条件时可再次发动	m:skill_message:be5268fb
+72be6c1ca38ad4e0	26.5x4	1.每次移动到奇数区域时，填充30%的SP槽\n2.HP在95%以上时，电击攻击力上升25%\nHP降至规定值以下时效果消失 此效果可与其他同类效果叠加\n各效果满足条件时可再次发动	m:skill_message:be5268fb
 3ffe7a5f985e97c4	25.5x1	近战武器的近战攻击力上升12%，电击攻击力上升5%	m:skill_message:be07103e
 820d7a1d2d0e9f2d	26.5x3	由展开单元先后进行自动攻击\n每次发动SP最多可使用2次\n随Actress上限解放，使用次数最多增至3次	m:skill_message:be07612c
 d15f4d8823f3a98d	27.5x4	1.专用★4上身主动技能「欢愉之舞」的\n使用次数增加1次\n2.每个区域开始时，高速移动的推进器消耗减半\n持续10秒，「2」的效果满足条件时可再次发动	m:skill_message:be18873f
@@ -6911,7 +6911,7 @@ bc3196ab1da41a7d	8.5x1	爆裂射手E	m:skill_message:cc109e2c
 2c9fa154c1594046	8x1	发射形态变更OKs3	m:skill_message:cc456ebf
 7f09c8557e97680f	9.5x1	突击飞鸠Gα	m:skill_message:cc2682b6
 4d6bc8bfc12122c3	6x1	夜蝠	m:skill_message:cc6441ad
-2a7ded2b4bb9c552	26.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，燃烧攻击力上升20%\nHP低于规定值时效果消失 此效果可与其他同类效果叠加\n各效果满足条件时可再次发动	m:skill_message:cc6853b8
+2a7ded2b4bb9c552	26.5x4	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在95%以上时，燃烧攻击力上升20%\nHP降至规定值以下时效果消失 此效果可与其他同类效果叠加\n各效果满足条件时可再次发动	m:skill_message:cc6853b8
 8c57341642327a66	27x4	1.专用★4上身主动技能「次元650」\n「多重次元」的使用次数增加1次\n2.HP在40%以下时，每秒恢复1.6%的HP\n效果时间20秒 「2」的效果每次出击只能发动1次	m:skill_message:cc9750a5
 10135cb9fc151201	8x1	光弹输出强化VDs4	m:skill_message:cc23690a
 489faffafee4540f	26x5	SP技能的伤害随发动次数上升，\n初始15%，每次发动增加10%，第3次发动时最高上升35%\n第4次以后上述效果永久持续，可与其他类似效果叠加\n强化类SP适用于终结攻击，\n强化类协奏SP适用于首击抢攻	m:skill_message:cc268741
@@ -7195,7 +7195,7 @@ c4c475468fcd0a08	24x3	每次移动到奇数区域时，填充40%的SP槽，\n减
 21703794f76d7ebf	10x1	蝶之幻想	m:skill_message:d55e9a5c
 cca0d9668e057c0a	7x1	EX推进IAs2	m:skill_message:d56f1990
 42312d576c646d38	18x2	ENI-ORG-B2 DESC\n如发现本技能请向负责人报告	m:skill_message:d59c6958
-34d233398865f742	26.5x3	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在50%以上且装备平衡武装时，机动性上升\nHP低于规定值时效果消失 「2」的效果每次出击只能发动1次	m:skill_message:d59f0b26
+34d233398865f742	26.5x3	1.每次移动到奇数区域时，填充40%的SP槽\n2.HP在50%以上且装备平衡武装时，机动性上升\nHP降至规定值以下时效果消失 「2」的效果每次出击只能发动1次	m:skill_message:d59f0b26
 6d5a0aab2dff58c8	4.5x1	防守转击1	m:skill_message:d60a479d
 29febc7bd249d8f1	8x1	冰霜加农炮	m:skill_message:d61a2098
 abe6eaeaa56aa6e5	26x3	战斗开始时填充30%的SP，受到的伤害减少40%，\n使后仰、击飞、麻痹、昏厥无效化\n持续20秒，此效果每次出击只能发动1次	m:skill_message:d61be2c6
@@ -8299,7 +8299,7 @@ e6154f8f4a5ba454	8.5x1	次元3	m:skill_message:f66ff0e0
 fd82f426e2ccc011	5.5x1	S属性强化H3	m:skill_message:f68ed5df
 c7407d99179e9444	7x1	爆破之刃	m:skill_message:f69ac981
 41093c0128ae391b	22x1	装备狙击枪时，射击攻击力上升10%	m:skill_message:f70a346d
-d8dad2cdedadaafe	24.5x2	HP在50%以上且装备平衡武装时，机动性上升\nHP低于规定值时效果消失 每次出击只能发动1次	m:skill_message:f71e1748
+d8dad2cdedadaafe	24.5x2	HP在50%以上且装备平衡武装时，机动性上升\nHP降至规定值以下时效果消失 每次出击只能发动1次	m:skill_message:f71e1748
 bec6a456d7395ae6	8.5x1	捉迷藏UP3	m:skill_message:f71eec79
 86552a4930568f88	8.5x1	攻性防壁【青碧】1	m:skill_message:f72fb447
 13c27a063c13abdb	16x2	锤的攻击速度上升7%\n此效果不与同系统效果叠加	m:skill_message:f74aa581

@@ -37,7 +37,7 @@ f8abffa4d57f581c	3x1	序之口	m:quiz_sports_message:0bb571e0
 511421de0f63bc3c	41.5x1	前职业棒球选手野茂英雄首次转战大联盟是在平成几年？	m:quiz_sports_message:0bc2f646
 988c6d52a80c7bfb	22.5x1	「街头相扑禁止令」颁布于什么时代？	m:quiz_sports_message:0bdec60d
 a6124dd88c290777	30.5x1	中日龙队的主场「名古屋巨蛋」位于名古屋市的哪个区？	m:quiz_sports_message:00c0dda6
-559ed3c5318c6dd0	42x1	效力于磐田喜悦（截至2010年4月）的足球选手「かわぐちよしかつ」，正确的汉字是？	m:quiz_sports_message:0c5debcd
+559ed3c5318c6dd0	42x1	效力于磐田喜悦（截至2010年4月）的足球选手「かわぐちよしかつ」（Kawaguchi Yoshikatsu），在日语里用汉字怎么写？	m:quiz_sports_message:0c5debcd
 5c32e53599027d55	38x1	远铁体育俱乐部Espo在哪个县开设健身俱乐部？（截至2010年9月）	m:quiz_sports_message:0c7bdb9e
 ef08c61496a0978f	4x1	片冈易之	m:quiz_sports_message:0c7cd884
 be303ad7905c3864	19.5x1	世界乒乓球锦标赛下一次在日本举办是哪一年？	m:quiz_sports_message:0c25b743
@@ -61,7 +61,7 @@ c684d4dc83adc173	3x1	33分	m:quiz_sports_message:0d4a2337
 6a78379e6ef7ce03	8x1	本·约翰逊	m:quiz_sports_message:0d28f7e5
 7311ab2a01fb61d6	9x1	大分Heat Devils	m:quiz_sports_message:0d31e0be
 48c8c126fb1f8677	6x1	Innerdoor	m:quiz_sports_message:00d57ed3
-62aa3bb430fd7b8e	28.5x1	把球向前抛就算犯规的运动是以下哪一个?	m:quiz_sports_message:0d83b1b1
+62aa3bb430fd7b8e	28.5x1	把球向前抛就算犯规的运动是以下哪一个？	m:quiz_sports_message:0d83b1b1
 40db8b13aa411744	7x1	辛西娅·吉布	m:quiz_sports_message:0d8165ba
 178f6b10be69f20b	30x1	滑雪场「Saera滑雪度假村尾濑」位于哪个都道府县？	m:quiz_sports_message:0d716823
 2ae6c459804a42d7	37.5x1	曾出战WBC的棒球选手「松坂大辅」效力于哪支球队？（截至2010年）	m:quiz_sports_message:0da581e2
@@ -138,7 +138,7 @@ b4ea83b470478ee2	32.5x1	读卖巨人队的拉米雷斯背号是以下哪一个�
 4eaf88d877f482d3	30.5x1	1980年成立的日本职业棒球选手会，首任会长是谁？	m:quiz_sports_message:01ae02de
 8026c8de0af40bd0	34.5x1	J联赛球队纪录中，最长连败纪录是多少连败？（截至2010年8月）	m:quiz_sports_message:1b6f8b2c
 e29719ff76e46e07	27.5x1	滑雪场「NASPA Ski Garden」位于哪个都道府县？	m:quiz_sports_message:1b9d52be
-16c93b3e35871614	41x1	2007年举办的「2007 橄榄球·FIFA世界杯」中，夺冠的是哪个国家？	m:quiz_sports_message:1b53c322
+16c93b3e35871614	41x1	2007年举办的「橄榄球世界杯」中，夺冠的是哪个国家？	m:quiz_sports_message:1b53c322
 345a5e24cfa80160	18.5x1	原辰德的爱称是下列哪一个？	m:quiz_sports_message:1b73bb67
 f1c6c0685bf012f3	2.5x1	第3轮	m:quiz_sports_message:1b640ed3
 a9e09b12255c797a	8x1	湘南Rasix	m:quiz_sports_message:01b5318f
@@ -294,7 +294,7 @@ c9cbcf81b3bf595a	2x1	小仓	m:quiz_sports_message:2c874966
 953fc988c556e294	33.5x1	竞泳用的泳池中，被称为短池的长度是多少米？	m:quiz_sports_message:2ca67a2f
 96d5abad0b20ed8e	7x1	北海道苫小牧市	m:quiz_sports_message:2ca17935
 5fbd7cba6e44d0fb	21x1	大相扑一月场所（通称：初场所）在哪里举办？	m:quiz_sports_message:2cba4a64
-59f265fd22017361	33x1	下列小众运动中，哪个属于「赛车运动」？	m:quiz_sports_message:2cc216ea
+59f265fd22017361	33x1	下列小众运动中，哪个属于「Motor Sports」？	m:quiz_sports_message:2cc216ea
 0a39069cd3c77cfd	41.5x1	下列哪位选手没有参与演唱日本职业足球联赛官方歌曲《飞跃》？	m:quiz_sports_message:2ccb471e
 f3430d213ab47327	7x1	太平洋水泥	m:quiz_sports_message:2cd9d5ba
 3db4ac59db3f7929	22x1	以下哪位是乌克兰籍足球选手？	m:quiz_sports_message:2cde26a1
@@ -403,11 +403,11 @@ a708a9256ee39aac	18.5x1	纽约大都会队是哪一年成立的？	m:quiz_sports
 79c63696c56b4509	17.5x1	第12届选拔高中棒球大赛的冠军学校是？	m:quiz_sports_message:3b02af99
 7a89da0499ae96db	7x1	子规球场	m:quiz_sports_message:3b5bc05e
 a30f0bd0413d3560	32.5x1	经营众多户外用品的禧玛诺株式会社，总部位于大阪府哪座城市？	m:quiz_sports_message:3b5cc344
-9883f6c046797f59	44.5x1	水上运动之一适合进行『帆板』运动的可航行水面叫什么？	m:quiz_sports_message:03b6d05a
+9883f6c046797f59	44.5x1	适合进行水上运动之一『帆板』的可航行水面叫什么？	m:quiz_sports_message:03b6d05a
 776b8ca6dc7248e8	34.5x1	1982年选拔高中棒球大赛的冠军学校是下列哪所？	m:quiz_sports_message:3b38af81
 d264df7e25701b8b	34x1	始于2007年的东京马拉松，起点在哪里？（截至2010年7月）	m:quiz_sports_message:3b40f30f
 51cd9d12d04956f8	2x1	16胜	m:quiz_sports_message:3b055c82
-b2b5e7afe04aae50	3x1	格林	m:quiz_sports_message:3b170cec
+b2b5e7afe04aae50	3x1	Grimm	m:quiz_sports_message:3b170cec
 5368848a4ee1c2e5	41x1	ORICON STYLE调查的「2010年最喜欢的运动员排行榜（女性部门）」中，第2名是谁？	m:quiz_sports_message:3b249fca
 fc8d979e1ce8b833	5x1	鳗鱼犬	m:quiz_sports_message:3b613047
 b26c85df00fa7f16	1.5x1	3所	m:quiz_sports_message:3b641757
@@ -484,7 +484,7 @@ ffd63a0e53743533	2.5x1	第8区	m:quiz_sports_message:3ed5aea4
 4e88eadf504e946e	6x1	儒尼尼奥	m:quiz_sports_message:3f1bb277
 49ac227c9eb9987d	40x1	首个以「野外教育」为名培养指导者的大学是？（截至2010年7月）	m:quiz_sports_message:3f2a3790
 f8d4dd7a6f041db4	34.5x1	前棒球选手篠冢和典于1975年加入了哪支职业棒球队？	m:quiz_sports_message:3f4e5b55
-5b07f8dc95d7af43	36.5x1	职业篮球队仙台89ERS的主场馆是哪里？（截至2010年4月）	m:quiz_sports_message:3f5b3aea
+5b07f8dc95d7af43	36.5x1	职业篮球队仙台89ERS的主场是哪里？（截至2010年4月）	m:quiz_sports_message:3f5b3aea
 59e52ec7eda0de82	3.5x1	江川 卓	m:quiz_sports_message:3f7c41b5
 dff203a53abc5770	9x1	米萨诺赛道	m:quiz_sports_message:3f7dc873
 0bbdecc847aa64c3	29x1	报考弓道称号「炼士」，原则上需要几段以上？	m:quiz_sports_message:3f8fd32b
@@ -529,7 +529,7 @@ b15a078b14e99226	4.5x1	被击出6支	m:quiz_sports_message:4adbfe91
 ffc5d295d57e98d7	4.5x1	米田哲也	m:quiz_sports_message:4b28d38b
 215514364887d7b1	4x1	本宫圭佑	m:quiz_sports_message:4b61c828
 eb75b7ab76dfd2c1	9x1	治部坂高原滑雪场	m:quiz_sports_message:4b88e021
-dce6782fdd96b6ac	44.5x1	钓鱼中，条石鲷、褐石斑鱼、斑石鲷、东洋鲈等栖息在海底附近的鱼叫什么?	m:quiz_sports_message:4b525b0e
+dce6782fdd96b6ac	44.5x1	钓鱼中，条石鲷、褐石斑鱼、斑石鲷、东洋鲈等栖息在海底附近的鱼叫什么？	m:quiz_sports_message:4b525b0e
 05c97a22211f24b7	9x1	远州Grandserows	m:quiz_sports_message:4b49685f
 ddb9a4c29b6e6e77	19x1	马拉松是跑多少公里的田径项目？	m:quiz_sports_message:4b100798
 228b8ec7a71c79ce	5x1	Yoi Khru	m:quiz_sports_message:4b170482
@@ -550,7 +550,7 @@ c8f0f9e1b903adb1	4x1	大冢晶则	m:quiz_sports_message:4bc31d42
 ad5e64388a3b31d0	11x1	快递包裹分拣	m:quiz_sports_message:4c8ea11e
 6667716bbdc7b43c	5x1	G·伯格	m:quiz_sports_message:4c17fdaa
 04088be6d1a179fc	36.5x1	1988年举行的全日本柔道锦标赛女子组冠军是以下哪位？	m:quiz_sports_message:4c19af44
-cd3b1b6bc6ae30e2	36.5x1	曾经名为「大日本东京棒球俱乐部」的职业棒球队是以下哪一个?	m:quiz_sports_message:4c23af5c
+cd3b1b6bc6ae30e2	36.5x1	曾经名为「大日本东京棒球俱乐部」的职业棒球队是以下哪一个？	m:quiz_sports_message:4c23af5c
 5b2d23803f546f5a	24.5x1	大相扑中表示动真格比赛的行话是下列哪个？	m:quiz_sports_message:4c47c399
 ac9d219e735e596b	32.5x1	下列哪座球场真实存在于冈山县仓敷市，并举办职业棒球正式比赛？	m:quiz_sports_message:4c059f0f
 536aac328b697b89	2x1	黑龙	m:quiz_sports_message:4c66f0d0
@@ -669,7 +669,7 @@ a5d15baad61bd858	4x1	奥萨苏纳	m:quiz_sports_message:5acf570b
 1d828cce202facff	32.5x1	保持着连续出场2215场这一日本职棒纪录的衣笠祥雄，绰号是什么？	m:quiz_sports_message:5af595d9
 a9c255529649fab7	39.5x1	职业棒球选手「井川庆」在阪神虎时期几次成为胜投王？	m:quiz_sports_message:5afcc42d
 9cf6de8afaa1dba5	10x1	凯瑟琳·恩德雷巴	m:quiz_sports_message:5b1f9d53
-5c47907f5585966c	42x1	在美国开业的健身房「Gold's Gym」原本是什么健身房？	m:quiz_sports_message:5b2bcfa5
+5c47907f5585966c	42x1	在美国开业的运动馆「Gold's Gym」，原本是练什么的场馆？	m:quiz_sports_message:5b2bcfa5
 abd57940f6ccb291	35x1	棒球选手藤村富美男的背号是哪支球队的退役号码？	m:quiz_sports_message:5b3eae1a
 74348e9e7781f8b3	32.5x1	在电视剧版《柔道一直线》中饰演主角的演员是谁？	m:quiz_sports_message:5b5ac2df
 539ef9463c7d9b58	5x1	拉面店	m:quiz_sports_message:5b6e6028
@@ -826,7 +826,7 @@ a3392b43905dd2f2	32.5x1	市川真也所著《另一个箱根驿传》一书由�
 979d303a7842376b	10x1	萨格勒布克罗地亚	m:quiz_sports_message:6bb209bc
 b1f3f4c2abdb491b	34.5x1	2003年选拔高中棒球大赛的冠军学校是下列哪所？	m:quiz_sports_message:6bcda629
 d28773878ca7cc58	31x1	2006年（第18届）足球世界杯的冠军是哪个国家？	m:quiz_sports_message:6bd19662
-8ae9cab42e50e0ab	30.5x1	日本职业棒球联盟之一「セ・リーグ」（中联）是什么的缩写？	m:quiz_sports_message:6bde8f80
+8ae9cab42e50e0ab	30.5x1	日本职业棒球联盟之一「セ・リーグ」（Se League）是什么的缩写？	m:quiz_sports_message:6bde8f80
 efab6a1e6709b44d	4x1	木村彩织	m:quiz_sports_message:6be20544
 51c37aadbfd13dc5	3x1	冈野功	m:quiz_sports_message:6bf0552a
 1f4b5cd07834d957	2x1	48代	m:quiz_sports_message:6bfe350f
@@ -869,7 +869,7 @@ aaa3b439ee271ffb	20.5x1	职业足球选手平山相太的出生地是哪里？	m
 c1fb7e1b4c5f2719	34.5x1	主办有「夏季甲子园」之称的全国高中棒球锦标赛的报社是哪家？	m:quiz_sports_message:6daad18d
 fd166623b99e15c2	31.5x1	第十三届足球世界杯（1986·墨西哥）的最佳射手是？	m:quiz_sports_message:6db6e1c6
 24cb98e3ab1ce21b	3.5x1	王贞治	m:quiz_sports_message:6dc538b7
-bf0d146ec25de706	5x1	小龙	m:quiz_sports_message:6dca2155
+bf0d146ec25de706	5x1	Shaolon	m:quiz_sports_message:6dca2155
 11a671611a4a53ea	11x1	亚历克斯·罗德里格斯	m:quiz_sports_message:6ddd562b
 b17adcb24db1b811	30.5x1	让长期因伤休养的马出赛，用赛马术语叫什么？	m:quiz_sports_message:06dff68c
 b077e9065122ff38	4x1	Yoisha	m:quiz_sports_message:6e3ba696
@@ -984,7 +984,7 @@ c44b8acb3e9ba457	34x1	职业足球运动员大久保嘉人效力于哪支队伍�
 9bb3ef5279aa5e10	6x1	Marine Star	m:quiz_sports_message:7d505304
 f24a0474fbb525ab	32.5x1	2006年FIFA世界杯结束后宣布退役的日本国脚是谁？	m:quiz_sports_message:7dab19a8
 476985db964a7322	2.5x1	318支	m:quiz_sports_message:7db02af9
-1e8caea28d14e939	17.5x1	日语「姿をアラワス」中的「アラワス」，用汉字怎么写？	m:quiz_sports_message:7db729e3
+1e8caea28d14e939	17.5x1	日语「姿をアラワス」（Sugata o Arawasu，意为露面）中的「アラワス」，用汉字怎么写？	m:quiz_sports_message:7db729e3
 c73bbeed09e67d9c	4x1	蹲踞	m:quiz_sports_message:7dc87677
 df681500d54e2e65	3x1	家政课	m:quiz_sports_message:7dd4463c
 bc6ca3043f6d89c3	60.5x1	活跃于大联盟的铃木一朗，其爱犬的名字是从他们夫妻二人的名字中各取一个字而来的。是以下哪个？	m:quiz_sports_message:7ddc5cc4
@@ -1068,7 +1068,7 @@ dda5465c0f107d33	4x1	棚桥弘至	m:quiz_sports_message:8b53809f
 667648b69aff5399	42.5x1	男子花样滑冰选手普鲁申科（俄罗斯）在温哥华冬奥会上获得了什么奖牌？	m:quiz_sports_message:8bcca6f6
 6d4701369438afb6	46x1	驾驶水上摩托所需的执照在2003年6月修法后改为专用执照，该执照的种类是什么？	m:quiz_sports_message:8bd096bd
 1cec1346148d0d03	8x1	大阪府立体育会馆	m:quiz_sports_message:8be1135a
-d31134628755e9c2	7x1	必须是男性	m:quiz_sports_message:8bf7ede2
+d31134628755e9c2	7x1	是男性	m:quiz_sports_message:8bf7ede2
 db2b2dbd00ea88c6	25.5x1	1991年获得泽村荣治奖的是下列哪位？	m:quiz_sports_message:8c2be7f3
 fe1364608d401787	22.5x1	下列漫画中，哪部不以「游泳」为题材？	m:quiz_sports_message:8c4f8b36
 c9cd40c649f56edf	3x1	地球村	m:quiz_sports_message:8c6b6f6e
@@ -1125,7 +1125,7 @@ ccd80dda1b038126	4x1	土佐礼子	m:quiz_sports_message:8f5ca103
 98b338009f1dfd4a	43.5x1	1987年成为史上首位非美国籍LPGA巡回赛奖金女王的日本女子职业高尔夫选手是谁？	m:quiz_sports_message:08f6a72c
 435b757e9d10d97b	3x1	防御率	m:quiz_sports_message:8f7cd946
 8441165d5cb65199	5x1	CoCo壹番屋	m:quiz_sports_message:8f9ca0bb
-0ed3020233abf132	11x1	必须完成义务教育	m:quiz_sports_message:8f023ddf
+0ed3020233abf132	11x1	已完成义务教育	m:quiz_sports_message:8f023ddf
 bd747f9798dd198d	7x1	大阪Evessa	m:quiz_sports_message:8f566ff0
 9b2079205b5db598	5x1	羽量级	m:quiz_sports_message:8f3015f4
 ca71f2b6e210a613	4x1	岛原清子	m:quiz_sports_message:08f15437
@@ -1222,7 +1222,7 @@ d436be11c19a2189	4x1	关根润三	m:quiz_sports_message:9ec2f0cb
 5fcdbed54e087a41	25.5x1	第12代「芝田山亲方」现役横纲时代的四股名是什么？	m:quiz_sports_message:9ee61493
 d5ebec846dfe15ef	2x1	洗す	m:quiz_sports_message:9eef87ad
 22061443d22dd3fa	4x1	坪井庆介	m:quiz_sports_message:9ef3b7e6
-328a0ebf39f071d2	41.5x1	由船等牵引，踩在板状滑具上于水面滑行的水上运动是？	m:quiz_sports_message:9efa24d8
+328a0ebf39f071d2	41.5x1	由船等牵引，脚踩板状器具在水面上疾驰的水上运动是？	m:quiz_sports_message:9efa24d8
 a9367a2b234d177f	26.5x1	2010年FIFA世界杯上，为日本队打入首球的是谁？	m:quiz_sports_message:9f5c222a
 88865b81e97fb88d	2x1	川口	m:quiz_sports_message:9f6da7cd
 1db8dc88c373248d	2x1	22岁	m:quiz_sports_message:9f6fb10c
@@ -1331,7 +1331,7 @@ ab713b3577403d30	33x1	在日本足球界的行话中，把对手彻底打垮、�
 c427325aebfa4d49	37x1	日本相扑协会首个官方角色「加把劲！关取君」主人公的名字是？	m:quiz_sports_message:21a74aae
 94ccf89ea977397d	3x1	贵斗力	m:quiz_sports_message:21b9aeee
 580448cdaad747f1	42x1	日本职棒中，连续12次获得金手套奖、为个人最多的选手是谁？（截至2010年7月）	m:quiz_sports_message:21bb7ae5
-a079e377f0c988b2	18.5x1	说到巴西的格斗技，就是以下哪一个?	m:quiz_sports_message:21c3266b
+a079e377f0c988b2	18.5x1	说到巴西的格斗技，就是以下哪一个？	m:quiz_sports_message:21c3266b
 a3b249ef5dedf178	35.5x1	排球比赛中，仅凭发球直接得分用英语怎么说？	m:quiz_sports_message:21ca779f
 dbe0a84197544cfd	7x1	汤姆·拜尔	m:quiz_sports_message:21d8153a
 3525159564981341	43.5x1	「饭伏幸太」「男色Dino」等选手所属的职业摔角团体是？（截至2010年10月）	m:quiz_sports_message:21df1620
@@ -1362,7 +1362,7 @@ b962cbdc635bbd98	25.5x1	马里基纳鞋匠队是哪个国家的职业棒球队�
 4683b70b1385494f	42.5x1	乘单轨电车前往北九州市的冒险泳池（Adventure Pool），最近的车站是？	m:quiz_sports_message:24e85c2b
 267aa44a6e8aff8c	11x1	名古屋鲸八	m:quiz_sports_message:24ea8820
 d0273a9bf9a208fc	14.5x1	加山雄三参加过的国体项目是？	m:quiz_sports_message:24f46c60
-96b185c6bfea2a60	20.5x1	下列钓具中，属于软饵的是？	m:quiz_sports_message:25b5d2bf
+96b185c6bfea2a60	20.5x1	下列钓具中，属于软质路亚的是？	m:quiz_sports_message:25b5d2bf
 20d81213854795eb	7x1	拉里·陈	m:quiz_sports_message:25bc4181
 7813b928e357e49f	22.5x1	前日本足球国脚「中田英寿」的出生地是？	m:quiz_sports_message:25d1be7a
 21a9a69d4a0323ba	9x1	阿雷西博狼队	m:quiz_sports_message:25ec4d79
@@ -1396,7 +1396,7 @@ d827b24852d714dc	5x1	上宫（大阪）	m:quiz_sports_message:29c6cfc7
 cd7fae1f8f2c3a96	5x1	山形队	m:quiz_sports_message:0029c764
 b79084a78c5a8d9b	5x1	多田野数人	m:quiz_sports_message:29cd88f2
 bab25c10612d80b3	9x1	费利克斯·利莫	m:quiz_sports_message:029da0af
-d60965ce48d92410	25.5x1	在竞艇中，派彩在1万日元以上的舟券叫什么？	m:quiz_sports_message:29e96caa
+d60965ce48d92410	25.5x1	在竞艇中，派彩在1万日元以上的投注券叫什么？	m:quiz_sports_message:29e96caa
 3ce1e5014747638e	3x1	第84届	m:quiz_sports_message:29ee6fb0
 0342f2928ed61b68	4x1	渡边俊介	m:quiz_sports_message:29f25ffb
 e39cee44fd3213ae	30x1	下列哪位曾是「超蝇量级」世界冠军？	m:quiz_sports_message:29f55ce1
@@ -1424,7 +1424,7 @@ d40688ba4e6b3312	29.5x1	前阪神虎选手田渊幸一加入职业棒球第1年�
 6f9abec23f399024	7x1	前锋（FW）	m:quiz_sports_message:32e85b64
 89c1ddbfa09b43d2	2x1	秋田	m:quiz_sports_message:32ea4da5
 eefc8dc2cbc15e32	38x1	动画《巨人之星》中，奥兹马以1年为期限加入的职业棒球队是哪支？	m:quiz_sports_message:32ea8f6f
-530076adbec0fddd	24x1	相扑用语「あんこ」比喻的是什么？	m:quiz_sports_message:32f6bf24
+530076adbec0fddd	24x1	相扑用语「あんこ」（Anko）比喻的是什么？	m:quiz_sports_message:32f6bf24
 f21bb13cc3b8f39e	3x1	大寿山	m:quiz_sports_message:32f14c3f
 e8f5a73f271bb808	2x1	35代	m:quiz_sports_message:32ff2c1a
 dd92480f7efd9acf	4x1	茂庭照幸	m:quiz_sports_message:33ac32aa
@@ -1501,7 +1501,7 @@ af8084f6e292057e	4x1	三浦和良	m:quiz_sports_message:40c1c6a3
 1017d7933ffd64b4	5x1	东福冈高中	m:quiz_sports_message:40c136a2
 1f09b605194321fa	4x1	藤猪省太	m:quiz_sports_message:40c411b2
 91e7261dc1c3c023	11x1	乌尔夫·蒂默曼	m:quiz_sports_message:40d4a71c
-01f1c2d06a30dba2	28.5x1	以下选项中，曾入选花样滑冰日本代表队的选手？	m:quiz_sports_message:40e0f5ea
+01f1c2d06a30dba2	28.5x1	以下哪位选手曾入选花样滑冰日本代表队？	m:quiz_sports_message:40e0f5ea
 3e7c426b94986235	42x1	由12个部屋组成、被誉为相扑界第一名门的出羽海一门，本家是哪个部屋？（截至2010年7月）	m:quiz_sports_message:40fcc5a1
 8ba036a6b83bc92e	27x1	以下哪位职业棒球选手毕业于东海大学附属相模高中？	m:quiz_sports_message:040ffd82
 bf515adec6e54952	32x1	东北乐天金鹫的现任老板是谁？（截至2010年7月）	m:quiz_sports_message:41a14b35
@@ -1537,7 +1537,7 @@ bd76cb1bae7989b3	5x1	豆沙包	m:quiz_sports_message:44f4e727
 9cd6f05f90788049	10x1	这里，有日本第一	m:quiz_sports_message:45a8e075
 01c9f37304e92c9f	21.5x1	1986年职业棒球太平洋联盟的冠军球队是哪支？	m:quiz_sports_message:45afe36f
 0ad0ead914af5eb9	41.5x1	建筑师安藤忠雄曾是拳击手，他当时的擂台名是下列哪个？	m:quiz_sports_message:45b3d324
-2aed3c1ca0ce205f	38.5x1	大卫·贝克汉姆的妻子维多利亚·贝克汉姆曾是哪个组合的成员？	m:quiz_sports_message:45ba82d0
+2aed3c1ca0ce205f	38.5x1	大卫·贝克汉姆的妻子维多利亚·贝克汉姆曾是哪个团体的成员？	m:quiz_sports_message:45ba82d0
 96ab6f5cfb736e75	16.5x1	前马拉松选手高桥尚子的爱称是？	m:quiz_sports_message:45cb8faa
 ab188e73fbdd8aa9	19.5x1	2010年足球世界杯的主办国是？	m:quiz_sports_message:45d7bfe1
 6dd56a288a5fe306	16x1	格雷戈尔·施利伦佐尔	m:quiz_sports_message:45d56bea
@@ -1610,7 +1610,7 @@ a631c55e2cb1160c	2.5x1	第2区	m:quiz_sports_message:54dbc763
 194b91abbb0ecf26	5x1	大阪钢巴	m:quiz_sports_message:54de1072
 e547d2f2fdd657b8	32.5x1	阪神虎队的金本知宪连续出场纪录是多少场？（截至2011年5月）	m:quiz_sports_message:54e6c461
 14fef926b9561f5d	10x1	韦恩·阿诺德	m:quiz_sports_message:54e4106a
-fe307e9f8d2c9833	8x1	1978年（第11届）	m:quiz_sports_message:54f82021
+fe307e9f8d2c9833	8x1	1978年（第十一届）	m:quiz_sports_message:54f82021
 3715c2416ac3963b	32.5x1	全国高中棒球锦标赛首次举行入场式是在第几届？	m:quiz_sports_message:54faf42a
 58a3f94e36df73c8	40.5x1	箱根驿传去程（东京·大手町→箱根·芦之湖）的距离是多少Km？（截至2010年12月）	m:quiz_sports_message:55bb4af5
 079941cc397bb9f2	39x1	柔道家野村忠宏在夏季奥运会上达成的奥运柔道史上首个壮举是？	m:quiz_sports_message:55d03fd2
@@ -1619,7 +1619,7 @@ caad1a6a5c57a860	47.5x1	职业篮球选手小理查德·福特效力于哪支球
 7d7a56ce03b8d7d0	25.5x1	出演「丰岛园」2008年夏季广告的艺人是谁？	m:quiz_sports_message:55ec77dc
 3761fc52835a34a3	20x1	日本职业棒球1个赛季的最多安打纪录是几支？	m:quiz_sports_message:55f04797
 393e18c6f4a2b046	3x1	原博实	m:quiz_sports_message:55fe1579
-63ca4688c06245d3	27.5x1	喝威士忌等饮品时，用来夹冰块的工具叫什么？	m:quiz_sports_message:56a07a38
+63ca4688c06245d3	27.5x1	喝威士忌等饮品时，用来钳取冰块的工具叫什么？	m:quiz_sports_message:56a07a38
 b0de31c26d65d1d1	20.5x1	下列哪位格斗家曾战胜秋山成勋？	m:quiz_sports_message:56bc4a73
 b23808a4128dbbef	5x1	NASA职员	m:quiz_sports_message:56c315e7
 0b1be4ffe246540a	47x1	在以高中棒球为题材的漫画《对着甲子园的天空笑吧！》中登场的豆之木高中棒球部队长是谁？	m:quiz_sports_message:56c416fd
@@ -1659,7 +1659,7 @@ f95a6e9fb79e06e5	21.5x1	青梅马拉松最长的路线是多少km？	m:quiz_spor
 0f457acfd432e07d	38x1	跳水比赛用泳池的水深规定须在多少米以上？（截至2010年）	m:quiz_sports_message:59fbc4ab
 e814c20febb05889	25x1	足球运动员「劳尔·冈萨雷斯」的国籍是哪里？	m:quiz_sports_message:060b1f4d
 9404ea51ddfa0c58	4x1	福盛和男	m:quiz_sports_message:060c1c57
-35c9294f4d909db9	9x1	必须在18岁以下	m:quiz_sports_message:60c056e1
+35c9294f4d909db9	9x1	年龄在18岁以下	m:quiz_sports_message:60c056e1
 2e6df7fe43f58be3	5x1	武藏川晃伟	m:quiz_sports_message:060cec56
 210e7435d023a497	4x1	职业棒球	m:quiz_sports_message:60d7219f
 14dfcfe285e0e624	4x1	柏田贵史	m:quiz_sports_message:60f759da
@@ -1725,7 +1725,7 @@ c76bb0fdfdc1bba4	9x1	塔季扬娜·塔拉索娃	m:quiz_sports_message:68e15b15
 725b68a2cbbec285	33.5x1	潜水运动中，屏住呼吸比拼潜水距离或时间的项目叫什么？	m:quiz_sports_message:69c944e6
 637c580337dbacfd	4x1	猪谷千春	m:quiz_sports_message:69ce47fc
 03c4bb7db15bb735	2x1	54年	m:quiz_sports_message:69d287b6
-aabfbb0d2179340f	26.5x1	赛马中山庆典、梦之旅等的父亲是哪匹马？	m:quiz_sports_message:69d574ad
+aabfbb0d2179340f	26.5x1	赛马Nakayama Festa、Dream Journey等的父亲是哪匹马？	m:quiz_sports_message:69d574ad
 27656723455ce06d	6x1	马拉松奥运会	m:quiz_sports_message:69dce793
 98aeb127e4652cfc	43.5x1	篮球运动中，背对篮筐完成的扣篮叫什么？	m:quiz_sports_message:69ef74b5
 ad71add238cb025b	13x1	罗德·拉沃尔竞技场	m:quiz_sports_message:069f7e11
@@ -2111,7 +2111,7 @@ c20c463fa7698ef7	7x1	托尼·赛勒	m:quiz_sports_message:460fd359
 4c12200d0e4e6e3f	30.5x1	1988年春季甲子园中首次出场便夺冠的是哪里的高中？	m:quiz_sports_message:462b3701
 f47a44e8f78fc3b2	3x1	石谷聪	m:quiz_sports_message:464d8fcf
 e089b1f89ff4b3b5	16.5x1	下列哪个不属于大相扑的「三赏」？	m:quiz_sports_message:464f5bc4
-bb70435211c361ae	40.5x1	趴在风筝状的艇上，被船拉着在空中飞舞的水上运动叫什么？	m:quiz_sports_message:469bb205
+bb70435211c361ae	40.5x1	趴在形似风筝的浮具上，被船拉着腾空而起的水上运动叫什么？	m:quiz_sports_message:469bb205
 4fa1e313af9e787c	19.5x1	日本马拉松选手圆谷幸吉出生于哪里？	m:quiz_sports_message:470ee51b
 a40cfe62ab222496	6x1	关东学院大学	m:quiz_sports_message:474bba97
 5a1ec709ad88c184	13x1	阿斯特丽德·库姆伯努斯	m:quiz_sports_message:475edb28
@@ -2521,7 +2521,7 @@ f51ad165af6bb774	4x1	台北地球	m:quiz_sports_message:6027eecc
 9409d4162ef40b2a	27.5x1	以前头第14位的身份夺得「平幕优胜」的力士是下列哪位？	m:quiz_sports_message:06172f06
 7434e30fbc0b790a	12x1	爱媛县立宇和岛东高中	m:quiz_sports_message:6185b6e9
 17a1014e34de6df4	46.5x1	1985年阪神虎在甲子园打出中外野计分板方向的三连发本垒打，被击出的投手是谁？	m:quiz_sports_message:6239b694
-3f98b72b41fb9a37	35x1	下列哪支足球俱乐部属于「英超联赛」？	m:quiz_sports_message:6241ea1a
+3f98b72b41fb9a37	35x1	下列哪支足球俱乐部属于「英超」？	m:quiz_sports_message:6241ea1a
 74d5cc78bc652799	50x1	美国称为Base on Balls、因坏球判定而上垒，在日本的棒球用语中叫什么？	m:quiz_sports_message:6267da49
 b7364c7a2cd47e19	45x1	1998年FIFA世界杯时，作为日本国脚出战的中田英寿效力于哪家J联赛俱乐部？	m:quiz_sports_message:06311f55
 a6b9ef9949fb6598	47.5x1	现在也活跃于演艺界的板东英二曾是职业棒球选手，他当时效力于哪支球队？	m:quiz_sports_message:6400aded
@@ -2560,7 +2560,7 @@ ffa4daa4df0772c1	4x1	法人会员	m:quiz_sports_message:7444ca45
 4521e9eb66826943	8x1	《相扑锅俱乐部》	m:quiz_sports_message:7467dd06
 c0cce5991637e173	2x1	第28届	m:quiz_sports_message:7586a072
 7406623b702ec919	46x1	截至2009年9月10日，高中生职业高尔夫球手石川辽在日本的奖金排名是第几？	m:quiz_sports_message:7623b754
-b904bab3ca8631eb	23.5x1	排球犯规行为中，日语俗称「ネッチ」的是？	m:quiz_sports_message:7647db91
+b904bab3ca8631eb	23.5x1	排球犯规行为中，日语俗称「ネッチ」（Netchi）的是？	m:quiz_sports_message:7647db91
 9795de62e97b33f4	3x1	3m以上	m:quiz_sports_message:7698b7af
 ab45e9d4a3b265f2	5x1	水手队	m:quiz_sports_message:7700ef92
 4d774aa560cadc98	43.5x1	1992年全国高中棒球锦标赛（夏季甲子园）的冠军学校是下列哪所？	m:quiz_sports_message:7785b1a6
@@ -2570,7 +2570,7 @@ c72886460a22d0e5	11x1	糠平源泉乡滑雪场	m:quiz_sports_message:7940ddd4
 ec99e88699926a7b	2.5x1	334支	m:quiz_sports_message:7945fac4
 f22044e2874af3cf	6x1	武藏野泳池	m:quiz_sports_message:7957aaaa
 a9ad1287f10fe44c	35.5x1	1993年首位在阿姆斯特丹马拉松夺冠的日本女选手是谁？	m:quiz_sports_message:7990a808
-9744a16611eb09ea	34x1	在09年度赛季以「东京巨蛋」为主场的棒球队是哪支？	m:quiz_sports_message:08047ebe
+9744a16611eb09ea	34x1	在09年度赛季以「Tokyo Dome」为主场的棒球队是哪支？	m:quiz_sports_message:08047ebe
 82f0c59129314214	18.5x1	2003年橄榄球世界杯的举办国是？	m:quiz_sports_message:8090e1cb
 176291eb3666047f	27x1	以下哪个是美国大型健身俱乐部的名称？	m:quiz_sports_message:8136e739
 ab22ec5925b7fa0b	28x1	日本职业棒球的最高权威者是Commissioner。那么，J联赛的是？	m:quiz_sports_message:08184ef5
@@ -2989,7 +2989,7 @@ e260d3d9a3f5f0c6	4x1	藤田和之	m:quiz_sports_message:26689917
 d104bdc43dd3bca5	4.5x1	1小时24分钟	m:quiz_sports_message:26931171
 8d089115ce932879	21.5x1	读卖巨人黑泽俊夫的退役号码是几号？	m:quiz_sports_message:27970023
 10e86f2a69334888	20.5x1	下列哪支是以色列的职业棒球队？	m:quiz_sports_message:29768809
-382103037f4d528e	34.5x1	职业足球队中负责打理球员球衣和用具的工作人员叫什么?	m:quiz_sports_message:29913024
+382103037f4d528e	34.5x1	职业足球队中负责打理球员球衣和用具的工作人员叫什么？	m:quiz_sports_message:29913024
 cecf68ef5cf7c147	4x1	内海哲也	m:quiz_sports_message:30222837
 471228288977184f	5x1	Car Pool	m:quiz_sports_message:31110495
 dcc3a31c480b0de3	4x1	W·鲁斯卡	m:quiz_sports_message:32189437
@@ -3154,7 +3154,7 @@ cd5c8647ce7de8d6	5x1	日本体育大学	m:quiz_sports_message:a8f004e1
 4e37692fcb087dc1	2x1	温泉	m:quiz_sports_message:a9c60f53
 cb3de86cb52a602c	4x1	加纳由理	m:quiz_sports_message:a09d35a6
 c14130213b188a99	7x1	舍甫琴科	m:quiz_sports_message:a9dfe809
-1d81ac925a193c52	28.5x1	健身俱乐部「Tipness」的最大股东是下列哪家？	m:quiz_sports_message:a9e73c1a
+1d81ac925a193c52	28.5x1	健身俱乐部「Tipness」的最大出资方是下列哪家？	m:quiz_sports_message:a9e73c1a
 5b44b5aac73ab568	24.5x1	箱根驿传从公元哪一年开始有电视直播？	m:quiz_sports_message:a9fb0c51
 86a76d0ee0e9c82c	24.5x1	1995年男排世界杯的亚军是哪个国家？	m:quiz_sports_message:a12acef6
 cb51ce3c7a97c679	26x1	纽约大都会队的现任总教练是谁？（截至2010年7月）	m:quiz_sports_message:a13faf49
@@ -3267,7 +3267,7 @@ d42493f11be578c4	28.5x1	前职业棒球选手内藤尚行的爱称是下列哪�
 4936c78fd100e924	4.5x1	3分52秒18	m:quiz_sports_message:a875681e
 b2ebea84ab7e991f	3x1	29支安打	m:quiz_sports_message:a1735130
 d0bfeeeb538938d0	4x1	三菱商事	m:quiz_sports_message:a1882957
-42d4ef6fb1539d25	6x1	美容师资格	m:quiz_sports_message:a4367947
+42d4ef6fb1539d25	6x1	持有美容师资格	m:quiz_sports_message:a4367947
 5f6b22143b36ce87	45x1	美国职业棒球队「费城费城人」的主场在哪里？（截至2010年7月）	m:quiz_sports_message:a6196632
 211b598bd73d6384	5x1	高木虎之介	m:quiz_sports_message:a7225068
 3ad294700c1e639c	4x1	Andoor	m:quiz_sports_message:a7278779
@@ -3385,7 +3385,7 @@ b1bad3de197854ca	4x1	前田桂子	m:quiz_sports_message:af41010a
 c3a5a35e6b244d28	24.5x1	「户外（Outdoor）」的正确反义词是哪个？	m:quiz_sports_message:af489234
 c165bb69395384a4	44.5x1	日本职业棒球中央联盟规定每场比赛要准备多少颗球？（截至2010年7月）	m:quiz_sports_message:afaf2a19
 f26856041437b82a	10x1	菲尼克斯太阳	m:quiz_sports_message:afb3d898
-ebd0afeb9dd0151b	2x1	年糕	m:quiz_sports_message:afc35c24
+ebd0afeb9dd0151b	2x1	Mochi	m:quiz_sports_message:afc35c24
 25ad61e812568075	26.5x1	1964年东京奥运会马拉松第一名是下列哪一位？	m:quiz_sports_message:afcb46dc
 4f605fa74d5183e2	25.5x1	1990年获得泽村荣治奖的是下列哪位？	m:quiz_sports_message:afd86f75
 087ad54cbdaa6fc8	7x1	阿贝尔·基鲁伊	m:quiz_sports_message:aff6b5df
@@ -3407,7 +3407,7 @@ c1af9d0fcaf5f533	6x1	威廉姆斯	m:quiz_sports_message:b0cf9e7d
 88a3d6add5ab5be0	25.5x1	水上摩托在英语圈一般叫什么？	m:quiz_sports_message:b01bb576
 f240f8b256b7acd3	32x1	J联赛队伍「神户胜利船」的吉祥物叫什么？	m:quiz_sports_message:b1bdb384
 4a8ef6dcf4a567b2	34x1	（截至2010年4月）效力于札幌冈萨多的中山雅史背号是几号？	m:quiz_sports_message:b1d9df41
-471906e414677a7b	39x1	大相扑正赛结束后，有3名力士战绩相同时决定冠军的比赛叫什么?	m:quiz_sports_message:b1e3df59
+471906e414677a7b	39x1	大相扑正赛结束后，有3名力士战绩相同时决定冠军的比赛叫什么？	m:quiz_sports_message:b1e3df59
 0115ad11e1d1f55c	4x1	高桥邦明	m:quiz_sports_message:b1e55585
 e574819e6e0ff3b6	9x1	格奥尔基·马尔科夫	m:quiz_sports_message:b1eb35a0
 08b150f3e3980e34	11x1	博尔顿	m:quiz_sports_message:b1f8ec08
@@ -3915,7 +3915,7 @@ df8b2f72437ed842	5x1	长野队	m:quiz_sports_message:c86911d8
 5378b13b6e5cc4e5	34.5x1	美国职业棒球大联盟国家联盟的首任主席是谁？	m:quiz_sports_message:c99030fb
 7e18eca76effd9ff	37.5x1	把鳗鱼骨（脊骨）切短油炸而成的点心「鳗鱼骨」是静冈县哪个市的特产？	m:quiz_sports_message:c269937d
 36c7957439211e6b	30.5x1	前F1车手片山右京在F1大奖赛正赛中取得的最好名次是？	m:quiz_sports_message:c376417f
-fa4b4495e7ef0698	25.5x1	把路亚投到目标位置的技术叫什么？	m:quiz_sports_message:c491007a
+fa4b4495e7ef0698	25.5x1	让路亚准确落到目标位置的技术叫什么？	m:quiz_sports_message:c491007a
 ed67fbee4e17e671	30.5x1	男子网球国家队对抗赛「戴维斯杯」的创始人是哪国人？	m:quiz_sports_message:c498518e
 f29271870726b01c	9x1	拉里·帕里什	m:quiz_sports_message:c660383d
 4cf0b45a5e85208e	4x1	韭崎高中	m:quiz_sports_message:c737785a
@@ -4095,7 +4095,7 @@ e08fcbd5e966001d	33.5x1	意大利AC米兰等球队所属的著名职业足球联
 c6df61074f044c9d	6x1	夜之蝶	m:quiz_sports_message:d4a35b79
 2f648b4b63b0d4c9	8x1	罐装妖怪	m:quiz_sports_message:d4b10b17
 12e609c3888d29f4	2x1	10胜	m:quiz_sports_message:d4c737bc
-64126be3853067a4	6x1	鹅妈妈	m:quiz_sports_message:d4d567d2
+64126be3853067a4	6x1	Mother Goose	m:quiz_sports_message:d4d567d2
 d19fb60b6ec24ced	30x1	下列哪个不是东京都的露营地？	m:quiz_sports_message:d4e894d1
 28d0b44202944ec5	18.5x1	读卖巨人的退役号码「14」属于谁？	m:quiz_sports_message:d4f4a49a
 d74a27baa8b80b8a	24.5x1	2003年女排世界杯的亚军是哪个国家？	m:quiz_sports_message:d5c25f29
@@ -4123,10 +4123,10 @@ eb770383c6f9c620	32.5x1	曾身披读卖巨人军退役号码之一「14号」的
 4fec73a436c4d445	22.5x1	东京马拉松每年大约在什么时候举行？	m:quiz_sports_message:d08b01ba
 58edb3f0b58a127b	9x1	丘比特谷	m:quiz_sports_message:d8b329de
 4ae7c7d90a533b3e	30x1	足球教练「阿尔贝托·扎切罗尼」出身于哪个国家？	m:quiz_sports_message:d8cc764a
-23cf7d8cc20865f5	53x1	2011年1月14日入选棒球名人堂的中日龙总教练落合博满，成为职业选手后首次获得的头衔是？	m:quiz_sports_message:d8df5fe3
+23cf7d8cc20865f5	53x1	2011年1月14日入选棒球名人堂的中日龙总教练落合博满，成为职业选手后第一次获得的头衔是？	m:quiz_sports_message:d8df5fe3
 8577cb4769c8307f	4x1	1月或2月	m:quiz_sports_message:d8e414f7
 a7f28256a9242384	6x1	掴殴BOBO	m:quiz_sports_message:d8ed4503
-f27737ae76171fa5	1.5x1	5度	m:quiz_sports_message:d8f824bc
+f27737ae76171fa5	1.5x1	5次	m:quiz_sports_message:d8f824bc
 96ad07ff1cb2d2fa	33x1	下列哪一届足球世界杯的冠军是「巴西」？	m:quiz_sports_message:d8f67652
 fd734f7a6c1b5d58	2.5x1	2连霸	m:quiz_sports_message:d9b03b96
 c1581e20293ccade	27.5x1	羽毛球运动中，用球拍互相击打的球用英语怎么说？	m:quiz_sports_message:d9c6c5f7
@@ -4223,7 +4223,7 @@ d3f32609328462e0	5x1	松川尚瑠辉	m:quiz_sports_message:d5236dd8
 c5b5f6eb138f8f51	38.5x1	中日龙的吉祥物「Doala」是以什么动物为原型的？	m:quiz_sports_message:d6389fdf
 ffd4b72b77f9588f	40.5x1	近铁野牛队极具破坏力的打线通称为○○打线。填入○○的词是？	m:quiz_sports_message:d6468b47
 db284cb9a30a21b2	8x1	1990年（第十四届）	m:quiz_sports_message:d6586f07
-0d793a32f3b01405	30.5x1	球队与球队之间互相交换选手叫什么？	m:quiz_sports_message:d7082c7a
+0d793a32f3b01405	30.5x1	球队与球队之间互换选手叫什么？	m:quiz_sports_message:d7082c7a
 2ea8cf7e21fce286	31.5x1	获得第21届新语·流行语大奖年度大奖的北岛康介名言是？	m:quiz_sports_message:d07089dc
 509c56e1ac0668c7	45.5x1	全国都道府县对抗初中排球大会在1987年（第1届）时，赛事名称叫什么？	m:quiz_sports_message:d7141c31
 bc64e114118e38cb	1.5x1	3代	m:quiz_sports_message:d7291f33
@@ -4306,7 +4306,7 @@ af54c4e145df1d4e	7x1	兰迪·巴斯	m:quiz_sports_message:dc9b41d6
 2e82e02101c03ce0	5x1	11月或12月	m:quiz_sports_message:dc11c4ca
 fd44c21cf13c8f15	4x1	米米CLUB	m:quiz_sports_message:dc31bc8f
 061ac7eba20c0c75	7x1	宫城体育场	m:quiz_sports_message:dc0394a4
-0bef576ef8c6732c	36.5x1	卡尔·刘易斯在奥运会上拿过金牌的项目是以下哪一个?	m:quiz_sports_message:dc410af8
+0bef576ef8c6732c	36.5x1	卡尔·刘易斯在奥运会上拿过金牌的项目是以下哪一个？	m:quiz_sports_message:dc410af8
 42a7873da3f43d01	25.5x1	1948年获得泽村荣治奖的是下列哪位？	m:quiz_sports_message:dc485b0c
 cbaab9f8180100c6	41.5x1	「箱根驿传」中，各校派出王牌争锋、一直被称为「花之●●」的区间是？	m:quiz_sports_message:dc546b47
 4e36d5edd23d1ab7	4x1	井冈弘树	m:quiz_sports_message:dc6039b1
@@ -4430,7 +4430,7 @@ cdf6525c5045720d	24.5x1	1950/06/28 读卖巨人达成完全比赛的投手是谁
 411e335ace175682	43x1	出身西东京、目前担任爱媛柑橘海盗教练的前棒球选手是？（截至2011年6月）	m:quiz_sports_message:e24fbaaa
 add3035400c6ac66	4x1	北别府学	m:quiz_sports_message:e26e89e3
 644bdd76ac7437e6	4x1	泳池毒	m:quiz_sports_message:e028c7bb
-2c9419837ef4e3cb	27.5x1	单板滑雪选手「なりた どうむ」用汉字怎么写？	m:quiz_sports_message:e29d1b7d
+2c9419837ef4e3cb	27.5x1	日本单板滑雪选手「なりた どうむ」（Narita Domu），在日语里用汉字怎么写？	m:quiz_sports_message:e29d1b7d
 fd34ea25232b781c	4x1	山田久志	m:quiz_sports_message:e30cd07e
 0df6341106a0ddbe	11x1	千叶市原	m:quiz_sports_message:e031d0e0
 e251d64f4f30e46c	23.5x1	哪个国家从事职业摔角需要执照？	m:quiz_sports_message:e35f714a
@@ -4572,7 +4572,7 @@ dad309341491e4d1	7x1	宝矿力Smart	m:quiz_sports_message:ed35c771
 035d33e4c251eb10	3x1	第70代	m:quiz_sports_message:ed79fbc2
 71491406f0406df3	36x1	下列之中「东北乐天金鹫」的吉祥物是哪个？	m:quiz_sports_message:ed84f978
 2de19923851c4da6	43x1	2010年FIFA世界杯G组中，除葡萄牙外还有哪支球队晋级淘汰赛？	m:quiz_sports_message:ed7068fc
-b3912c36ac34261e	54x1	格斗技中，擂台上1人站着、另1人躺着的状态，用2位格斗家的名字命名为「猪木・○○状态」？	m:quiz_sports_message:ed083472
+b3912c36ac34261e	54x1	格斗技中，擂台上1人站着、另1人躺着的状态，用2位格斗家的名字称为「猪木·○○状态」，○○是谁？	m:quiz_sports_message:ed083472
 cd145c9072ef3a4e	26x1	截至2010年4月，日本现役最年长的职业足球选手是谁？	m:quiz_sports_message:ed140439
 9c02ac600ebd60d1	30x1	20世纪最后一届FIFA世界杯在哪个国家举办？	m:quiz_sports_message:ed634155
 48d21f29fdf206ec	8x1	扬内·阿霍宁	m:quiz_sports_message:edd7584c
@@ -4636,7 +4636,7 @@ c8869acb40de413e	13.5x1	第65代横纲贵乃花的出身地是？	m:quiz_sports_
 fdf6565cdc40b88f	4x1	涌井秀章	m:quiz_sports_message:f4d40791
 b00f19eb11c1f2ac	6x1	鹿特丹	m:quiz_sports_message:f4f66915
 c9a08a2f2183a8fc	30.5x1	日本首位以高中生身份成为女子职业高尔夫球手的是谁？	m:quiz_sports_message:f5a9338a
-51e3ac21203d00e6	23.5x1	「Volleyball」用汉字表示是以下哪一个?	m:quiz_sports_message:f5b503c1
+51e3ac21203d00e6	23.5x1	「Volleyball」用汉字表示是以下哪一个？	m:quiz_sports_message:f5b503c1
 bdb61198f42402ab	30.5x1	石原都知事力争申办的东京奥运会，目标是在哪一年举办？	m:quiz_sports_message:f5ba1a23
 e96e9a3514cca1de	5x1	好好先生	m:quiz_sports_message:f5bc90ff
 9db5315960c4161c	50x1	「鹿特丹世乒赛 观赛+观光 花之荷兰·比利时之旅」旅行团赠送的礼物是什么？	m:quiz_sports_message:f5cd5f4f
@@ -4709,7 +4709,7 @@ ffa88a07427c549e	4x1	10支	m:quiz_sports_message:f458ca9b
 b724280eac28e2a6	8x1	Mount Racey滑雪场	m:quiz_sports_message:f591e799
 4a1ef7cde2aad62a	41x1	大相扑用语中，「两名力士在土俵上相对，摆出准备对冲的架势」叫什么？	m:quiz_sports_message:f631d7af
 44b2f9d6a0c8b636	41x1	ORICON STYLE调查的「2010年最喜欢的运动员排行榜（女性部门）」中，第1名是谁？	m:quiz_sports_message:f655bb6a
-660bcf599882223d	1.5x1	2度	m:quiz_sports_message:f739b019
+660bcf599882223d	1.5x1	2次	m:quiz_sports_message:f739b019
 d69409085658541e	9x1	Eddie Bauer	m:quiz_sports_message:f748bd63
 5700a198d067e469	10x1	白桦度假村滑雪场	m:quiz_sports_message:f772bd7b
 53d31c8eabc131f6	35.5x1	奥运会马拉松的距离统一为42.195公里，是从第◎届开始的？	m:quiz_sports_message:f797d15d

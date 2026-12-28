@@ -81,12 +81,12 @@ c4789cce1b700971	5x1	桑德斯	m:quiz_00038_02_message:2f6dff27
 a309229008f78496	10.5x1	须贺 乙莉的生日是？	m:quiz_00038_02_message:02f8b350
 f9cf39fd7394ead2	10x2	蛙坂 来弥的弟弟嵩也\n获得冠军的比赛是？	m:quiz_00038_02_message:2f38122b
 b80e28fd128bfc0b	2x1	帽子	m:quiz_00038_02_message:3a48a165
-7edee6d6856abbfc	5.5x1	罩裙/和	m:quiz_00038_02_message:3aaf1948
+7edee6d6856abbfc	5.5x1	塔布里耶/和	m:quiz_00038_02_message:3aaf1948
 5000471c06d6906b	15x3	和妮娜·卡莉宁娜一起\n进展到专用套装实践测试的\n另一位Actress是？	m:quiz_00038_02_message:3abe1501
 f90731cce38b7355	6x1	珍珠之路	m:quiz_00038_02_message:3b6d737f
 77c1bd1d86a12602	3x1	帮助别人	m:quiz_00038_02_message:3b635a0e
 2eabbfa51b861cd2	7x1	皇家卫队	m:quiz_00038_02_message:3b29923a
-94e524f0e7d4e4ce	4x1	莲花	m:quiz_00038_02_message:3bf613bb
+94e524f0e7d4e4ce	4x1	洛丘斯	m:quiz_00038_02_message:3bf613bb
 a237533e755b4bd3	7x1	みくらざあずき	m:quiz_00038_02_message:3c00b766
 6ce0cf3ab0d364c0	15.5x2	与琴村 朱音成套的连衣裙\n琴村 天音背后的蝴蝶结是什么颜色？	m:quiz_00038_02_message:3c53e7b9
 45ec085eab931e1b	6x1	波姆德泰尔	m:quiz_00038_02_message:03c24472
@@ -221,7 +221,7 @@ afd18fea279694ad	13.5x1	绀堂 地卫理讨厌的是？	m:quiz_00038_02_message:
 e36d59eda15bda0b	3x1	龙	m:quiz_00038_02_message:9a2cade5
 6edd22310f47f521	13x2	下落合 桃歌是\n哪里的偶像？	m:quiz_00038_02_message:9a966c66
 ad9e6b786eb30a33	9x1	江古田摇滚节	m:quiz_00038_02_message:9b01eb5d
-54434324c53529d9	9x1	Vice减肥法	m:quiz_00038_02_message:9b097fff
+54434324c53529d9	9x1	VICE减肥法	m:quiz_00038_02_message:9b097fff
 fff49a1d6113c45d	3x1	爬行动物	m:quiz_00038_02_message:9b07568e
 77a8bd5bbfea06b1	10x3	和好的蛋糕\n「茜」的秘密调味料是\n以下哪一个？	m:quiz_00038_02_message:9b540651
 0ccfdee6752ff4d7	13x2	万场 盟华经营的\n服装公司名称是？	m:quiz_00038_02_message:9bf1e2ea
@@ -413,7 +413,7 @@ fa1ecb71c696e4c1	14x3	武装一般分为４类\n近战、上身、下身\n还有
 3a9d0ee303452325	12x2	依城 惠理\n爱用的小包里装着什么？	m:quiz_00038_02_message:504b04a1
 657a9f0e2ca26079	6x1	不变的友情	m:quiz_00038_02_message:513d8664
 a95025a75db10bd9	6x1	告密偶像	m:quiz_00038_02_message:521a0b62
-6dd194c2570a8bd6	8x1	六月·THE·妈妈	m:quiz_00038_02_message:521cb6b1
+6dd194c2570a8bd6	8x1	睦月·THE·妈妈	m:quiz_00038_02_message:521cb6b1
 25e139e46790a9e3	12.5x2	自认是民间AEGiS的\n组织是？	m:quiz_00038_02_message:524fe66e
 8e6d50e7b191e830	2x1	袋装方便面	m:quiz_00038_02_message:537b383d
 f10592efe1965be0	13.5x3	百科 文嘉为了复兴成子坂\n想把谁打造成\n国民偶像？	m:quiz_00038_02_message:538d8c59
@@ -461,7 +461,7 @@ a044a4053f767ca1	7x1	成子坂钣金工业	m:quiz_00038_02_message:908b7c15
 6bba4784f5838b03	4x1	菲辛	m:quiz_00038_02_message:934df4ed
 bc13b52c1c883e07	15x2	下落合 桃歌爱用的帽子\n会让可爱程度如何变化？	m:quiz_00038_02_message:944de454
 95498c14c47d4cbd	10.5x1	大关 小结的生日是？	m:quiz_00038_02_message:958f8e63
-a7e6a5bb392eb259	5x1	枝叶纹	m:quiz_00038_02_message:959e822a
+a7e6a5bb392eb259	5x1	拉玛吉	m:quiz_00038_02_message:959e822a
 7839f84319b7b9a3	8.5x3	笼目 深沙希\n隶属于AEGiS的\n哪个部门？	m:quiz_00038_02_message:960b5a0d
 4ebe088dec0de2e0	3x1	护耳	m:quiz_00038_02_message:994fc1a6
 3c842254eaeb777f	6.5x1	雷神 五右卫门	m:quiz_00038_02_message:1004c1f9
@@ -476,7 +476,7 @@ bd3780e5024b7c54	13x2	二子玉 舞的\n腰带是以下哪种颜色？	m:quiz_00
 e49cf75fe3ac2a0e	3x1	猫耳	m:quiz_00038_02_message:2030fc67
 93690bb6c8ff8097	8x1	豚骨拉面	m:quiz_00038_02_message:2515af56
 92f94d8fe732e47c	9x2	以下人物中，父亲\n登场过的是？	m:quiz_00038_02_message:2548d6f8
-abdad3bd4ca64161	10x1	RH飞行员罩衫	m:quiz_00038_02_message:2580e6e3
+abdad3bd4ca64161	10x1	RH弗里加布鲁泽	m:quiz_00038_02_message:2580e6e3
 f436b1107756ade8	5x1	酸奶	m:quiz_00038_02_message:2699ef9a
 03b265017a1fd48d	9x1	都会.net的网购	m:quiz_00038_02_message:2719d93b
 503ea12d94fe8de5	7x1	粉色三文鱼	m:quiz_00038_02_message:3186d768
@@ -682,7 +682,7 @@ a8ee4af58c08a263	6x1	上海星区	m:quiz_00038_02_message:bbe47340
 34050811a38d026e	6x1	昭岛鲸鱼村	m:quiz_00038_02_message:bc1cfeec
 41c4e1655f59780d	3x1	建筑公司	m:quiz_00038_02_message:bc12d79d
 893b4e22da6ee4c7	6x1	近卫骑兵	m:quiz_00038_02_message:bc89b759
-14bfa8e3ec03c184	8x1	黑之花	m:quiz_00038_02_message:bc5636d8
+14bfa8e3ec03c184	8x1	芙勒诺瓦	m:quiz_00038_02_message:bc5636d8
 c1c4972419002d93	5x1	慢跑	m:quiz_00038_02_message:bcf56fb0
 2b237e33c5798fd5	15.5x1	仁纪藤 奏的专用套装名称是？	m:quiz_00038_02_message:bdc1b1e3
 b0aa318884a3864c	3x1	太阳系	m:quiz_00038_02_message:be5469c4
@@ -799,7 +799,7 @@ ef1b5854eec2d969	4x1	青天白日	m:quiz_00038_02_message:e44ac47b
 8f7fb3768ab04b40	3x1	４人组	m:quiz_00038_02_message:e84a2f07
 f73120c823034692	4x1	贵宾犬	m:quiz_00038_02_message:e202d278
 3378b4a42ebb98bb	9x3	大关 小结\n来成子坂之前\n任职的企业是？	m:quiz_00038_02_message:e288bef5
-78bc242273cd2138	4x1	藏青	m:quiz_00038_02_message:e0369db9
+78bc242273cd2138	4x1	藏青色	m:quiz_00038_02_message:e0369db9
 5e6ee3f446d93846	13.5x1	日向 琳的二哥的职业是？	m:quiz_00038_02_message:e502c2c1
 41c103601d17bee0	11x1	Actress集锦	m:quiz_00038_02_message:e588ae4c
 97d23d7382ad20a1	10x3	绀堂 地卫理的\n便服丝巾的颜色是\n以下哪一个？	m:quiz_00038_02_message:e661ae82

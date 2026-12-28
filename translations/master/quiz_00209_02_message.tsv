@@ -18,7 +18,7 @@ a18df9bb82dfa0be	15x4	巴斯克地区药剂师\n约瑟夫·格拉托研发的\n�
 c6911583a7f0b940	10x2	文豪海明威\n钟爱的鸡尾酒是？	m:quiz_00209_02_message:0f941dc3
 f851c013780ea180	3x1	检察官	m:quiz_00209_02_message:0ff9c963
 b6c8410980d87df2	4x1	おおっと	m:quiz_00209_02_message:1a3d92df
-fb98f32365481c6b	13x3	香气迷人的利口酒\n杏仁酒（Amaretto）中\n使用的材料是？	m:quiz_00209_02_message:1ab7fe52
+fb98f32365481c6b	13x3	香气迷人的利口酒\n「Amaretto」中使用的材料是？	m:quiz_00209_02_message:1ab7fe52
 90f1ff85655e4dc9	8x1	橙汁	m:quiz_00209_02_message:1ae2135e
 364f4d54c221b2b4	10x1	石榴糖浆	m:quiz_00209_02_message:1b207969
 e1512a56d210fce2	13x3	国外在圣诞节期间\n常喝的、类似奶昔的酒是？	m:quiz_00209_02_message:1b759465
@@ -47,9 +47,9 @@ dc55229d10dfe3ba	6x1	手摇钻	m:quiz_00209_02_message:2d5c52f4
 f9bfa1baeb2c505f	3x1	卢卡	m:quiz_00209_02_message:2ea45e73
 5fbbf93e30bbd4dc	4x1	葡萄酒肚	m:quiz_00209_02_message:2fb9b5c5
 7229ed6575f53199	1x1	百	m:quiz_00209_02_message:2fb12167
-d0b3b2db345b0531	16x3	在加拿大某家酒店能喝到的\n鸡尾酒「酸脚趾」\n杯子里放了什么？	m:quiz_00209_02_message:2fec58c9
+d0b3b2db345b0531	16x3	在加拿大某家酒店能喝到的\n鸡尾酒「Sourtoe」杯子里\n放了什么？	m:quiz_00209_02_message:2fec58c9
 59479267512fb939	16x1	发酵后过滤会改变颜色	m:quiz_00209_02_message:3a7dee79
-fcb4967ba6d0efd1	16x1	龙舌兰酒的原料是以下哪个？	m:quiz_00209_02_message:3a280375
+fcb4967ba6d0efd1	16x1	特基拉酒（Tequila）的原料是以下哪个？	m:quiz_00209_02_message:3a280375
 48fbd2b352e21e2d	10x2	日本酒是\n以什么为原料的酒？	m:quiz_00209_02_message:03accf13
 4f1aa9e2b75ebd29	4x1	荞麦籽	m:quiz_00209_02_message:3b6005cf
 98242c4e7cb492de	2x1	稻穗	m:quiz_00209_02_message:3bbf844e
@@ -61,7 +61,7 @@ f452fe0339b89c22	7x1	金瑞奇	m:quiz_00209_02_message:3c0dc1d6
 093309c25c1ebba2	15x2	日本首次开始正式\n酿造啤酒是在什么时代？	m:quiz_00209_02_message:3d45c76c
 0a33aa2e25e73482	11x1	喝了就会被击倒	m:quiz_00209_02_message:3d102a60
 0975be65ea928ae4	1x1	风	m:quiz_00209_02_message:3dcfabe1
-6738cebdcdc4b645	5x1	飘球	m:quiz_00209_02_message:3e37a766
+6738cebdcdc4b645	5x1	铃鼓球	m:quiz_00209_02_message:3e37a766
 ae3a0cbd9d6c48e7	5x1	香槟	m:quiz_00209_02_message:3ede363a
 78601a56911eb1ea	2x1	10月	m:quiz_00209_02_message:03f9221f
 a45587081a120a7e	5x1	杏仁酒	m:quiz_00209_02_message:4a1f8e54
@@ -101,7 +101,7 @@ eec5b96ffe25eb57	11x3	在西班牙提供简餐和酒的\n店叫做「バル」\n
 c8e594c7a3e09e69	3x1	结账	m:quiz_00209_02_message:5fd3414a
 3b29b6224ee72e5b	7x1	艺伎潘趣	m:quiz_00209_02_message:6a88e7d1
 9a49132539c51c4e	6x1	Shekarashika	m:quiz_00209_02_message:6a807373
-2c73e7da73c285a0	14x4	印度淡色艾尔啤酒\n在大航海时代为了防腐\n大量使用了某种原材料\n这种原材料是？	m:quiz_00209_02_message:6add0add
+2c73e7da73c285a0	14x4	印度淡色艾尔（India Pale Ale）\n在大航海时代为了防腐\n大量使用了某种原材料，\n这种原材料是？	m:quiz_00209_02_message:6add0add
 eed42305b8e79c2a	15x3	制作威士忌兑水\n或鸡尾酒时会发生的现象\n是哪个？	m:quiz_00209_02_message:6b1f60ea
 b5f7b7abd2ca1418	5x1	牧羊犬	m:quiz_00209_02_message:6b4a8de6
 c11bc2d1891fc0a6	4x1	法国	m:quiz_00209_02_message:6b950c67
@@ -161,7 +161,7 @@ c9afea357cb951ff	11x3	诞生于工业革命时期的\n干金酒\n别名是〇〇
 385ae3921d3061a5	3x1	右撇子	m:quiz_00209_02_message:9af073a5
 86198cc276e6559b	11x1	血腥队长	m:quiz_00209_02_message:09b1df60
 779ba4d0f8f36181	12x3	把河豚或鲷鱼的鱼鳍烤过后\n放进热酒里喝，就是「鳍酒」\n「鳍」怎么读？	m:quiz_00209_02_message:9b67f49e
-0cddebb09349ce94	1x1	柿子	m:quiz_00209_02_message:9b321992
+0cddebb09349ce94	1x1	柿树	m:quiz_00209_02_message:9b321992
 c829e96cac531529	2x1	大麦	m:quiz_00209_02_message:9bed9813
 e4a8759957748aa9	14x3	关于酒也有一句谚语\n与「甜食是另一个胃」意思相近\n这句谚语是？	m:quiz_00209_02_message:9c0a3087
 5aab0250d73c1b19	7x1	大米被削去的比例	m:quiz_00209_02_message:9c5fdd8b
@@ -186,7 +186,7 @@ b1be1c4c4a90f80a	14x2	以下哪个不属于\n威士忌木桶的尺寸种类？	m
 ccf5da31292af136	14x2	麦卡伦熟成时使用的木桶\n是以下哪一种？	m:quiz_00209_02_message:014f95f1
 5a7a202b69916aa9	4x1	疟疾	m:quiz_00209_02_message:15f365f9
 2b7f387d40ccc5b0	4x1	Bombay	m:quiz_00209_02_message:17c72a38
-af2f296584c9ae9a	9x1	锅炉厂	m:quiz_00209_02_message:17f78736
+af2f296584c9ae9a	9x1	锅炉工	m:quiz_00209_02_message:17f78736
 5c6e10b79082acbf	6x1	躲避球	m:quiz_00209_02_message:17ff1394
 74764b7fff184c44	3x1	律师	m:quiz_00209_02_message:18ee6533
 fe04d7385e28a9f0	6x1	击倒	m:quiz_00209_02_message:19c59e58
@@ -216,7 +216,7 @@ f2094d7632ae823d	13x3	以威士忌为基酒的鸡尾酒\n「Rusty Nail」\n翻�
 9c2a666861f7c644	1x1	亿	m:quiz_00209_02_message:38a68d37
 91b8eab1279608b7	10x1	酿馅橄榄	m:quiz_00209_02_message:39b3f223
 a9a82e3f1aff7f76	3x1	辣油	m:quiz_00209_02_message:39bddb52
-81ac105866de86c9	4x1	蛇	m:quiz_00209_02_message:40b85fa4
+81ac105866de86c9	4x1	Snake	m:quiz_00209_02_message:40b85fa4
 798d4607fb99323f	6x1	松阪牛	m:quiz_00209_02_message:41a5b412
 cca0e8eee18b2c0e	7x1	腌卷心菜	m:quiz_00209_02_message:41ad20b0
 783c02d69f7165ec	16x3	调酒师调制鸡尾酒时\n拿在手里沙沙摇晃的工具\n叫什么？	m:quiz_00209_02_message:41f0591e
@@ -239,9 +239,9 @@ f5969c5851ba6011	11x1	拿破仑·波拿巴	m:quiz_00209_02_message:055e1893
 9c5a112d1cbc6a17	15x3	在日本被酱油取代\n而衰落的调味料「煎酒」\n是怎么做的？	m:quiz_00209_02_message:55f66895
 45a72270ae8ec25f	8x1	油炸卷心菜	m:quiz_00209_02_message:56ba8ce0
 943e237b16ab8313	7x1	蓝色珊瑚礁	m:quiz_00209_02_message:57a1da85
-1f00e9daeb9a73d8	7x1	马颈	m:quiz_00209_02_message:57aff3f4
+1f00e9daeb9a73d8	7x1	Horse's Neck	m:quiz_00209_02_message:57aff3f4
 1870316ee19a48dd	4x1	八盐折	m:quiz_00209_02_message:58b611f1
-9a1474d968efc280	4x1	咖啡师	m:quiz_00209_02_message:58be8553
+9a1474d968efc280	4x1	Barista	m:quiz_00209_02_message:58be8553
 3cc8d65a56e17c47	12x2	艾尔啤酒和\n拉格啤酒的区别是？	m:quiz_00209_02_message:58eb685f
 39068be1877b6e7d	5x1	Highball	m:quiz_00209_02_message:60c01aae
 07bd726e4a27718b	3x1	Kiln	m:quiz_00209_02_message:60f0b7a0
@@ -256,7 +256,7 @@ f6be3cb908875ee3	4x1	织田信长	m:quiz_00209_02_message:69a143a6
 8f68d6ad5fb511fa	3x1	锋利的钉子	m:quiz_00209_02_message:69af6ad7
 96b64cbee91a83c3	4x1	订婚戒指	m:quiz_00209_02_message:70b45b96
 63969c84e31a971f	6x1	教母	m:quiz_00209_02_message:70ba72e7
-4ddef9aefb5b20b9	15x3	令众多画家着迷的利口酒\n苦艾酒（Absinthe）\n它使用的材料是？	m:quiz_00209_02_message:73c63b9c
+4ddef9aefb5b20b9	15x3	令众多画家着迷的利口酒\n「Absinthe」，它使用的材料是？	m:quiz_00209_02_message:73c63b9c
 d8d4e417f5d0e1c7	15x4	大吟酿酒和吟酿酒\n以精米步合来区分\n那么要归为大吟酿\n精米步合须在百分之多少以下？	m:quiz_00209_02_message:74abff85
 7291f0a4efd5237c	8x1	红粉佳人	m:quiz_00209_02_message:075afa5c
 33f75cef92b56a99	7x1	冰咖啡	m:quiz_00209_02_message:75e3f93f
@@ -310,7 +310,7 @@ b53400d33840412e	9x1	甜菜泥	m:quiz_00209_02_message:227b348e
 2eab21aa060e7b84	7x1	红月亮	m:quiz_00209_02_message:300b9779
 6edf98a7ff0020c3	7x1	九镐	m:quiz_00209_02_message:300d2aaa
 643fa8aae81ab2f4	15x2	鸡尾酒「樱花」的创作者\n是以下哪位人物？	m:quiz_00209_02_message:319aad91
-e51911e25ac4e31b	6x1	抛接法	m:quiz_00209_02_message:0326a39e
+e51911e25ac4e31b	6x1	Throwing	m:quiz_00209_02_message:0326a39e
 cf34d5fc6861ca8f	2x1	绿茶	m:quiz_00209_02_message:332aa7ac
 d6ce578fb099ccf1	7x1	番茄汁	m:quiz_00209_02_message:356c98de
 960c790c834d612a	5x1	Ponchos	m:quiz_00209_02_message:367d0505
@@ -328,11 +328,11 @@ f1c33ce7f2ef7cf3	3x1	角打	m:quiz_00209_02_message:481b6c9b
 aa6b0f4720d9001c	1x1	山	m:quiz_00209_02_message:502ba6b1
 0b22fbdc11d7a375	13x3	使用野生酵母的\n传统啤酒兰比克\n它的味道有什么特征？	m:quiz_00209_02_message:529bac8c
 856ed04871eedd17	3x1	甜菜	m:quiz_00209_02_message:530c2bb7
-51f7bad241549100	5x1	水煮蛋	m:quiz_00209_02_message:557c0418
+51f7bad241549100	5x1	Yudetamago	m:quiz_00209_02_message:557c0418
 62bf611a59f4191a	10x1	十月节	m:quiz_00209_02_message:566d99c3
 94ea560542a2c7ba	2x1	金币	m:quiz_00209_02_message:597cef64
 9d7562dbb4611452	4x1	Blanco	m:quiz_00209_02_message:601f9b2f
-4127fd1f9179a026	16x4	以源自意大利的球类运动命名\n用杏仁利口酒、\n橙汁和苏打水\n调制的鸡尾酒是？	m:quiz_00209_02_message:616fa439
+4127fd1f9179a026	16x4	以源自意大利的球类运动命名，\n用杏仁利口酒、\n橙汁和苏打水\n调制的鸡尾酒是？	m:quiz_00209_02_message:616fa439
 2a631ba4f6970e58	2x1	大正	m:quiz_00209_02_message:621dc433
 6b34636ba15a0e7e	1x1	虫子	m:quiz_00209_02_message:645bfb41
 d3a0f6722dedef5f	3x1	冰雹	m:quiz_00209_02_message:648cee62
@@ -374,22 +374,22 @@ a08960ddbdae41cd	14x2	老式居酒屋的门口\n挂着的灯笼是什么颜色�
 64acbb56320a9a9a	12x1	名称都来自产地的地名	m:quiz_00209_02_message:5304bf15
 6cf4b86fd6e065c6	9x2	威士忌的分类中\n不存在的是？	m:quiz_00209_02_message:5359c6bb
 b828983a89eef21c	9x1	会让人拉肚子的劣质酒	m:quiz_00209_02_message:5461efae
-b6405d4b169b1602	1x1	大米	m:quiz_00209_02_message:05568c31
+b6405d4b169b1602	1x1	米	m:quiz_00209_02_message:05568c31
 039d2f9a72d2dae1	6x1	柠檬沙瓦	m:quiz_00209_02_message:5778e6d7
 35ffa7145af14cd3	11x1	配着金酒喝	m:quiz_00209_02_message:05890db0
-c32dcc06d878dcce	4x1	漂浮	m:quiz_00209_02_message:6027a283
+c32dcc06d878dcce	4x1	Float	m:quiz_00209_02_message:6027a283
 0e946a99809ae128	7x1	黑加仑瑞奇	m:quiz_00209_02_message:6795e71b
 82be0905b0d58aac	3x1	哈吉斯	m:quiz_00209_02_message:6946fb8b
 38136a9bbbb9270a	3x1	日本酒	m:quiz_00209_02_message:7251bca7
 ab6faf29feadb52f	6x1	沙沙摇	m:quiz_00209_02_message:7393d690
-0de695d8bedda928	13x2	由单一蒸馏厂酿造的\n威士忌是以下哪一种？	m:quiz_00209_02_message:7648a567
+0de695d8bedda928	13x2	只用自家蒸馏厂所产原酒的\n威士忌是以下哪种？	m:quiz_00209_02_message:7648a567
 22198c9d92a5cc06	3x1	内华达	m:quiz_00209_02_message:7904aa6e
 4457047b8af1aa55	8x1	沙漠风暴	m:quiz_00209_02_message:8334c365
 c7d262c5ebfd035a	2x1	结核病	m:quiz_00209_02_message:8544ecca
 6ff018193a3988ca	3x1	消防员	m:quiz_00209_02_message:8859ec00
 28361cb18fbe0cdf	6x1	红太阳	m:quiz_00209_02_message:8974aab8
 d68781da71a09ce8	3x1	罗马	m:quiz_00209_02_message:10756fa0
-b47b40f739088b03	3x1	搅拌法	m:quiz_00209_02_message:14310fce
+b47b40f739088b03	3x1	Stir	m:quiz_00209_02_message:14310fce
 82d1fe96b09aacf3	5x1	Spirits	m:quiz_00209_02_message:24038f83
 bfa4e7d366079b4a	6x1	Mariage	m:quiz_00209_02_message:26076d4c
 2ae43fda5f3ea45f	15x3	诞生于巴黎，名称源自\n法军采用的M1897　75mm\n野战炮的鸡尾酒是？	m:quiz_00209_02_message:28819cd0
@@ -402,7 +402,7 @@ fddd7da3c2bdffd2	9x1	花式调酒	m:quiz_00209_02_message:37687a11
 74d512548c8eb6c1	6x1	普施咖啡	m:quiz_00209_02_message:63363f58
 3f4fef61dfb92e87	3x1	架子鼓	m:quiz_00209_02_message:66578d2c
 fa7278e08ea6a6d5	10x1	查尔特勒修道院	m:quiz_00209_02_message:67725f36
-00882bc0238730e1	6x1	一滴水	m:quiz_00209_02_message:77300ed3
+00882bc0238730e1	6x1	One Drop	m:quiz_00209_02_message:77300ed3
 855f1c2ed7097acb	16x3	由岩仓具视的欧美使节团带回\n并献给明治天皇的\n威士忌是？	m:quiz_00209_02_message:78932d55
 8a3be61ba2c6c444	3x1	摩纳哥	m:quiz_00209_02_message:87400e05
 e3026e03f660be0f	7x1	地掷球	m:quiz_00209_02_message:87489aa7
@@ -420,11 +420,11 @@ e2021746d1ee73b8	13x1	几岁以后才能喝酒？	m:quiz_00209_02_message:543402
 1254ccb31e0c475c	4x1	金合欢	m:quiz_00209_02_message:574662a8
 c590b223d98e3f05	2x1	成年	m:quiz_00209_02_message:586104d2
 ad064740eb976d32	4x1	美国	m:quiz_00209_02_message:688491bc
-e72fa4e35ce96e84	4x1	医生	m:quiz_00209_02_message:717631a1
+e72fa4e35ce96e84	4x1	Doctor	m:quiz_00209_02_message:717631a1
 5193abf44604813b	15x4	据说起源于油田工人\n用螺丝刀搅拌橙汁和伏特加\n来喝的鸡尾酒是？	m:quiz_00209_02_message:720451ab
 592213abcb22e0cc	14x3	已成为秋季风物诗的葡萄酒\n博若莱新酒的解禁日是\n几月的第3个星期四？	m:quiz_00209_02_message:756995b2
 2293022877286ae0	7x1	两杯同时喝	m:quiz_00209_02_message:822928d3
-037e9a07fea89fbf	3x1	军鼓法	m:quiz_00209_02_message:848686fd
+037e9a07fea89fbf	3x1	Snare	m:quiz_00209_02_message:848686fd
 7baeb39c1d3fde25	13x4	像龙舌兰日出这样\n利用液体的比重\n在杯中做出分层的\n鸡尾酒统称是？	m:quiz_00209_02_message:851101c6
 c98dc07cebecba68	9x1	兑和麦芽	m:quiz_00209_02_message:877837a9
 5f935f520cba2c00	9x1	白俄罗斯	m:quiz_00209_02_message:894407b6
@@ -486,7 +486,7 @@ f73ed770276a80ca	2x1	医院	m:quiz_00209_02_message:ac6d5dc6
 bfd8848d8412a225	7x1	流感	m:quiz_00209_02_message:ac8c5838
 d24015fc25b2e159	14x4	意大利某画家雇了一位女性\n作圣母玛利亚湿壁画的模特\n并与她坠入爱河，\n她送给画家的利口酒是？	m:quiz_00209_02_message:ac38b0ca
 1ef678b232f9c8b6	7x1	咸狗	m:quiz_00209_02_message:ac65c964
-e8d57fd5c87a14db	4x1	混合法	m:quiz_00209_02_message:ad4e320f
+e8d57fd5c87a14db	4x1	Blend	m:quiz_00209_02_message:ad4e320f
 5621e9b67db94fba	14x1	在拳击庆功宴上调制的	m:quiz_00209_02_message:ada7a353
 76cf44ce6bd98701	2x1	吉吉	m:quiz_00209_02_message:adaf37f1
 9a1e1c16db2386b0	16x4	发源于古巴哈瓦那的著名鸡尾酒\n用蒸馏酒加入砂糖、青柠\n和薄荷混合而成的\n是哪一款？	m:quiz_00209_02_message:adfadafd
@@ -552,7 +552,7 @@ c521d23d3660fc94	6x1	卡尔瓦多斯	m:quiz_00209_02_message:c9c3f2f5
 906e9b29308a24c5	8x1	锈钉	m:quiz_00209_02_message:c9c54f26
 9f05e8ebf6242ff3	3x1	人的脚趾	m:quiz_00209_02_message:c9cb6657
 91d84322d440f167	2x1	きも	m:quiz_00209_02_message:c43ff7c1
-52336f05eec6412e	16x2	名为「公牛子弹」的\n鸡尾酒使用的材料是哪个？	m:quiz_00209_02_message:c68ffdfc
+52336f05eec6412e	16x2	名为「Bullshot」的\n鸡尾酒使用的材料是哪个？	m:quiz_00209_02_message:c68ffdfc
 410c097c21e5aa7f	15x4	在西班牙与葡萄酒和\n啤酒一起享用的\n把食材放在小块面包上\n用签子固定的料理叫什么？	m:quiz_00209_02_message:c74d97cb
 2d5f39c2c481172e	4x1	用拳头打	m:quiz_00209_02_message:c075bede
 1150275d27a0ff4d	16x3	金酒、伏特加、朗姆酒等\n调制鸡尾酒不可或缺的蒸馏基酒\n统称为什么？	m:quiz_00209_02_message:c224b11d
@@ -561,7 +561,7 @@ c521d23d3660fc94	6x1	卡尔瓦多斯	m:quiz_00209_02_message:c9c3f2f5
 123fbc965483676e	15x3	原是法语中结婚的意思\n指葡萄酒与料理\n非常相配的词是？	m:quiz_00209_02_message:c02053d2
 7f9abbcde8baf13f	4x1	蜂蜜	m:quiz_00209_02_message:c2715c11
 654c21c58e12e977	3x1	米烧酒	m:quiz_00209_02_message:c5140caa
-0462541c889a6941	8x1	直颈	m:quiz_00209_02_message:c7187ac7
+0462541c889a6941	8x1	Straight Neck	m:quiz_00209_02_message:c7187ac7
 9febb0f6665c0d3f	4x1	侍酒师	m:quiz_00209_02_message:c8090c60
 5582310a3f7c12d1	8x2	酒为〇药之长\n〇里填什么数字？	m:quiz_00209_02_message:c9961ff9
 2e26ae8a6db0fbd6	2x1	冷水	m:quiz_00209_02_message:c29059ef
@@ -583,7 +583,7 @@ d8fda9aa79275fd9	2x1	酱油	m:quiz_00209_02_message:cbc7103a
 1da5124c9c321b7b	14x3	以下哪款鸡尾酒\n用摇和法调制后\n名字就会改变？	m:quiz_00209_02_message:cd3d5318
 8bdb45ebfd69bdfc	2x1	煤炭	m:quiz_00209_02_message:cd68be14
 5a8f4bca519ba4c9	3x1	杨贵妃	m:quiz_00209_02_message:cdb73f95
-d3bb287dd3857373	3x1	碎冰	m:quiz_00209_02_message:ce4f3312
+d3bb287dd3857373	3x1	Mist	m:quiz_00209_02_message:ce4f3312
 1744d54cdce978ef	5x1	法兰西75	m:quiz_00209_02_message:cea6a24e
 2d283173d57a66b2	3x1	Chai	m:quiz_00209_02_message:cea88b3f
 d246eab31d05ece5	2x1	干杯	m:quiz_00209_02_message:cf64c879
@@ -632,7 +632,7 @@ fcb0eb076bd5134b	10x1	新加坡司令	m:quiz_00209_02_message:dce6acb7
 41aad5b577d24b3a	1x1	骨头	m:quiz_00209_02_message:dd24c680
 44e10a4595431875	3x1	马奶	m:quiz_00209_02_message:ddcd57dc
 9e8f30e5fc931908	2x1	子弹	m:quiz_00209_02_message:dedcca07
-76d5d36d847b0079	5x1	士兵	m:quiz_00209_02_message:df1ea030
+76d5d36d847b0079	5x1	Soldier	m:quiz_00209_02_message:df1ea030
 3763f09b3438a11c	14x2	鸡尾酒中使用的橄榄是\n以下哪一个？	m:quiz_00209_02_message:df94ccbd
 91f3fda6423754b9	3x1	三十岁	m:quiz_00209_02_message:dfc121b1
 a61c115ef96e9b14	9x1	特拉普会修道院	m:quiz_00209_02_message:e0d27a55
@@ -662,7 +662,7 @@ f16810861901afe2	2x1	白甜米酒	m:quiz_00209_02_message:e4499bba
 aaa30056b9be4226	5x1	Chesto	m:quiz_00209_02_message:e7603fcd
 1586b087d7d2f820	5x1	红眼	m:quiz_00209_02_message:e56260d1
 2dbe49fb86598e6c	16x2	从图坦卡蒙法老陪葬的壶中\n检测出的酒是哪种？	m:quiz_00209_02_message:e61000db
-57034061301db803	7x1	等量兑水	m:quiz_00209_02_message:e78787e0
+57034061301db803	7x1	Twice Up	m:quiz_00209_02_message:e78787e0
 40014b166d974a4b	15x3	相传某位伟人也爱喝\n皇家咖啡\n这位伟人是？	m:quiz_00209_02_message:e379260d
 b7b18c67c9e43fcf	3x1	帝	m:quiz_00209_02_message:e964367e
 7ca42e598e8b1dd5	11x1	让冰更容易融化	m:quiz_00209_02_message:e7580661
@@ -679,7 +679,7 @@ d9a95cba0ded9816	16x4	江户时代木匠、矿工持凿的手\n称「ノミ手�
 ccbbcabfc82d47b9	7x1	火箭飞拳	m:quiz_00209_02_message:ed28c2b2
 3c00723a5a8538b0	12x3	英国啤酒\n「Oyster Stout」中\n加入了什么的提取物？	m:quiz_00209_02_message:eda2ae3f
 9794ea7e0bebb7e2	4x1	えんがわ	m:quiz_00209_02_message:edf74333
-450635ab23a95bb1	8x1	碎颈	m:quiz_00209_02_message:eed0ce35
+450635ab23a95bb1	8x1	Neck Breaker	m:quiz_00209_02_message:eed0ce35
 c91520906f378677	9x1	十一月节	m:quiz_00209_02_message:ef12a402
 c74a4265b46f29ea	8x1	Extra Anejo	m:quiz_00209_02_message:f0a8121c
 c77c8948171bc415	14x2	将啤酒和威士忌\n混在一起的鸡尾酒是？	m:quiz_00209_02_message:f1d0b9a8

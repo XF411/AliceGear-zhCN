@@ -59,7 +59,7 @@ e9634bb2d0a3d727	7x1	碱性洗涤剂	m:quiz_00680_02_message:7be75696
 e582d2d0d77c639f	4x1	遥远的宇宙	m:quiz_00680_02_message:7d767cc7
 e12aa9df4139bd57	5x1	填补微小划痕	m:quiz_00680_02_message:7e6f75be
 d1e861dd81879679	16x2	光泽、半光泽、消光\n这些涂装面的变化因何而起？	m:quiz_00680_02_message:7ff8f285
-55f08fc1e036a0d5	14x3	喷笔利用从？？送来的\n压缩空气喷涂\n涂料。　？？是什么？	m:quiz_00680_02_message:8c46ee09
+55f08fc1e036a0d5	14x3	喷笔利用从？？送来的高压气体\n喷涂涂料。　？？是什么？	m:quiz_00680_02_message:8c46ee09
 3560118e057b24b5	5x1	透明涂料	m:quiz_00680_02_message:8dd9fd90
 ce65b1a1c7a06065	2x1	握力	m:quiz_00680_02_message:8dd16932
 724c5b3677cb4450	3x1	川口站	m:quiz_00680_02_message:8e17e1ca
@@ -72,7 +72,7 @@ b75952348263993a	4x1	东川口站	m:quiz_00680_02_message:09b7c4a9
 19b2b43f7bc46d48	11x1	品红色加少量青色	m:quiz_00680_02_message:9c5f7b91
 9e69799edc99edd8	7x1	为了让量翻倍	m:quiz_00680_02_message:9eb20802
 9ef98a0cf56a881d	9x1	1000号更细	m:quiz_00680_02_message:9eba9ca0
-0b3218ffdc1a6796	13x2	稀释剂等的种类中出现的\n「流平」是什么意思？	m:quiz_00680_02_message:9f2d1b9b
+0b3218ffdc1a6796	13x2	稀释剂等的种类中出现的\n「Leveling」是什么意思？	m:quiz_00680_02_message:9f2d1b9b
 5cafe886b632206f	8x1	平衡表	m:quiz_00680_02_message:9f99f369
 59938694bc2dab29	10x1	用硝基漆形成漆膜	m:quiz_00680_02_message:10acf5e8
 0af4e65c34ecd4a0	13x2	对GaiaNotes的涂料瓶\n不推荐的行为是哪一个？	m:quiz_00680_02_message:11e4f352
@@ -87,7 +87,7 @@ f401defa81f7ae71	8x1	消光黑	m:quiz_00680_02_message:22a2aec6
 9a8c4ea3e3fa5fb4	4x1	明亮的绿色	m:quiz_00680_02_message:25cf6adf
 70d822e9df4f9f21	7x1	调压阀	m:quiz_00680_02_message:26e6cea8
 5de6687964734526	7x1	为了涂得均匀	m:quiz_00680_02_message:27cd35c3
-1ed586adabd2e188	6x1	拖延剂	m:quiz_00680_02_message:28ea53b9
+1ed586adabd2e188	6x1	Okuraseru	m:quiz_00680_02_message:28ea53b9
 52fb1cda8e8f747d	16x3	关于颜料类涂料和染料涂料的\n一般说明，以下哪一项\n是错误的？	m:quiz_00680_02_message:29a25503
 3d4e6173e94cd6bf	15x2	消光涂装能抑制光泽的\n原理是？	m:quiz_00680_02_message:30b96442
 fb6f6258001e9706	8x1	感觉挺不错的东西	m:quiz_00680_02_message:31f162f8
@@ -200,7 +200,7 @@ afbc85ea3cdf371d	4x1	黄色加红色	m:quiz_00680_02_message:ac846a80
 ad0140dc57dcd1de	11x2	绿色和红色混合后\n会变成什么颜色？	m:quiz_00680_02_message:ad1b7919
 1d930671637a4633	4x1	变成水	m:quiz_00680_02_message:ae691913
 e7dd66967b47caaf	13x3	硝基漆漆膜强韧、干燥快\n日语叫『ラッカー』\n其词源是以下哪一个？	m:quiz_00680_02_message:aeddf1e1
-b52a719388aeb061	5x1	返还剂	m:quiz_00680_02_message:af4a76da
+b52a719388aeb061	5x1	Returner	m:quiz_00680_02_message:af4a76da
 d4865ed67530d805	5x1	水彩颜料	m:quiz_00680_02_message:af95f75b
 d9f01a19a8559c8e	14x3	使用喷笔时，涂装\n发白的白化现象\n一般原因是什么？	m:quiz_00680_02_message:b0ab04b9
 176838f7d55e6657	6x1	格斗家	m:quiz_00680_02_message:b1e30203
@@ -214,7 +214,7 @@ b765c6a573944061	7x1	自古以来的仪式	m:quiz_00680_02_message:b68ec61a
 744c1db69e1f96ce	7x1	纯白色	m:quiz_00680_02_message:b21527f5
 536af647fd7b077a	15x2	Magenta（M）和Yellow（Y）\n混合后会变成什么颜色？	m:quiz_00680_02_message:b4004858
 57bf8b553cad907b	16x2	古代颜料Umber\n相当于现代的什么颜色？	m:quiz_00680_02_message:ba3c7847
-245172086cc02d8b	15x2	蓝色涂料群青\n使用的材料是哪个？	m:quiz_00680_02_message:badbc06a
+245172086cc02d8b	15x2	蓝色涂料「Ultramarine Blue」\n使用的材料是哪个？	m:quiz_00680_02_message:badbc06a
 72dc3f8ae5ba1c4c	7x1	增强显色	m:quiz_00680_02_message:bb4c4751
 a63b3e54d2c6ae69	3x1	黑色加红色	m:quiz_00680_02_message:bb93c6d0
 1758b90ede2587b4	4x1	白色	m:quiz_00680_02_message:bcc63b65
@@ -223,7 +223,7 @@ a45d8e765cf976f4	13x2	想让紫色显色漂亮时\n理想的底色是哪个？	m
 4ae81e4a013e30c1	16x3	GaiaNotes发售的\n模型涂料Gaia Color\n首批发售了多少种颜色？	m:quiz_00680_02_message:be708c8b
 8dd711813a652ca5	10x1	不施加张力	m:quiz_00680_02_message:bec46479
 9f3426a86e47a0ba	11x1	棱镜蓝黑	m:quiz_00680_02_message:bfe70bb0
-9ded9a531fed74f5	13x3	使用喷笔时\n用来调整到合适压力的\n器材叫什么？	m:quiz_00680_02_message:c0c1f036
+9ded9a531fed74f5	13x3	使用喷笔时，\n用来把压力控制在合适程度的\n器材叫什么？	m:quiz_00680_02_message:c0c1f036
 b00290a31aece1ec	9x1	重新喷涂光泽漆	m:quiz_00680_02_message:c5f5af4e
 fc5b11092a5d837e	5x1	表现生物	m:quiz_00680_02_message:c6e43295
 beac7998d90a0e1a	13x2	荧光透明涂料\n长期保存后会怎样？	m:quiz_00680_02_message:c7ac342f

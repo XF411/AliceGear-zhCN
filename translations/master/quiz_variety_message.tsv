@@ -49,7 +49,7 @@ d320e2906386f08f	4x1	卡姆果	m:quiz_variety_message:0b2717b5
 b709366b46f7f051	2x1	生姜	m:quiz_variety_message:0b3628dd
 c92088c22b0c0bf7	11x1	厚木白白·烤肥肠	m:quiz_variety_message:0b10188e
 dcfa30ae961a3542	5x1	希洛维亚山	m:quiz_variety_message:0ba845b8
-1f5dc6df5b82d12f	29.5x1	围在脖子或衣领周围、在前方打结的带状或绳状布料叫什么？	m:quiz_variety_message:0bb376e9
+1f5dc6df5b82d12f	29.5x1	围在脖颈处、在前方打结的长条状或细绳状布料叫什么？	m:quiz_variety_message:0bb376e9
 58625f39e7cc38ae	2x1	糖果	m:quiz_variety_message:0bbebb00
 1441225f7b644c07	6x1	古兰经法典	m:quiz_variety_message:0bc4f14f
 6245a557cc2dbdea	3x1	JR四国	m:quiz_variety_message:0bc9fe6c
@@ -71,7 +71,7 @@ d66a907b43950b65	26x1	传统工艺品「若狭涂」产自哪里？	m:quiz_varie
 4f080f27c2fcb1bf	6x1	事项提醒	m:quiz_variety_message:0c45ca4e
 468fde5a4fdfb281	8x1	特别食谱	m:quiz_variety_message:0c54f526
 5f1b091ec5690c35	5x1	迷你百家乐	m:quiz_variety_message:0c73bcb2
-3db5244bf7a42577	34.5x1	「交流·故乡·清新银行。」这是哪里的宣传语？	m:quiz_variety_message:0c166b7a
+3db5244bf7a42577	34.5x1	「交流·故乡·Fresh Bank。」这是哪里的宣传语？	m:quiz_variety_message:0c166b7a
 2f7b6b0d7b952ecb	39.5x1	富士电视台总部位于河田町的时代，作为节目来信地址而为人熟知的邮局是？	m:quiz_variety_message:0c390add
 32680f8b17c97cb8	49.5x1	配备了能让婴儿车立着收进行李厢的「婴儿车固定配件」的是哪款车？	m:quiz_variety_message:0c527ffa
 c0ceccd670258884	6x1	大江户电波塔	m:quiz_variety_message:0c734cb3
@@ -95,7 +95,7 @@ a4a76a504a2390aa	8x1	Rice Boiler	m:quiz_variety_message:0cd941eb
 874dcce883cfead6	26x1	汉字「毛象」的正确含义是哪一个？	m:quiz_variety_message:0d1cd8c7
 adea26a0d0a52930	16.5x1	下列哪个是资生堂旗下的品牌？	m:quiz_variety_message:0d3ae894
 3a962b23b4a5f9fc	4x1	阿梅莉亚	m:quiz_variety_message:0d3ba398
-f61a923ec5808a93	8x1	东北·上信越地区	m:quiz_variety_message:0d4f79f3
+f61a923ec5808a93	8x1	东北·上信越地方	m:quiz_variety_message:0d4f79f3
 b4de9b0e8171d18f	45.5x1	下列搭载Android的智能手机中，哪一款不是「Docomo」推出的？（截至2010年12月）	m:quiz_variety_message:0d8c2586
 522a16de62b4f008	21.5x1	下列哪一种不属于「火山岩」？	m:quiz_variety_message:0d9f0c2f
 7dac8717815da881	40.5x1	佳能数码相机「IXY DIGITAL」的首款机型是哪一年上市的？	m:quiz_variety_message:0d78b402
@@ -113,7 +113,7 @@ c6d6c18ffe1fdeef	8x1	Piraffin Pack	m:quiz_variety_message:0d638753
 ef0f208fc953a45b	30x1	「南海滩茅崎」的纵深和宽度是下列哪一项？	m:quiz_variety_message:0dd4014d
 f3ed7fcaa06120a1	46x1	在Twitter上添加其他用户，使其发布的内容显示在自己的时间线上，这种操作叫什么？	m:quiz_variety_message:0de84943
 bf962f6f1e5750e6	19.5x1	蒸馏酒「梅斯卡尔」是哪个国家的酒？	m:quiz_variety_message:0df47908
-a25e107c1a3d866f	47.5x1	化妆时，让颜色差异或浓淡形成的边界逐渐过渡变化的手法是下列哪一种？	m:quiz_variety_message:0dfb60ea
+a25e107c1a3d866f	47.5x1	化妆时，让颜色差异或浓淡形成的边界一点一点柔和过渡的手法是下列哪一种？	m:quiz_variety_message:0dfb60ea
 a68424f3313fc7de	30.5x1	下列肯德基餐点中，热量最高的是哪个？	m:quiz_variety_message:0e1bd841
 212b97d59cfd7c29	5x1	Piichan	m:quiz_variety_message:0e4dae64
 2b2355cd10a7215c	4x1	大鹏药品	m:quiz_variety_message:0e4e3163
@@ -305,7 +305,7 @@ e14f2911e83751ea	4x1	18,000发	m:quiz_variety_message:1daa96fc
 e4ebc7822f450c13	8.5x1	马克·S·赫德	m:quiz_variety_message:1dc6220b
 871f50fdc983763e	4x1	协调君	m:quiz_variety_message:1dcd653e
 58a997594e1ddb1c	5x1	Jirolist	m:quiz_variety_message:1dcefa39
-98371c5ce7745cfa	26.5x1	姜汁汽水最早是在下列哪家店出售的？	m:quiz_variety_message:1dd5c968
+98371c5ce7745cfa	26.5x1	姜汁汽水最早是在下列哪种地方出售的？	m:quiz_variety_message:1dd5c968
 e8239e7e84bcddda	6x1	裹身线	m:quiz_variety_message:1dd23a73
 a9edeb19a602d5d3	13x1	驻波现象	m:quiz_variety_message:1dd15575
 b88f6eaf3df9fb2e	5x1	乾先生	m:quiz_variety_message:1dd47265
@@ -352,7 +352,7 @@ c36ac14f464cc367	11x1	Air Conditioner	m:quiz_variety_message:1f8d9371
 9900e9fa8623acc2	3x1	魔法罐	m:quiz_variety_message:1f9ebad8
 379a9917d58558f6	6x1	1960年代后半期	m:quiz_variety_message:1f18b921
 297f81a7759c3768	16.5x1	以下哪个温泉地不属于加贺温泉乡？	m:quiz_variety_message:1f25ba23
-c70c17e84816dded	46x1	1986年2月凭《情人节之吻》单飞出道的小猫俱乐部成员是谁?	m:quiz_variety_message:1f41d6e6
+c70c17e84816dded	46x1	1986年2月凭《情人节之吻》单飞出道的小猫俱乐部成员是谁？	m:quiz_variety_message:1f41d6e6
 6e3e167d8f430122	11x1	剪式交叉	m:quiz_variety_message:1f60e5af
 f043f9e9f1087810	26.5x1	生产并销售纸尿裤「妈咪宝贝」的是哪家？	m:quiz_variety_message:1f398a68
 100fd90c4db8bffc	3x1	绫子	m:quiz_variety_message:1f733c07
@@ -428,7 +428,7 @@ a0519fca013f6f23	25.5x1	网络服务「ToDoMail」是什么样的服务？	m:qui
 6623550541f83b86	45x1	日内瓦万国宫前的广场上有一件作品『断椅』，作者是下列哪一位？	m:quiz_variety_message:2c4e5635
 d9b3521fbc4f5423	7.5x1	VIP支援通行证	m:quiz_variety_message:2c6f657c
 41b35b30fe2a44be	6x1	国王靴	m:quiz_variety_message:2c9dbcee
-62d3f250457d3e31	6x1	延期偿付	m:quiz_variety_message:2c19a9d6
+62d3f250457d3e31	6x1	Moratorium	m:quiz_variety_message:2c19a9d6
 06b92bc21df56272	32.5x1	仅在Ameba Pigg中通用的点数叫什么？（截至2010年12月）	m:quiz_variety_message:2c103ae8
 43e9f40b076c32c4	44.5x1	使用硬水酿造，由发酵强劲的短期酒醪酿成，酸度较高的辛口酒叫什么？	m:quiz_variety_message:2c414fd7
 58c26c6bf7851795	27x1	下列公司中，哪一家没有运营新干线？（截至2011年3月）	m:quiz_variety_message:2c677f84
@@ -550,13 +550,13 @@ b114ecc502b85bbc	4x1	大桥俊夫	m:quiz_variety_message:2ffd4faa
 2dbcb44d098ce9df	5x1	候选清单	m:quiz_variety_message:3a3a7b10
 5ba79c77ed070098	4x1	Gruppo	m:quiz_variety_message:03a4cf2b
 5e9107d3d2d3a340	3x1	洁面乳	m:quiz_variety_message:3a6db638
-172113089b8deddd	48x1	用气压过低的轮胎高速行驶时，轮胎接地面后方变形成波浪状的现象叫什么？	m:quiz_variety_message:3a7fd49d
+172113089b8deddd	48x1	用气压过低的轮胎高速行驶时，轮胎接地面后方变形、变得高低起伏的现象叫什么？	m:quiz_variety_message:3a7fd49d
 ca83ca87b367d4e9	41.5x1	华族令废除后，子爵、旧地主、旧财阀等逐渐没落为平民，指代这些人的流行语是什么？	m:quiz_variety_message:3a8b4519
 d01153673d4e837c	21.5x1	开发出世界首款家用一体式冰箱的人物是？	m:quiz_variety_message:3a8d0d0f
 1bc1147bc80dd3d4	48.5x1	以「Sweets+」为品牌名销售甜点的便利店是哪家？（截至2011年5月）	m:quiz_variety_message:3a12e9ac
 1fc3d23ace689830	26x1	（截至2012年1月）以下哪个是由两名女性组成的搞笑组合？	m:quiz_variety_message:3a28e9b4
 b176559ea6eaccda	5x1	扎拉布星人	m:quiz_variety_message:3a33dae5
-e7291ae55baf8f4a	41x1	FooMoo网站上协助举办聚餐的免费服务叫什么？（截至2010年9月）	m:quiz_variety_message:3a63e4d6
+e7291ae55baf8f4a	41x1	FooMoo网站上帮忙组织聚餐的免费服务叫什么？（截至2010年9月）	m:quiz_variety_message:3a63e4d6
 8549566819377831	29x1	史密森尼博物馆的门票是多少钱？（截至2010年8月）	m:quiz_variety_message:3a65acc0
 5cad14b23c8c0257	4x1	狩野英孝	m:quiz_variety_message:3a151ab7
 daf32270472443c5	4x1	脊	m:quiz_variety_message:3a217a8a
@@ -586,7 +586,7 @@ d1b8350710db6096	14.5x1	长冈祭是哪个县的祭典？	m:quiz_variety_message
 a952e6237a26a743	35.5x1	以下哪个是《闪电十一人》中真实存在的角色？	m:quiz_variety_message:3b4f6738
 b5b3933c14608246	7x1	圣玛丽亚号	m:quiz_variety_message:3b9f12e4
 1d57c8b40454916a	3x1	手腕爪	m:quiz_variety_message:3b16f8fe
-fa7609486e6d9fd1	6x1	紫色管式	m:quiz_variety_message:03b80f61
+fa7609486e6d9fd1	6x1	帕普尔管式	m:quiz_variety_message:03b80f61
 4a7091f6bfc7ec9e	19.5x1	下列哪一个不是法国的美术馆？	m:quiz_variety_message:3b81f6a4
 78a34a5c76ec0ea3	25.5x1	江户时代被称为「长虫」的是以下哪种？	m:quiz_variety_message:3b373bb6
 13fa5a17762550e8	16x1	由市川准执导的村上春树作品是哪一部？	m:quiz_variety_message:3b492f2e
@@ -759,7 +759,7 @@ fb1f226ac07d7860	6x1	Pepe Jeans	m:quiz_variety_message:4a8a067b
 9db43e19baab883a	10x1	Bird Computer	m:quiz_variety_message:4a20fb22
 985e28d76580bc8a	4x1	塞内加尔	m:quiz_variety_message:4a42dff1
 e08e5e9daddd6313	11x1	克里斯蒂安·拉克鲁瓦	m:quiz_variety_message:4a53e099
-2663a1241b0a8061	9x1	南十字龙	m:quiz_variety_message:4a55a88f
+2663a1241b0a8061	9x1	Staurikosaurus	m:quiz_variety_message:4a55a88f
 3120bec54c9edbb8	2x1	炖煮	m:quiz_variety_message:4a325b4d
 6bf215a73fc3d7b5	3x1	汤之川	m:quiz_variety_message:4a508f9f
 7b381476fb1dcfef	29.5x1	无叶风扇Air Multiplier是在哪一年发布的？	m:quiz_variety_message:4a781d23
@@ -787,7 +787,7 @@ b704ac04a9e5a8ea	9x1	MD Golden Dry	m:quiz_variety_message:4adafa82
 c8e2792053090d39	2x1	21点	m:quiz_variety_message:4b1d47a4
 c8b805e4dbd1bb40	43x1	在Twitter上，让其他用户的投稿显示在自己的时间线上，这种操作叫什么？	m:quiz_variety_message:4b2cc243
 639ba7592b30156b	19.5x1	管辖东京台场的警察署的正式名称是？	m:quiz_variety_message:4b5dcf39
-ad56ebbbaaeddc76	7x1	沙丘车	m:quiz_variety_message:4b6e5c1f
+ad56ebbbaaeddc76	7x1	Dune Buggy	m:quiz_variety_message:4b6e5c1f
 464445693cce8453	3x1	不治屋	m:quiz_variety_message:4b7cfc70
 083c20634f871262	4.5x1	2001年7月	m:quiz_variety_message:4b7f6377
 21107d4aac7102f0	4x1	浏览器炸弹	m:quiz_variety_message:4b8ed5e3
@@ -843,7 +843,7 @@ d2c562a39a883b8d	7x1	点播日	m:quiz_variety_message:4c08df33
 c027a7f8e4e853f6	5x1	曲Pita	m:quiz_variety_message:04c12301
 c88ec2deeeacdd06	45.5x1	2010年3月12日，往返于上野站与金泽站之间的卧铺特快列车停运。该列车叫什么？	m:quiz_variety_message:4c41065a
 b277db00cf054184	3x1	第97	m:quiz_variety_message:4c113869
-8e9cb364d713533f	3x1	碱水	m:quiz_variety_message:4c982272
+8e9cb364d713533f	3x1	枧水	m:quiz_variety_message:4c982272
 5657b5ec014f4d97	17x1	谁被称为日本铁道之父？	m:quiz_variety_message:4ca0f661
 6e0f5eb54327b82c	50x1	花语为「不要忘记我」，托尔斯泰去世时孩子们在他墓前播撒的是什么花？	m:quiz_variety_message:4ca6be77
 59144ca4932e989c	7x1	Aqua Square	m:quiz_variety_message:4ca8ec99
@@ -853,7 +853,7 @@ c0522086f4f0e3be	5x1	鸭嘴兽	m:quiz_variety_message:4cbe1221
 3ac956fb6ba13ce8	24x1	乐天金鹫队在2009年度赛季的联赛排名是？	m:quiz_variety_message:4cc49aa4
 537c6f44ed3020e1	30x1	面向手机的SNS门户网站「梦宝谷Town」的运营公司是哪家？	m:quiz_variety_message:4cd7b30d
 5a3c042df5fae3e5	8x1	札幌雷祭	m:quiz_variety_message:4cdfa9f5
-a4ee16e0b06b3e1c	4x1	Moba元	m:quiz_variety_message:4ce311fa
+a4ee16e0b06b3e1c	4x1	Moba Yen	m:quiz_variety_message:4ce311fa
 49a71a83d4df0686	3.5x1	4月19日	m:quiz_variety_message:4ce559ec
 688e7dd10912f52a	7x1	红毛猩猩	m:quiz_variety_message:4ce4202b
 6823a1fd9366c7e4	2x1	八户	m:quiz_variety_message:4cea400e
@@ -980,7 +980,7 @@ d25fa68bacba8c04	7x1	Dashbomo	m:quiz_variety_message:5a277b11
 3cd3b567aeda846d	24.5x1	专门绘制列车运行图的人，在日本俗称什么？	m:quiz_variety_message:05a02751
 055124c4ae765b4b	4x1	Miruto	m:quiz_variety_message:5a4317d4
 71d480b226dc4a2c	3x1	水立方	m:quiz_variety_message:5a5460aa
-0df0157036e60a7f	21.5x1	用土豆酿造的酒是以下哪一个?	m:quiz_variety_message:5a7084f2
+0df0157036e60a7f	21.5x1	用土豆酿造的酒是以下哪一个？	m:quiz_variety_message:5a7084f2
 8e393bd66129a8d0	3.5x1	8月24日	m:quiz_variety_message:5a7917cc
 c88c57b59c602998	2x1	生气	m:quiz_variety_message:5a652787
 375e6aa3903c5f1a	26x1	下列哪条铁路不经过冈山县？（截至2011年4月）	m:quiz_variety_message:5a841576
@@ -1031,7 +1031,7 @@ ec86776c51d8253a	4x1	纪势本线	m:quiz_variety_message:5c0a7810
 5a303624c25609ca	32x1	推出可用电脑控制的USB风扇「一台扇风」的是哪家厂商？	m:quiz_variety_message:5c1ea2a2
 79616da209a67df7	21x1	车型「Revue」是哪家厂商的产品？	m:quiz_variety_message:5c2bbb58
 e8c7a59699f0c5d6	24.5x1	富士电视台网站内的游戏专区叫什么？	m:quiz_variety_message:5c4fd79d
-0846c54bb070dbb2	6x1	心泵	m:quiz_variety_message:5c5bfd2e
+0846c54bb070dbb2	6x1	Heart Pump	m:quiz_variety_message:5c5bfd2e
 e64640d085ebfaf1	4x1	方言日	m:quiz_variety_message:5c5c3cfe
 9b2f9be0477547b2	3x1	唐唐锅	m:quiz_variety_message:5c9fa241
 1cc9df08413c396f	4x1	动物学家	m:quiz_variety_message:5c16b85a
@@ -1123,7 +1123,7 @@ f071cb4cd5e71009	3x1	冷藏扇	m:quiz_variety_message:5ea46786
 f119a46d52cc912b	16.5x1	时尚用语「Fur」是什么？	m:quiz_variety_message:5ee1c80b
 34bc6bfb2b87ec01	3x1	敞开风	m:quiz_variety_message:5ee85b35
 a53708e40bf63270	30.5x1	推出摩托车「Skywave 250」的是哪家厂商？	m:quiz_variety_message:5ee7801d
-801b3a8afa0262ca	48x1	观众参与型问答大赛「横越美国Ultra Quiz」的第1届是哪一年播出的？	m:quiz_variety_message:5ef4a9b4
+801b3a8afa0262ca	48x1	观众参与型问答大赛「横穿美国超级问答」的第1届是哪一年播出的？	m:quiz_variety_message:5ef4a9b4
 5e0bd9c6863f7df3	41.5x1	马塞尔·布劳耶设计的「瓦西里椅」，是为谁设计的？	m:quiz_variety_message:5efdf840
 b17e703a5573a6bf	5x1	大概半岛	m:quiz_variety_message:5f0c0151
 9ba7d76c79981a05	4x1	赫革摩涅	m:quiz_variety_message:5f1b762f
@@ -1140,13 +1140,13 @@ d5d403f7f81ec4b7	42.5x1	在问答网站「Quiz研」的「列表」中，一个�
 07d0e2a4ed0825d9	16.5x1	德意志博物馆位于德国的哪里？	m:quiz_variety_message:5f47cef9
 f7ab084922016686	3x1	第48	m:quiz_variety_message:5f88e468
 d75aaa08eecbc823	7x1	Tarte Tatin	m:quiz_variety_message:5f91f333
-e091fe6548347ff7	8x1	钠灯	m:quiz_variety_message:5f93e5f2
+e091fe6548347ff7	8x1	Sodium Lamp	m:quiz_variety_message:5f93e5f2
 5b857d6a190dfc54	4x1	祖谷温泉	m:quiz_variety_message:5f94d423
 c00824aa2dc0771a	6x1	Shelfy	m:quiz_variety_message:5f146fcd
 7ab9c39d0a7ee2e4	8x1	白鹤酒造株式会社	m:quiz_variety_message:05f190a4
 db7d35c60ab308ac	4x1	二角进食法	m:quiz_variety_message:5f613c60
 d6a781ddac5f246c	7x1	经营爵士咖啡馆	m:quiz_variety_message:5f632aa1
-a798397035f721af	4x1	头发拉直	m:quiz_variety_message:5f745ddf
+a798397035f721af	4x1	Hair Straightening	m:quiz_variety_message:5f745ddf
 17a4f72552825328	3x1	安山岩	m:quiz_variety_message:05f01962
 0da77460d43cf884	2x1	佛法	m:quiz_variety_message:5f7952fc
 308c115be98cc700	9x1	网络拍卖	m:quiz_variety_message:5f026174
@@ -1159,7 +1159,7 @@ e5271080a7810b20	44x1	朝日电视台系节目《世界的车窗》由谁担任�
 c5ddaa95a1c4e57d	4x1	蜜蜂	m:quiz_variety_message:05fad791
 f302e1bdccc86aef	16.5x1	日本第一本写真周刊是下列哪一本？	m:quiz_variety_message:5faf6f36
 c4b09534b7fea1f0	11x1	迷你蛋糕 巧克力豆	m:quiz_variety_message:05fc9f87
-37cf325b62ed61cc	23.5x1	以下蔬菜中，哪一种属于辣椒的品种？	m:quiz_variety_message:5fc41a11
+37cf325b62ed61cc	23.5x1	以下蔬菜中，哪一种属于「唐辛子」（七味粉里的辣味原料）的品种？	m:quiz_variety_message:5fc41a11
 16ec8c1153d5cacb	42x1	运营Mobage Town的DeNA株式会社社长叫什么名字？（截至2010年6月）	m:quiz_variety_message:5fcb03f3
 c01930183f31bddf	25.5x1	「美国自然历史博物馆」位于美国的哪座城市？	m:quiz_variety_message:5fcd4be5
 7edaaced80b75042	5x1	高级成衣	m:quiz_variety_message:5fd5e7b3
@@ -1255,7 +1255,7 @@ f2ad60457cbaf7d6	9x1	哥斯拉vs碧奥兰蒂	m:quiz_variety_message:6c937cc3
 a0f348bb8ca4f066	49.5x1	隅田川烟花大会当天，首都高速6号向岛线从傍晚到几点左右会全线封闭？	m:quiz_variety_message:6cb3c64c
 a0e66e7f36b2a1ef	12.5x1	下列哪一个不是狗的品种？	m:quiz_variety_message:6ccb9ac2
 372e292977124509	21.5x1	Hot Pepper北海道「旭川」版是何年何月创刊的？	m:quiz_variety_message:6cd1e29f
-cb7409ee298da1e5	22.5x1	可在梦宝谷Town内使用的虚拟货币叫什么？	m:quiz_variety_message:6cd7aa89
+cb7409ee298da1e5	22.5x1	可在Mobage Town内使用的虚拟货币叫什么？	m:quiz_variety_message:6cd7aa89
 7c67dee3de357c1c	12x1	托马斯·奇彭代尔	m:quiz_variety_message:6cde39b7
 34a49bcad86baa6b	5x1	Natchan	m:quiz_variety_message:6ce5b069
 d24c1bc332031178	4x1	冬之大地	m:quiz_variety_message:6ceaa98b
@@ -1319,7 +1319,7 @@ efa553ec339fa239	3x1	轻车辆	m:quiz_variety_message:6e89b886
 ae14ea210505cf99	3x1	马鲛鱼	m:quiz_variety_message:6e41610c
 63b44aaadfecff46	5x1	Hi-Line	m:quiz_variety_message:6e67515f
 ca1c3f578ecfc7ac	5x1	三撇旁	m:quiz_variety_message:6e587657
-8e15be2c55e45fff	13x1	系上牵引绳进行运动	m:quiz_variety_message:6ea9c0c3
+8e15be2c55e45fff	13x1	系上绳子进行运动	m:quiz_variety_message:6ea9c0c3
 25b13044116fabad	6x1	ほうくまえき	m:quiz_variety_message:6ebeb7bd
 f3ed2fe5046c6cc6	4x1	12月28日	m:quiz_variety_message:6ec87b17
 5136a7b4c8851731	12x1	和自己一模一样的虚拟形象	m:quiz_variety_message:6ecdac06
@@ -1328,7 +1328,7 @@ f505c267127d4019	5x1	等离子式	m:quiz_variety_message:6ed5c29a
 7c653e29074be193	10x1	天鹅座的天津四	m:quiz_variety_message:6edba2bf
 0b1c1c26a964e5c7	29x1	「nepia GENKI」的包装上使用的角色是哪个？	m:quiz_variety_message:6ee9485e
 5fcf0e39ed65f32a	49.5x1	从中世纪到近代，西欧各城市的工商业者结成的各种行业公会叫什么？	m:quiz_variety_message:6ef57815
-0cc654fd178028e7	36.5x1	从发根附近开始，给部分头发染上与原发不同颜色的染发手法叫什么？	m:quiz_variety_message:6f2b2269
+0cc654fd178028e7	36.5x1	从发根附近开始，给部分头发加入与原发不同颜色的美发手法叫什么？	m:quiz_variety_message:6f2b2269
 7e631bec7f437100	4x1	1960年前后	m:quiz_variety_message:06f2cef5
 a42fadc29edefb8d	7x1	牙科医师纪念日	m:quiz_variety_message:6f4bd2b1
 961b783db7071250	25.5x1	Good food Good Life.这是哪家的广告语？	m:quiz_variety_message:6f4f4eac
@@ -1450,7 +1450,7 @@ fadffdfce11c7943	2x1	山上	m:quiz_variety_message:7d4b2f4a
 c6dafe727797b733	7x1	蓝色夏威夷	m:quiz_variety_message:7d4ef85b
 7030de6548d2497e	6.5x1	SKY TIME 柚子	m:quiz_variety_message:7d6d1f19
 6843c31ee1561312	35x1	前大相扑力士「KONISHIKI」出身于美国夏威夷州的哪座岛？	m:quiz_variety_message:7d9e8d87
-5c347b38647b6d1c	4x1	八朔橘	m:quiz_variety_message:7d57ef00
+5c347b38647b6d1c	4x1	Hassaku	m:quiz_variety_message:7d57ef00
 ae9388f4a6c0d1fd	35.5x1	演唱旧国铁「好日子启程宣传活动」主题曲的歌手是？	m:quiz_variety_message:7d82bdcc
 8e4f6c7966bc9e96	13x1	音频有损压缩格式	m:quiz_variety_message:7d258d7c
 04ddc87ac13d1276	2x1	帐柜	m:quiz_variety_message:7d598f25
@@ -1505,7 +1505,7 @@ e48ea089d5c28495	6x1	拔刺地藏	m:quiz_variety_message:7ed33b6e
 2beed7a46e0b7012	4x1	Moomoo	m:quiz_variety_message:7edd5b4b
 04940061de7b6406	8x1	Motion Blur	m:quiz_variety_message:7ee9cb77
 a58fe278afc02f1b	19.5x1	Walkman首次发售是在哪一年？	m:quiz_variety_message:7ef2f826
-4ba4df926b3d2d54	5.5x1	仙客来？	m:quiz_variety_message:7f0b2904
+4ba4df926b3d2d54	5.5x1	仙客来	m:quiz_variety_message:7f0b2904
 937b61059b4185d5	37.5x1	费迪南·卡雷是哪一年开发出使用氨和水的吸收式冰箱的？	m:quiz_variety_message:7f4e8689
 397811aeeed5d103	7x1	幼儿用乘车装置	m:quiz_variety_message:7f7b5db9
 67c9052439a859b0	38x1	运营问答研Twitter BOT的公司叫什么？（截至2010年12月）	m:quiz_variety_message:7f52b6c2
@@ -1557,8 +1557,8 @@ e83928a50b7f442f	34.5x1	制造销售饮料「一（Hajime）茶织」的是以�
 062a36ca4c8bfdd7	3x1	Nakata	m:quiz_variety_message:08aeccf8
 7a4b19be687d875f	30.5x1	在《米其林指南京都·大阪2010》中获得三星的餐厅有几家？	m:quiz_variety_message:8aefb12f
 aacda92bd9b52a1e	5x1	加德满都	m:quiz_variety_message:8af4727f
-966b29f16fef1c92	42.5x1	日本电视台播出的《横越美国Ultra Quiz》中，没有当过决赛地点的是哪里？	m:quiz_variety_message:8af38164
-b5b3cab579a3d39a	40x1	用来在纸或布上压出虚线状记号、形似小齿轮的裁缝工具是？（截至2011年6月）	m:quiz_variety_message:8b0beb4b
+966b29f16fef1c92	42.5x1	日本电视台播出的《横穿美国超级问答》中，没有当过决赛地点的是哪里？	m:quiz_variety_message:8af38164
+b5b3cab579a3d39a	40x1	用来在纸或布上压出一排小点作记号、形似带齿小圆盘的裁缝工具是？（截至2011年6月）	m:quiz_variety_message:8b0beb4b
 f5190456586871cd	4x1	博多南站	m:quiz_variety_message:8b0c1850
 c6c09965686e39d2	5x1	饭勺爷	m:quiz_variety_message:8b0ce851
 268bcb476c91c408	16x1	《101忠狗》主角的犬种是？	m:quiz_variety_message:8b2ddb18
@@ -1647,7 +1647,7 @@ a3e38b702ab63d81	4x1	日本火腿	m:quiz_variety_message:8d211b51
 5e0b2b010df2c65d	32.5x1	生药「牵牛子」是把什么植物的种子晒干制成的？	m:quiz_variety_message:8d827536
 ce4e514f9ec245c1	4x1	Smile	m:quiz_variety_message:8d994667
 2f1ee9b84eeb4eff	3x1	古尔特	m:quiz_variety_message:8dadd65b
-4dbba189326714e4	5x1	金酒青柠	m:quiz_variety_message:8dbaa125
+4dbba189326714e4	5x1	金青柠	m:quiz_variety_message:8dbaa125
 fe2ebe8a0387f94d	5x1	超值岛	m:quiz_variety_message:8dc7dabb
 70b62e8d3427d21e	36.5x1	日清鸡汤拉面1袋（JAN码4902105001103）的建议零售价是多少？（2009年9月）	m:quiz_variety_message:8dc029a0
 a5b33b596120857d	3x1	大黑屋	m:quiz_variety_message:8dd58ad5
@@ -1664,7 +1664,7 @@ d461cb21412956c0	41x1	2003年推出世界首款蓝光光盘录像机BDZ-S77的�
 1afdc0ffbf3a6692	24x1	「职业棒球夜场纪念日」是几月几日的纪念日？	m:quiz_variety_message:8dfa29b8
 fc2eab53845ecb94	21x1	用英语表示温泉时，除了spa还可以用什么？	m:quiz_variety_message:8e00e94e
 409d53ccbc327b06	5x1	廷布	m:quiz_variety_message:8e01a242
-1ba722405dbdf31b	23.5x1	舞台化妆用的油性膏状白粉叫什么？	m:quiz_variety_message:8e1a9113
+1ba722405dbdf31b	23.5x1	舞台化妆用的、以脂类为基底的膏状白粉叫什么？	m:quiz_variety_message:8e1a9113
 f7447868ae1fe5e3	4.5x1	2006年3月	m:quiz_variety_message:8e1d9209
 c74a319a8a8b493c	4.5x1	约470万人	m:quiz_variety_message:8e3b525b
 6052f98a24d62750	4x1	Bad系	m:quiz_variety_message:8e3ba25a
@@ -1674,7 +1674,7 @@ ac00bba6a5754ad8	6x1	石川县加贺市	m:quiz_variety_message:8e5c5198
 c1e50a9d7a0c77b2	26x1	被视为「后印象派代表画家」的伟人是谁？	m:quiz_variety_message:8e6dd47f
 6df384b679b1eab1	4x1	Sequoia	m:quiz_variety_message:8e7c29dd
 3d0e9a26b77bc4e2	4.5x1	B-皮皮可	m:quiz_variety_message:08e7d75b
-ae105bb048d1424e	31x1	按照所利用的部位，以下哪种蔬菜属于「豆类」？	m:quiz_variety_message:8e7efdd6
+ae105bb048d1424e	31x1	按照所利用的部位，以下哪种蔬菜属于「荚果类」？	m:quiz_variety_message:8e7efdd6
 027e6d0d329b4b1f	26x1	网络服务「WriteWith」是什么样的服务？	m:quiz_variety_message:8e8a6c52
 292ba10fe340206a	34.5x1	婴儿时期使用的儿童安全座椅，有时也称为什么？	m:quiz_variety_message:8e09b8ba
 e40c3feb25e7a694	39.5x1	Cookpad网站（cookpad.com）是以下哪种主题的网站？	m:quiz_variety_message:8e44fdce
@@ -1685,13 +1685,13 @@ cc7596d26bdb4e48	4x1	次长课长	m:quiz_variety_message:8e83ff6c
 f1fa590b3ce41528	6x1	台湾拉面	m:quiz_variety_message:8e4629c5
 ace8b0e09077cea2	2x1	Epi	m:quiz_variety_message:8e276210
 b45226e61e7c0ca6	2x1	元年	m:quiz_variety_message:8ea8c01c
-e8b7a5450f8ba1ad	6x1	鼠龙	m:quiz_variety_message:8ea38729
+e8b7a5450f8ba1ad	6x1	Mussaurus	m:quiz_variety_message:8ea38729
 0a6adf6c52f5d366	11x1	涩谷的大根百货	m:quiz_variety_message:8eabaf1a
 34709237283f1d57	3x1	石垣山	m:quiz_variety_message:8eb1d747
 f87d1bd6a1d8e071	4x1	Grande	m:quiz_variety_message:08ec906e
 160650e64c94f06b	7x1	萨巴特循环	m:quiz_variety_message:8ecfc3df
 73591307df53d862	10x1	Mouse Computer	m:quiz_variety_message:8ed6d484
-1ea1458b5bd8fd08	40.5x1	在表示冷冻室性能的规定中，「三星级」的冷冻食品保存期限大约是几个月？	m:quiz_variety_message:8ee84881
+1ea1458b5bd8fd08	40.5x1	在表示冷冻室性能的规定中，「Three Star」的冷冻食品保存期限大约是几个月？	m:quiz_variety_message:8ee84881
 75869a34629108de	27x1	下列车型中，由日产汽车制造的是哪个？（截至2011年3月）	m:quiz_variety_message:8eee0097
 47fbda5147be39e8	7x1	我的宵待草	m:quiz_variety_message:8ef37bd0
 26d8ddfe4a5a0e4d	44x1	下列哪一项不属于日本烧烤协会推荐的烧烤三种神器？	m:quiz_variety_message:8ef478ca
@@ -1721,7 +1721,7 @@ b35dcb3e399cd269	8.5x1	岚中谁最年长？	m:quiz_variety_message:8f3612fd
 003dc7f6517751cc	5x1	卡仕达酱	m:quiz_variety_message:8f6094d9
 b01da32b17cac516	12x1	擅自群发广告邮件的人	m:quiz_variety_message:8f8443f2
 1dfff3e3c2140be0	40x1	肯尼迪总统在电视辩论时使用的「PP-501 The Chair（1949）」是谁的作品？	m:quiz_variety_message:8f8697f9
-70079387befa6f53	6x1	婴儿推车	m:quiz_variety_message:8f9873b9
+70079387befa6f53	6x1	Baby Buggy	m:quiz_variety_message:8f9873b9
 7e77461a7f5a8925	6x1	邮储银行	m:quiz_variety_message:8f41955b
 9d7f2b0aaa81ca0a	4x1	吾妻秀雄	m:quiz_variety_message:08f88816
 75a1307b87ade2d1	28.5x1	苹果公司推出的带有音乐播放功能的手机是？	m:quiz_variety_message:8f480665
@@ -1753,7 +1753,7 @@ a9a7604d66868376	9x1	天鹅湖啤酒	m:quiz_variety_message:9a3d93d1
 de23c9265e1556c8	27.5x1	被全世界关注的「推特王子」指的是谁？	m:quiz_variety_message:9a8c5dd9
 9803585520e364d7	20x1	2008年JKC登记数量最多的犬种是哪一种？	m:quiz_variety_message:9a26a080
 5ddbfe9473f3094d	10.5x1	acTVila Basic	m:quiz_variety_message:9a63ff0c
-740651dee293ca56	31x1	按照所利用的部位，以下哪种蔬菜属于「菌菇类」？	m:quiz_variety_message:9a78cc5d
+740651dee293ca56	31x1	按照所利用的部位，以下哪种蔬菜属于「菌类」？	m:quiz_variety_message:9a78cc5d
 a626c9501d9658e7	30.5x1	以下哪位是札幌啤酒的首任宣传女郎？	m:quiz_variety_message:9a0090d3
 59fa2a4f6f298aca	2x1	底面	m:quiz_variety_message:9a202a5c
 260ba0d585cf5434	4x1	追放兄弟	m:quiz_variety_message:9a328a33
@@ -1776,7 +1776,7 @@ ccb4d9344d624554	9x1	鸠谷盐味炒乌冬面	m:quiz_variety_message:9ad5321e
 6976af1ff0ba9884	4x1	ORBIS	m:quiz_variety_message:9ae1a222
 dc38693bc389e61e	39x1	以童装为主的服装厂商「familiar」，总部位于哪里？（截至2010年9月）	m:quiz_variety_message:9ae160e8
 1cb061353257643e	29.5x1	Yahoo!拍卖是公元哪一年在日本开始的？	m:quiz_variety_message:9ae8311c
-bb3a1421be1b6502	27.5x1	具有通过移动重心来前后摇晃的功能的椅子统称是？	m:quiz_variety_message:9aee790a
+bb3a1421be1b6502	27.5x1	具有通过移动重心来前后晃动的功能的椅子统称是？	m:quiz_variety_message:9aee790a
 cc28f4b592bfb727	32.5x1	化妆品厂商资生堂的品牌MAQuillAGE是哪一年发售的？	m:quiz_variety_message:9af24941
 f5daae21612a4082	32.5x1	横山光辉的漫画《三国志》文库版共有多少卷？（截至2010年12月）	m:quiz_variety_message:9b2a5b2b
 dd260c654e191491	41x1	每年7月31日至8月4日在青森县八户市举行的「八户三社大祭」中，「巡游」在哪一天？	m:quiz_variety_message:9b4e37ee
@@ -1787,7 +1787,7 @@ ca1857d692504c74	20.5x1	「活力！新鲜！」这是哪里的宣传语？	m:qu
 79dd0f6ba7e03d48	2.5x1	3个月	m:quiz_variety_message:9b9b6522
 8f56a936a23d4bbd	3x1	Trio	m:quiz_variety_message:9b9e4232
 b23a92ae650c2ff1	6x1	高级服饰店	m:quiz_variety_message:9b23c815
-05e00e912450dc2b	6x1	雾灯	m:quiz_variety_message:9b65ca54
+05e00e912450dc2b	6x1	Fog Lamp	m:quiz_variety_message:9b65ca54
 a4bb60e557571dde	7x1	Carte Tatin	m:quiz_variety_message:9b67dc95
 617085afa32b157e	1.5x1	9片	m:quiz_variety_message:9b69bcb0
 cc75049a86323744	4x1	七五三木	m:quiz_variety_message:9b87a568
@@ -1798,7 +1798,7 @@ e04860a6ffa5c193	7x1	虎皮鹦鹉	m:quiz_variety_message:9b38398e
 c589fa5508fc8f98	37.5x1	攻略网站nanapi的生活攻略，内容设定为多少分钟以内即可完成？	m:quiz_variety_message:09b79426
 c0fd89cde0e2d2cf	4x1	名岛启二	m:quiz_variety_message:9b89354c
 913c4c665c1774d0	27.5x1	「卡拉卡瓦」是夏威夷王国的第几代国王？	m:quiz_variety_message:9b302376
-596061289cbc805a	7x1	细波浪烫发	m:quiz_variety_message:9b827279
+596061289cbc805a	7x1	Sauvage Hair	m:quiz_variety_message:9b827279
 abc4a776a2ef62dd	6x1	一杆进洞	m:quiz_variety_message:9b875569
 60efeadbec679bf8	12x1	经营网吧	m:quiz_variety_message:9b950507
 69bbdf849f859f48	45.5x1	意大利厂商Kartell的塑料家具之一「Componibili」，设计师是？	m:quiz_variety_message:9ba69621
@@ -1819,7 +1819,7 @@ de88530d29e1aabf	23x1	以下哪种鸡尾酒是以朗姆酒为基酒的？	m:quiz
 baee787f5a335a3b	6x1	火大半岛	m:quiz_variety_message:9bfa2ef7
 7bcecec0da463a55	4.5x1	2009年5月	m:quiz_variety_message:9bff09e7
 38962c3e1a8b7229	2x1	坚固	m:quiz_variety_message:9bfff9e6
-fa84a4597d463bd2	10x1	头部软件株式会社	m:quiz_variety_message:9c0a188c
+fa84a4597d463bd2	10x1	头部Soft株式会社	m:quiz_variety_message:9c0a188c
 36716e023712ad41	4x1	黄条鰤	m:quiz_variety_message:9c0c509a
 4e7298e85871d4a1	6x1	Maclaren	m:quiz_variety_message:9c1b27e4
 d59fc26acd3e691d	5x1	汉米尔顿	m:quiz_variety_message:9c1d6ff2
@@ -1853,7 +1853,7 @@ c335371492331239	5x1	炸猪排三明治	m:quiz_variety_message:9cecd966
 af1e5ff537743139	12x1	请选出中国的首都	m:quiz_variety_message:9ced626b
 36152aad1808ccf0	5x1	后醍醐天皇	m:quiz_variety_message:9cefb660
 42547dcfa85f7299	4x1	联合国日	m:quiz_variety_message:9cf5ce3d
-e5006bbe4d80575e	9x1	圣伯纳犬	m:quiz_variety_message:9cf6a13b
+e5006bbe4d80575e	9x1	Saint Bernard	m:quiz_variety_message:9cf6a13b
 c71b17e330d8eb17	7x1	玛隆格拉塞	m:quiz_variety_message:9cf3862b
 2f650b7c4eeea392	23x1	「acTVila」是电视的全新〇〇〇服务。	m:quiz_variety_message:9cf15220
 c418a96fbd98f9a6	10x1	横滨DeNA海湾之星	m:quiz_variety_message:9cfad7df
@@ -1926,7 +1926,7 @@ c50dbe77429e9f7e	34.5x1	已停止运行的核电站「普贤」位于哪个都�
 91ea04c5b6f2f745	30x1	按烹饪等所用的部位划分，蔬菜「山东菜」属于哪一类？	m:quiz_variety_message:9ef5b0ef
 e7125d0da8ef3b52	5x1	护眼	m:quiz_variety_message:9f0a29db
 5658cfce643ce739	4.5x1	2006年5月	m:quiz_variety_message:9f0ad9da
-59fe395f4e459070	29.5x1	健康是杏林的心愿。这是哪家的广告语？	m:quiz_variety_message:9f2bea93
+59fe395f4e459070	29.5x1	健康是Kyorin的心愿。这是哪家的广告语？	m:quiz_variety_message:9f2bea93
 4274ee281c8c7a77	21.5x1	以当地拉面闻名的喜多方市位于哪个县？	m:quiz_variety_message:9f02c322
 4c8ce8d0f84a2005	9x1	Bazar de Gozaru	m:quiz_variety_message:9f2ce989
 4b6365d89b865c6c	36x1	以进研Seminar闻名的「倍乐生」，改为现名之前叫什么？	m:quiz_variety_message:9f4f8656
@@ -1972,7 +1972,7 @@ b04e5ac662ef9367	3x1	1000个	m:quiz_variety_message:11b5fdb9
 b71460f347be4543	4.5x1	Serow 250	m:quiz_variety_message:11c2b8d5
 c295ff0d6b4f1b05	30.5x1	社交网站Facebook的界面是什么时候推出日语版的？	m:quiz_variety_message:11c43209
 2cea37aa3b88ae84	41x1	美尼康销售的硬性隐形眼镜有几种？（截至2010年9月）	m:quiz_variety_message:11cb2beb
-d91b027bd6cea522	29.5x1	纸巾和卫生纸的种类，除了单层还有哪种？	m:quiz_variety_message:11d80242
+d91b027bd6cea522	29.5x1	纸巾和卫生纸的种类，除了「Single」（单层）还有哪种？	m:quiz_variety_message:11d80242
 51da5d9596f61341	4x1	西宫神社	m:quiz_variety_message:11e0d651
 bdd7eb2c00ab2cfb	4x1	98,000日元	m:quiz_variety_message:11e5f141
 d155c7b71836d095	5x1	后缩的鼻子	m:quiz_variety_message:11e50140
@@ -2078,7 +2078,7 @@ bdbce9a73a539e01	3x1	炊饭社	m:quiz_variety_message:20a56e3e
 ac3ed35f315e3ba9	3x1	哭孩子	m:quiz_variety_message:20c8530f
 893168f25446c838	11x1	丽贝卡·霍尔姆海姆	m:quiz_variety_message:20d49345
 0a53612e5ceddcca	2x1	汉酒	m:quiz_variety_message:20db8aa7
-e9a58b62eb45c631	17.5x1	韩国料理参鸡汤使用的是什么肉？	m:quiz_variety_message:20dc79bc
+e9a58b62eb45c631	17.5x1	韩国料理「Samgyetang」（加入糯米和人参炖成的滋补汤）用的是什么肉？	m:quiz_variety_message:20dc79bc
 9ae226deb6c1954e	3x1	桃子日	m:quiz_variety_message:20e4adaf
 dbd4da89e2343b9d	13.5x1	纪念东京国立博物馆成立100周年	m:quiz_variety_message:20e9a28c
 8405a8a64bf8bf79	20x1	时事通信社的总部位于哪里？（截至2012年1月）	m:quiz_variety_message:20e96046
@@ -2115,7 +2115,7 @@ e06c7a499095149a	4x1	池上俊郎	m:quiz_variety_message:23cccc8e
 fd10d885503c7931	3x1	平安名	m:quiz_variety_message:23ddf3e6
 2728c921a485bbc2	3x1	百合根	m:quiz_variety_message:023deed1
 29eb5d1ec403e26d	30x1	隐形眼镜「1-DAY ACUVUE」是在公元哪一年发售的？	m:quiz_variety_message:23ee60c0
-d0811bcab4e8ce55	33.5x1	生产并销售全球知名纸尿裤品牌「帮宝适」的企业是？	m:quiz_variety_message:23f2508b
+d0811bcab4e8ce55	33.5x1	生产并销售全球知名纸尿裤品牌「Pampers」的企业是？	m:quiz_variety_message:23f2508b
 7df2921ef5fc8a36	3x1	朝日	m:quiz_variety_message:24a10897
 e7363e28bff20aea	3.5x1	5月19日	m:quiz_variety_message:24a26791
 f6dd747b137d7090	5x1	Hano酱	m:quiz_variety_message:24a29790
@@ -2150,7 +2150,7 @@ f9059afca742a7ae	31.5x1	Ameblo是哪家企业提供的博客租用服务？	m:qu
 d993571e9e0e0cf1	3x1	新城岛	m:quiz_variety_message:26d0b9f5
 1339dc8574be88b1	44.5x1	1979年发现化石，曾以「史上最大恐龙」之意取名，如今已成无效名的是哪一个？	m:quiz_variety_message:26d92acb
 0cd8c5776163bf4f	7x1	洛可·香奈儿	m:quiz_variety_message:26e261df
-8c2a1312a9dd228c	4x1	彦彦酱	m:quiz_variety_message:26f689a6
+8c2a1312a9dd228c	4x1	彦根酱	m:quiz_variety_message:26f689a6
 9fac970a0539c6eb	19x1	「铁道罢工日」是几月几日？	m:quiz_variety_message:26f9528e
 0cf1d860758acb0e	3x1	7月7日	m:quiz_variety_message:27a59716
 31cabfbf7edecbe1	6x1	Alfort	m:quiz_variety_message:27af59e5
@@ -2161,7 +2161,7 @@ e46bf18313b86bca	10x1	不是火山，只是普通的山	m:quiz_variety_message:0
 a9e16587fdc544ea	27x1	下列角色中，由「角川文库」使用的是哪个？	m:quiz_variety_message:27d5d160
 cfc7579b0ce3ff23	13x1	聚餐礼仪完美手册	m:quiz_variety_message:27d2227b
 bb31950e43320e59	5x1	汉字测试	m:quiz_variety_message:27dd3b99
-2e6941cdb8c529b0	39.5x1	据说诞生于英国、带玻璃门、用来陈列餐具的装饰柜是以下哪种？	m:quiz_variety_message:27e0c89a
+2e6941cdb8c529b0	39.5x1	据说诞生于英国、带玻璃门、用来陈列杯盘碗碟的装饰柜是以下哪种？	m:quiz_variety_message:27e0c89a
 d65e647ba0e60428	6x1	全自动电饭煲	m:quiz_variety_message:27ed0573
 6f203bde4ccec1d9	19.5x1	可以带狗进入的咖啡馆叫什么？	m:quiz_variety_message:27f3e133
 52c3ff063e75a70c	4x1	蒙蒙	m:quiz_variety_message:27f41228
@@ -2310,7 +2310,7 @@ e3d4c69847d413f3	28.5x1	让大泉洋成名的北海道电视台节目叫什么�
 030478172fca9210	5.5x1	Twitter相关	m:quiz_variety_message:38f6b054
 4118f3457db20fa6	12x1	消费者中心开设纪念日	m:quiz_variety_message:38f36745
 0d7558d9adf4a896	3x1	时治体	m:quiz_variety_message:38f82070
-c270ad0a29d6e7c4	5x1	电视君	m:quiz_variety_message:39a5aee4
+c270ad0a29d6e7c4	5x1	Terebi-kun	m:quiz_variety_message:39a5aee4
 dcd2da08373369c7	10x1	西蒙·考威尔	m:quiz_variety_message:39a26f34
 4d6f8c4b07c13d70	7x1	Yahoo! Rukunabi	m:quiz_variety_message:39aab706
 c22eb5f437d6436d	4x1	阿尔萨斯	m:quiz_variety_message:39abcec1
@@ -2330,12 +2330,12 @@ de5bb48f549ec131	7x1	2008年12月24日	m:quiz_variety_message:39cfa204
 f5b324e8c33b1a35	22.5x1	在Tabelog上发表点评的用户叫什么？	m:quiz_variety_message:39f25107
 b8ddad6c84569255	2x1	漆黑	m:quiz_variety_message:40c49c67
 77ee2987f1948671	4x1	拆线刀	m:quiz_variety_message:40ce5294
-744c5028a616e45e	8x1	波浪夹	m:quiz_variety_message:40d5a30f
+744c5028a616e45e	8x1	Wave Clip	m:quiz_variety_message:40d5a30f
 f5ee1b34e8d24fa7	6x1	Koshiro酱	m:quiz_variety_message:40d7b5ce
 0fc751c7084bb03f	2x1	雷鸟	m:quiz_variety_message:40dbc32a
 b5b42288c2702f09	3x1	燃料京	m:quiz_variety_message:40dcf2fb
 a825ef3f274b955a	21x1	车型「Tiida」是哪家厂商的产品？	m:quiz_variety_message:40ef61dd
-91d986d1d74cdde4	29.5x1	适合在建筑物内或高处使用的肩挎式吸尘器叫什么？	m:quiz_variety_message:40f35196
+91d986d1d74cdde4	29.5x1	适合在建筑物内或高处使用、挎在身上的吸尘器叫什么？	m:quiz_variety_message:40f35196
 f9a8b92ea3f52b11	3.5x1	7月30日	m:quiz_variety_message:40fac2a8
 9e048f61516326ae	4x1	NX Coupe	m:quiz_variety_message:41a6c5fa
 40f09532d15b181a	27.5x1	下列山峰中，哪一座位于「中部地区」并入选名山100选？	m:quiz_variety_message:41a78ef6
@@ -2393,7 +2393,7 @@ ccf4e4884644b08f	12x1	道格拉斯·恩格尔巴特	m:quiz_variety_message:44cfe
 200547a4989b879e	26x1	以下哪一种是广岛县制作的传统工艺品？	m:quiz_variety_message:45bc4713
 f57490729049f10e	5x1	没有规定	m:quiz_variety_message:45bdfc1e
 a7b80a23f124e881	36.5x1	京都岚山名胜「渡月桥」的北侧是「右京区」，那么南侧是什么区？	m:quiz_variety_message:45c41b9d
-fad49c1534cf3427	15x1	宝洁公司	m:quiz_variety_message:045cd163
+fad49c1534cf3427	15x1	宝洁	m:quiz_variety_message:045cd163
 33065049c4025b8a	25x1	札幌市西区发寒。请问「发寒」怎么读？	m:quiz_variety_message:45d82bd6
 4cad0d8814d47dc6	3x1	门第	m:quiz_variety_message:45e360c2
 0bd8eaa3a2494f8a	4x1	F1车手	m:quiz_variety_message:45e528d4
@@ -2424,14 +2424,14 @@ f2340d88bce8c54f	3x1	ねふり	m:quiz_variety_message:47bf56c7
 657c01fde7c864c6	3x1	广字头	m:quiz_variety_message:47c7fa48
 b5527c62dc74d69e	2x1	虾	m:quiz_variety_message:47c22d59
 ec08cb3b38d9009b	10x1	卖春防止法施行纪念日	m:quiz_variety_message:47cd34bb
-45a32b765c83d652	7x1	背面脸	m:quiz_variety_message:47d55a27
+45a32b765c83d652	7x1	Back Face	m:quiz_variety_message:47d55a27
 74a5f5657d098620	3x1	天国车	m:quiz_variety_message:47dbca03
 50d9af5a197763d3	23x1	下列哪一种香草属于「伞形科」？	m:quiz_variety_message:47e6c901
 8c1d1deafa36b1c9	29.5x1	好的行驶。好的活法。○○。请问这是哪家公司的广告语？	m:quiz_variety_message:47ef98f5
 c8cf0b8cb6bb6bda	8.5x1	橙子&苹果	m:quiz_variety_message:47f4aba4
 4a9540de26940b76	19x1	以下哪个是位于「山形」的温泉？	m:quiz_variety_message:47faf94a
 f32ed6fb3d1e2dbd	12.5x1	到2009年，横滨开港○周年？	m:quiz_variety_message:47fcb15c
-9d5693658d564e92	33.5x1	带有小齿轮、用来在布料上压出虚线状记号的裁缝工具叫什么？	m:quiz_variety_message:48a147d9
+9d5693658d564e92	33.5x1	带有小圆齿盘、用来在布料上压出一排小点作记号的裁缝工具叫什么？	m:quiz_variety_message:48a147d9
 6caf683c53abae42	48.5x1	大阪南河内地区食用的「かすうどん」（油渣乌冬面），是放了什么切碎后油炸的配料的乌冬面？	m:quiz_variety_message:048aeca9
 537c9dc633fc6f1b	3x1	抗菌化	m:quiz_variety_message:48afe536
 17aff3526b884ce6	23x1	下列哪一种是在「夏季」当令的水产？	m:quiz_variety_message:48bd7792
@@ -2466,7 +2466,7 @@ a9aec2beaab42713	4x1	黑鲷	m:quiz_variety_message:50cc05b6
 9037391a914eab76	5x1	麻布乐园	m:quiz_variety_message:50d512ed
 39c1d6fee72fb5d2	5x1	蚜虫	m:quiz_variety_message:050d2913
 47c8020af9928e77	4x1	栗林忠道	m:quiz_variety_message:50da0b0f
-7c3eecd838861725	4x1	油炸面包丁	m:quiz_variety_message:50db72c8
+7c3eecd838861725	4x1	Crouton	m:quiz_variety_message:50db72c8
 b1031e88a89b29f9	25.5x1	「净离子群冰箱」是哪家厂商的产品？	m:quiz_variety_message:50e7f80c
 1f307122bc6f5860	38.5x1	截至2010年，在全国高中生知识竞赛锦标赛中进入决赛次数最多的高中是哪所？	m:quiz_variety_message:50f4d1a5
 b43ff41fd7f7e252	32x1	下列哪一个HTML标签的作用是「表示要定义的术语」？	m:quiz_variety_message:51a646d3
@@ -2504,7 +2504,7 @@ b3596c7f652d9e02	8x1	Crown Eight	m:quiz_variety_message:53c41cd2
 0fbbad1f071693c2	6x1	Handycam	m:quiz_variety_message:53d82c99
 c97eb9f8d3bd5433	42.5x1	《周刊少年Magazine》连载中的《钻石王牌》的作者是谁？（截至2010年5月）	m:quiz_variety_message:53e0f88a
 eea8d858a2a7f3b4	5x1	16世纪以后	m:quiz_variety_message:53e1b386
-ac774173908af11b	26.5x1	「美味，就是温柔。」这是哪家的广告语？	m:quiz_variety_message:53f59935
+ac774173908af11b	26.5x1	「好吃，就是温柔。」这是哪家的广告语？	m:quiz_variety_message:53f59935
 e1a91d8e0d84bb0a	20.5x1	「摩斯族（Mods）时尚」诞生于哪个国家？	m:quiz_variety_message:53fa80d7
 0d4be18a3f86d80a	20x1	车型「Tanto」是哪家厂商的产品？	m:quiz_variety_message:53fcc8c1
 95df2aa9e2b112a3	6x1	吧台凳	m:quiz_variety_message:54b0cf90
@@ -2552,11 +2552,11 @@ a26bcc98bfc79dc0	7x1	Kamayatsu Hiroshi	m:quiz_variety_message:57dcba31
 261f06a1c30227a4	32x1	鸡尾酒「教母」的基酒是什么？	m:quiz_variety_message:57ee50d0
 ae03eb99e0c43cd6	5x1	石丸谦一郎	m:quiz_variety_message:57f7030f
 92ead1708bbe85d7	6x1	头锁	m:quiz_variety_message:57f56381
-fe720e0d914ff7a5	32x1	以下哪款饮料由DyDo DRINCO制造销售？	m:quiz_variety_message:57fd7979
+fe720e0d914ff7a5	32x1	以下哪款饮料由达亦多制造销售？	m:quiz_variety_message:57fd7979
 4f2fd9928a3a836e	31.5x1	下列植物中，哪一种不是日本的特别天然纪念物？（截至2010年7月）	m:quiz_variety_message:58a6c7ea
 6c3ccb396968eeb2	24x1	以下哪种颜色是第1代「iPod touch」有的？	m:quiz_variety_message:58a08ffc
 c649d8cd9e942253	37.5x1	以木村KAELA为原型恶搞的角色「木村Kaere」，出自哪部人气漫画？	m:quiz_variety_message:58a9de08
-530826c9d3957755	6x1	黑泵	m:quiz_variety_message:58ae2d13
+530826c9d3957755	6x1	Hate Pump	m:quiz_variety_message:58ae2d13
 e1378b31d30c3302	3.5x1	1月14日	m:quiz_variety_message:0058b7ca
 fd7e739b16e29e54	37.5x1	《ARENA37℃》是哪个领域的杂志？请从下列4项中选择。	m:quiz_variety_message:58bcbfb7
 095f30d949d73851	15.5x1	人类最早诞生于哪个大陆？	m:quiz_variety_message:58c2ab2f
@@ -2596,7 +2596,7 @@ c89e795c60f670b0	6x1	磁控管	m:quiz_variety_message:60edac52
 4379a5220b65d483	11x1	Francesco Biasia	m:quiz_variety_message:60f8bba2
 a7640808c621965e	40.5x1	微软公司2006年11月14日在美国推出的便携音乐播放器叫什么？	m:quiz_variety_message:60fa19e6
 483f01494f51dac4	20x1	东京晴空塔的高度是？（截至2012年1月）	m:quiz_variety_message:61a1df64
-c87645188069444a	2x1	20条	m:quiz_variety_message:61a755b8
+c87645188069444a	2x1	20根	m:quiz_variety_message:61a755b8
 59000dc99b06ae1b	46x1	幼儿乘坐汽车时，未满几岁必须使用儿童安全座椅？（截至2010年9月）	m:quiz_variety_message:61aec686
 178426867283ef26	48x1	外国政要希望会见天皇陛下时，须在1个月前提出正式申请，日本政府的这一惯例叫什么？	m:quiz_variety_message:61b2f6cd
 be8c8647ae6d5925	30.5x1	歌手组合Pabo的成员有木下优树菜、里田舞，还有一位是谁？	m:quiz_variety_message:61c5b3a1
@@ -2637,7 +2637,7 @@ db5665c12e8462db	4x1	新下关站	m:quiz_variety_message:64ce736e
 bffbf7979ee7a1b6	2x1	22点	m:quiz_variety_message:64dcd301
 37a3d8447874947e	27.5x1	改变「现在」的第一步。这是哪家的广告语？	m:quiz_variety_message:64e1d003
 466aef79fec1a841	4x1	音乐日	m:quiz_variety_message:64e06b0e
-9a22c86e12345b29	28.5x1	「控制车速，安全驾驶。」这是哪里的宣传语？	m:quiz_variety_message:64eec9e1
+9a22c86e12345b29	28.5x1	「控制速度，安全驾驶。」这是哪里的宣传语？	m:quiz_variety_message:64eec9e1
 fee6b0d49d6eaefb	3.5x1	3月10日	m:quiz_variety_message:64f97c55
 92bc5cb415a6aa05	50x1	别名「好文木」「春告草」「初名草」，在日本以和歌山县产量居首的农产品是什么？（截至2009年）	m:quiz_variety_message:64fde048
 adf01e292df57cac	40.5x1	「沙子随海流从海中运来并堆积形成的海岸」叫做什么？	m:quiz_variety_message:065ae7a7
@@ -2672,7 +2672,7 @@ caa0e0c1c7aa4698	4x1	黄金定投	m:quiz_variety_message:67c15bdb
 f2a426ecfde3ba7e	4x1	红巾起义	m:quiz_variety_message:67c0221c
 394f3f04db4299a7	4x1	小仓智昭	m:quiz_variety_message:67cb6529
 de1c0340b83df241	3.5x1	1月19日	m:quiz_variety_message:67d11d74
-cc9f8ef2e601ebb9	5x1	Moba币	m:quiz_variety_message:67d75562
+cc9f8ef2e601ebb9	5x1	Moba Coin	m:quiz_variety_message:67d75562
 ee11cf3fd38d8599	5x1	濑户染付烧	m:quiz_variety_message:67dc1257
 80b3a6df07968302	3x1	新青森	m:quiz_variety_message:67de0496
 acc37df53f50fc58	26x1	日本伟人「圣德太子」主要活跃于什么时代？	m:quiz_variety_message:67e9c967
@@ -2731,19 +2731,19 @@ da8943c2b668aeb2	11x1	东雅人（Azuma Masato）	m:quiz_variety_message:71f0297
 d64934d37b5804d5	10x1	任天堂·动物之森	m:quiz_variety_message:72cca02a
 ce43454c87053bda	32x1	以调配香水为职业的人叫做调香师，其别称是什么？	m:quiz_variety_message:72d9035f
 8d23f1b3845ce37c	4x1	空调	m:quiz_variety_message:72e4005d
-56e5c3ef13194dcb	10.5x1	玛丽公主？	m:quiz_variety_message:72e5899b
+56e5c3ef13194dcb	10.5x1	玛丽公主	m:quiz_variety_message:72e5899b
 38d78a543a7509a6	6x1	秋田县横手市	m:quiz_variety_message:72ea9079
 a73f8302c11fdc25	12x1	代谢综合征	m:quiz_variety_message:72f83016
 2d0d2db1f794f1b8	2x1	窗式	m:quiz_variety_message:72fbaf11
 b71fff70d637ca07	4x1	菩萨开	m:quiz_variety_message:73a43744
 86cafc27322f3cca	11x1	西日本顾客铁道株式会社	m:quiz_variety_message:73b6972b
 566768130522d09f	34.5x1	1967年成为森永制果巧克力球吉祥物的是下列哪一个？	m:quiz_variety_message:73c9c8bf
-e526a7a679dc1629	9x1	脑软件株式会社	m:quiz_variety_message:73c873b2
+e526a7a679dc1629	9x1	脑Soft株式会社	m:quiz_variety_message:73c873b2
 6c14df87125a6cd7	9x1	面巾纸	m:quiz_variety_message:73c61397
 0d8fced5b7f1f6e4	5x1	菲亚特	m:quiz_variety_message:73cd54a2
 2deea041e56e613e	2x1	盐水	m:quiz_variety_message:73d2fbee
 4fc9905379d1d735	4x1	植物学家	m:quiz_variety_message:73d72cff
-952c8dfc18289e1a	16.5x1	东京23区中，面积最大的是哪个区？	m:quiz_variety_message:73d88198
+952c8dfc18289e1a	16.5x1	东京23区中，面积最广的是哪个区？	m:quiz_variety_message:73d88198
 9b401ebb336d0f0d	45x1	生产销售以姬路城为标签的当地汽水「姬路城汽水」的企业是？（截至2010年5月）	m:quiz_variety_message:73eff8ec
 66578d3d9180fb61	19x1	每年的「3月3日」被定为什么日？	m:quiz_variety_message:074a2c47
 bc7d553cd810ff9e	7x1	Marte Tatin	m:quiz_variety_message:74a5b7ab
@@ -2752,7 +2752,7 @@ ab2333dfe35a7de0	4x1	大婶	m:quiz_variety_message:074b674b
 72c382f1d1727492	7x1	听觉障碍者标志	m:quiz_variety_message:74bae8e6
 ea8c5959bd33e66b	3x1	第50	m:quiz_variety_message:74bca0f0
 1eee924658c66575	35.5x1	《假面骑士Decade》中，士和雄介寄住的照相馆叫什么？	m:quiz_variety_message:74c06063
-f49ee7025ff59566	6x1	黑色管式	m:quiz_variety_message:074ddf5c
+f49ee7025ff59566	6x1	布莱克管式	m:quiz_variety_message:074ddf5c
 3325fe359673bf33	2x1	甘皮	m:quiz_variety_message:74de8423
 255b9e5007c3c317	4x1	高级二手服装	m:quiz_variety_message:74e1a32b
 9c535e586ae930b8	28.5x1	江户深川净心寺的乌冬面专门店所推出的乌冬面是？	m:quiz_variety_message:74e01826
@@ -2995,7 +2995,7 @@ ecba19e159145eef	7x1	糖果日	m:quiz_variety_message:94cebb94
 7a6274557d9d756e	5x1	签名	m:quiz_variety_message:94e90201
 b3f71b7bc9c1897f	20x1	每年的「10月11日」被定为什么日？	m:quiz_variety_message:94f23150
 c234d124ccd7d23f	6x1	Buon Kids	m:quiz_variety_message:94fadba9
-fd00e6a6a590461b	31.5x1	横越美国Ultra Quiz第一届的问答冠军是谁？	m:quiz_variety_message:94fd28b2
+fd00e6a6a590461b	31.5x1	「横穿美国超级问答」第一届的问答冠军是谁？	m:quiz_variety_message:94fd28b2
 b2c3522893ba2a94	4x1	钟渊站	m:quiz_variety_message:95b9f5f9
 6b37328f6eaf9270	21.5x1	恐龙「Seismosaurus」的名字是什么意思？	m:quiz_variety_message:95b38f8f
 bdec508ee010e3a5	4x1	芥菜	m:quiz_variety_message:0095b951
@@ -3083,7 +3083,7 @@ b55730cab11f73e4	38.5x1	2004年最先开放Google地图的国家，除了美国�
 7e27a79a83576543	8x1	来临服务	m:quiz_variety_message:127d1564
 781e041549cb71de	4x1	Kishka	m:quiz_variety_message:129c155e
 5112ba449646bff8	6x1	勃艮第	m:quiz_variety_message:129f8a59
-d48796098fbe1c54	19.5x1	可以让身体躺下的椅子统称为什么？	m:quiz_variety_message:130e415a
+d48796098fbe1c54	19.5x1	可以让人横卧的椅子统称为什么？	m:quiz_variety_message:130e415a
 8062ba439710f996	5x1	Sorubetto	m:quiz_variety_message:131daa39
 093c3a4f41bec6df	3x1	福岛市	m:quiz_variety_message:134beed7
 92f634f9d2d83eda	5x1	曼特宁	m:quiz_variety_message:134d56c0
@@ -3145,7 +3145,7 @@ a4b62b7e87092168	6x1	饿死	m:quiz_variety_message:219b4dbf
 f0e1df4e9ea6a6a3	7x1	岐阜县各务原市	m:quiz_variety_message:220af86e
 a0c978cb52e45489	3x1	筋屋	m:quiz_variety_message:220ea6b9
 ceb88460f6959cf0	3x1	临学园	m:quiz_variety_message:221f99d1
-979105b89121a320	42.5x1	能产生直线性强的风、专门用于循环空气的电风扇叫做以下哪个？	m:quiz_variety_message:222c0af7
+979105b89121a320	42.5x1	能产生直线性强的风、专门让室内气流来回流动的电风扇叫做以下哪个？	m:quiz_variety_message:222c0af7
 4d47c85ff927f899	44.5x1	索尼的哪款便携式音频播放器，因起用日本猕猴拍摄广告而引发热议？	m:quiz_variety_message:225d078d
 d291d36bf35e1a2b	8x1	株式会社无印良品	m:quiz_variety_message:225dc547
 30e650b69d81dd9c	2x1	27个	m:quiz_variety_message:226c826a
@@ -3195,7 +3195,7 @@ dc82625a704b80cb	4x1	Rush	m:quiz_variety_message:289d8490
 22f564ede24de191	5x1	俄式红茶	m:quiz_variety_message:294bf6df
 7bff6807128b313d	3x1	害羞脸	m:quiz_variety_message:294dbec9
 223a9f1aaffe5d92	39.5x1	由设计师阿诺·雅各布森于1958年设计的椅子叫什么？	m:quiz_variety_message:295f2c6d
-c082002616f9b9e2	5.5x1	边车？	m:quiz_variety_message:295feea7
+c082002616f9b9e2	5.5x1	边车	m:quiz_variety_message:295feea7
 295560a8481dabb8	25x1	IT用语「Dual」的正确含义是哪一个？	m:quiz_variety_message:296a3597
 d0be18767c7c5ecd	39.5x1	在日本，人们会在公历7月15日或8月15日送中元礼，中元原本是以下哪种宗教的节日？	m:quiz_variety_message:299ea413
 783e039a0db84cac	2x1	甘蓝	m:quiz_variety_message:300b8c53
@@ -3207,7 +3207,7 @@ a380d930ddd683ea	1.5x1	1日元	m:quiz_variety_message:305ea7bb
 37b7713faa50a341	29.5x1	格什温的代表作管弦乐曲是《一个○○人在巴黎》？	m:quiz_variety_message:307e1d34
 708d1f4759734c0e	45x1	以下哪家不属于日本民营铁路分类之一的「大手私铁」？（截至2010年5月）	m:quiz_variety_message:0309c169
 71b80c9c90fc6aa8	40x1	与史努比等伙伴一起载歌载舞唱Hot Pepper之歌的歌手是谁？（截至2010年9月）	m:quiz_variety_message:312ac254
-0adb01e8afa8e1a2	47.5x1	1982年第一部上映、以越战退伍老兵为主角的西尔维斯特·史泰龙热门作品是？	m:quiz_variety_message:313fa3eb
+0adb01e8afa8e1a2	47.5x1	首部于1982年上映、以越战退伍老兵为主角的西尔维斯特·史泰龙热门作品是？	m:quiz_variety_message:313fa3eb
 e1e4991218dbc3cc	29.5x1	学名意为「有空洞的蜥蜴」的恐龙是以下哪一种？	m:quiz_variety_message:315bcf2e
 5b221a365402dcde	24x1	车型「X-TRAIL」是哪家厂商的产品？	m:quiz_variety_message:0315f122
 3c52fd629bcc1320	3x1	7月2日	m:quiz_variety_message:316c02df
@@ -3227,14 +3227,14 @@ e27c7a3150ded491	34.5x1	奥特曼中登场的外星人里，长着一张像蝉�
 ef116a12d9b1e031	4x1	苏格兰威士忌	m:quiz_variety_message:326ed548
 f9eb5a6165f9bfef	19x1	车型「X-90」是哪家厂商的产品？	m:quiz_variety_message:331d7177
 ead9988b15213161	4x1	金鲫	m:quiz_variety_message:332ee251
-024c5c4d9694932d	44x1	空气中的水蒸气在固态物质的表面或内部凝结的现象是？（截至2010年8月）	m:quiz_variety_message:339ea59f
+024c5c4d9694932d	44x1	空气中的水蒸气在固态物质的表面或内部冷凝的现象是？（截至2010年8月）	m:quiz_variety_message:339ea59f
 5984d4a275f2c7f1	6x1	有文字。	m:quiz_variety_message:343b7ac6
 6cfb063bdb4f9c5c	7x1	金泽铁道管理局	m:quiz_variety_message:344bfe7a
 c8906d4a1ed6bb3c	28.5x1	出售生巧克力风味奶油闪电泡芙的便利店是？	m:quiz_variety_message:350b0ba9
 fff93e4bf880a100	5x1	Friday	m:quiz_variety_message:351fd11b
 7b3516f4772aeba4	48.5x1	构造简单、可供多人就座，设置在公园、候车室和车站站台的坐具是下列哪一种？	m:quiz_variety_message:353e1253
 026649fadc0bb563	6x1	三佛寺投入堂	m:quiz_variety_message:354e5425
-0366a5886da63158	22.5x1	拴在猫狗等宠物身上的牵引带叫什么？	m:quiz_variety_message:355a7e96
+0366a5886da63158	22.5x1	外出时系在猫狗等宠物身上、由主人握住另一端的用具叫什么？	m:quiz_variety_message:355a7e96
 918a551407072372	34.5x1	NHK广岛放送局的吉祥物「Shamobee（しゃもべえ）」说哪种方言？（截至2010年7月）	m:quiz_variety_message:357c4ec5
 76eb843ad4b08ba8	5x1	安田善次郎	m:quiz_variety_message:358a0b4a
 77a53db75216a140	4x1	阿奥德	m:quiz_variety_message:358f2c5a
@@ -3305,7 +3305,7 @@ f81f76c5c62e6b8d	2x1	货车	m:quiz_variety_message:432e1a3e
 506ff293d1abbcb3	3x1	ほとり	m:quiz_variety_message:434a86fa
 fecdcb204cebd403	3.5x1	2月25日	m:quiz_variety_message:434cceec
 01a3fc5cee9ea6be	5x1	朝日兴信所	m:quiz_variety_message:434f51eb
-d0641663405b59ba	31.5x1	制造、销售「普超」软糖的糖果公司是以下哪家？	m:quiz_variety_message:436bb5b3
+d0641663405b59ba	31.5x1	制造、销售零食「普超」的食品公司是以下哪家？	m:quiz_variety_message:436bb5b3
 a527e7408ff6e6f6	2x1	德岛	m:quiz_variety_message:438b0e84
 73f1ae0f1225555a	26.5x1	《名侦探柯南》在美国的标题写法是下列哪一个？	m:quiz_variety_message:439f2437
 00ec4e2d851441e8	27x1	位于爱媛县西宇和郡的核电站是哪一座？（截至2012年1月）	m:quiz_variety_message:441a41e1
@@ -3477,7 +3477,7 @@ e742ad86e3684868	3x1	抗老化	m:quiz_variety_message:639ba1ae
 8d57bd9757208435	3x1	孙玉女	m:quiz_variety_message:641a9aaf
 2b0e395746894112	44.5x1	用派皮或饼干状面团做成容器，在上面盛放奶油、水果等的西式甜点是？	m:quiz_variety_message:642f419f
 75e79e082b2a2cf1	4.5x1	2008年2月	m:quiz_variety_message:644cde41
-56f972067b2c878a	23.5x1	「每天都努力。」这是哪家的广告语？	m:quiz_variety_message:646d1d09
+56f972067b2c878a	23.5x1	「天天努力。」这是哪家的广告语？	m:quiz_variety_message:646d1d09
 d5206dfc274064aa	44.5x1	日本胜利公司的「Everio」在世界上首次将什么用作家用摄像机的记录介质？	m:quiz_variety_message:0646d7ec
 204f468107e086b3	4x1	Blow系	m:quiz_variety_message:650c1959
 48f068e8d4e72284	6x1	啤酒花的真实	m:quiz_variety_message:651b6e27
@@ -3486,7 +3486,7 @@ d5206dfc274064aa	44.5x1	日本胜利公司的「Everio」在世界上首次将�
 7e505393896ea848	45.5x1	将部分头发染得比底色更亮，打造自然立体感发型的手法叫做什么？	m:quiz_variety_message:653f8a7f
 576a3e58375c63ff	29.5x1	调制鸡尾酒血腥玛丽时使用的果蔬汁是？	m:quiz_variety_message:655be6ba
 105050730926bf1b	5x1	亚里埃特	m:quiz_variety_message:657a25f2
-4bd0c36f1b12e610	4x1	婆婆铲冰	m:quiz_variety_message:657f02e2
+4bd0c36f1b12e610	4x1	婆婆铲	m:quiz_variety_message:657f02e2
 3cb7f7ce62605be5	5x1	海尔	m:quiz_variety_message:658eb476
 0e0fb8cac693278e	11x1	威尔士威士忌	m:quiz_variety_message:660c280e
 b45b20534164ffe1	5x1	Nice日	m:quiz_variety_message:660d51c9
@@ -3560,7 +3560,7 @@ d3bf23154c93b3e8	7x1	球探之神	m:quiz_variety_message:734def4c
 ea8f06919a834be5	39.5x1	2010年美国电影《情人节》中，10对情侣居住的城市是哪里？	m:quiz_variety_message:737f05ad
 8088fe4eca8882b7	53.5x1	钢片琴（celesta）能像钢琴一样用键盘演奏铁琴，它实质上属于什么乐器？	m:quiz_variety_message:738b9429
 daa053c53a9ea1e5	39x1	与Yahoo! Japan合作的购物网站「淘宝」是哪个国家的网站？	m:quiz_variety_message:738ddc3f
-3baf618c4ce49383	6x1	热泵	m:quiz_variety_message:739a698b
+3baf618c4ce49383	6x1	Heat Pump	m:quiz_variety_message:739a698b
 15f84b1cf33f3271	12.5x1	爆笑问题所属的事务所是？	m:quiz_variety_message:740ef1ff
 63d5fcadab4071b5	8x1	大魔王Jolokia	m:quiz_variety_message:741b528a
 f13f2dc0535e7baf	3x1	Omoni	m:quiz_variety_message:742e4b70
@@ -3586,7 +3586,7 @@ e040d516a8008485	6x1	蝴蝶耳	m:quiz_variety_message:00765fab
 479f282bdbabf0cd	5x1	空手道之神	m:quiz_variety_message:771ddbca
 22569f24dad30917	13x1	美国华盛顿州	m:quiz_variety_message:772d1521
 3e96ab155f2a34f3	1x1	鸡	m:quiz_variety_message:0772f854
-2c7547df8d901aae	10x1	头脑软件株式会社	m:quiz_variety_message:773da38f
+2c7547df8d901aae	10x1	头脑Soft株式会社	m:quiz_variety_message:773da38f
 f3fc4f5201ccf3c5	4x1	石北本线	m:quiz_variety_message:773e3c88
 1ebf09db0d4f4f8d	7x1	拉萨尔高中	m:quiz_variety_message:775a504d
 1f7573bd276fcbd0	5x1	Langley	m:quiz_variety_message:775f875c
@@ -3618,7 +3618,7 @@ f6e6309412d19042	6x1	New Trim	m:quiz_variety_message:794a9ef2
 5bc50456d268192b	4x1	Laulau	m:quiz_variety_message:806f7865
 0a18eb7a249c85ed	6.5x1	长崎县 长崎市	m:quiz_variety_message:807e470d
 2271a632cf053d3f	8x1	被电车撞倒	m:quiz_variety_message:809da1f7
-6a38adc55b789ef7	18.5x1	爱马仕最初是作为什么工坊创立的？	m:quiz_variety_message:809f75fc
+6a38adc55b789ef7	18.5x1	Hermes最初是作为什么工坊创立的？	m:quiz_variety_message:809f75fc
 228169f351d0b3e2	4x1	大王制纸	m:quiz_variety_message:810ae028
 bc42d2831ebf705c	5x1	关越新干线	m:quiz_variety_message:811d9756
 d98c76cdf2e9f7b4	2.5x1	170日元	m:quiz_variety_message:815aecd0
@@ -3642,7 +3642,7 @@ f2d30533a17af3eb	9x1	皮埃尔·夏洛	m:quiz_variety_message:831c5289
 4071e107c6255425	3x1	砂川市	m:quiz_variety_message:833a62da
 ea3d82a0477091d1	3x1	有田市	m:quiz_variety_message:833a92db
 c595637b81dad39b	7x1	混蛋日	m:quiz_variety_message:833b1b1d
-61b1164eb3c9e3b2	43.5x1	冰淇淋专门美食主题公园「Ice Cream City」位于下列哪一处？	m:quiz_variety_message:833d91c1
+61b1164eb3c9e3b2	43.5x1	专营冰淇淋的美食园区「Ice Cream City」位于下列哪一处？	m:quiz_variety_message:833d91c1
 657d58c5ea9cb011	3x1	军犬	m:quiz_variety_message:834c5e71
 5b2962b97e0b4ea5	7x1	In-dash型	m:quiz_variety_message:834dd7b7
 4ef995bf052025cb	3x1	猴爪	m:quiz_variety_message:835f77d8
@@ -3676,7 +3676,7 @@ d5a5d76b40c241f5	9x1	烟囱式引火器	m:quiz_variety_message:869b6d87
 970a45ae6ecfbffd	29.5x1	前偶像歌手浅田美代子的出道单曲是哪首？	m:quiz_variety_message:869c6e9d
 65eed9dcb126da84	23.5x1	下列哪一款不是波路梦（点心厂商）的产品？	m:quiz_variety_message:871a102a
 5e920497480e684e	4x1	森谷延雄	m:quiz_variety_message:873bd362
-2fcab77d5712886f	28.5x1	可以让身体躺下的椅子统称为什么？	m:quiz_variety_message:875e04aa
+2fcab77d5712886f	28.5x1	可以让人横卧的椅子统称为什么？	m:quiz_variety_message:875e04aa
 66131338a8974e52	45.5x1	可以从FooMoo刊登的信息中挑选喜欢的内容显示并自由使用的专用页面是下列哪一个？	m:quiz_variety_message:0875fe11
 bb05a8f9acb96813	44x1	截至2010年8月，出演索尼数字高清电视「BRAVIA」广告的女演员是？	m:quiz_variety_message:877e7cef
 87d43a951811a165	43x1	以广告语「元气满满」（2002年起为「元气满满？」）为人熟知的饮料是？	m:quiz_variety_message:878aed6b
@@ -3733,7 +3733,7 @@ cb6ae7f08c983f89	4x1	毒芹	m:quiz_variety_message:932bec50
 8d3977d2651ec5f6	6x1	PageRank	m:quiz_variety_message:934f8095
 547d5ef0cd6881c0	36x1	在Yahoo! Japan儿童频道可以通过视频学习的科目，除了理科还有什么？（截至2010年11月）	m:quiz_variety_message:938cdce0
 f2529f63a2028ef6	25.5x1	《20世纪少年》中，企图毁灭世界的反派是？	m:quiz_variety_message:939ff549
-d4c070f1c18f0c66	6x1	凤尾鱼	m:quiz_variety_message:942d5d6e
+d4c070f1c18f0c66	6x1	Anchovy	m:quiz_variety_message:942d5d6e
 1e44735fc5c687ab	7x1	幼儿用约束装置	m:quiz_variety_message:944ce6ba
 5fa5c53601cbc484	3x1	羽衣甘蓝	m:quiz_variety_message:945e46d5
 12d2715e86a52d42	4x1	发夹	m:quiz_variety_message:951e71cc
@@ -3818,7 +3818,7 @@ a0a5803d36a9c26f	11x1	胶原蛋白护眼用具	m:quiz_variety_message:2116f972
 3a609755875907f0	45x1	扫地机器人Roomba靠什么传感器避免撞上墙壁和家具？（截至2010年8月）	m:quiz_variety_message:2187bf3e
 545d946145907870	7x1	格斗游戏龙王	m:quiz_variety_message:2214dee4
 db194b8c39b8740b	8x1	平可·香奈儿	m:quiz_variety_message:2217b1e2
-4489883469a84922	44.5x1	将柜体等箱体与隔板、抽屉、门板部件组合而成的家具是下列哪种？	m:quiz_variety_message:02230a91
+4489883469a84922	44.5x1	将柜体等箱体与隔板、抽屉、门板部件拼搭而成的家具是下列哪种？	m:quiz_variety_message:02230a91
 d0fa065fad3a8d05	4x1	汪汪	m:quiz_variety_message:2301c215
 9b74b27585721495	16x1	「OL日」是几月几日的纪念日？	m:quiz_variety_message:2309d8ed
 b8ab8dc78900653d	10x1	欢乐聚餐研修所	m:quiz_variety_message:2327f246
@@ -4002,7 +4002,7 @@ dfcc8b1d5c950c05	7x1	Sanwa Supply	m:quiz_variety_message:5471b7ef
 45b60a326eb0cf9a	7x1	Eat Hammer	m:quiz_variety_message:5610b023
 1f0648d1e4663f6b	12x1	视频无损压缩格式	m:quiz_variety_message:5611c9e4
 98cc151fcec8a320	6x1	青森睡魔祭	m:quiz_variety_message:05616de5
-74ee5fb84ea9e047	4x1	木瓜	m:quiz_variety_message:5663ab98
+74ee5fb84ea9e047	4x1	Papaya	m:quiz_variety_message:5663ab98
 57922942b03973d1	4x1	碳	m:quiz_variety_message:5674dce6
 113f1a3eae4ebba5	5x1	夏加尔	m:quiz_variety_message:5692ed0d
 5d324a0a518a0882	27.5x1	活跃于日本的艺人「奥斯曼·桑孔」出身于哪里？	m:quiz_variety_message:5709e8fd
@@ -4026,7 +4026,7 @@ fc410dbaaa478b2e	22.5x1	帮助视障人士的狗叫什么？	m:quiz_variety_mess
 e4fc3e1c19f8f700	3x1	花之日	m:quiz_variety_message:6015bb33
 4970fa52e6f255c1	19x1	每年的「4月1日」被定为什么日子？	m:quiz_variety_message:6063b553
 be31a723584c2719	5x1	里索那银行	m:quiz_variety_message:6083fe65
-26cd46cda0bd458a	7x1	艾雷拉龙	m:quiz_variety_message:6161ec17
+26cd46cda0bd458a	7x1	Herrerasaurus	m:quiz_variety_message:6161ec17
 5cbdc90ce2b1b1dd	9x1	约翰·加利亚诺	m:quiz_variety_message:6167a401
 858e2d657d4e7d67	11x1	太田的大根百货	m:quiz_variety_message:6169c424
 8ba432f4e41c0581	4x1	北斗神拳	m:quiz_variety_message:6173bc79
@@ -4229,7 +4229,7 @@ b153355e38410a09	12x1	熔岩巧克力	m:quiz_variety_message:16769a2e
 0dcf44c952499296	5x1	腐瘦	m:quiz_variety_message:17443f4a
 b6c3b2cba9a6a578	6x1	联合利华	m:quiz_variety_message:17569f25
 4cb9b363e2bacbed	4x1	卡马库峰	m:quiz_variety_message:17620f19
-42c1b5e794553e02	18.5x1	大阪府名点「粟おこし」（粟米花糖）的原料是？	m:quiz_variety_message:17833de8
+42c1b5e794553e02	18.5x1	大阪府名点「粟おこし」（一种脆糖点心）的原料是？	m:quiz_variety_message:17833de8
 c707eaaa271d0a7c	46x1	新潟县的本地英雄角色「离岛战队佐渡岛人」是由几人组成的战队？（截至2010年7月）	m:quiz_variety_message:18487e3a
 63801246b0a5ae39	21.5x1	位于夏威夷、美国唯一的宫殿叫什么？	m:quiz_variety_message:18544e71
 214b7e11f9c9774a	4x1	太田裕子	m:quiz_variety_message:18758d39
@@ -4320,7 +4320,7 @@ c13efab160c332f5	17.5x1	下列哪一种恐龙属于蜥脚类？	m:quiz_variety_m
 5508712bdc2b6415	11x1	乔治·蓬皮杜	m:quiz_variety_message:46735cd5
 11751109a00a251c	9x1	へいじょうさんえき	m:quiz_variety_message:46746d04
 956c122603778dd0	4x1	梅干	m:quiz_variety_message:46781be0
-15dad7139fb2769f	49.5x1	微波炉中使用的一种振荡用真空管，能产生强力非相干微波的装置是以下哪个？	m:quiz_variety_message:47432dba
+15dad7139fb2769f	49.5x1	微波炉中使用的一种振荡用真空电子器件，能产生强力非相干微波的装置是以下哪个？	m:quiz_variety_message:47432dba
 dce3bbf7bf87a6b0	26x1	日本伟人「德川庆喜」主要活跃于哪个时代？	m:quiz_variety_message:47792da2
 9ee9011592876c57	7x1	车库酒	m:quiz_variety_message:48336e93
 813f7ba4e37cde20	3x1	米雷雷	m:quiz_variety_message:48673cbc
@@ -4375,7 +4375,7 @@ bd4333b475c43506	3x1	图腾柱	m:quiz_variety_message:64501e0b
 2ad6b49580861b22	5x1	瑞穗银行	m:quiz_variety_message:64762e58
 219a6208bf745a28	32.5x1	2007年由万代发售的、做成嘎哩嘎哩君形状的商品是什么？	m:quiz_variety_message:64998c8d
 b14aa3af158484a6	4x1	大阪佛坛	m:quiz_variety_message:65415c2d
-6e87e08dafccc9fb	6x1	始盗龙	m:quiz_variety_message:65943c2a
+6e87e08dafccc9fb	6x1	Eoraptor	m:quiz_variety_message:65943c2a
 4362f5e99cf57576	3x1	鹫羽岳	m:quiz_variety_message:66090f1e
 4ff6d5d52178bef5	10x1	全国统一小学生测试	m:quiz_variety_message:66266eb9
 7cf31df2babc02cd	2x1	miu	m:quiz_variety_message:66483c8e
@@ -4414,13 +4414,13 @@ bc80821ab7d1db4d	9x1	Saturn Japan	m:quiz_variety_message:75966b08
 4a3125fd0a77388b	30.5x1	从发梢朝发根方向下剪刀的剪发手法叫什么？	m:quiz_variety_message:76547fed
 09cc6c5431a8366e	7x1	五条御誓文	m:quiz_variety_message:76709bb5
 ea57b3ddc79617ff	4x1	盐卤水	m:quiz_variety_message:77272bd3
-1274794ad0acc7be	5x1	迪士尼	m:quiz_variety_message:77294bf6
+1274794ad0acc7be	5x1	Disney	m:quiz_variety_message:77294bf6
 3e3169cc9c15d279	38.5x1	「劳力士」是公元哪一年取得恒动机构专利的？	m:quiz_variety_message:78393acd
 ae4a02b208a0dbfd	5x1	星期日讨论会	m:quiz_variety_message:78927c99
 74e902408a051921	4x1	1950年代	m:quiz_variety_message:79157be9
 553fa12c40e81aa0	8x1	塞拉诺火腿	m:quiz_variety_message:79440ed6
 b3e4b98e6fcf5906	6x1	Idoling!!!	m:quiz_variety_message:79623e85
-d0876ab68e83fcc2	29x1	「Twitter」中按时间顺序显示推文的画面叫什么？	m:quiz_variety_message:79779df0
+d0876ab68e83fcc2	29x1	「Twitter」中按发布先后显示推文的画面叫什么？	m:quiz_variety_message:79779df0
 79cb119581f841b9	9x1	木桐酒庄	m:quiz_variety_message:080279b7
 5e772892f134b1a5	7x1	汤姆·斯特普	m:quiz_variety_message:80766f3e
 d640acf5a8e81a4f	3x1	牛蒡	m:quiz_variety_message:081029d9
@@ -4585,7 +4585,7 @@ cd74f92474a9d0bc	20x1	卫星「厄庇墨透斯」是哪个天体的卫星？	m:q
 96803016d2bc544c	6.5x1	2016年6月30日	m:quiz_variety_message:557255a6
 e960b817f7c9895e	5x1	19世纪以后	m:quiz_variety_message:571463bb
 5b48abde0ac6b332	5x1	大宫西口店	m:quiz_variety_message:578226ed
-e7483fc9096433ec	18x1	海鲜「秋刀鱼」的时令是什么时候？	m:quiz_variety_message:579915bc
+e7483fc9096433ec	18x1	海鲜「竹刀鱼」（Sanma）的时令是什么时候？	m:quiz_variety_message:579915bc
 a2822484534ef9ad	14x1	Shadow Custom/Classic	m:quiz_variety_message:581496e5
 67c8a8a9f62fdd73	2x1	纲岛	m:quiz_variety_message:581709e2
 3a053624ef1d2e49	4.5x1	Cure MP3	m:quiz_variety_message:604547ca
@@ -4846,7 +4846,7 @@ f1b3fd07221099d2	43x1	代理、销售日立制作所及日立集团各公司电�
 5c588c5d70ee5530	46.5x1	第二次世界大战后处于美国统治下的冲绳，是在哪一年归还日本的？	m:quiz_variety_message:44999509
 8f292d6833e8a942	3x1	Cawach	m:quiz_variety_message:45114951
 ea5fee3308e4aa10	6x1	Burukkorin	m:quiz_variety_message:45814411
-798cf62751759737	9.5x1	三叶草俱乐部？	m:quiz_variety_message:46173010
+798cf62751759737	9.5x1	三叶草俱乐部	m:quiz_variety_message:46173010
 cc03ad53ee83e533	6x1	翁布里尔	m:quiz_variety_message:46310043
 716a63734ac5b878	6x1	黑白桌	m:quiz_variety_message:46818547
 d5fb3ff2eb7af22c	31.5x1	入选日本温泉100选的「榊原」位于哪个都道府县？	m:quiz_variety_message:46832703
@@ -4908,7 +4908,7 @@ a9e916f1caa0c468	2x1	大崎	m:quiz_variety_message:75893445
 f929c4772bede539	45x1	2007年12月6日宣布将公司形态由相互公司转为股份公司的人寿保险公司是哪家？	m:quiz_variety_message:81254345
 88449036ec50e4d0	6x1	眼部液	m:quiz_variety_message:82805463
 df5824f6832be0bc	11x1	雅克·凯尔沙什	m:quiz_variety_message:82857373
-ed8925e6ea63366a	8x1	青蛙脸	m:quiz_variety_message:83237581
+ed8925e6ea63366a	8x1	Frog Face	m:quiz_variety_message:83237581
 73f7d5ea7340052a	13x1	理查德·阿滕伯勒	m:quiz_variety_message:83584609
 173d34aea8e9fdb5	26x1	汉字词「斗球」表示的意思，下列哪一项正确？	m:quiz_variety_message:84280956
 bdee1297a5ed9a76	9x1	Almond Premio	m:quiz_variety_message:84358210
@@ -4940,7 +4940,7 @@ b63aeb6177514a70	2x1	中车	m:quiz_variety_message:95040991
 769a5486161e13e2	3x1	点心名	m:quiz_variety_message:96962347
 dd4b183d553ca31b	4x1	Today	m:quiz_variety_message:97323374
 308575f7ff789eff	3x1	佐仓市	m:quiz_variety_message:97544970
-f17589ef82c83386	9x1	巴吉度猎犬	m:quiz_variety_message:98037106
+f17589ef82c83386	9x1	Basset Hound	m:quiz_variety_message:98037106
 f1d4955bdcd20aa2	3x1	满月形	m:quiz_variety_message:98669405
 faef444a7e8c8c85	7x1	比上年减少6.6%	m:quiz_variety_message:99543161
 9bb30fe206a1bc11	2x1	太卷	m:quiz_variety_message:a0ab3e8e
@@ -4955,7 +4955,7 @@ afd59b78437e31da	3x1	孙尚香	m:quiz_variety_message:a0ecb509
 622274f09cc33e68	24.5x1	Fondue（奶酪火锅）的语源来自法语中的什么意思？	m:quiz_variety_message:a0fb00bd
 6c8c144d01532104	36x1	Tabelog的Best拉面2009选出了425家拉面店，参与评选的用户有多少人？	m:quiz_variety_message:a1a68e29
 8720ce4be8430ec3	4x1	长冈佛坛	m:quiz_variety_message:a1b7738b
-f100683c2e3f35ee	33x1	蔬菜「火参果」按食用部位划分，属于哪一类？	m:quiz_variety_message:a1babe62
+f100683c2e3f35ee	33x1	蔬菜「非洲角瓜」按食用部位划分，属于哪一类？	m:quiz_variety_message:a1babe62
 d6f920591671c760	5x1	Sun Surf	m:quiz_variety_message:a1bdbd78
 5237ef32a305715c	35.5x1	漫画家「江川达也」的作品《东京大学物语》是在哪本漫画杂志上连载的？	m:quiz_variety_message:a1c2e2ec
 7aac39c54dd3847d	3x1	达卡	m:quiz_variety_message:a1c036e7
@@ -4964,7 +4964,7 @@ debfed2e5b2bef6b	4.5x1	2006年2月	m:quiz_variety_message:a1dc06ac
 882f9714a44afe65	30.5x1	电脑厂商「宏碁」的总部设在哪里？	m:quiz_variety_message:a1ded2a7
 50f1642e8a597af4	32.5x1	情人节送巧克力的习俗，是由哪个国家的公司发起的？	m:quiz_variety_message:a1e4d2bf
 6260b187f8ee90fc	8x1	Diet〈生〉	m:quiz_variety_message:a1ed4181
-84a2a7d6ce6385a5	26.5x1	南方之星是几人组合？（截至2009年9月）	m:quiz_variety_message:a1f8e2f4
+84a2a7d6ce6385a5	26.5x1	南天群星是几人组合？（截至2009年9月）	m:quiz_variety_message:a1f8e2f4
 68136eee890e2b60	4x1	Matt系	m:quiz_variety_message:a1fa36ff
 c1c25f1ba6fb3945	36.5x1	在埼玉县加须市及其周边地区生产食用的「加须乌冬面」别名是什么？	m:quiz_variety_message:a2a8df5b
 e9704c8ef1f15385	4x1	大圣寺桥	m:quiz_variety_message:a2a70473
@@ -5000,7 +5000,7 @@ ebdfa9b6d48fd980	3x1	搞笑	m:quiz_variety_message:a3fb0321
 e5d977e208de3f02	4x1	第22部	m:quiz_variety_message:a4a91031
 510c75c2bfd00dc5	9x1	等离子球装置	m:quiz_variety_message:a4aa7f37
 73aea0718f912f33	33.5x1	马铃薯产量最高的都道府县是哪里？（截至平成22年）	m:quiz_variety_message:a4abc43a
-febc0db818a81e26	5x1	边斗车	m:quiz_variety_message:a4ac3721
+febc0db818a81e26	5x1	Sidecar	m:quiz_variety_message:a4ac3721
 79fd8a5ed93fc8eb	9x1	法国斗牛犬	m:quiz_variety_message:a4b0f76b
 81d5b6e917edd4c2	34.5x1	将头发全部向后梳、完全露出额头的发型叫做什么？	m:quiz_variety_message:a4b7f471
 48512424bcf83eb3	3x1	10进制	m:quiz_variety_message:a4b0076a
@@ -5128,7 +5128,7 @@ af167037b7a1afa8	34.5x1	构想了位于法国巴黎的「盖布朗利博物馆�
 b362d474d8273859	10x1	三种蟹味品尝便当	m:quiz_variety_message:a57b3ca9
 94e3db62ade44d48	10x1	Gyro X/Canopy	m:quiz_variety_message:a57c0d78
 be782096b1fbc704	1.5x1	7年	m:quiz_variety_message:a59c8484
-7a50606c205f2ac7	6x1	沙滩车	m:quiz_variety_message:a059e71c
+7a50606c205f2ac7	6x1	Sand Buggy	m:quiz_variety_message:a059e71c
 89f6c7bbf5e5eaeb	11x1	练马的大根百货	m:quiz_variety_message:a59feb82
 1487a298df1f0104	3x1	勉める	m:quiz_variety_message:a60d3155
 493f3e62c3e6ebec	21.5x1	电动机驱动的吸尘器是公元哪一年发明的？	m:quiz_variety_message:a61fa3f1
@@ -5142,7 +5142,7 @@ a7aa9fbea56ab6f1	2.5x1	1号线	m:quiz_variety_message:a67a8438
 5841cf709dec5a28	36.5x1	Aprica的Nelucco Bed Twins Thermo属于以下哪种类型的婴儿车？	m:quiz_variety_message:a76d4cc2
 f947b6bc1d7c6d06	4x1	遮斑	m:quiz_variety_message:a76d8e08
 634b435646630d9c	7x1	Geometric	m:quiz_variety_message:a77cb160
-a8345ab556ea0ce7	13.5x1	弹珠汽水「Ramune」的词源是以下哪一个?	m:quiz_variety_message:a078d455
+a8345ab556ea0ce7	13.5x1	弹珠汽水「Ramune」的词源是以下哪一个？	m:quiz_variety_message:a078d455
 245ea65728384116	4x1	黑白棋	m:quiz_variety_message:a79f579a
 4b0f1275fccc88f9	39x1	欧力士集团旗下的汽车租赁及租车公司是哪家？（截至2011年5月）	m:quiz_variety_message:a80cf249
 488d6f34e90db035	25x1	IT用语「Spammer」的正确意思是哪个？	m:quiz_variety_message:a82ac21a
@@ -5224,7 +5224,7 @@ c241597a7488eaa5	27.5x1	机器上用来显示燃料余量的仪表、测量器�
 c119c0bde8b1a19b	3x1	香草	m:quiz_variety_message:a4508e96
 ca044eb00f20fa70	3x1	肺之日	m:quiz_variety_message:a4574f46
 c1a9a22a0412174e	8x1	76 Motor Oil	m:quiz_variety_message:a5486d45
-3734214d196ae437	2x1	16条	m:quiz_variety_message:a5517a1e
+3734214d196ae437	2x1	16根	m:quiz_variety_message:a5517a1e
 db269f670b4c96cb	3x1	茅野站	m:quiz_variety_message:a5603d33
 52f1d82f5f0f0049	5x1	爱拉面	m:quiz_variety_message:a5726d5d
 4cee6f911e676c8b	9x1	酒极则乱	m:quiz_variety_message:a5755c8c
@@ -5292,7 +5292,7 @@ c8ee916a3ef932b6	4x1	Birkin	m:quiz_variety_message:a5132688
 4620ad85035f981a	8x1	副栉龙	m:quiz_variety_message:a6682457
 cede484b676f78de	4x1	ほっかん	m:quiz_variety_message:a6808598
 643abbd59c337d2d	45.5x1	我不会放开这个人的手。因为总觉得，那样会连我的灵魂一起放开。请问这是哪里的广告语？	m:quiz_variety_message:a7092007
-f5313f4a6fe82bff	7x1	外侧脸	m:quiz_variety_message:a8173119
+f5313f4a6fe82bff	7x1	Out Face	m:quiz_variety_message:a8173119
 0b4a0c42ac2ba0fe	10.5x1	汉斯·J·韦格纳	m:quiz_variety_message:a8281611
 d829c9ef530bc0f7	9x1	我们的七日战争	m:quiz_variety_message:a8655365
 fb9f737a01c9c14c	4x1	阿斯旺	m:quiz_variety_message:a9321302
@@ -5303,7 +5303,7 @@ a3dadc06f61ae4e6	10x1	防止无故吠叫	m:quiz_variety_message:aa5fef65
 9ec2d145fee6d535	4x1	风扇式	m:quiz_variety_message:aa23ed3c
 790825e283300b6c	3.5x1	8月17日	m:quiz_variety_message:aa54a850
 da4376994e2a4c98	24.5x1	「司会をつとめる」（担任主持）的「つとめる」用汉字写是以下哪个？	m:quiz_variety_message:aa97f425
-1d0b3c0079477431	25.5x1	日本犬额鼻间的凹陷（Stop）过深时，这种面相叫什么？	m:quiz_variety_message:aa98edc7
+1d0b3c0079477431	25.5x1	日本犬额头与鼻梁之间的转折（Stop）过深时，这种面相叫什么？	m:quiz_variety_message:aa98edc7
 3cb0d74dcef4b06b	46.5x1	许多人各自带来别人不知道的古怪食材，在黑暗中煮来吃的火锅叫什么？	m:quiz_variety_message:aa567c5b
 206797e56c3fb64f	21x1	车型「雅阁」是哪家厂商的产品？	m:quiz_variety_message:aa704c08
 80d3fd6367ca51a9	37.5x1	琴蕾的材料如果不摇和而是搅拌，会变成哪款鸡尾酒？	m:quiz_variety_message:aa1420cd
@@ -5385,7 +5385,7 @@ f492051083f67771	4x1	描线轮	m:quiz_variety_message:aca56aa3
 1e712d51828e656e	44.5x1	泡芙在法语中叫「chou a la creme」，其中「chou」是什么意思？	m:quiz_variety_message:acc3d26d
 424bbe28455bad9e	5.5x1	柠檬&柚子	m:quiz_variety_message:acc310a7
 035de8212c8df360	18.5x1	鸡尾酒「斗牛犬」的杯口抹盐，就成了？	m:quiz_variety_message:acdfe226
-440f54d2863fedcc	8x1	扑克脸	m:quiz_variety_message:ace2e124
+440f54d2863fedcc	8x1	Poker Face	m:quiz_variety_message:ace2e124
 e0f236be5fcb0400	3x1	极乐车	m:quiz_variety_message:acec7100
 39dd68cd3fbcb9f2	4x1	示字旁	m:quiz_variety_message:acf0414b
 f23862589a351835	3x1	御坊市	m:quiz_variety_message:acfb067e
@@ -5476,7 +5476,7 @@ a07ded9a51fef711	29.5x1	「心与心的交流沟通。」这是哪里的宣传�
 c7d7a4c50d87bf12	9x1	Team Tex	m:quiz_variety_message:af7a0501
 5acdd246b6f91069	4.5x1	2005年7月	m:quiz_variety_message:af7fd210
 8ad9c5485ee57be2	10x1	循环拍打洗净	m:quiz_variety_message:af9dbd2c
-689b0688689135b9	4x1	发髻	m:quiz_variety_message:af17c831
+689b0688689135b9	4x1	Chignon	m:quiz_variety_message:af17c831
 de076605842cb67d	5x1	足立烟花大会	m:quiz_variety_message:af18d1d3
 1d213a69f12eaed6	37.5x1	在丰田卡罗拉的广告中，与筱原友惠以「Calogons」的组合名一起出演的是谁？	m:quiz_variety_message:af055a95
 a0eec553fa7c15fb	10x1	在线存储	m:quiz_variety_message:af63e25b
@@ -5507,7 +5507,7 @@ dac85e47956a2e57	6x1	真皮	m:quiz_variety_message:aff0701c
 f1cb7e569eb34800	5x1	岬公园	m:quiz_variety_message:b0aaf6ab
 42295a6ebfdf5b6b	4x1	无限制	m:quiz_variety_message:b0af21ba
 5e5844b21b0c3c28	4x1	小鸟球	m:quiz_variety_message:b0b311f1
-88da85714cc8bd19	6x1	剃须	m:quiz_variety_message:b0b636e1
+88da85714cc8bd19	6x1	Shaving	m:quiz_variety_message:b0b636e1
 3b07178db7d26fd0	5x1	辣椒粉	m:quiz_variety_message:b0bc0813
 9f77e4fa47f257de	13x1	网络贺卡	m:quiz_variety_message:b0c00a4a
 205f48f375d210f8	16x1	下列天体中，最大的是哪一个？	m:quiz_variety_message:b0c99974
@@ -5547,7 +5547,7 @@ b9046fb1ef659891	12x1	美国俄勒冈州	m:quiz_variety_message:b3db3a87
 709b22b0677682db	37.5x1	谷歌的服务中，能通过邮件接收新闻和搜索结果的是下列哪一个？	m:quiz_variety_message:b3e8a9a1
 2ab7a64db9672035	6x1	水果蔬菜	m:quiz_variety_message:b4a5d737
 a9189dcb023a2ade	3x1	第45	m:quiz_variety_message:b04a8f56
-4e8fe4bf317a336e	6x1	尾灯	m:quiz_variety_message:b4a45ef1
+4e8fe4bf317a336e	6x1	Tail Lamp	m:quiz_variety_message:b4a45ef1
 43b074381edb7de0	38x1	下列哪一位没有出演过数码相机「EXILIM」的广告？（截至2010年8月）	m:quiz_variety_message:b4aa0c1f
 e545af5bcf3bb19d	30.5x1	运营Tabelog的是下列哪家公司？（截至2010年11月）	m:quiz_variety_message:b4b63c54
 5bb262379b0ac1c9	5x1	圣斗士星矢	m:quiz_variety_message:b4b89ebb
@@ -5587,7 +5587,7 @@ a936811e87f963d0	7x1	闪亮亮实习医生	m:quiz_variety_message:b6f1c901
 e052f451d4ea5d40	6x1	板间贼	m:quiz_variety_message:b6f91133
 329ab832e512b65e	46.5x1	「小田原关东煮」是为振兴小田原当地而诞生的锅类料理，食用时蘸下列哪种调料？	m:quiz_variety_message:b6fbb377
 1c1fd64048dffc49	8x1	刮刮卡	m:quiz_variety_message:b7bab92d
-0a59c3ded3d494b4	15x1	秘鲁无毛犬	m:quiz_variety_message:b7c2e5a3
+0a59c3ded3d494b4	15x1	Peruvian Hairless Dog	m:quiz_variety_message:b7c2e5a3
 fb7023c895d7d8b7	4x1	天心甘栗	m:quiz_variety_message:b7c7c2b3
 2f706755b0e3ad51	3x1	火锅日	m:quiz_variety_message:b7c18aa5
 4c40aa796d96f05c	19x1	人寿保险是从哪个国家开始的？	m:quiz_variety_message:b7c031a8
@@ -5681,7 +5681,7 @@ ddf323d725bc88a8	4x1	保时捷	m:quiz_variety_message:b73b7b04
 44f02c81f84251ac	19.5x1	每年的「11月1日」被定为什么日？	m:quiz_variety_message:b76accf1
 2c6ec3736b83921b	11x1	唱片骑师日	m:quiz_variety_message:b76b87fd
 b8a391f5475bb2ab	31.5x1	花王苏菲娜的彩妆品牌「AUBE」是哪一年开始发售的？	m:quiz_variety_message:b76c84e7
-fc53a84fe9cfffe7	6x1	脚泵	m:quiz_variety_message:b76c462d
+fc53a84fe9cfffe7	6x1	Foot Pump	m:quiz_variety_message:b76c462d
 3447d32f68ee90c2	46.5x1	三菱的蓝光录像机中，能自动只连续播放正片或只连续播放广告的是哪项功能？	m:quiz_variety_message:b79e5d75
 b1df1252210066b1	11x1	日本烟草产业株式会社	m:quiz_variety_message:b82cf924
 08dd6c3271423e88	2x1	键屋	m:quiz_variety_message:b86dcab4
@@ -5690,7 +5690,7 @@ b1df1252210066b1	11x1	日本烟草产业株式会社	m:quiz_variety_message:b82c
 592f11a6190e4190	5x1	PagePosition	m:quiz_variety_message:b87bc40d
 2411d9d865d9874b	10x1	Touring Hiace	m:quiz_variety_message:b090f6b3
 a18ffdf6d49bb4c6	30.5x1	以奶牛为原型诞生的栃木县那须盐原市吉祥物是？	m:quiz_variety_message:b91bb99a
-85787a96fcfacc5f	26.5x1	以下哪个不是「梦宝谷Town」虚拟形象的表情？	m:quiz_variety_message:b93d89c9
+85787a96fcfacc5f	26.5x1	以下哪个不是「Mobage Town」虚拟形象的表情？	m:quiz_variety_message:b93d89c9
 cea1fcf75801c983	3x1	27号站台	m:quiz_variety_message:b93f5dc2
 b3a5714a67db9644	40x1	相当于美国国务卿的日本国务大臣是以下哪个？（截至2010年3月）	m:quiz_variety_message:b097f5a9
 cd733843ef78f6e2	38.5x1	汽车前挡风玻璃下方、前排座位正面的整个内饰部件叫什么？	m:quiz_variety_message:b97fd55f
@@ -5714,13 +5714,13 @@ fe47a1023de6d3a8	8x1	陈凯歌	m:quiz_variety_message:b332e28f
 6a5e9c94e4120e04	11x1	理索纳控股	m:quiz_variety_message:b369a942
 ba2f6c3831424d39	52.5x1	产于秘鲁近海等地、与「日本鳀」相似，腌制后用来给菜肴提鲜的鱼是什么？	m:quiz_variety_message:b383dc86
 9477047655dbce40	31x1	蔬菜「大蒜」按用于烹调等的部位划分，属于哪一类？	m:quiz_variety_message:b406b950
-dc034ff7d3d55a3f	4x1	脏辫	m:quiz_variety_message:b443e6dc
+dc034ff7d3d55a3f	4x1	Dreadlocks	m:quiz_variety_message:b443e6dc
 991c9d8f14d3d305	49.5x1	「尿布」过去使用纸或棉制作，是从什么时候开始使用高吸水性树脂和无纺布的？	m:quiz_variety_message:b444e5c6
 94e7e1bdc409da44	31.5x1	电视信息杂志《The Television》的封面名人手里拿的是什么水果？	m:quiz_variety_message:b458d58d
 2cac9ae6c1fa28c9	27x1	下列哪一项不是MP3播放器「Rio DR30」的功能？	m:quiz_variety_message:b462d595
 0262e3c7ab01b38c	4x1	矶村尚德	m:quiz_variety_message:b483e764
 47a39d5f12edb589	11x1	鸠谷酱汁炒乌冬面	m:quiz_variety_message:b514a6bb
-98d17d88f091914a	8x1	乙炔灯	m:quiz_variety_message:b0518ecc
+98d17d88f091914a	8x1	Acetylene Lamp	m:quiz_variety_message:b0518ecc
 2354a3704bdc0fc0	12x1	喀麦隆·阿尔及利亚	m:quiz_variety_message:b570ca7e
 d5bece7b0ded2642	6x1	滨中海水浴场	m:quiz_variety_message:b664e351
 9b9a710605608693	10x1	女川町小屋取海水浴场	m:quiz_variety_message:b677caf8
@@ -5868,7 +5868,7 @@ dea530436b2fa72e	27.5x1	世界上最早制造折叠式婴儿车的是哪家厂�
 55955e142022617a	2x1	相见	m:quiz_variety_message:bbcb705e
 234ba8dcd9b90b14	40x1	日本首款辛口生啤「朝日舒波乐」是在公元哪一年发售的？	m:quiz_variety_message:bbd1cac9
 191c028aa116522d	5x1	山葡萄	m:quiz_variety_message:bbea71dc
-b507cfa74664f3b9	4x1	菊苣	m:quiz_variety_message:bbecc9cb
+b507cfa74664f3b9	4x1	Chicory	m:quiz_variety_message:bbecc9cb
 de0449f38e68e4da	9x1	国际生物多样性日	m:quiz_variety_message:bbf36687
 82cb90d55d3489b7	4x1	弹沛	m:quiz_variety_message:bbff1063
 f1eb95df8f352c7c	8x1	录音笔	m:quiz_variety_message:bc0dc0d8
@@ -5887,7 +5887,7 @@ f4d0c3e80816b6ad	2.5x1	第7代	m:quiz_variety_message:bc9ea29e
 1781d575d4535580	23x1	下列半岛名按日语读音直译，哪一个真实存在于山口县？	m:quiz_variety_message:bc54af1f
 bc171d36e02c1695	12x1	SK Japan株式会社	m:quiz_variety_message:bc87b5c5
 8d95810978a7a29d	2x1	东聪	m:quiz_variety_message:bc93adbd
-21339d097baeab9c	33.5x1	夏季紫外线强烈，哪种营养素能增强皮肤和黏膜的抵抗力，适合多摄取？	m:quiz_variety_message:bc368bcc
+21339d097baeab9c	33.5x1	夏季紫外线强烈，哪种营养成分能增强皮肤和黏膜的抵抗力，适合多摄取？	m:quiz_variety_message:bc368bcc
 84a112a5c3e68ba5	24.5x1	幸福制造研究所。这是哪家的广告语？	m:quiz_variety_message:bc489f54
 a2a34e67296bcfea	3x1	铫子市	m:quiz_variety_message:bc600de8
 3cc18435c8a78d4c	3x1	钥匙柜	m:quiz_variety_message:bc673c39
@@ -5985,7 +5985,7 @@ c0e8568156ed9fdf	8x1	无法坦诚相对	m:quiz_variety_message:bf90f3ec
 863f9be01cd7cd32	4x1	ELECOM	m:quiz_variety_message:bf460cec
 015a6a6c01bd5e62	19.5x1	每年的「4月10日」被定为什么日？	m:quiz_variety_message:bf0492b0
 c749f0d38d304c1b	5x1	银座乐园	m:quiz_variety_message:bf1779d3
-37ee6a6032807085	5x1	法式蜗牛	m:quiz_variety_message:bf1919f6
+37ee6a6032807085	5x1	Escargot	m:quiz_variety_message:bf1919f6
 7d94dbe34e2155b4	4x1	藤田正喜	m:quiz_variety_message:bf186031
 7aa29d031abce7af	7x1	伞蜥	m:quiz_variety_message:bf314980
 dcfca034cfa91c63	9x1	伊豆山温泉（静冈县）	m:quiz_variety_message:bf646268
@@ -6004,7 +6004,7 @@ afd455b48de3f8a2	7x1	iV备份	m:quiz_variety_message:bff14838
 65ada2f3a4aa4611	6x1	东京～有乐町	m:quiz_variety_message:c0a49ee0
 0f68108210d209b1	3x1	Ikura	m:quiz_variety_message:c0b29059
 3b2c752d823cce76	7x1	Ice Style	m:quiz_variety_message:c0c6ba33
-967a476c280c1df6	33.5x1	蓝色的绿柱石，被视为3月诞生石的是？（截至2011年4月）	m:quiz_variety_message:c0c7013e
+967a476c280c1df6	33.5x1	青色的绿柱石，被视为3月诞生石的是？（截至2011年4月）	m:quiz_variety_message:c0c7013e
 e13886df939df6f4	4x1	格蕾普	m:quiz_variety_message:c0d2a24b
 d04d1302de55883d	30x1	以下哪项不包含在被称为DPT的三联疫苗中？	m:quiz_variety_message:c0db3175
 504a1790446806fd	7x1	爱知轮胎工业	m:quiz_variety_message:c0dcc26e
@@ -6042,7 +6042,7 @@ ae976338ab11a7c3	8x1	Ombre Rose	m:quiz_variety_message:c3aa3f93
 6a9f0f4e2cb8185f	10x1	惊魂古塔	m:quiz_variety_message:c3b60fd8
 cb78fa7125f45709	16x1	桌面和桌腿都用玻璃制成的桌子	m:quiz_variety_message:c3b590df
 37df029868ab8318	10x1	国民玩具全新发售	m:quiz_variety_message:c3d1fc1a
-8263399168ad53a9	6x1	疗养院	m:quiz_variety_message:c3dbc2e8
+8263399168ad53a9	6x1	Sanatorium	m:quiz_variety_message:c3dbc2e8
 df124bb9b2fc3723	25x1	卡诺里卷这种点心起源于哪个国家？	m:quiz_variety_message:c3e631eb
 b51dd85b71136954	29.5x1	可让宝宝躺或坐在上面的「乳母车」，别称是什么？	m:quiz_variety_message:c3e92809
 b05bedb23fc2a4e2	7x1	动物咖啡馆	m:quiz_variety_message:c4ab4f7d
@@ -6163,10 +6163,10 @@ bcb32dc906ca2641	4x1	大正虾	m:quiz_variety_message:c61d3e77
 28ef5e966bc652b9	8x1	佩德罗柯林斯	m:quiz_variety_message:c69d8599
 210c9af917c18bc3	31.5x1	接近现代样式的冰淇淋，1550年左右最早是在哪里制作的？	m:quiz_variety_message:c70f219c
 e223394ab6f1489e	27.5x1	为了共同闪耀的明天。请问这是哪家公司的广告语？	m:quiz_variety_message:c71a4023
-e7f03d06b22eaa3f	6x1	乌拉马尼姆	m:quiz_variety_message:c72e12d5
+e7f03d06b22eaa3f	6x1	Uramanium	m:quiz_variety_message:c72e12d5
 365e6443b0737ecc	6x1	垮裤	m:quiz_variety_message:c72f9b13
 1e5d4cad1c0fe682	3.5x1	9月20日	m:quiz_variety_message:c73cb2ba
-cd5fa11db8fd4e87	4.5x1	Bamboo？	m:quiz_variety_message:c75ac8be
+cd5fa11db8fd4e87	4.5x1	Bamboo	m:quiz_variety_message:c75ac8be
 6325aefca41afbb6	4x1	Theory	m:quiz_variety_message:c75c80a8
 10960501fa9a1036	3x1	Miracle	m:quiz_variety_message:c75fefae
 d03e8c127986a54a	32.5x1	「日本环球影城」位于哪个都道府县？	m:quiz_variety_message:c76b4d59
@@ -6214,13 +6214,13 @@ eb0b355aa7962874	3x1	切圆片	m:quiz_variety_message:c738ec6d
 5270d22dfebfe47e	35.5x1	前偶像歌手「南沙织」是在哪一年引退的？	m:quiz_variety_message:c790c53f
 6c9bcf1425fb36c2	10x1	鸣人摆脱霸凌物语	m:quiz_variety_message:c797c625
 62407b9055349cbe	2x1	曹操	m:quiz_variety_message:c802e92a
-eada26cad5a126a6	17x1	埃及托勒密王朝的末代君主是？	m:quiz_variety_message:c803a226
+eada26cad5a126a6	17x1	埃及托勒密王朝的最后一位国王是？	m:quiz_variety_message:c803a226
 d6faad59252865f0	33x1	推出摩托车「Shadow750/Phantom」的是哪家厂商？	m:quiz_variety_message:c848af44
 253106288ec9b79c	21x1	以下哪一个是读作「さっか」的难读姓氏？	m:quiz_variety_message:c0855da8
 125179a29efdf948	31.5x1	入选日本温泉100选的「水上」位于哪个都道府县？	m:quiz_variety_message:c0903c17
 13e491a96c022130	3x1	小滨岛	m:quiz_variety_message:c912d2cb
 98a8bad3d8225675	3x1	1895年	m:quiz_variety_message:c931c588
-74868153bc52146f	3x1	彦助	m:quiz_variety_message:c934e298
+74868153bc52146f	3x1	彦根助	m:quiz_variety_message:c934e298
 a0beb44df4067cd3	4x1	JR姬新线	m:quiz_variety_message:c955a94d
 69e845a3171318f2	3x1	永田町	m:quiz_variety_message:c960b0b7
 ac406ccb69c1d38d	18.5x1	女川核电站的「女川」在日语中怎么读？	m:quiz_variety_message:c00990a2
@@ -6256,7 +6256,7 @@ b84ca753edcb7564	30.5x1	固定在天花板上使用的电风扇，除了自动�
 066306b2f4820552	4x1	减税日本	m:quiz_variety_message:c9718fdf
 a415efca39520754	6x1	白烧鳗鱼	m:quiz_variety_message:c16894f2
 55d6f95478870841	9x1	Bosom Caresser	m:quiz_variety_message:c26855a4
-bc06464a55879f5e	30.5x1	疲劳瞌睡时开车，属于道路交通法中的哪种行为？	m:quiz_variety_message:c27366f5
+bc06464a55879f5e	30.5x1	开车时打瞌睡，属于道路交通法中的哪种行为？	m:quiz_variety_message:c27366f5
 09ca6970227f26f2	2x1	鲸幕	m:quiz_variety_message:c29042c5
 54f5c57a1f889dbd	44.5x1	曾以「The Front-in Drum」为品牌名销售滚筒式洗衣干衣机的企业是？	m:quiz_variety_message:c30189c6
 e8d867a0ba81b9d0	5x1	2008年11月	m:quiz_variety_message:c35228f2
@@ -6338,7 +6338,7 @@ b83c3eb06fa9a8b1	39.5x1	利用刨子的原理把大冰块刨成碎冰状，再�
 1bdd5e42cfd9e3ce	16.5x1	日本国务大臣中，国土交通省的长官是？	m:quiz_variety_message:caf5997b
 35e202b506eabefd	43.5x1	刺激人体能量线以调理身体的舒缓按摩，叫做什么式按摩？	m:quiz_variety_message:cafcc88f
 fe7c7821b0f4a550	2x1	命彩	m:quiz_variety_message:cb0af04e
-a4ef0d3fdb3b050c	31x1	下列哪个是「东京Summerland」使用的角色？	m:quiz_variety_message:cb2bc307
+a4ef0d3fdb3b050c	31x1	下列哪个是「东京夏日乐园」（Tokyo Summerland）使用的角色？	m:quiz_variety_message:cb2bc307
 f803c453e31ce2bd	32x1	「Design Your Energy 让明天充满梦想。」这是哪家的广告语？	m:quiz_variety_message:cb3ea2b8
 cd582dce17390ba2	4x1	佐藤制药	m:quiz_variety_message:cb4d7bc9
 93101e4ffc58aefb	35.5x1	日本电视台评选的「日Tele Genic 2008」成员「秋山优」是什么血型？	m:quiz_variety_message:cb4fafc2
@@ -6371,7 +6371,7 @@ e22d5255535304cb	32x1	2009年秋季在东京迪士尼海洋开放的新游乐设
 6c8ef1213b708d3f	4x1	漩涡	m:quiz_variety_message:cbe78690
 d79e1b16ff17b80e	7x1	洋葱汤	m:quiz_variety_message:cbf0f1ee
 8e604d600943e60f	5x1	Seven救护	m:quiz_variety_message:cbffe80c
-d73a10f57079110a	3x1	韩国泡菜	m:quiz_variety_message:cc00c795
+d73a10f57079110a	3x1	韩式泡菜	m:quiz_variety_message:cc00c795
 6da93baaf30f77a7	3x1	Tall	m:quiz_variety_message:cc1abfc8
 a9ba7fa67e4964cb	6x1	仓鸮	m:quiz_variety_message:cc1f68d9
 cdcff055c7a2b988	4x1	脊户开地	m:quiz_variety_message:cc1f98d8
@@ -6420,7 +6420,7 @@ b0cf1920a4affd43	35.5x1	以名言「少年啊，要胸怀大志」闻名的克�
 357eb85b33fa05de	38.5x1	静冈县滨松市的名产「鳗鱼派」使用了鳗鱼的哪个部位？	m:quiz_variety_message:cd76b4bb
 63388f29ddee3be7	9x1	Silver Wing GT<400>	m:quiz_variety_message:cd268a88
 1159c73f611e3088	3x1	难吃锅	m:quiz_variety_message:cd342ae7
-4b302e9c472aac14	41.5x1	以氧化铁为主要成分、自古用作化妆品原料的红色颜料是下列哪个？	m:quiz_variety_message:cd846d29
+4b302e9c472aac14	41.5x1	以Fe2O3为主要成分、自古用作化妆品原料的红色颜料是下列哪个？	m:quiz_variety_message:cd846d29
 c4c1e6037a8b143a	16.5x1	Hello Kitty的本名是什么？	m:quiz_variety_message:cd910c96
 2bfb705445ebf17b	23.5x1	不由得在意起来。这是哪家的广告语？	m:quiz_variety_message:cd985d62
 f229923a6e8676f1	7x1	后调	m:quiz_variety_message:cd25158f
@@ -6431,7 +6431,7 @@ f2de2c4ab36babb3	3x1	陈建太	m:quiz_variety_message:cd504622
 10b6032d7c497168	3x1	下驮箱	m:quiz_variety_message:cda08971
 5ce206c936492ec3	22x1	马有1个胃，牛有几个胃？	m:quiz_variety_message:cdbe6d31
 fae90ff18c83cd9e	3x1	长崎站	m:quiz_variety_message:cdc6f375
-5623a74785734594	3x1	彦丸	m:quiz_variety_message:cdc132a5
+5623a74785734594	3x1	彦根丸	m:quiz_variety_message:cdc132a5
 f978ac23f4477011	6x1	岐阜县山县市	m:quiz_variety_message:cdc89350
 c5861505414d69b6	8x1	贾可·香奈儿	m:quiz_variety_message:cdd5dadc
 70416a5d4bc34087	6x1	市立船桥高中	m:quiz_variety_message:cdd8d5ff
@@ -6509,7 +6509,7 @@ ed15a16d464db2b6	12.5x1	日语的「袖子底下」指什么？	m:quiz_variety_m
 442ae79cab41d5ae	6x1	3.促销课	m:quiz_variety_message:d0ef2260
 1050bdc303cf1139	21.5x1	位于东京台场的是以下哪家电视台？	m:quiz_variety_message:d0f598f7
 b9ff8b7ced906cf3	9.5x1	鸭儿芹属于哪一科？	m:quiz_variety_message:d1a81663
-1344d45f9b54f252	4x1	步行虫	m:quiz_variety_message:d1b9ebc1
+1344d45f9b54f252	4x1	步甲	m:quiz_variety_message:d1b9ebc1
 c8987ba327427ec3	4x1	海太郎	m:quiz_variety_message:d1b32532
 8114b18bfd3f2866	19.5x1	「环保标志」上写着下列哪句话？	m:quiz_variety_message:d1b42628
 2d0a97bcaab5efd1	4.5x1	2001年4月	m:quiz_variety_message:d1cb89bd
@@ -6567,7 +6567,7 @@ f1b85ba9ed8dcb03	20x1	每年的「10月17日」被定为什么日？	m:quiz_vari
 f04f2b424001eded	19x1	「对不起日」是几月几日？	m:quiz_variety_message:d5ba8e72
 043db07b0b6042fa	40.5x1	以童话《海的女儿》为题材的迪士尼电影《小美人鱼》，主人公是谁？	m:quiz_variety_message:d5cdcb1e
 0d6f0836d73dde81	3x1	小森纯	m:quiz_variety_message:d5d77189
-ba2945b29b664ae3	19.5x1	化妆品「遮瑕膏」是做什么用的？	m:quiz_variety_message:d5dee2b7
+ba2945b29b664ae3	19.5x1	化妆品「Concealer」是做什么用的？	m:quiz_variety_message:d5dee2b7
 dfcce24a1323d24c	4x1	框	m:quiz_variety_message:d5e311b4
 41848e224ddb723b	4x1	公鱼	m:quiz_variety_message:d5ea4040
 f9e940410c968b37	2x1	45次	m:quiz_variety_message:d5f3571b
@@ -6690,7 +6690,7 @@ c219a50345a0ebbc	3x1	茶具柜	m:quiz_variety_message:d73abb4f
 56aedd0eb34ef6ce	4x1	どどめき	m:quiz_variety_message:d80fa7ea
 166f3122647b359b	5x1	蒸汽Less IH	m:quiz_variety_message:d81c8e43
 31ec6441003813ee	39.5x1	全家便利店出售的双重奶油闪电泡芙，价格是多少？（截至2010年5月）	m:quiz_variety_message:d81e5a48
-332c9530c5435972	23.5x1	参加2002年韩日世界杯的非洲国家是哪些？	m:quiz_variety_message:d082dd9b
+332c9530c5435972	23.5x1	参加2002年韩日世界杯的非洲国家是下列哪个？	m:quiz_variety_message:d082dd9b
 86ce292246aa3a9f	19.5x1	每年的「9月15日」被定为什么日？	m:quiz_variety_message:d85a4ec8
 a0e212fbb0ccb3df	31.5x1	现在的长崎蛋糕，其原型是从哪个国家传来的南蛮点心？	m:quiz_variety_message:d85c06de
 8a29a05b96a06cc1	5x1	裙带菜日	m:quiz_variety_message:d87dc596
@@ -6749,7 +6749,7 @@ bc86e1ec81d808c8	2x1	雁料	m:quiz_variety_message:d603a91f
 0408a4429b9a9291	3x1	冈山方言	m:quiz_variety_message:d624e08b
 6b20201e81877dc9	7x1	凯勒滤光片	m:quiz_variety_message:d630f8f3
 7588b81cad272e81	7x1	气旋式	m:quiz_variety_message:d635dfe3
-27cf94b1c7f85275	6x1	时髦君	m:quiz_variety_message:d667c5da
+27cf94b1c7f85275	6x1	Oshare-kun	m:quiz_variety_message:d667c5da
 5630d53d288ce887	7x1	Yahoo! Rekunabi	m:quiz_variety_message:d668dc38
 b152a2b27a19b810	2x1	式神	m:quiz_variety_message:d689dc02
 7083409541a1cf9d	41.5x1	首次采用触摸式开关（电子开关）的电风扇「R-30SX」是哪家厂商的产品？	m:quiz_variety_message:d707b84d
@@ -6993,7 +6993,7 @@ f201ddcace1e3009	38.5x1	『大阪Auto Messe』是每年几月举办的汽车活�
 e8ec10e2acf7016c	4x1	伊势龙虾	m:quiz_variety_message:deed4cb0
 f1773886661c7f33	21.5x1	位于瑞士的国际奥林匹克委员会，简称是什么？	m:quiz_variety_message:deef98bb
 869229b4aac8d242	28.5x1	鳗鱼狗是赤冢不二夫哪部漫画中的角色？	m:quiz_variety_message:def3a8f0
-1307706d160fe040	37.5x1	修剪头发时，让上层的头发不遮盖住下层的头发，这种剪法叫什么？	m:quiz_variety_message:def5e0e6
+1307706d160fe040	37.5x1	修剪头发时，让上面的头发不遮盖住下面的头发，这种剪法叫什么？	m:quiz_variety_message:def5e0e6
 1e6cff32f3f304b2	4x1	阳光	m:quiz_variety_message:def17cfb
 2227e0c48d33e1ea	4x1	虚心坦怀	m:quiz_variety_message:def45beb
 502ce1067a035f33	3x1	GiGO	m:quiz_variety_message:df0c31c4
@@ -7011,7 +7011,7 @@ a109294eae1f1edc	7x1	桉树薄荷	m:quiz_variety_message:df8fe52c
 8ab736085966d5c5	19.5x1	小行星的名字中，下列哪一个并不存在？	m:quiz_variety_message:df17f294
 12c39638f9f9929d	22x1	车型「Elysion」是哪家厂商的产品？	m:quiz_variety_message:df24a378
 97b27cb5bd4edd61	20x1	以下哪种不是猫科动物？	m:quiz_variety_message:df31c2c7
-2be3bb595514e939	28.5x1	把衣橱和梳妆台组合在一起的收纳家具是以下哪个？	m:quiz_variety_message:df55ae02
+2be3bb595514e939	28.5x1	把衣橱和镜台组合在一起的收纳家具是以下哪个？	m:quiz_variety_message:df55ae02
 2804bb7d63e25fe8	5x1	小泉进次郎	m:quiz_variety_message:df060f36
 47301e5bc44e2488	5x1	矢天竺	m:quiz_variety_message:df86b4d8
 c6a715f8b85689f0	6x1	约克靴	m:quiz_variety_message:df94e4b6
@@ -7180,7 +7180,7 @@ ee8e639b9e5032b7	2x1	对话	m:quiz_variety_message:e43ad27f
 e9e3e0828c27f78b	8x1	皇家菲士	m:quiz_variety_message:e44b2f04
 16331a15aa5f8799	21.5x1	2010年秋季上映的电影《大奥》由谁主演？	m:quiz_variety_message:e044cc52
 f0c1135e902f7551	4x1	御徒町站	m:quiz_variety_message:e45ebeba
-e933a5288c237631	23.5x1	山濑麻美以偶像身份出道时的宣传语是？	m:quiz_variety_message:e47f7df2
+e933a5288c237631	23.5x1	山濑真巳以偶像身份出道时的宣传语是？	m:quiz_variety_message:e47f7df2
 2ec4416b9ca305f4	32x1	在匈牙利被称为Palacsinta的点心是以下哪种？	m:quiz_variety_message:e48bec76
 52450384a9d01cfc	5x1	汽车竞技	m:quiz_variety_message:e49f36c4
 ce18b1cd536be817	3x1	仰木彬	m:quiz_variety_message:e50c29cc
@@ -7221,14 +7221,14 @@ d7340fcdc1bd1f4f	26x1	日本伟人「苏我马子」主要活跃于哪个时代�
 759f2beca8d7a801	6x1	座头鲸	m:quiz_variety_message:e84f45db
 c731e99e9735d32f	31x1	博多乌冬面（福冈乌冬面）一般会加入什么佐料？	m:quiz_variety_message:e86e8693
 d8ee4c4cb0919796	6x1	日经平均股价	m:quiz_variety_message:e87aac20
-408b8e1698cb9cbe	6x1	绿色管式	m:quiz_variety_message:e88fb462
+408b8e1698cb9cbe	6x1	格林管式	m:quiz_variety_message:e88fb462
 700aec5f93b27d52	11x1	Russian Quaalude	m:quiz_variety_message:e89b5c1b
 799c1bd22faa3140	29.5x1	以「以眼还眼，以牙还牙」闻名的伊斯兰法典叫什么？	m:quiz_variety_message:e89c5f01
 888c7774af02644a	7x1	Theater Eight	m:quiz_variety_message:e89d140d
 e88b098389e0a6b8	8x1	放得下了超薄款	m:quiz_variety_message:e93ec5ee
 def2cf372ab65774	4x1	净法寺涂	m:quiz_variety_message:e96bee06
 ad5295c0cc98e037	32x1	衣袖末端露出手腕的部分，也叫「Cuff」的是哪一个？（截至2011年4月）	m:quiz_variety_message:e98adcf7
-82b41b6171aba235	7x1	法式黄油酥饼	m:quiz_variety_message:e107a686
+82b41b6171aba235	7x1	库因阿曼	m:quiz_variety_message:e107a686
 b10fadf3949e05a0	4x1	归国子女	m:quiz_variety_message:e108bf64
 36b6423021d657f7	4x1	沙滩之家	m:quiz_variety_message:e111a83f
 b7b76d7dec8c9723	7x1	Amenbo博客	m:quiz_variety_message:e161dc82
@@ -7254,7 +7254,7 @@ f6012af121403b5c	32x1	从1992年到2004年，连续13年交通事故死亡人数
 f787790721642184	20x1	下列哪一个不属于东北三大祭？	m:quiz_variety_message:e639c3ab
 51c3793b1808f981	30x1	主办「日语文字处理检定」的团体叫什么？（截至2010年8月）	m:quiz_variety_message:e647d733
 239908a365c114a9	3.5x1	2月27日	m:quiz_variety_message:e0650f1a
-9b065821b8a9b205	5x1	M咖啡？	m:quiz_variety_message:e660ac6c
+9b065821b8a9b205	5x1	M咖啡	m:quiz_variety_message:e660ac6c
 d668ff6e22f2d23f	19x1	日产的总部位于哪里？（截至2011年3月）	m:quiz_variety_message:e00690c4
 ff5496f3765dd43a	3x1	外驮箱	m:quiz_variety_message:e694cde9
 2dcbe7aded4dddb6	2x1	噪音	m:quiz_variety_message:e737ec0b
@@ -7296,7 +7296,7 @@ f17b21fead903a49	24.5x1	索尼Walkman上显示歌词的功能叫什么？	m:quiz
 b81476d67ef58cf2	4x1	Wesco	m:quiz_variety_message:e8140e16
 7c959353713b83bc	35.5x1	可口可乐1886年在美国首次发售时，一杯多少钱？	m:quiz_variety_message:e8806f4a
 34881c922dc737d9	26.5x1	推出摩托车「FZ1/FAZER」的厂商是哪家？	m:quiz_variety_message:e9627d38
-71d9fd8ea0fd63be	25x1	给奶牛挤奶时使用的3脚小椅子统称为什么？	m:quiz_variety_message:e15407b2
+71d9fd8ea0fd63be	25x1	给母牛取乳时使用的3脚小椅子统称为什么？	m:quiz_variety_message:e15407b2
 34c362e6f397278c	3x1	梦冒险	m:quiz_variety_message:e022749c
 81affb9e047d29ad	4x1	昭和48年	m:quiz_variety_message:e027538c
 333a48d88b03121d	47.5x1	松下是哪一年加入数码单反相机通用规格「4/3系统」的？	m:quiz_variety_message:e38244aa
@@ -7311,7 +7311,7 @@ a2c21d184a4724df	3x1	第14部	m:quiz_variety_message:e61028d0
 6f43f1330b1621a5	5x1	Foxey	m:quiz_variety_message:e131207b
 4ce92d68563d0f52	26.5x1	以打造受人喜爱的车为目标。请问这是哪家公司的广告语？	m:quiz_variety_message:e202720b
 13283a2dde43373e	9x1	四日市中央工业高中	m:quiz_variety_message:e219415a
-0aeacda97f9b785d	48.5x1	举办歌手演唱会和烟花大会的「羽幌日落海滩」是位于哪里的海水浴场？	m:quiz_variety_message:e854868b
+0aeacda97f9b785d	48.5x1	举办歌手演唱会和烟花大会的「Haboro Sunset Beach」是位于哪里的海水浴场？	m:quiz_variety_message:e854868b
 d8acd72e6d2df77c	35x1	芝浦制作所推出纯国产电冰箱「SS-1200」是在昭和多少年？	m:quiz_variety_message:e942057d
 87ca69c482b1b466	5x1	莫洛凯岛	m:quiz_variety_message:e959362c
 f37cde01571bd55b	43x1	1810年建立夏威夷王国并成为首任国王的「卡美哈梅哈一世」，出生于夏威夷州的哪座岛？	m:quiz_variety_message:e1362361
@@ -7451,7 +7451,7 @@ e7253a33cb911981	49.5x1	穿低帮运动鞋时看起来比例协调、长度只�
 b64d711b553bbbba	32x1	在日本的海水浴场，为游客提供有偿便利服务的小屋叫什么？	m:quiz_variety_message:ed8b6d4f
 36d488ec11853521	9x1	埃及古代博物馆	m:quiz_variety_message:ed35baa5
 3da842693cebfcfc	3x1	红白幕	m:quiz_variety_message:ed51d660
-d13bf9631772205c	27.5x1	吉祥物『彦根喵』在哪座城？	m:quiz_variety_message:ed63cc80
+d13bf9631772205c	27.5x1	吉祥物『Hikonyan』在哪座城？	m:quiz_variety_message:ed63cc80
 e82b3abf3296188d	3x1	岚扫	m:quiz_variety_message:ed271aca
 bb377a67262c87fe	4x1	平成虾	m:quiz_variety_message:ed297aef
 fa79203a191e0409	4x1	若林广幸	m:quiz_variety_message:ed505fa6
@@ -7492,7 +7492,7 @@ f9fb80eadae81591	4x1	伊藤弘文	m:quiz_variety_message:ee34f235
 f8fa7b1f6b92a47c	41.5x1	世界上最早将「软性隐形眼镜」实用化的，是以下哪个国家的公司？	m:quiz_variety_message:ee83742b
 d04ff9edb5a27ec2	6x1	孤零零一人	m:quiz_variety_message:ee447689
 6c23f52de96d5099	10x1	平面摄影妆	m:quiz_variety_message:eea3cea4
-6c29f8a87b6305f0	48x1	前偶像「高田瑞惠」在问答节目『原来如此！The World』的答题席上，与哪位艺人搭档？	m:quiz_variety_message:eea54478
+6c29f8a87b6305f0	48x1	前偶像「高田蜜惠」在问答节目『原来如此！The World』的答题席上，与哪位艺人搭档？	m:quiz_variety_message:eea54478
 7ec779f72ce4a23f	3x1	坦波	m:quiz_variety_message:eea79073
 484456f90b2b8b96	4x1	特色条件	m:quiz_variety_message:eeadae81
 a2c4f211d8b4725f	18x1	以下哪一年发布了「HDV规格」？	m:quiz_variety_message:eeb97433
@@ -7500,7 +7500,7 @@ a2c4f211d8b4725f	18x1	以下哪一年发布了「HDV规格」？	m:quiz_variety_
 e13296817a2eb0ff	3x1	流纹岩	m:quiz_variety_message:eec7a261
 2305ee9c03eb4f9f	8x1	小西酒造株式会社	m:quiz_variety_message:eec62ba7
 40d57b1943349d48	47.5x1	以国会议事堂为中心设有众多公共机构，因而用来指代「日本政治」、「日本立法机关」的町名是哪个？	m:quiz_variety_message:eece315f
-a73461ae288c1467	4x1	安达由美	m:quiz_variety_message:eeda1bec
+a73461ae288c1467	4x1	安达Yumi	m:quiz_variety_message:eeda1bec
 a9473c28225181b1	5x1	循环扇	m:quiz_variety_message:eedfccfd
 6635285df3d2e878	21x1	横滨海湾之星的2军球队主场在哪里？	m:quiz_variety_message:eee718ee
 ade9d33b2bd9288c	48.5x1	绘有兵库县吉祥物「Habatan」彩绘的内燃动车行驶在哪条铁路线上？	m:quiz_variety_message:eefb28a5
@@ -7584,7 +7584,7 @@ e6f17c9ac9425f69	42.5x1	JR西日本拥有的「交通科学博物馆」位于JR�
 8587816e673e0051	4x1	10月23日	m:quiz_variety_message:f4c933c9
 2315dc6662108ca0	6x1	巧克力巧克力	m:quiz_variety_message:f4cce4d8
 02d43e8fcb645d81	3x1	成田丰	m:quiz_variety_message:f4d5f383
-75b546965120a51c	12.5x1	能收缩毛孔的化妆水是？	m:quiz_variety_message:f4ee4896
+75b546965120a51c	12.5x1	能紧致毛孔的化妆水是？	m:quiz_variety_message:f4ee4896
 6ec4d720579e8314	37x1	鸡尾酒「木兰花」的基酒是什么？	m:quiz_variety_message:f4f278dd
 ca63a4421904f44c	34.5x1	英国乡村医生吉迪恩·曼特尔发现的恐龙是下列哪一种？	m:quiz_variety_message:f4f430cb
 545e650700dfd172	30x1	Hot Pepper的目标人群是下列哪一类？（截至2010年9月）	m:quiz_variety_message:f4fd613f
@@ -7684,7 +7684,7 @@ d8f54d843329fe32	6x1	轮胎绳	m:quiz_variety_message:f44ae721
 a1dfc18b3ec2028b	43.5x1	任天堂「Wii」的踩踏式控制器「Wii平衡板」，最多能承受多少kg体重？	m:quiz_variety_message:f52c22a1
 7410c5df2ccf31c6	26.5x1	下列钟表品牌中，哪一个不是日本品牌？	m:quiz_variety_message:f53f0b08
 7574856ee2e0da0a	2x1	青荷	m:quiz_variety_message:f56ae22a
-144cec7fd9ecda9a	5x1	高田瑞惠	m:quiz_variety_message:f56caa3c
+144cec7fd9ecda9a	5x1	高田蜜惠	m:quiz_variety_message:f56caa3c
 95f08e37f37b0c1a	5x1	超护孙子寺	m:quiz_variety_message:f56f353b
 7a7365d216dc4f3d	3.5x1	2月23日	m:quiz_variety_message:f59a2d79
 d7887a28e00b0981	9x1	Hot Pepper之歌	m:quiz_variety_message:f59e73ae
@@ -7936,7 +7936,7 @@ b00a1ac5bd799385	26x1	日本首款国产房间空调「EW-50」是哪一年发�
 7ce3fc417baaf9c3	4.5x1	124kg以下	m:quiz_variety_message:fd4337ec
 247043e9a1f0a60f	6x1	NetMile	m:quiz_variety_message:fda34e11
 35b1c7911512709c	7x1	战国Royale	m:quiz_variety_message:fdb1ee7e
-57154d74c8f83857	3x1	除臭机	m:quiz_variety_message:fdb4396f
+57154d74c8f83857	3x1	脱臭机	m:quiz_variety_message:fdb4396f
 667c2590a89bda50	9x1	回旋镖服务	m:quiz_variety_message:fdbf7e5a
 39aef7df0dba8cac	3x1	1712年	m:quiz_variety_message:fdc942f1
 8474cc7ea2f37e13	10.5x1	成田机场的正式名称是？	m:quiz_variety_message:fdceb1ea
@@ -7962,7 +7962,7 @@ ee581d9805be3b80	4x1	10月18日	m:quiz_variety_message:fe43f6ba
 08c64ba517cdf015	4x1	龟太郎	m:quiz_variety_message:fe72b197
 234bab8555e01a21	32.5x1	截至2009年11月，日产汽车广告中使用的角色是哪个？	m:quiz_variety_message:fe82bc0e
 49eb3a757b75360a	36.5x1	DeAGOSTINI JAPAN的杂志《周刊 制作零战》是哪一年创刊的？	m:quiz_variety_message:fe84f418
-fa6f5677de56b573	4x1	页部	m:quiz_variety_message:fe258cbe
+fa6f5677de56b573	4x1	页字旁	m:quiz_variety_message:fe258cbe
 7d95ac4997af1da2	4.5x1	298,000日元	m:quiz_variety_message:fe279a7f
 65c41a42779eddae	4x1	聊天	m:quiz_variety_message:fe353a10
 74521f4e334a37b1	40x1	（截至2011年6月）下列日本大学中，设有「室内设计学科」的是哪一所？	m:quiz_variety_message:fe634c35
@@ -7994,7 +7994,7 @@ d7642c3a4b5a87c7	5x1	桃太郎电铁	m:quiz_variety_message:ff8f0ca9
 a35d837410ff3256	34.5x1	六波罗蜜寺收藏的空也像，口中吐出的阿弥陀佛共有几尊？	m:quiz_variety_message:ff22f2ea
 4df7fa3d3d67dc4e	21x1	下列哪一个是日本烤鸡店对鸡「肝」的叫法？	m:quiz_variety_message:ff40d639
 a8aa2ef366293fe0	6x1	电视奶奶	m:quiz_variety_message:ff0331a2
-c2689a2873d4d0d7	41.5x1	名称含有「靴子风格」之意、长度大约到脚踝的靴子是下列哪一种？	m:quiz_variety_message:ff469e2f
+c2689a2873d4d0d7	41.5x1	名称含有「靴子风格」之意、长度大约到脚腕的靴子是下列哪一种？	m:quiz_variety_message:ff469e2f
 3033f3ce87a57d84	5x1	维纳斯号	m:quiz_variety_message:ff693d42
 a12f08942fd7cd5f	24.5x1	南明奈创立的时尚品牌是哪一个？	m:quiz_variety_message:ff880fb3
 394bf3c70c6b37d1	26x1	传统工艺品「大内涂」产自哪里？	m:quiz_variety_message:ff943ff8

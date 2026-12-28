@@ -57,7 +57,7 @@ d02420793ee59d10	7x1	地球的约4分之1	m:quiz_00210_02_message:5eadcb52
 08ce91457a68d2f8	7x1	にしぎょくせん	m:quiz_00210_02_message:6d57ea96
 0e3b56dd7c94dece	2x1	抽穗	m:quiz_00210_02_message:6db052bb
 e5863d8d7ade7f66	16x1	请回答「蝌蚪」的英文	m:quiz_00210_02_message:6ec232b1
-16ed562edf0f6ff2	5x1	花蕾	m:quiz_00210_02_message:6f5d2128
+16ed562edf0f6ff2	5x1	蕾	m:quiz_00210_02_message:6f5d2128
 eae15151b669f6c5	1x1	茎	m:quiz_00210_02_message:6f55b58a
 6224e1a8bc29cc64	11x1	これ・それ・あれ・どれ	m:quiz_00210_02_message:7a91ee36
 3545616f1176528b	3x1	御徒町	m:quiz_00210_02_message:7a9753e5
@@ -105,12 +105,12 @@ eae9a36ba8dad9e0	14x2	能开出世界上最大花朵的\n植物叫什么？	m:qu
 930e61126470a675	4x1	向日葵	m:quiz_00210_02_message:86e9913e
 2c493b17785ffff6	15.5x2	日本养殖的鱼类中\n产量未进入前3位的是？	m:quiz_00210_02_message:87a19784
 a3b10bfe16d9a37b	5x1	獴	m:quiz_00210_02_message:91f6a9cc
-8d79184fc3064514	5x1	大王花	m:quiz_00210_02_message:91fe3d6e
+8d79184fc3064514	5x1	Rafflesia	m:quiz_00210_02_message:91fe3d6e
 2336d127677cdccc	6x1	狮身人面像	m:quiz_00210_02_message:93f24b03
 8c0628f2568cd1ba	3x1	函馆市	m:quiz_00210_02_message:97b8021c
 a09b7bb2a83f67a5	9x2	以下哪种海水鱼\n带有毒性？	m:quiz_00210_02_message:99d762dc
 0800fa5513c58dbc	2x1	骨法	m:quiz_00210_02_message:148b5232
-21266f797b43d0b1	7x1	石斛兰	m:quiz_00210_02_message:0149b45d
+21266f797b43d0b1	7x1	Dendrobium	m:quiz_00210_02_message:0149b45d
 140ccc90ce93d940	1x1	根	m:quiz_00210_02_message:185a11be
 fc24ab2314cec7e4	4x1	翻新改造	m:quiz_00210_02_message:201cb7ef
 55fa36355cab0535	4x1	稻瘟病	m:quiz_00210_02_message:233d873a
@@ -157,7 +157,7 @@ da9b9876c278d262	4x1	真田信冲	m:quiz_00210_02_message:64389aef
 1d17c29c0c9c33ea	4x1	がまごこ	m:quiz_00210_02_message:84344fa3
 536f0b6ac40b602c	3x1	约5000	m:quiz_00210_02_message:93134efd
 89394f2a3dab8cd4	4x1	重复使用	m:quiz_00210_02_message:99638a2e
-4bcdb3870a2c98b5	7x1	龙舌兰	m:quiz_00210_02_message:288100af
+4bcdb3870a2c98b5	7x1	Agave	m:quiz_00210_02_message:288100af
 fa1597f295567e77	4x1	与那国岛	m:quiz_00210_02_message:341212c6
 e30fd41cc775580f	12x3	像锯齿一样\n参差相连的海岸地形\n叫什么？	m:quiz_00210_02_message:358595fd
 f96e468c3b1a1399	2x1	工厂	m:quiz_00210_02_message:535773b5

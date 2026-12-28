@@ -3,14 +3,12 @@ m:actress_message:0d8b44a5	Kasumi	名字注音
 m:actress_message:e2766b77	Yuri	名字注音
 m:quiz_00209_02_message:46c8700b	蓝	选项
 m:quiz_00209_02_message:6a576650	お	考读音
-m:quiz_00209_02_message:ee395f69	含羞草	鸡尾酒名
 m:quiz_all_message:18811cbd	Sunkus	便利店
 m:quiz_all_message:22853418	史黛拉	人名
 m:quiz_all_message:639078e0	丽	EVA 绫波丽
 m:quiz_all_message:a06ef17e	历法	选项
 m:quiz_all_message:b284d5f1	米歇尔	人名
 m:quiz_all_message:d6119dfc	入殓人	干扰项
-m:quiz_all_message:e772f66f	马里	国名
 m:quiz_all_message:fa7f76cb	Sunkus	便利店
 m:quiz_art_message:8e331ee5	入殓人	干扰项
 m:quiz_art_message:d6119dfc	入殓人	干扰项
@@ -24,8 +22,6 @@ m:quiz_entertainment_message:dd030a45	恶鬼	干扰项
 m:quiz_entertainment_message:f07b0609	丽	EVA 绫波丽
 m:quiz_humanities_message:738066f5	米歇尔	人名
 m:quiz_humanities_message:b284d5f1	米歇尔	人名
-m:quiz_humanities_message:b60c8e53	马里	国名
-m:quiz_humanities_message:e772f66f	马里	国名
 m:quiz_science_message:a06ef17e	历法	选项
 m:quiz_science_message:acfcdef7	历法	选项
 m:quiz_variety_message:043d6ab7	斯巴鲁	车企
@@ -33,7 +29,6 @@ m:quiz_variety_message:18811cbd	Sunkus	便利店
 m:quiz_variety_message:9f544506	Sunkus	便利店
 m:quiz_variety_message:eebba038	米歇尔	人名
 m:quiz_variety_message:fa7f76cb	Sunkus	便利店
-m:voice_gallery_actress_message_676:bc123d31	茉梨	酒出茉梨
 s:actress_003005:72	    没那回事\\@\\n    	短句按场面单独译
 s:actress_031004:82	    是！\\@\\n    	短句按场面单独译
 s:actress_031005:10	    是！\\@\\n    	短句按场面单独译
@@ -79,9 +74,6 @@ s:event_re00023_01:13	    那就是——\\@\\n    	短句按场面单独译
 s:event_re00042_02:31	    打扰了\\@\\n    	短句按场面单独译
 s:event_re00042_02:34	    打扰了\\@\\n    	短句按场面单独译
 s:event_re00088_05:39	    喝！\\@\\n    	短句按场面单独译
-s:event_re00094_02:21	    好的\\@\\n    	回应阿姨劝吃，不是点名
-s:event_re00094_02:29	    到\\@\\n    	短句按场面单独译
-s:event_re00094_02:40	    是啊\\@\\n    	附和，不是点名
 s:event_re00104_02:86	    打扰了\\@\\n    	短句按场面单独译
 s:event_re00104_03:34	    没错\\@\\n    	短句按场面单独译
 s:event_re00151_05:100	    是，谢谢\\@\\n    	短句按场面单独译
@@ -99,7 +91,6 @@ s:story_005001006N:22	    您这是什么意思？\\@\\n    	短句按场面单�
 m:actress_message:068ed330	星探	人物名，不是抽卡
 m:assist_skill_affinity_tag_message:79ba628a	普通型	角色类型标签，和 Another 并列
 m:system_message:ab0bd327	普通型	角色筛选的类型选项
-s:event_re00094_02:31	    到！\\@\\n    	点名应声
 s:event_re00094_02:33	    到！\\@\\n    	点名应声
 m:page_armament_message:465cdace	　	逐字拼「机动类型」，第三个字位留空
 m:quiz_all_message:f2b8cdf6	バイオリン	02_00134 读音题，选项留假名
@@ -122,7 +113,6 @@ m:quiz_humanities_message:72343069	あくび	02_02502 读音题，选项留假�
 m:quiz_humanities_message:4a952e15	しゃっくり	02_02594 读音题，选项留假名
 m:quiz_humanities_message:aaec7244	しじみ	02_02992 读音题，选项留假名
 m:quiz_humanities_message:a721c598	あずき	02_03078 读音题，答案被译成中文
-m:quiz_humanities_message:34031b3c	ゆず	02_03247 读音题，选项留假名
 m:quiz_humanities_message:8fae7266	そば	02_03411 读音题，答案被译成中文
 m:quiz_humanities_message:ce346c93	ところてん	02_03469 读音题，答案被译成中文
 m:quiz_variety_message:75f44fdb	ホタルイカ	06_02222 读音题，答案被译成中文
@@ -143,9 +133,7 @@ m:quiz_science_message:e030cdaa	わに	01_01852 读音题，恢复问读法
 m:quiz_science_message:cff1590f	うなぎ	01_01852 读音题，恢复问读法
 m:quiz_science_message:24c6e20c	さわら	01_01852 读音题，恢复问读法
 m:quiz_science_message:cb048932	たこ	01_01852 读音题，恢复问读法
-m:quiz_variety_message:e34e013d	Double	06_03116 问W读法，四项统一拉丁字母
 m:quiz_variety_message:27b82e9b	World	06_03116 问W读法，四项统一拉丁字母
-m:quiz_variety_message:c87a45a5	Wa	06_03116 问W读法，四项统一拉丁字母
 m:quiz_all_message:6ff31b0b	Kinema	03_00392 外来词，四项统一拉丁字母
 m:quiz_all_message:40328fae	Cinema	03_00392 外来词，四项统一拉丁字母
 m:quiz_all_message:ab0534ad	Movie	03_00392 外来词，四项统一拉丁字母
@@ -201,19 +189,11 @@ m:quiz_variety_message:7e43362e	柠檬汽水	06_02147 软饮料错成西打酒�
 m:quiz_entertainment_message:e2bfa49d	明日香	05_01872 EVA角色，不是本作明日翔
 m:quiz_entertainment_message:82da0813	明日香	05_02620 迷宫系列角色，不是本作明日翔
 m:quiz_science_message:024d7334	ひろし	01_01509 读音题，答案混了汉字
-m:quiz_humanities_message:cc2680e5	鰯	02_02581 考汉字，选项保留汉字
-m:quiz_variety_message:e5684509	鰯	06_01505 考汉字，选项保留汉字
 m:quiz_00210_01_message:34d563a0	母	00210_01_00018 考汉字，选项保留汉字
 m:quiz_00210_02_message:71fcc153	母	00210_02_00044 考汉字，选项保留汉字
-m:quiz_all_message:441fd318	米	02_00605 考单个汉字，选项保留汉字
-m:quiz_humanities_message:441fd318	米	02_00605 考单个汉字，选项保留汉字
-m:quiz_humanities_message:c22ed0c7	米	02_01374 考单个汉字，选项保留汉字
-m:quiz_humanities_message:63f9f25e	米	02_02910 考单个汉字，选项保留汉字
-m:quiz_humanities_message:ccc41fd8	米	02_01417 填单字，大米形式不一
 m:quiz_all_message:e698cc2e	黄身	02_00728 考汉字，选项保留汉字
 m:quiz_humanities_message:e698cc2e	黄身	02_00728 考汉字，选项保留汉字
 m:quiz_humanities_message:bf332862	黄身	02_01622 考汉字，选项保留汉字
-m:quiz_humanities_message:c12e1191	赤	02_02966 考汉字，选项保留汉字
 m:quiz_variety_message:e72bdc40	目	06_02774 难读姓氏，选项保留汉字
 m:quiz_variety_message:c02e1bfc	目	06_02870 难读姓氏，选项保留汉字
 m:quiz_variety_message:456c32cf	欠字旁	06_03160 部首名误译成哈欠
@@ -225,24 +205,15 @@ m:quiz_all_message:9c365082	蒸气机关车	06_00068 问日语说法，统一日
 m:quiz_variety_message:7701eb81	自转车	06_00068 问日语说法，统一日语汉字
 m:quiz_variety_message:9c365082	蒸气机关车	06_00068 问日语说法，统一日语汉字
 m:quiz_all_message:6913721c	Randoseru	06_00478 只有答案是拉丁字母，四项统一
-m:quiz_all_message:8224c91f	Juice	06_00478 只有答案是拉丁字母，四项统一
-m:quiz_all_message:6de6a221	Mammoth	06_00478 只有答案是拉丁字母，四项统一
 m:quiz_variety_message:6913721c	Randoseru	06_00478 只有答案是拉丁字母，四项统一
-m:quiz_variety_message:8224c91f	Juice	06_00478 只有答案是拉丁字母，四项统一
-m:quiz_variety_message:6de6a221	Mammoth	06_00478 只有答案是拉丁字母，四项统一
 m:quiz_variety_message:78ec9800	Password	06_02043 只有答案是拉丁字母，四项统一
 m:quiz_variety_message:93db2303	Bowling	06_02043 只有答案是拉丁字母，四项统一
-m:quiz_variety_message:7c19483d	Pump	06_02043 只有答案是拉丁字母，四项统一
-m:quiz_variety_message:6770a718	笔记本	06_01549 四项统一中文
 m:quiz_sports_message:b3d6b871	阪神タイガース	04_02813 考写法，四项留假名
 m:quiz_sports_message:772097d7	阪神タイガーズ	04_02813 考写法，四项留假名
 m:quiz_humanities_message:982adf95	おつかれさまでした	02_02867 问日语说法，只有答案是中文
 m:quiz_all_message:1f626d15	竹	05_00908 人名，统一单个汉字
-m:quiz_all_message:1b97bd28	鰯	05_00908 人名，统一单个汉字
 m:quiz_entertainment_message:1f626d15	竹	05_00908 人名，统一单个汉字
-m:quiz_entertainment_message:1b97bd28	鰯	05_00908 人名，统一单个汉字
 m:quiz_entertainment_message:71b9acaa	竹	05_01194 人名，统一单个汉字
-m:quiz_entertainment_message:754c7c97	鰯	05_01194 人名，统一单个汉字
 m:quiz_all_message:aac93ebf	金丝雀	03_00390 片名，四项统一中文
 m:quiz_art_message:aac93ebf	金丝雀	03_00390 片名，四项统一中文
 m:quiz_all_message:ab68e0c4	金丝雀	04_00245 鸟名，四项统一中文
@@ -296,7 +267,6 @@ m:quiz_all_message:361262ba	Marathon	04_00491 地名同题干马拉松，选项�
 m:quiz_all_message:19d3f61f	Maracon	04_00491 地名同题干马拉松，选项用拉丁字母
 m:quiz_all_message:f2e44d1c	Marayon	04_00491 地名同题干马拉松，选项用拉丁字母
 m:quiz_all_message:1d262622	Marazon	04_00491 地名同题干马拉松，选项用拉丁字母
-m:quiz_all_message:dabd05e2	悬赏金	04_00774 专名，避开题干的奖金
 m:quiz_all_message:aa304940	Soccer	04_00796 球类名同题干，选项用英文
 m:quiz_all_message:85f1dde5	Judo	04_00796 球类名同题干，选项用英文
 m:quiz_all_message:6ec666e6	Tennis	04_00796 球类名同题干，选项用英文
@@ -321,7 +291,6 @@ m:quiz_all_message:a425dd3b	Marathon	06_00376 地名同题干马拉松，选项�
 m:quiz_all_message:8be4499e	Masothon	06_00376 地名同题干马拉松，选项用拉丁字母
 m:quiz_all_message:60d3f29d	Mathoson	06_00376 地名同题干马拉松，选项用拉丁字母
 m:quiz_all_message:8f1199a3	Maracon	06_00376 地名同题干马拉松，选项用拉丁字母
-m:quiz_all_message:58ef1e83	Phoenix	06_00887 词义同题干，选项用英文
 m:quiz_all_message:772e8a26	Chef	06_00887 词义同题干，选项用英文
 m:quiz_all_message:9c193125	Violin	06_00887 词义同题干，选项用英文
 m:quiz_all_message:73db5a1b	Knitwear	06_00887 词义同题干，选项用英文
@@ -355,7 +324,6 @@ m:quiz_humanities_message:b64ed2c5	Suriname	02_03164 国名同题干汉字，选
 m:quiz_humanities_message:998f4660	Vanuatu	02_03164 国名同题干汉字，选项用英文
 m:quiz_humanities_message:9d7a965d	Fiji	02_03164 国名同题干汉字，选项用英文
 m:quiz_humanities_message:b8d70661	黄莺小姐	02_03331 原译女播音员同题干且答非所问
-m:quiz_humanities_message:de7ea9d4	先生	02_03492 考日语词，保留日语汉字
 m:quiz_humanities_message:865a62db	Armenia	02_03640 国名同题干汉字，选项用英文
 m:quiz_humanities_message:a99bf67e	Italy	02_03640 国名同题干汉字，选项用英文
 m:quiz_humanities_message:42ac4d7d	Uruguay	02_03640 国名同题干汉字，选项用英文
@@ -364,7 +332,6 @@ m:quiz_sports_message:361262ba	Marathon	04_00491 地名同题干马拉松，选�
 m:quiz_sports_message:19d3f61f	Maracon	04_00491 地名同题干马拉松，选项用拉丁字母
 m:quiz_sports_message:f2e44d1c	Marayon	04_00491 地名同题干马拉松，选项用拉丁字母
 m:quiz_sports_message:1d262622	Marazon	04_00491 地名同题干马拉松，选项用拉丁字母
-m:quiz_sports_message:dabd05e2	悬赏金	04_00774 专名，避开题干的奖金
 m:quiz_sports_message:aa304940	Soccer	04_00796 球类名同题干，选项用英文
 m:quiz_sports_message:85f1dde5	Judo	04_00796 球类名同题干，选项用英文
 m:quiz_sports_message:6ec666e6	Tennis	04_00796 球类名同题干，选项用英文
@@ -405,15 +372,12 @@ m:quiz_variety_message:a425dd3b	Marathon	06_00376 地名同题干马拉松，选
 m:quiz_variety_message:8be4499e	Masothon	06_00376 地名同题干马拉松，选项用拉丁字母
 m:quiz_variety_message:60d3f29d	Mathoson	06_00376 地名同题干马拉松，选项用拉丁字母
 m:quiz_variety_message:8f1199a3	Maracon	06_00376 地名同题干马拉松，选项用拉丁字母
-m:quiz_variety_message:58ef1e83	Phoenix	06_00887 词义同题干，选项用英文
 m:quiz_variety_message:772e8a26	Chef	06_00887 词义同题干，选项用英文
 m:quiz_variety_message:9c193125	Violin	06_00887 词义同题干，选项用英文
 m:quiz_variety_message:73db5a1b	Knitwear	06_00887 词义同题干，选项用英文
-m:quiz_variety_message:f3b20968	Phoenix	06_01293 词义同题干，选项用英文
 m:quiz_variety_message:dc739dcd	Chef	06_01293 词义同题干，选项用英文
 m:quiz_variety_message:374426ce	Violin	06_01293 词义同题干，选项用英文
 m:quiz_variety_message:d8864df0	Knitwear	06_01293 词义同题干，选项用英文
-m:quiz_variety_message:28f13067	鰯	06_03145 考汉字，选项保留汉字
 m:quiz_variety_message:39ff9cee	Big Bang	06_03669 同题干大爆炸，改外文
 m:quiz_variety_message:fd09b348	Big Ben	06_03669 与另三项统一用外文
 m:quiz_00209_02_message:d56e64e3	黑色法	调酒手法
@@ -482,7 +446,6 @@ s:event_00555_03:61	    也给我来一件\\@\\n    	跟着裕美下单，文嘉
 s:actress_636003:19	    请多指教～\\@\\n    	拍摄前问好；共用改“拜托啦”后的例外
 s:event_00479_02:52	    请多关照！\\@\\n    	经纪人说请多关照，她跟着行礼
 s:event_re00129_02:52	    请多关照！\\@\\n    	经纪人说请多关照，她跟着行礼
-s:commu_049003001:44	    哪里的话\\@\\n    	对方托付司，“彼此彼此”答非所问
 s:commu_646004003:49	    失礼啦～\\@\\n    	打了喷嚏赔个礼，不是要告辞
 s:commu_005003002:57	    不愧是师父！\\@\\n    	捧文嘉师父；共用改后的例外
 s:commu_025003001:26	    那，辛苦了～\\@\\n    	听唯没主意就要走，唯才喊等等
@@ -702,203 +665,6 @@ s:event_00397_05:30	    这是什么？\\@\\n    	文嘉递来东西，问递的
 s:event_re00113_05:30	    这是什么？\\@\\n    	文嘉递来东西，问递的是什么
 s:event_00430_02:27	    是什么？\\@\\n    	对方说收获了另一样东西，问是什么
 s:event_00515_02:27	    是什么？\\@\\n    	对方说收获了另一样东西，问是什么
-s:actress_009004:104	    嗯！\\@\\n    	问还想不想学，答是！不接
-s:actress_017002:14	    对！\\@\\n    	确认「这样就可以了吧」
-s:actress_024003:48	    好的！\\@\\n    	答应帮忙照看未罗
-s:actress_032005:61	    嗯！\\@\\n    	附和「等着她」，不是领命
-s:actress_050002:63	    是的！\\@\\n    	面试答话，肯定
-s:actress_050003:5	    是的！\\@\\n    	确认自己是一年级
-s:actress_050003:38	    嗯！\\@\\n    	附和祝愿
-s:actress_605001:50	    好！\\@\\n    	朋友邀她一起开打
-s:actress_607002:30	    是的！\\@\\n    	问关系好不好，肯定
-s:actress_610002:44	    好！\\@\\n    	答应对方好意
-s:actress_610002:45	    好的！\\@\\n    	答应对方好意，敬体
-s:actress_611001:1	    对！\\@\\n    	问能不能随便用
-s:actress_616003:1	    嗯！\\@\\n    	附和「很开心呢」
-s:actress_618001:24	    好的！\\@\\n    	答应「拜托您了」
-s:actress_618003:28	    好的！\\@\\n    	答应再来玩，敬体
-s:actress_618003:29	    好！\\@\\n    	答应再来玩
-s:actress_623003:50	    对！\\@\\n    	确认「对吧」
-s:actress_647003:68	    好！\\@\\n    	朋友招呼接着烤肉
-s:commu_009003003:80	    好的！\\@\\n    	答应换花
-s:commu_012003003:61	    嗯！\\@\\n    	答应「我们走吧」
-s:commu_017003001:51	    嗯！\\@\\n    	反问「真的不？」的肯定
-s:commu_038003001:57	    是的！\\@\\n    	答「对吧，桑蒂酱」
-s:commu_050002001:37	    好！\\@\\n    	朋友叫她接着写
-s:commu_050004001:81	    嗯！\\@\\n    	赞同唯的话
-s:commu_050004003:102	    嗯！\\@\\n    	答「很帅吧」
-s:commu_056004003:35	    是的！\\@\\n    	问身体好了没
-s:commu_069002001:33	    嗯！\\@\\n    	小孩看客人收下，不是领命
-s:commu_076001001:41	    好的！\\@\\n    	答应「拜托你啦」
-s:commu_618004001:34	    好！\\@\\n    	应战「来一场对决吧」
-s:commu_629004002:66	    是的！\\@\\n    	赞同「能那样就好了」
-s:commu_678004001:72	    嗯！\\@\\n    	赞同，寡言温和
-s:event_00002_17:8	    好！\\@\\n    	答应一起出击，平辈
-s:event_019005:8	    好！\\@\\n    	答应一起出击，平辈
-s:event_re00017_05:9	    好！\\@\\n    	答应一起出击，平辈
-s:event_00021_03:26	    对！\\@\\n    	确认「该做舞蹈特训了」
-s:event_re00040_03:26	    对！\\@\\n    	确认「该做舞蹈特训了」
-s:event_00025_04:21	    好的！\\@\\n    	答应再来１组
-s:event_re00042_04:21	    好的！\\@\\n    	答应再来１组
-s:event_00059_02:7	    好！\\@\\n    	答应「我们走吧」
-s:event_025002:7	    好！\\@\\n    	答应「我们走吧」
-s:event_re00020_02:8	    好！\\@\\n    	答应「我们走吧」
-s:event_00059_02:52	    嗯！\\@\\n    	附和夸奖
-s:event_025002:52	    嗯！\\@\\n    	附和夸奖
-s:event_re00020_02:55	    嗯！\\@\\n    	附和夸奖
-s:event_00082_05:23	    好！\\@\\n    	答应再来玩
-s:event_re00053_08:23	    好！\\@\\n    	答应再来玩
-s:event_00099_02:18	    好！\\@\\n    	和「嗯」「好呀」一同答应
-s:event_re00088_02:18	    好！\\@\\n    	和「嗯」「好呀」一同答应
-s:event_00203_06:58	    来了！\\@\\n    	被招呼「在这边呢」
-s:event_00223_05:55	    好！\\@\\n    	朋友说连她的份一起加油
-s:event_re00077_05:56	    好！\\@\\n    	朋友说连她的份一起加油
-s:event_00257_06:30	    好的！\\@\\n    	答应当助手
-s:event_re00085_06:31	    好的！\\@\\n    	答应当助手
-s:event_00359_01:40	    好！\\@\\n    	回应「大家加油哦」
-s:event_00378_01:4	    对！\\@\\n    	接「说到沟之口」
-s:event_00430_03:15	    嗯！\\@\\n    	朋友间互相打气
-s:event_00515_03:15	    嗯！\\@\\n    	朋友间互相打气
-s:event_00430_07:3	    是的！\\@\\n    	答「你平安回来了」
-s:event_00515_07:3	    是的！\\@\\n    	答「你平安回来了」
-s:event_00452_07:53	    好！\\@\\n    	答应未来的请求
-s:event_re00122_07:53	    好！\\@\\n    	答应未来的请求
-s:event_008002b1:21	    好！\\@\\n    	队友打气，后句又是「就是！」
-s:event_re00006_02b1:22	    好！\\@\\n    	队友打气，后句又是「就是！」
-s:event_00805_04:29	    好！\\@\\n    	搭档间回应承诺
-s:event_032001:18	    对！\\@\\n    	确认第一次过年
-s:story_003015004N:34	    对！\\@\\n    	确认「你们想救？」
-s:story_006003004N:53	    好！\\@\\n    	朋友招呼「走吧」
-s:actress_006005:24	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_006005:55	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_014004:23	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_021005:45	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_021005:66	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_021005:75	    嗯？\\@\\n    	被叫住，不是肯定
-s:actress_021005:80	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_022001:111	    我在\\@\\n    	被叫名字应声
-s:actress_022002:127	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_022005:98	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_023004:15	    请讲\\@\\n    	对方问可否提建议
-s:actress_024005:70	    嗯\\@\\n    	「没错」后面再接是的重复
-s:actress_025002:1	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_025002:18	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_028003:25	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_028005:11	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_034002:3	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_034004:7	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_035001:4	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_035001:13	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_038004:46	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_039005:15	    在\\@\\n    	被点名应声
-s:actress_040005:141	    在\\@\\n    	被点名应声
-s:actress_055003:40	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_058001:43	    可以\\@\\n    	答「可、可以吗？」
-s:actress_058004:33	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_076002:15	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_618002:25	    好的\\@\\n    	答应或应承，不是肯定
-s:actress_624001:22	    是\\@\\n    	少佐下令「跟我来」
-s:actress_625001:5	    好的\\@\\n    	答应或应承，不是肯定
-s:commu_006003001:40	    请说\\@\\n    	对方要开口商量
-s:commu_022003003:81	    好的\\@\\n    	答应或应承，不是肯定
-s:commu_022004002:125	    在\\@\\n    	被点名应声
-s:commu_031004002:38	    是\\@\\n    	军人领命
-s:commu_031004002:43	    是\\@\\n    	军人领命
-s:commu_031004003:41	    是\\@\\n    	军人领命
-s:commu_036004003:41	    好的\\@\\n    	答应或应承，不是肯定
-s:commu_038004001:31	    好的\\@\\n    	答应或应承，不是肯定
-s:commu_042002001:15	    好的\\@\\n    	答应或应承，不是肯定
-s:commu_042003002:10	    好的\\@\\n    	答应或应承，不是肯定
-s:commu_047004003:78	    嗯\\@\\n    	等对方把话说完
-s:commu_050002001:73	    好的\\@\\n    	答应或应承，不是肯定
-s:commu_051003003:19	    好的\\@\\n    	答应或应承，不是肯定
-s:commu_058003001:30	    好的\\@\\n    	答应或应承，不是肯定
-s:commu_058003002:59	    好的\\@\\n    	答应或应承，不是肯定
-s:commu_059003001:5	    嗯？\\@\\n    	被叫「等一下」
-s:commu_059003002:50	    好的\\@\\n    	答应或应承，不是肯定
-s:commu_064002001:72	    是\\@\\n    	员工应命，和同事一致
-s:commu_069002001:35	    好的\\@\\n    	答应或应承，不是肯定
-s:commu_076003002:74	    在\\@\\n    	被点名应声
-s:commu_076003003:52	    在\\@\\n    	被点名应声
-s:commu_076004002:42	    在\\@\\n    	被点名应声
-s:commu_612004001:6	    好的\\@\\n    	答应或应承，不是肯定
-s:commu_612004001:7	    好的\\@\\n    	答应或应承，不是肯定
-s:commu_625004001:59	    是\\@\\n    	少佐说「走吧」，领命
-s:commu_634004001:40	    好的\\@\\n    	答应或应承，不是肯定
-s:commu_649004001:28	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00001_04:13	    有\\@\\n    	答「有谁想到方案吗」
-s:event_re00035_04:14	    有\\@\\n    	答「有谁想到方案吗」
-s:event_00002_06:26	    好的\\@\\n    	答应或应承，不是肯定
-s:event_013006:26	    好的\\@\\n    	答应或应承，不是肯定
-s:event_re00012_06:27	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00076_02:29	    好的\\@\\n    	答应或应承，不是肯定
-s:event_re00052_02:31	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00102_07:48	    嗯\\@\\n    	朋友叫名字应声
-s:event_re00058_07:48	    嗯\\@\\n    	朋友叫名字应声
-s:event_00117_08:53	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00153_01:35	    是\\@\\n    	军人听忠告
-s:event_re00066_01:35	    是\\@\\n    	军人听忠告
-s:event_00176_01:53	    来\\@\\n    	摊手递巧克力
-s:event_00176_03:50	    给\\@\\n    	递东西
-s:event_00203_06:34	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00257_06:59	    在\\@\\n    	被点名应声
-s:event_re00085_06:60	    在\\@\\n    	被点名应声
-s:event_00306_02:20	    好的\\@\\n    	被劝多吃点，同re00094
-s:event_00306_02:28	    到\\@\\n    	宣誓点名，同re00094
-s:event_00306_02:39	    是啊\\@\\n    	附和家长，同re00094
-s:event_00323_05:29	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00335_05:10	    嗯\\@\\n    	回应「我相信你们」
-s:event_re00099_05:10	    嗯\\@\\n    	回应「我相信你们」
-s:event_00335_05:19	    好的\\@\\n    	答应或应承，不是肯定
-s:event_re00099_05:19	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00352_03:31	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00352_04:36	    嗯\\@\\n    	听讲解时应声
-s:event_00363_01:64	    没事\\@\\n    	答「没伤着吧？」，是的有歧义
-s:event_00363_02:57	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00363_02:58	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00363_03:67	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00363_03:94	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00428_03:19	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00455_01:72	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00473_01:79	    是\\@\\n    	领命
-s:event_re00128_01:79	    是\\@\\n    	领命
-s:event_00528_05:2	    到\\@\\n    	点名应声
-s:event_re00138_05:2	    到\\@\\n    	点名应声
-s:event_00528_05:4	    到\\@\\n    	点名应声
-s:event_re00138_05:4	    到\\@\\n    	点名应声
-s:event_00649_01:30	    是\\@\\n    	领命
-s:event_00649_01:41	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00649_05:29	    在\\@\\n    	被点名应声
-s:event_00649_08:77	    好的\\@\\n    	答应或应承，不是肯定
-s:event_00805_02:50	    好的\\@\\n    	答应或应承，不是肯定
-s:event_026004:30	    好的\\@\\n    	答应或应承，不是肯定
-s:event_re00022_04:31	    好的\\@\\n    	答应或应承，不是肯定
-s:event_026007:37	    好的\\@\\n    	答应或应承，不是肯定
-s:event_re00022_07:38	    好的\\@\\n    	答应或应承，不是肯定
-s:event_038010:24	    好的\\@\\n    	答应或应承，不是肯定
-s:factor_002080001:29	    好的\\@\\n    	答应或应承，不是肯定
-s:factor_002080001:58	    在\\@\\n    	被点名应声
-s:factor_047080001:30	    好的\\@\\n    	答应或应承，不是肯定
-s:factor_047080002:43	    是\\@\\n    	被叫住应声
-s:story_004023004N:36	    好的\\@\\n    	答应或应承，不是肯定
-s:story_004024002N:47	    好的\\@\\n    	答应或应承，不是肯定
-s:story_004025001CN:50	    在\\@\\n    	被点名应声
-s:story_006002005N:58	    是\\@\\n    	司令部领命
-s:story_006003015N:26	    好的\\@\\n    	答应或应承，不是肯定
-s:story_006004003N:76	    是\\@\\n    	司令部领命
-s:story_006005007N:36	    好的\\@\\n    	答应或应承，不是肯定
-s:story_006007003N:22	    是\\@\\n    	司令部领命
-s:story_006007003N:23	    是\\@\\n    	司令部领命
-s:story_006007003N:24	    是\\@\\n    	司令部领命
-s:story_006007005N:15	    好的\\@\\n    	答应或应承，不是肯定
-s:story_006007005N:23	    好的\\@\\n    	答应或应承，不是肯定
-s:story_006007006N:90	    是\\@\\n    	司令部领命
-s:story_007003007N:68	    是\\@\\n    	众人应命，不是肯定
-s:story_007003007N:69	    是\\@\\n    	众人应命，不是肯定
-s:story_007003007N:70	    是\\@\\n    	众人应命，不是肯定
-s:story_007003007N:71	    是\\@\\n    	众人应命，不是肯定
-s:story_007003007N:72	    是\\@\\n    	众人应命，不是肯定
-s:story_007003007N:73	    是\\@\\n    	众人应命，不是肯定
 s:event_038006:17	    好！\\@	朋友提议通关，后句「噢～！」
 s:actress_021005:47	    好的……\\@\\n    	听对方说先去干活，应承
 s:actress_621001:19	    好……\\@\\n    	朋友劝她一起吃完
@@ -966,57 +732,6 @@ s:event_re00039_08:72	    我～\\@\\n    	「要点的举手」举手应声
 s:event_re00039_08:73	    我～\\@\\n    	「要点的举手」举手应声
 s:commu_010004003:2	    在!?\\@\\n    	突然被喊名字
 s:commu_007004002:29	    啊？\\@\\n    	被突然拜托，反问
-s:actress_025002:53	    对！\\@\\n    	确认「两边兼顾，对吧」
-s:actress_050003:75	    是！\\@\\n    	社长下指示，领命
-s:actress_053001:32	    是的！\\@\\n    	答反问，肯定
-s:actress_076002:59	    在！\\@\\n    	被点名应声
-s:actress_653003:22	    是的！\\@\\n    	确认「是想听听吧」
-s:actress_654001:9	    对！\\@\\n    	确认身份
-s:actress_660002:35	    嗯！\\@\\n    	附和，不是答应
-s:actress_668003:31	    对！\\@\\n    	确认是草莓挞
-s:actress_674003:37	    对！\\@\\n    	确认是维也纳咖啡
-s:actress_682001:38	    是的！\\@\\n    	确认入队经过
-s:actress_682002:30	    嗯！\\@\\n    	回应队长感想，不是答应
-s:actress_682002:58	    嗯！\\@\\n    	附和，不是答应
-s:commu_018003001:21	    嗯！\\@\\n    	附和「说得也是」
-s:commu_022003002:64	    嗯！\\@\\n    	答「很可爱吧」
-s:commu_022003002:70	    嗯！\\@\\n    	听人讲述时应声
-s:commu_025004002:32	    对！\\@\\n    	确认「只用一个也行」
-s:commu_051004003:34	    想！\\@\\n    	答「想听吗」
-s:commu_059003002:34	    嗯！\\@\\n    	附和「要更加努力」
-s:commu_067003002:13	    知道！\\@\\n    	答「地点你知道吧」
-s:commu_067004003:72	    对！\\@\\n    	确认指成子坂
-s:commu_076004001:7	    在！\\@\\n    	被点名应声
-s:commu_408004003:20	    是的！\\@\\n    	问和姐姐关系好吗
-s:commu_635003001:2	    在！\\@\\n    	被点名应声
-s:commu_647001001:41	    对！\\@\\n    	确认更亮堂
-s:commu_668003001:40	    嗯！\\@\\n    	附和，不是答应
-s:commu_682004001:3	    嗯！\\@\\n    	附和，不是答应
-s:event_00049_01:39	    对！\\@\\n    	确认要请护身符
-s:event_00180_01:16	    嗯！\\@\\n    	附和，不是答应
-s:event_00354_01:30	    嗯！\\@\\n    	附和，不是答应
-s:event_re00104_01:30	    嗯！\\@\\n    	附和，不是答应
-s:event_00229_04:46	    是！\\@\\n    	军人领命
-s:event_re00080_04:46	    是！\\@\\n    	军人领命
-s:event_00247_01:27	    对！\\@\\n    	确认「是这个意思吧」
-s:event_00306_02:30	    到！\\@\\n    	点名应声，同re00094
-s:event_00321_01:3	    对！\\@\\n    	确认是那种游戏
-s:event_00418_07:74	    在！\\@\\n    	被点名应声
-s:event_re00115_07:74	    在！\\@\\n    	被点名应声
-s:event_00453_04:70	    嗯！\\@\\n    	附和「绝对没问题」
-s:event_re00123_04:70	    嗯！\\@\\n    	附和「绝对没问题」
-s:event_00479_05:69	    对！\\@\\n    	答「对吧？」
-s:event_re00129_05:69	    对！\\@\\n    	答「对吧？」
-s:event_00491_01:41	    对！\\@\\n    	确认就是现在
-s:event_00492_05:31	    是！\\@\\n    	对上司宣言应命
-s:event_00679_01:45	    对！\\@\\n    	确认是轰雷改
-s:event_00683_01:61	    是的！\\@\\n    	确认是左马
-s:event_00750_02:57	    好的！\\@\\n    	极恭敬的人，不说好！
-s:event_re00176_02:57	    好的！\\@\\n    	极恭敬的人，不说好！
-s:event_00753_03:88	    是的！\\@\\n    	确认指眼下状况
-s:factor_022080002:32	    是的！\\@\\n    	回应「果然是这样」
-s:factor_027080003:41	    嗯！\\@\\n    	回应夸奖
-s:story_005004005N:41	    嗯！\\@\\n    	回应道谢和认同
 s:event_re00046_01:21	    是的，可是……\\@\\n    	确认「有想看的节目吧」
 s:actress_614001:5	    嗯，什么事？\\@\\n    	朋友叫她，是字不接
 s:story_006007002N:6	    嗯，什么事？\\@\\n    	朋友叫她，是字不接
@@ -1060,12 +775,6 @@ s:event_00035_05:36	    是、是的！\\@\\n    	对方说是我点的名，是
 s:event_re00044_05:37	    是、是的！\\@\\n    	对方说是我点的名，是附和
 s:event_00260_03:6	    在、在！\\@\\n    	被叫名字，是应声
 s:commu_069003003:43	    ……好、好的！\\@\\n    	主人请她进屋，是答应
-s:actress_043003:50	    在、在！\\@\\n    	被叫名字，是应声
-s:actress_413003:24	    在、在！\\@\\n    	被叫名字，是应声
-s:commu_050001001:41	    是、是的！\\@\\n    	问是不是练了很久，是承认
-s:event_00064_03:14	    是、是的！\\@\\n    	告白前鼓劲，不是答应请求
-s:event_00345_01:52	    是、是！\\@\\n    	军人接击落命令
-s:event_00345_06:77	    到、到！\\@\\n    	军人被长官点名
 s:commu_023004001:94	    呵呵，这个嘛\\@\\n    	问去不去，她随后婉拒
 s:commu_053002001:0	    呵呵，怎么样？\\@\\n    	换上制服问好不好看
 s:event_00140_04:20	    这个嘛……\\@\\n    	转话题的顿语，不是惊讶
@@ -1122,7 +831,6 @@ m:quiz_00038_02_message:be181c23	《日刊东京AEGiS新闻》	只有正确项�
 m:quiz_00038_02_message:c8d5d220	Battle Suit	剧情用Foundation，四项统一拉丁写法
 m:quiz_00038_02_message:cb5992ec	经津主神	只有正确项多出“服装”二字，泄题
 m:quiz_00038_02_message:ee406592	螺丝刀	工具，不是司机
-m:quiz_00209_01_message:0ef44690	Eye Opener	与18700、18701题干叫法一致，四项统一
 m:quiz_00209_02_message:4e63d796	雪莉酒	保持原译
 m:quiz_00209_02_message:52ce4180	驾驶法	保持原译
 m:quiz_00209_02_message:66578d2c	Drum桶	保持原译
@@ -1137,18 +845,14 @@ m:quiz_00257_01_message:ff0e4fc2	Mahi-mahi	只有正确项是中文，统一原�
 m:quiz_00257_02_message:2df534b9	Mahi-mahi	只有正确项是中文，统一原文写法
 m:quiz_00257_02_message:72114bb6	龙鱼	保持原译
 m:quiz_00672_02_message:0001f470	盯防	保持原译
-m:quiz_00672_02_message:97dbb95a	豚	保持原译
 m:quiz_00680_02_message:01fd66ca	丙烯漆	指丙烯涂料，不是亚克力板
 m:quiz_00680_02_message:25204650	调不出来	保持原译
 m:quiz_00680_02_message:84672519	丙烯漆	指丙烯涂料，不是亚克力板
-m:quiz_00830_01_message:48212a74	大海	词义是“海”，不是海边
-m:quiz_00830_02_message:79c930e9	大海	词义是“海”，不是海边
 m:quiz_all_message:00b06bd1	Driver	1号木杆，不是司机
 m:quiz_all_message:00c441bb	老鹰	高尔夫低两杆通称老鹰球，不叫雄鹰
 m:quiz_all_message:01180d06	达阵	トライ是橄榄球达阵，不是附加分
 m:quiz_all_message:02dc99c8	Iceland	四项统一改原文
 m:quiz_all_message:03c14ea5	泰国	国名误译成鲷鱼
-m:quiz_all_message:056a2ad0	摩洛索夫	只有答案是拉丁字母泄题，与15234统一
 m:quiz_all_message:062949f5	Germany	四项统一改原文
 m:quiz_all_message:0b3a3ab4	珊	幽灵公主角色名，误作太阳
 m:quiz_all_message:0cfd8e21	甜瓜	与其他三项同类，避免泄题
@@ -1158,18 +862,13 @@ m:quiz_all_message:0f404272	珊璞	只有答案是拉丁字母，用通行中文
 m:quiz_all_message:10dc9ec5	Santos	四项统一用英文原词
 m:quiz_all_message:1136a484	冬风	和夏风等统一，原译不像风名
 m:quiz_all_message:13584aab	Anchor	问英语说法，四项统一用英文
-m:quiz_all_message:13afb429	15岁	只有答案带“以上”，会泄题
 m:quiz_all_message:1440b992	时间	选项是计量对象，不是小时
 m:quiz_all_message:1512a9c6	Miki	四项昵称统一用罗马字
 m:quiz_all_message:1880e8af	Eagle	四项统一用英文原词
 m:quiz_all_message:198ab24a	泰拉	人名，误作「太」
-m:quiz_all_message:19c667a1	芬兰棒球	四项统一用中文
-m:quiz_all_message:1a8419ce	东京电视台	只有答案带括号，泄题
 m:quiz_all_message:1c0d941d	头撞	拳击犯规バッティング是头撞，不是击球
 m:quiz_all_message:1c32a0bb	蓝色	四项写法统一
-m:quiz_all_message:1c4a0c34	碧姬	角色名误译成“蜜桃”
 m:quiz_all_message:1c94ac24	时间	选项是计量对象，不是小时
-m:quiz_all_message:1cea2c30	Kiteboard	只有答案是英文会泄题，四项统一
 m:quiz_all_message:1db54e93	银河	只有这项是英文，统一中文
 m:quiz_all_message:1eb8f7c5	鞋子	靴是鞋，误译球鞋
 m:quiz_all_message:1ec69e89	4张	黄牌的量词是张，不是片
@@ -1180,19 +879,16 @@ m:quiz_all_message:21db70cb	指甲	爪指人偶的指甲，不是爪子
 m:quiz_all_message:2589587b	First	保持原译
 m:quiz_all_message:258f74e0	7条	保持原译
 m:quiz_all_message:2669e0d0	Tiramisu	问意大利语说法，四项统一用原词
-m:quiz_all_message:272f8686	延音	保持原译
 m:quiz_all_message:27f0d284	布鲁	宝可梦名误译成“蓝色”
 m:quiz_all_message:29243477	时间	选项是计量对象，不是小时
 m:quiz_all_message:2be24c14	勺子	保持原译
 m:quiz_all_message:2d1d0d6d	Ireland	爱兰土与爱尔兰字面相同，改原文
 m:quiz_all_message:2fa12cef	时间	问计量对象，应为时间
 m:quiz_all_message:3044bb6b	珊	幽灵公主角色名，误作太阳
-m:quiz_all_message:30a3f9b0	梅	05_00908 人名，统一单个汉字
 m:quiz_all_message:30de78d8	阿卡贝拉	保持原译
 m:quiz_all_message:350c9c3f	群鸟	片名译法，避免一眼排除
 m:quiz_all_message:3615a99d	怀特	姓氏，被译成颜色
 m:quiz_all_message:39cfdfd0	泰国	タイ是泰国，不是鲷鱼
-m:quiz_all_message:3ad3c795	阿什	绰号统一音译
 m:quiz_all_message:3c3edc75	3分	打点是分，不是球
 m:quiz_all_message:419686c4	泰国	正确答案タイ是泰国，被译成鲷鱼
 m:quiz_all_message:425e7db7	赛文	奥特曼名误译成“七宗罪”
@@ -1203,10 +899,8 @@ m:quiz_all_message:44c92c18	Hungary	洪牙利与匈牙利字面相同，改原�
 m:quiz_all_message:4548fd05	铊	保持原译
 m:quiz_all_message:456668b0	塞文	人名项误套片名七宗罪
 m:quiz_all_message:466839c2	橙子	食物，误作颜色
-m:quiz_all_message:46d2e6b9	Roulette	保持原译
 m:quiz_all_message:49c90b24	时间	选项是计量对象，不是小时
 m:quiz_all_message:4ab6a72d	兰花	保持原译
-m:quiz_all_message:4d2d80fc	柿树	问什么树，四项统一写法
 m:quiz_all_message:4f5fbd37	奥莉芙	此处是人名，不是橄榄
 m:quiz_all_message:50a32e46	Tutorial	漫才组合名误译成“教程”
 m:quiz_all_message:50b54472	延音线	音乐记号误译成鲷鱼
@@ -1214,36 +908,26 @@ m:quiz_all_message:51db9b0a	王牌	保持原译
 m:quiz_all_message:5276eb00	除法	保持原译
 m:quiz_all_message:533282ce	5棵	树的量词误作条
 m:quiz_all_message:54f3f398	时间	选项是计量对象，不是小时
-m:quiz_all_message:55d8a8ff	DyDo DRINCO	保持原译
 m:quiz_all_message:593d321b	Arm	其他三项用英文，统一
 m:quiz_all_message:5ad21e87	后	国际象棋棋子，被译成皇后乐队
-m:quiz_all_message:5bab5fd9	毕晓普	保持原译
 m:quiz_all_message:5d0a827c	泰国	国名被译成鲷鱼
-m:quiz_all_message:5e49e159	鲔	06_00735 考汉字，选项保留汉字
 m:quiz_all_message:600f4ebb	独木舟	与皮艇区分，四项统一中文
 m:quiz_all_message:629ad8f3	Premier League	保持原译
-m:quiz_all_message:62ec1459	樱树	问什么树，四项统一写法
 m:quiz_all_message:66429c07	胖丁	宝可梦名误译成“布丁”
 m:quiz_all_message:66bbf856	accelerando	与其他术语写法统一
 m:quiz_all_message:66e0b39b	男低音	保持原译
 m:quiz_all_message:67a941fa	Slick胎	保持原译
 m:quiz_all_message:69ac7a76	咪咪	歌剧《波希米亚人》女主角通行译名
 m:quiz_all_message:6dab6a80	Thumbing	四项统一用英文原词
-m:quiz_all_message:6f560546	白鸟	问的是姓氏，不译成天鹅
 m:quiz_all_message:6ffd6880	India	四项统一，改原文同189题
-m:quiz_all_message:718875fc	鲑	06_00735 考汉字，选项保留汉字
 m:quiz_all_message:742f4f63	Take-off	冲浪起乘，不是起飞；四项统一英文
-m:quiz_all_message:7654235c	铃木一朗	通行全名，四项都写全名
 m:quiz_all_message:767c89dc	IRIS	剧名误译成鸢尾
-m:quiz_all_message:76b39b71	SoftBank Mobile	其他选项都是外文名，统一写法
 m:quiz_all_message:76f885bd	空中技巧	保持原译
 m:quiz_all_message:781dde95	假面骑士亚极陀	只有答案带拉丁字母，用通行中文名
-m:quiz_all_message:78a0cac9	东京电视台	只有答案带括号，泄题
 m:quiz_all_message:7942af98	加法	与除法、减法写法统一
 m:quiz_all_message:7a925efa	Local Idol	四项统一用原文
 m:quiz_all_message:7aefdf92	王后	与王牌、国王并列的牌面，非乐队
 m:quiz_all_message:7b76fe68	摇滚乐	ロック误译成锁定
-m:quiz_all_message:7c16a1de	DyDo DRINCO	保持原译
 m:quiz_all_message:7c76d624	鱼字旁加尊的汉字「鱒」，指一种淡水鱼，在日语里怎么读？	题干带出答案鳟鱼，改为问读音
 m:quiz_all_message:7cf3166b	6棵	树的量词误作条
 m:quiz_all_message:7db77fa5	乘法	与除法、减法写法统一
@@ -1256,7 +940,6 @@ m:quiz_all_message:826901be	Butting	拳击犯规头撞，不是击球；四项�
 m:quiz_all_message:827e76c0	阿里	拳王阿里，被译成蚂蚁
 m:quiz_all_message:82aea55b	时间	选项是计量对象，不是小时
 m:quiz_all_message:8426dc9a	路易十六	与其他两项中文数字写法统一
-m:quiz_all_message:8690be3e	鸽子	鸟名应译鸽子
 m:quiz_all_message:87ac9227	捕手	棒球位置，被译成“拉客的人”
 m:quiz_all_message:87b0bb35	赛可	黄鼠狼的名字，误作电影惊魂记
 m:quiz_all_message:87cfcf33	4张	红牌的量词是张，不是片
@@ -1265,7 +948,6 @@ m:quiz_all_message:8ac273a0	Ruby	保持原译
 m:quiz_all_message:8b177d47	IRIS	剧名误译成鸢尾
 m:quiz_all_message:8bdf5e3b	皮克洛	动物名字误译成乐器“短笛”
 m:quiz_all_message:8d56d3e8	纽扣	马拉松题，ボタン是纽扣不是按键
-m:quiz_all_message:8fb59aa4	东京电视台	只有答案带括号，泄题
 m:quiz_all_message:8fd6d41e	Goalkeeper	问英语说法，四项统一用英文
 m:quiz_all_message:8feae1c4	Miniature	贵宾犬体型，误译成微缩模型
 m:quiz_all_message:902f83d0	Miki	成员昵称统一罗马字
@@ -1274,10 +956,8 @@ m:quiz_all_message:94436bd4	连奏	四项统一用中文
 m:quiz_all_message:95df7467	Premier League	保持原译
 m:quiz_all_message:9678474b	速度	比赛评分项是速度，不是飞速
 m:quiz_all_message:9680c4a6	减法	保持原译
-m:quiz_all_message:97435a83	动作	与恐怖、悬疑等类型写法统一
 m:quiz_all_message:9803fcd3	布鲁姆	外国选手人名，不是泛光
 m:quiz_all_message:98314074	时间	选项是计量对象，不是小时
-m:quiz_all_message:98a61868	Anko	选项
 m:quiz_all_message:99adb69f	时间	选项是计量对象，不是小时
 m:quiz_all_message:99db7a35	磷	化学元素，误译成角色名
 m:quiz_all_message:9b93a449	时间	问计量对象，应为时间
@@ -1286,7 +966,6 @@ m:quiz_all_message:9dcf3ebe	雪上技巧	四项统一用中文项目名
 m:quiz_all_message:9e2f8615	克罗尔	保持原译
 m:quiz_all_message:9eb9c343	Leo	吉祥物名，不是雄狮
 m:quiz_all_message:a104e45d	赛艇	竞赛项目，ボート指赛艇
-m:quiz_all_message:a39de75e	高达坝	四项统一写法，去掉括号
 m:quiz_all_message:a3bf0ef8	Base	保持原译
 m:quiz_all_message:a4e29086	Pitcher	保持原译
 m:quiz_all_message:a56d3210	泰国	国名误译成鲷鱼
@@ -1298,24 +977,17 @@ m:quiz_all_message:abe7483f	路易十四	与其他两项中文数字写法统一
 m:quiz_all_message:ac04d0cf	5张	折纸量词应为张
 m:quiz_all_message:ac0b44f8	加伦	问人名，不是计量单位加仑
 m:quiz_all_message:ad54dcad	冲拳出局	只有答案是英文，会泄题
-m:quiz_all_message:ada4faa6	麻雀	与其他动物名写法统一
-m:quiz_all_message:adf87a4c	Yudetamago	漫画家笔名误译成“水煮蛋”
 m:quiz_all_message:aef2f2cb	时间	选项是计量对象，不是小时
 m:quiz_all_message:af17b5e5	Fencing	问英语说法，四项统一用英文
 m:quiz_all_message:b1ac5d88	Lakitu	四项统一用英文名
 m:quiz_all_message:b280e55c	时间	选项是计量对象，不是小时
 m:quiz_all_message:b37998ce	Sapphire	保持原译
 m:quiz_all_message:b45987d8	时间	问计量对象，应为时间
-m:quiz_all_message:b51075b9	车	国际象棋棋子，被译成新手
-m:quiz_all_message:b561619a	牵牛花	四项统一用中文花名
 m:quiz_all_message:b5e0baea	Take-off	冲浪起乘，译成起飞选不出
 m:quiz_all_message:b62ba9bd	时间	选项是计量对象，不是小时
 m:quiz_all_message:b6d96976	TOYOTA	其他三项用原文，统一
 m:quiz_all_message:b87e6ec8	Butterfly	保持原译
 m:quiz_all_message:ba1ee0c2	Bundesliga	保持原译
-m:quiz_all_message:bb1bc748	Mii	成员昵称统一罗马字
-m:quiz_all_message:bbf52e91	DyDo DRINCO	保持原译
-m:quiz_all_message:bc3bcbf0	Anko	选项
 m:quiz_all_message:be657fb8	时间	选项是计量对象，不是小时
 m:quiz_all_message:c131bedd	最弱音	只有答案是英文，用中文版书名
 m:quiz_all_message:c217452f	解约	球员リリース是解约，不是正式版
@@ -1325,24 +997,19 @@ m:quiz_all_message:c3e47b9b	桑	人名误译成“太阳”
 m:quiz_all_message:c81b0e70	知道锅	只有答案是拉丁字母泄题
 m:quiz_all_message:c82b47b9	洛克鸟	怪鸟名被译成锁定，答案错
 m:quiz_all_message:c8db61b2	Melon	误译成“额隆”，四项统一罗马字
-m:quiz_all_message:c8ededb8	视唱练习	保持原译
 m:quiz_all_message:c9404fd0	India	02_00718 国名同题干汉字，选项用英文
 m:quiz_all_message:c9ab8bee	Panna cotta	问意大利语说法，四项统一用原词
 m:quiz_all_message:cbccdd6d	黄金	问什么之都，误作金币
 m:quiz_all_message:cc16b4f8	Nashi	四项统一用罗马字
 m:quiz_all_message:cc1cf7de	Green	角色名，四项统一罗马字
 m:quiz_all_message:cc2eb18f	Malon	是人名变体，不是栗子
-m:quiz_all_message:cca735ef	DyDo DRINCO	保持原译
 m:quiz_all_message:ce0e6c8b	路易十四	只有答案用阿拉伯数字，统一写法
 m:quiz_all_message:ce3f3808	a cappella	只有正确项是中文，统一原文
 m:quiz_all_message:cebee378	Fantasy	问F是什么缩写，四项统一英文
 m:quiz_all_message:d0fc95b2	Higuma	“罴棕熊”看不懂，按人名用罗马字
 m:quiz_all_message:d26ec8dd	卡萝尔	保持原译
-m:quiz_all_message:d4a89199	双层锅间接加热	保持原译
 m:quiz_all_message:d511acab	拉比特	绰号统一音译
 m:quiz_all_message:d7096776	5分	打点是分，不是球
-m:quiz_all_message:d956e325	拉克	人名误译成运气
-m:quiz_all_message:dace1e59	March	其他三项都是英文，玛奇看不懂
 m:quiz_all_message:db70fbe2	泰国	国名误译成鲷鱼
 m:quiz_all_message:dc12abcc	Leo	吉祥物名，不是雄狮；四项统一拉丁字母
 m:quiz_all_message:de012dd3	松下电器产业	只有答案带括号，泄题
@@ -1352,8 +1019,6 @@ m:quiz_all_message:e08c4969	哈德森	只有答案是拉丁字母，泄题
 m:quiz_all_message:e0f899f5	翡翠	绿野仙踪通行译法是翡翠城
 m:quiz_all_message:e17f77dd	Formula	问F是什么缩写，要看得出首字母
 m:quiz_all_message:e2c47e4d	泰国	国名被译成鲷鱼，答案错
-m:quiz_all_message:e3a2fe25	蛋头	漫画家笔名，“水煮蛋”不像人名
-m:quiz_all_message:e3d9a920	灵魂乐	音乐类型，误作首尔
 m:quiz_all_message:e3dd637b	Red	角色名，四项统一罗马字
 m:quiz_all_message:e681db75	Israel	02_00718 国名同题干汉字，选项用英文
 m:quiz_all_message:e6f89046	时间	问计量对象，应为时间
@@ -1362,19 +1027,13 @@ m:quiz_all_message:e9eb22cb	Netherlands	四项统一改原文
 m:quiz_all_message:ece474ee	Center Position	不是C位，四项统一用英文
 m:quiz_all_message:eeda6638	进球	ゴール指进球得分，不是终点
 m:quiz_all_message:eedc4aa3	时间	问计量对象，应为时间
-m:quiz_all_message:ef888c9a	置物架	Rack误译成“运气”
 m:quiz_all_message:f02faed0	哥伦比亚号	保持原译
 m:quiz_all_message:f1e80058	Serbia	四项统一改原文
-m:quiz_all_message:f1ecd9ad	Hato巴士	保持原译
 m:quiz_all_message:f1ed2dbf	划艇	和皮艇区分，四项统一用中文
-m:quiz_all_message:f328470e	Wakeboard	只有答案是英文会泄题，四项统一
 m:quiz_all_message:f3f0cb85	绿色	四项写法统一
 m:quiz_all_message:f546615e	脚蹼	其他选项是中文，Fin即脚蹼
 m:quiz_all_message:f57955f8	吉姆	机体名误译成“健身房”
-m:quiz_all_message:f58fa59e	斯帕特	保持原译
-m:quiz_all_message:f6ccc6bb	东京电视台	只有答案带括号，泄题
 m:quiz_all_message:f6e57171	Miniature	体型名误译成模型，四项统一英文
-m:quiz_all_message:f7dd9733	Bodyboard	只有答案是英文会泄题，四项统一
 m:quiz_all_message:f8b0a5aa	泰国	国名被译成鲷鱼
 m:quiz_all_message:f8c8f3d3	4分	打点是分，不是球
 m:quiz_all_message:fa011f87	顺风	高尔夫的フォロー是顺风，不是关注
@@ -1382,12 +1041,9 @@ m:quiz_all_message:fbc8d12a	Panda	四项统一用罗马字
 m:quiz_all_message:fc8881fa	脚蹼	其他选项是中文，Fin即脚蹼
 m:quiz_all_message:fd2b5019	Kayak	保持原译
 m:quiz_all_message:ff1ef5fb	Cyclone	四项统一用英文原词
-m:quiz_art_message:00d32f9c	《坏孩子的天空》	四项统一加书名号
 m:quiz_art_message:011e5c49	洋基队	四项写法统一
-m:quiz_art_message:0200bb95	豚	保持原译
 m:quiz_art_message:02195ccf	《阿童木》	四项统一加书名号
 m:quiz_art_message:03c14ea5	泰国	国名误译成鲷鱼
-m:quiz_art_message:0408e7c1	《青鸟》	该曲通行译名是青鸟
 m:quiz_art_message:04289f84	珊	サン是角色名，误译成太阳
 m:quiz_art_message:06e2ecd7	《莫斯科》	四项统一加书名号
 m:quiz_art_message:06ec8cf2	《怪物史瑞克》	四项统一加书名号
@@ -1398,7 +1054,6 @@ m:quiz_art_message:09ae253a	《女税务员》	四项统一加书名号
 m:quiz_art_message:0b2cc40c	辛	单字人名，四项统一
 m:quiz_art_message:0b3a3ab4	珊	幽灵公主角色名，误作太阳
 m:quiz_art_message:0d0e2eee	世界的尽头	四项统一去书名号，避免泄题
-m:quiz_art_message:0d5ed217	梅花	问花却译成梅树
 m:quiz_art_message:0da29ba1	巴德	人名误译成飙
 m:quiz_art_message:0e4a0b39	狐狸犬	犬种名，误作乐队Spitz
 m:quiz_art_message:0ec6c633	泰国	国名误译成鲷鱼
@@ -1413,7 +1068,6 @@ m:quiz_art_message:198ab24a	泰拉	人名，误作「太」
 m:quiz_art_message:1a27bf94	钟表店	问的是开什么店，不是职业
 m:quiz_art_message:1a5e6adc	《活死人归来》	四项统一加书名号
 m:quiz_art_message:1b029d8f	卡勒	人名项误译成咖喱
-m:quiz_art_message:1c0e1243	鸽子	鸠字易误解，通行作鸽子
 m:quiz_art_message:1dfd3f59	《第9区》	四项统一加书名号
 m:quiz_art_message:1ed55e78	《踩到猫儿了》	四项统一加书名号
 m:quiz_art_message:1edd864a	ultra man	保持原译
@@ -1421,18 +1075,14 @@ m:quiz_art_message:1f4170a1	Hachi	保持原译
 m:quiz_art_message:202f7fae	咏叹调	译名残缺
 m:quiz_art_message:21028587	Mina	四项统一用罗马字
 m:quiz_art_message:229a61a2	《超市之女》	四项统一加书名号
-m:quiz_art_message:229f46b2	樱花	四项写法统一为花名
 m:quiz_art_message:23e4f875	《萤之光》	四项统一加书名号
 m:quiz_art_message:24ed50a9	珊	女主角名误译成太阳
 m:quiz_art_message:25f755ba	Nana	四项统一用罗马字
 m:quiz_art_message:266fb19f	《蒲公英》	四项统一加书名号
-m:quiz_art_message:272f8686	延音	保持原译
 m:quiz_art_message:27bf7bc7	《20世纪少年》	四项统一加书名号
-m:quiz_art_message:28b8bf48	奥罗拉	公主名误译成“极光”
 m:quiz_art_message:2a42f2f1	《唐·乔瓦尼》	四项统一加书名号
 m:quiz_art_message:2b8ef8e3	《地海战记》	四项统一加书名号
 m:quiz_art_message:2be24c14	勺子	保持原译
-m:quiz_art_message:2c034507	唐老鸭	迪士尼角色通行名
 m:quiz_art_message:2d8de382	《地海战记》	四项统一加书名号
 m:quiz_art_message:2dcfbf14	市川猿之助（第三代）	四项代数写法统一
 m:quiz_art_message:2f9e7633	面包店	误译成“面包店老板”，四项不同类
@@ -1443,16 +1093,13 @@ m:quiz_art_message:36d06c9a	《倒牛奶的女仆》	四项统一加书名号
 m:quiz_art_message:389589cd	《硫磺岛家书》	四项统一加书名号
 m:quiz_art_message:39c2c9aa	延音线	音乐记号误译成鲷鱼
 m:quiz_art_message:39efbecc	Opera	四项统一用原文，避免泄题
-m:quiz_art_message:3ad3c795	阿什	绰号统一音译
 m:quiz_art_message:418277e4	《罗生门》	四项统一加书名号
 m:quiz_art_message:42857762	百万美元宝贝	四项统一去书名号
 m:quiz_art_message:456668b0	塞文	人名项误套片名七宗罪
 m:quiz_art_message:457270c8	《冒失的圣诞老人》	四项统一加书名号
-m:quiz_art_message:46080bd0	《坏孩子的天空》	四项统一加书名号
 m:quiz_art_message:466839c2	橙子	食物，误作颜色
 m:quiz_art_message:48611027	《少女时代》	四项统一加书名号
 m:quiz_art_message:488ff9fe	《初中生》	四项统一加书名号
-m:quiz_art_message:493d1775	大女儿	四项称呼统一
 m:quiz_art_message:495ae4b7	《把手心朝向太阳》	四项统一加书名号
 m:quiz_art_message:49758510	莱茵	河名ライン误译成主线
 m:quiz_art_message:4b497106	《幽灵公主》	四项统一加书名号
@@ -1467,9 +1114,7 @@ m:quiz_art_message:59471cd9	公交车	交通工具误译成男低音
 m:quiz_art_message:59bc94bf	《钻石》	四项统一加书名号
 m:quiz_art_message:59cef6c3	总统	现代总统，不叫“大总统”
 m:quiz_art_message:5b0ae5b5	《快乐的女儿节》	四项统一加书名号
-m:quiz_art_message:5bab5fd9	毕晓普	保持原译
 m:quiz_art_message:5c9ebf0b	公交车	バス误译成声部“男低音”，答案错
-m:quiz_art_message:5cbec74e	Blue Bird	其他选项是英文，统一用英文曲名
 m:quiz_art_message:5da54b9b	吉米	四项统一用中文名
 m:quiz_art_message:5ff155ad	《孙》	四项统一加书名号
 m:quiz_art_message:608acb1c	《W的悲剧》	四项统一加书名号
@@ -1481,14 +1126,12 @@ m:quiz_art_message:668e11ad	爱情片	四项类型写法统一
 m:quiz_art_message:66bbf856	accelerando	与其他术语写法统一
 m:quiz_art_message:66e0b39b	男低音	保持原译
 m:quiz_art_message:679f538b	哈奇	四项写法统一用中文
-m:quiz_art_message:67abc3b7	拉克	人名误译成运气
 m:quiz_art_message:67b224ed	《音乐之声》	四项统一加书名号
 m:quiz_art_message:69ac7a76	咪咪	歌剧《波希米亚人》女主角通行译名
 m:quiz_art_message:6ab6337c	《砂女》	四项统一加书名号
 m:quiz_art_message:6c6131dd	Mister	四项统一去书名号
 m:quiz_art_message:6e463450	《篝火》	四项统一加书名号
 m:quiz_art_message:70c73f8a	Requiem	四项统一用原文术语
-m:quiz_art_message:71e5dc41	Mezzo-soprano	答案单独是外文，四项统一用原文
 m:quiz_art_message:7288d027	《车轮之歌》	四项统一加书名号
 m:quiz_art_message:73bf5253	朋克	音乐类型误译成空跳
 m:quiz_art_message:74291e2c	《快乐的女儿节》	四项统一加书名号
@@ -1496,7 +1139,6 @@ m:quiz_art_message:74c03625	阿喀琉斯	四项统一用中文
 m:quiz_art_message:767c89dc	IRIS	剧名误译成鸢尾
 m:quiz_art_message:775d0511	曼波	通行叫法是曼波
 m:quiz_art_message:7867f057	里见八犬传	四项统一去书名号
-m:quiz_art_message:788a7688	恐怖片	四项写法统一
 m:quiz_art_message:7aefdf92	王后	与王牌、国王并列的牌面，非乐队
 m:quiz_art_message:7b76fe68	摇滚乐	ロック误译成锁定
 m:quiz_art_message:7b8928d9	塞文	人名项误套片名七宗罪
@@ -1506,10 +1148,8 @@ m:quiz_art_message:7ecd7969	4张	专辑量词应为张
 m:quiz_art_message:7fed8c63	真夏的果实	四项统一去书名号
 m:quiz_art_message:80dcf6ea	Sachiko	四项统一用罗马字
 m:quiz_art_message:8174903d	《蝴蝶夫人》	四项统一加书名号
-m:quiz_art_message:858811f4	《鬼驱人》	四项统一加书名号
 m:quiz_art_message:8593e06f	《低俗小说》	四项统一加书名号
 m:quiz_art_message:85cf9a73	《大日本人》	四项统一加书名号
-m:quiz_art_message:8690be3e	鸽子	鸟名应译鸽子
 m:quiz_art_message:87b0bb35	赛可	黄鼠狼的名字，误作电影惊魂记
 m:quiz_art_message:89799368	mezzo piano	音乐术语，误译成钢琴
 m:quiz_art_message:8a1b86ec	IRIS	剧名误译成鸢尾
@@ -1521,76 +1161,60 @@ m:quiz_art_message:8c79d658	《毕业》	四项统一加书名号
 m:quiz_art_message:8ca8e888	洛克	保持原译
 m:quiz_art_message:8d4c42ed	《惊魂记》	四项统一加书名号
 m:quiz_art_message:8daccb11	《下雨了》	四项统一加书名号
-m:quiz_art_message:8db9aaae	恐怖片	四项类型写法统一
 m:quiz_art_message:8f48a022	《像野蛮人一样》	四项统一加书名号
 m:quiz_art_message:8fbf5ea0	《千与千寻》	四项统一加书名号
 m:quiz_art_message:92046435	鲁特	人名项误译成路线
 m:quiz_art_message:94436bd4	连奏	四项统一用中文
 m:quiz_art_message:95163d72	樱桃	歌名误译成人名切丽
 m:quiz_art_message:961fadd0	《地海战记》	四项统一加书名号
-m:quiz_art_message:97435a83	动作	与恐怖、悬疑等类型写法统一
 m:quiz_art_message:98386c54	伊鲁卡	是歌手イルカ，不是动物海豚
 m:quiz_art_message:987fe7d3	《命运》	四项统一加书名号
 m:quiz_art_message:9970737e	黎恩济	四项统一去书名号
-m:quiz_art_message:9ad26742	Soprano	答案单独是外文，四项统一用原文
-m:quiz_art_message:9e27b77f	Alto	答案单独是外文，四项统一用原文
 m:quiz_art_message:9f1ea52f	《拳骨山的狸猫》	四项统一加书名号
 m:quiz_art_message:9f84969d	nicola	只有正确项是中文，统一原文
 m:quiz_art_message:9fbe9685	《第101次求婚》	保持原译
 m:quiz_art_message:9ffcca13	《仰望师恩》	四项统一加书名号
 m:quiz_art_message:a07eca05	《哈尔的移动城堡》	四项统一加书名号
-m:quiz_art_message:a20aac76	二女儿	四项称呼统一
 m:quiz_art_message:a47ce4ba	《侦探物语》	四项统一加书名号
 m:quiz_art_message:a74d92c0	《高中生》	四项统一加书名号
 m:quiz_art_message:a7b33db6	《太极旗飘扬》	四项统一加书名号
 m:quiz_art_message:aab01bf6	《浦岛太郎》	四项统一加书名号
 m:quiz_art_message:aae0e70f	《Lethal Weapon》	四项统一用原片名
 m:quiz_art_message:ab016a7a	《追忆》	只有正确项没有书名号
-m:quiz_art_message:ada4faa6	麻雀	与其他动物名写法统一
 m:quiz_art_message:ae153732	《Maverick》	四项统一用原片名
 m:quiz_art_message:aea54237	《Flower》	四项统一加书名号
-m:quiz_art_message:aea9c4d2	水虎鱼	“食人鱼”与题干“杀人鱼”相近，泄题
 m:quiz_art_message:af6baee5	《阿依达》	四项统一加书名号
 m:quiz_art_message:b07f0220	《东京爱情故事》	四项统一加书名号
 m:quiz_art_message:b2034c60	Rakko	四项统一用罗马字
-m:quiz_art_message:b2998fd3	大海	题材是海洋，“海边”不准且与山河不同类
 m:quiz_art_message:b3a54a92	《红鞋子》	四项统一加书名号
 m:quiz_art_message:b4c88e8b	《红蜻蜓》	四项统一加书名号
 m:quiz_art_message:b50ae4bc	华尔兹	四项统一用中文名
-m:quiz_art_message:b561619a	牵牛花	四项统一用中文花名
 m:quiz_art_message:b7509aaf	《红蜻蜓》	四项统一加书名号
 m:quiz_art_message:ba3a2f08	拳击手	ボクサー误译成拳师犬
 m:quiz_art_message:baa373bc	生物股长	与其余三项“股长”统一
 m:quiz_art_message:bb933018	《魔幻时刻》	四项统一加书名号
-m:quiz_art_message:bc7c592e	悬疑片	四项写法统一
 m:quiz_art_message:bd62f2eb	周日Road Show	四项写法统一
-m:quiz_art_message:bec0e6d7	Sonata	题问英文名，四项统一
 m:quiz_art_message:c033c6fc	公交车	交通工具误译成男低音
 m:quiz_art_message:c0deb022	黑帽	只有答案带“大人”，泄题
 m:quiz_art_message:c24f88bc	《风之谷》	四项统一加书名号
 m:quiz_art_message:c29dd96a	Mezzo piano	音乐术语误译成“中弱钢琴”
 m:quiz_art_message:c3512379	Lucky	保持原译
 m:quiz_art_message:c3cf4e1c	4张	专辑量词应为张
-m:quiz_art_message:c3d37e57	菊次郎的夏天	四项统一去书名号
 m:quiz_art_message:c4120f01	《第六感》	保持原译
-m:quiz_art_message:c44c93dd	《奥兹国的魔法师》	四项统一加书名号
 m:quiz_art_message:c58099cf	《阿依达》	四项统一加书名号
 m:quiz_art_message:c6ba5881	《哈尔的移动城堡》	四项统一加书名号
 m:quiz_art_message:c7134791	Requiem	四项统一用原文术语
 m:quiz_art_message:c7215d71	战争片杰作「戦場にかける橋」（日文片名），那首无人不知的主题曲叫什么？	中文片名“桂河大桥”直接带出答案
-m:quiz_art_message:c8ededb8	视唱练习	保持原译
 m:quiz_art_message:c9af3c61	《哈尔的移动城堡》	四项统一加书名号
 m:quiz_art_message:cb7f376f	摇滚乐	ロック误译成锁定
 m:quiz_art_message:cbccdd6d	黄金	问什么之都，误作金币
 m:quiz_art_message:ce3f3808	a cappella	只有正确项是中文，统一原文
 m:quiz_art_message:cf80d9a0	Sharp	升号误译成品牌“夏普”
-m:quiz_art_message:d17ae1f2	Sonata	03_02500 曲名同题干，选项用英文
 m:quiz_art_message:d26ec8dd	卡萝尔	保持原译
 m:quiz_art_message:d2d805cf	Aria	四项统一用原文，避免泄题
 m:quiz_art_message:d511acab	拉比特	绰号统一音译
 m:quiz_art_message:d5ea24cd	总统	现代总统，不叫“大总统”
 m:quiz_art_message:d90b10ff	《阿凡达》	四项统一加书名号
-m:quiz_art_message:d956e325	拉克	人名误译成运气
 m:quiz_art_message:da44821c	《寄生前夜》	四项统一加书名号
 m:quiz_art_message:dbf80cb2	《天鹅湖》	四项统一加书名号
 m:quiz_art_message:dde7d799	《戴珍珠耳环的少女》	四项统一加书名号
@@ -1598,8 +1222,6 @@ m:quiz_art_message:e0f899f5	翡翠	绿野仙踪通行译法是翡翠城
 m:quiz_art_message:e104ad0d	中国大陆	与台湾并列，避免两可
 m:quiz_art_message:e265d78f	《Born This Way》	四项统一加书名号
 m:quiz_art_message:e29b78f9	《千与千寻》	四项统一加书名号
-m:quiz_art_message:e2cc45d0	惊涛怪浪	去书名号并用通行副标题
-m:quiz_art_message:e3d9a920	灵魂乐	音乐类型，误作首尔
 m:quiz_art_message:e4a26380	斗士乐队	四项写法统一
 m:quiz_art_message:e4c13e94	佩格	人名误译成弦钮
 m:quiz_art_message:e59b81d1	面包	保持原译
@@ -1609,13 +1231,11 @@ m:quiz_art_message:e8026422	《肖申克的救赎》	四项统一加书名号
 m:quiz_art_message:e92ee7cc	《蜘蛛侠》	四项统一加书名号
 m:quiz_art_message:e962db7f	《野性的证明》	四项统一加书名号
 m:quiz_art_message:eb7af9fa	《哈姆雷特》	四项统一加书名号
-m:quiz_art_message:ebd39ba4	《剪刀手爱德华》	四项统一加书名号
 m:quiz_art_message:ebeaf4ba	阿清	四项统一用中文名
 m:quiz_art_message:ec4e90ee	露比	四项统一用中文人名
 m:quiz_art_message:edd557d4	《圣彼得堡》	四项统一加书名号
 m:quiz_art_message:eddbc7f0	咏叹调	译名残缺
 m:quiz_art_message:ee13df2c	《午夜凶铃》	リング是电影名，误译成戒指
-m:quiz_art_message:ef3f5cc2	《任性的浪漫》	保持原译
 m:quiz_art_message:f01d76fa	泰国	国名误译成鲷鱼
 m:quiz_art_message:f02faed0	哥伦比亚号	保持原译
 m:quiz_art_message:f0cc482a	《土耳其进行曲》	四项统一加书名号
@@ -1624,11 +1244,9 @@ m:quiz_art_message:f1eb8cf1	哥伦比亚号	保持原译
 m:quiz_art_message:f27368d4	《仙后座》	四项统一加书名号
 m:quiz_art_message:f27d08f1	《恋爱少女》	四项统一加书名号
 m:quiz_art_message:f3a3a28c	《花之圆舞曲》	四项统一加书名号
-m:quiz_art_message:f4517237	跳水问答	保持原译
 m:quiz_art_message:f497cb98	黑色安息日乐队	只有答案带“乐队”，泄题
 m:quiz_art_message:f5e2e57b	《把手心朝向太阳》	四项统一加书名号
 m:quiz_art_message:f6941886	《风语者》	四项统一加书名号
-m:quiz_art_message:f6e96318	爱洛	公主名误译成极光
 m:quiz_art_message:f9cfa615	《黑珍珠号的诅咒》	四项统一加书名号
 m:quiz_art_message:fb8049b8	《月光假面是谁》	四项统一加书名号
 m:quiz_art_message:fd34e60c	连奏	四项统一用中文
@@ -1637,12 +1255,8 @@ m:quiz_art_message:fe2146e5	老鹰号	船名，四项统一带号
 m:quiz_art_message:ff0a04db	春光乍泄	保持原译
 m:quiz_entertainment_message:00755ed7	阿吉	星球名音译，四项统一
 m:quiz_entertainment_message:02989411	Hiroshi	艺名，避免只有正确项带罗马字
-m:quiz_entertainment_message:02a9d33c	田中机械	只有正确项带罗马字，用通行译名
-m:quiz_entertainment_message:02c868e8	娜美	海贼王通行译名
 m:quiz_entertainment_message:036e6e1a	少年偶像	保持原译
 m:quiz_entertainment_message:04808eea	阿尤	星球名音译，四项统一
-m:quiz_entertainment_message:0657b435	霞	保持原译
-m:quiz_entertainment_message:0a86beed	草剪刚	人名残缺，补成中文通行写法
 m:quiz_entertainment_message:0afee263	Tutorial	搞笑组合名，不是教程
 m:quiz_entertainment_message:0b20b81f	阳光满溢	是歌名，误套了电影译名和书名号
 m:quiz_entertainment_message:0bd2618d	Musician	问英文说法，四项应同为英文
@@ -1653,21 +1267,14 @@ m:quiz_entertainment_message:125185be	多重节奏	其余三项是中文，统�
 m:quiz_entertainment_message:13a9ef91	口袋	身体部件应译中文
 m:quiz_entertainment_message:148146cf	Zasser	去掉书名号，与正确项统一
 m:quiz_entertainment_message:1512a9c6	Miki	四项昵称统一用罗马字
-m:quiz_entertainment_message:181b4175	娜美	海贼王通行译名
-m:quiz_entertainment_message:1a14e48f	软脑袋株式会社	只有正确项带英文，泄题
 m:quiz_entertainment_message:1a75af5a	Local Idol	四项统一用原文
-m:quiz_entertainment_message:1a8419ce	东京电视台	只有答案带括号，泄题
 m:quiz_entertainment_message:1adfa202	All Hanshin	只有答案是罗马字，四项统一
 m:quiz_entertainment_message:1b4d34cc	海豹小玉	タマちゃん是多摩川的海豹，原译看不懂
 m:quiz_entertainment_message:1c32a0bb	蓝色	四项写法统一
-m:quiz_entertainment_message:1c4a0c34	碧姬	角色名误译成“蜜桃”
 m:quiz_entertainment_message:1d04ab09	Miki	糖果合唱团昵称，四项统一罗马字
 m:quiz_entertainment_message:1e2a723f	Kendo Kobayashi	只有答案是罗马字，四项统一
 m:quiz_entertainment_message:1e807f67	Net Idol	四项统一用原文
-m:quiz_entertainment_message:1f47c241	林家昆平	只有正确项带罗马字，泄题
-m:quiz_entertainment_message:1f54ebe8	小霞	宝可梦角色官方译名
 m:quiz_entertainment_message:2485b07e	蝎	火影角色名，不是动物“蝎子”
-m:quiz_entertainment_message:26a762e2	家铺隆仁	只有正确项是罗马字，泄题
 m:quiz_entertainment_message:27f0d284	布鲁	宝可梦名误译成“蓝色”
 m:quiz_entertainment_message:28c9b8c5	德式大管	与“巴松管”中文同义，须区分
 m:quiz_entertainment_message:298e4e0c	莎莉	女孩名，原译套成怪兽电力公司角色
@@ -1678,119 +1285,68 @@ m:quiz_entertainment_message:2d7b9e31	莉莉	女孩名，不是百合花
 m:quiz_entertainment_message:2e880f33	鼓	“Drum桶”是残缺译文
 m:quiz_entertainment_message:2eec63f6	花店店员	问职业，“花店”不同类
 m:quiz_entertainment_message:2fb4ca72	萨巴	星球名音译，不是鱼
-m:quiz_entertainment_message:2fc38f1e	娜美	航海士通行译名是娜美
 m:quiz_entertainment_message:30957f4d	小光	宝可梦角色官方译名
-m:quiz_entertainment_message:30a3f9b0	梅	05_00908 人名，统一单个汉字
 m:quiz_entertainment_message:3226d956	泰国	タイ是泰国，不是鲷鱼
-m:quiz_entertainment_message:32a47479	宝可梦	与全库译名一致
-m:quiz_entertainment_message:38a9cb34	Black Mayonnaise	只有正确项是中文，泄题
 m:quiz_entertainment_message:39e875eb	跳跃大搜查线	只有正确项带书名号，泄题
 m:quiz_entertainment_message:3a7aaf3c	永旺	イオン是零售企业永旺，不是离子
-m:quiz_entertainment_message:3d9ba62f	醉龙	避免只有正确项是中文
 m:quiz_entertainment_message:425e7db7	赛文	奥特曼名误译成“七宗罪”
 m:quiz_entertainment_message:4309cdd1	指挥棒	乐队里的指挥棒，不是接力棒
-m:quiz_entertainment_message:436da114	泉平子	只有正确项带罗马字，泄题
 m:quiz_entertainment_message:469975a0	提达	FF10主角名，误成汽车Tiida
-m:quiz_entertainment_message:4a8581e2	沙罗与双树	只有正确项用“和”，统一写法
-m:quiz_entertainment_message:4ccd97e1	棒球英豪	只有正确项是英文，泄题
 m:quiz_entertainment_message:4f5f4d36	Green	店名，和其他三项统一用拉丁字母
 m:quiz_entertainment_message:4f5fbd37	奥莉芙	此处是人名，不是橄榄
-m:quiz_entertainment_message:51b7250a	娜美	海贼王通行译名
 m:quiz_entertainment_message:565272ce	Level E	其余三项是Level X，正确项露馅
-m:quiz_entertainment_message:592532fd	Aikawa Kinya	只有答案是罗马字，四项统一
 m:quiz_entertainment_message:5b224f35	斯特林	主角人名，误成鸟名椋鸟
 m:quiz_entertainment_message:5d684ff7	跳跃大搜查线 THE MOVIE	只有此项带书名号，统一
-m:quiz_entertainment_message:5dd0e2c0	Kusano Hitoshi	只有答案是罗马字，四项统一
-m:quiz_entertainment_message:5e78380f	梅	05_01194 人名，统一单个汉字
 m:quiz_entertainment_message:5e9a5733	Tutorial	搞笑组合名，不是教程
-m:quiz_entertainment_message:6061ff23	Pride	剧名误译成“傲慢”
 m:quiz_entertainment_message:6076885d	皮克洛	动物名字误译成乐器“短笛”
-m:quiz_entertainment_message:613c71b7	车	国际象棋棋子，不是“新手”
 m:quiz_entertainment_message:61581d72	Mock	宠物名，不是“样机”
 m:quiz_entertainment_message:616c7d4f	Viking	搞笑组合名，不是自助餐
 m:quiz_entertainment_message:66429c07	胖丁	宝可梦名误译成“布丁”
-m:quiz_entertainment_message:69142db7	东京电视台	只有正确项带括号，泄题
 m:quiz_entertainment_message:6e807709	4根	手指量词应为根
-m:quiz_entertainment_message:6e970077	磁洛克斯	只有正确项带罗马字，泄题
 m:quiz_entertainment_message:6f452cef	少年偶像	保持原译
-m:quiz_entertainment_message:6f560546	白鸟	问的是姓氏，不译成天鹅
-m:quiz_entertainment_message:70804efb	Pride	剧名，不译成“傲慢”
-m:quiz_entertainment_message:7092ee94	Jump	漫画杂志名，不是跳台滑雪
 m:quiz_entertainment_message:722b867c	Cream Stew	只有答案是中文，统一用英文名
 m:quiz_entertainment_message:72be5c2d	军曹	与片名《Keroro军曹》一致
 m:quiz_entertainment_message:73600651	异邦人	久保田早纪歌名，不是局外人
-m:quiz_entertainment_message:73652141	山濑真美	只有正确项带罗马字，泄题
-m:quiz_entertainment_message:74807685	彼得·筷子	保持原译
-m:quiz_entertainment_message:7654235c	铃木一朗	通行全名，四项都写全名
 m:quiz_entertainment_message:765e1dae	绊	保持原译
-m:quiz_entertainment_message:76b39b71	SoftBank Mobile	其他选项都是外文名，统一写法
-m:quiz_entertainment_message:78a0cac9	东京电视台	只有答案带括号，泄题
-m:quiz_entertainment_message:79db740e	Black Mayonnaise	其他三项都是拉丁字母，只有答案是中文
 m:quiz_entertainment_message:7a925efa	Local Idol	四项统一用原文
-m:quiz_entertainment_message:7df08301	娜美	海贼王通行译名
 m:quiz_entertainment_message:7e678ec7	Net Idol	四项统一用原文
 m:quiz_entertainment_message:81421c37	5根	手指量词应为根
 m:quiz_entertainment_message:81d7c666	十字镐	怪猎采矿用十字镐，不是登山冰镐
 m:quiz_entertainment_message:85b7cc0a	2根	手指量词应为根
 m:quiz_entertainment_message:86b03c8d	泰国	タイ是国名，不是鲷鱼
-m:quiz_entertainment_message:870d3be5	タッチ	05_02873 考假名写法，四项留原文
 m:quiz_entertainment_message:8806898e	Disk System	避免只有正确项是英文
 m:quiz_entertainment_message:8a6fa671	Nick	宠物名，四项统一罗马字
 m:quiz_entertainment_message:8b75a362	鸭子的天空	题干问篮球，原译名直接泄题
 m:quiz_entertainment_message:8bdf5e3b	皮克洛	动物名字误译成乐器“短笛”
-m:quiz_entertainment_message:8fb59aa4	东京电视台	只有答案带括号，泄题
-m:quiz_entertainment_message:91a49c3e	Jump	漫画杂志名，不是跳台滑雪
-m:quiz_entertainment_message:96e3ee91	Nakayoshi	其余三本杂志是罗马字，正确项露馅
 m:quiz_entertainment_message:9781470d	龙舌兰	柯南角色通行译名
 m:quiz_entertainment_message:9a8a497e	鼓	ドラム是鼓，原译不通
 m:quiz_entertainment_message:9aedbabc	金	四项都应是人名，不是“国王”
-m:quiz_entertainment_message:9b421dbb	彼得·饭勺	保持原译
-m:quiz_entertainment_message:9fb7cd86	彼得·勺子	保持原译
-m:quiz_entertainment_message:a263c567	娜美	海贼王通行译名
-m:quiz_entertainment_message:a39de75e	高达坝	四项统一写法，去掉括号
 m:quiz_entertainment_message:a4105aba	足球社	和篮球社、网球社写法统一
 m:quiz_entertainment_message:a62ae6ba	大岛优子	只有正确项带括号，泄题
-m:quiz_entertainment_message:a6cd5e97	松本友	只有正确项带罗马字，泄题
-m:quiz_entertainment_message:a86e8a2b	匡威	只有正确项是英文，泄题
 m:quiz_entertainment_message:aa7658af	3根	手指量词应为根
-m:quiz_entertainment_message:ab38ff92	杂货店	问的是设施，不是经商的人
 m:quiz_entertainment_message:ab3d2883	芭蕾	バレエ是芭蕾，不是雪上芭蕾
-m:quiz_entertainment_message:acb8bd54	白鸟	问的是姓氏，不译成天鹅
-m:quiz_entertainment_message:adf87a4c	Yudetamago	漫画家笔名误译成“水煮蛋”
 m:quiz_entertainment_message:b1ac5d88	Lakitu	四项统一用英文名
-m:quiz_entertainment_message:b21289fe	Otsuka Norikazu	只有答案是罗马字，四项统一
 m:quiz_entertainment_message:b45b163b	Cream Stew	避免只有正确项是英文
-m:quiz_entertainment_message:b7fc2517	隼	与“鹰”太近，通行译名为胡狼与隼
-m:quiz_entertainment_message:bbeb9660	细菌小妹	只有正确项是罗马字，泄题
 m:quiz_entertainment_message:bcb50395	琴酒	柯南角色通行译名
 m:quiz_entertainment_message:c0a05e4c	狐狸犬	犬种名应译中文
 m:quiz_entertainment_message:c0e2f2db	Vivaldi	其余三项是英文，统一写法
 m:quiz_entertainment_message:c3e47b9b	桑	人名误译成“太阳”
 m:quiz_entertainment_message:c836e76d	Donkey Kong	其余三项是英文，正确项露馅
 m:quiz_entertainment_message:c8db61b2	Melon	误译成“额隆”，四项统一罗马字
-m:quiz_entertainment_message:c962380d	土居胜	只有正确项带罗马字，泄题
-m:quiz_entertainment_message:ca7f40d6	小山悠	只有正确项带罗马字，泄题
 m:quiz_entertainment_message:cc2eb18f	Malon	是人名变体，不是栗子
 m:quiz_entertainment_message:d0fc95b2	Higuma	“罴棕熊”看不懂，按人名用罗马字
 m:quiz_entertainment_message:d31fb21e	天天	火影角色通行译名
-m:quiz_entertainment_message:d48e3fb1	大海	海边不准，纹身图案
-m:quiz_entertainment_message:d87c222a	三野文太	只有正确项是罗马字，泄题
-m:quiz_entertainment_message:d998784e	草剪刚	人名残缺，且只有正确项带罗马字
-m:quiz_entertainment_message:d9be481d	Nakayoshi	其余三本杂志是罗马字，正确项露馅
 m:quiz_entertainment_message:da897671	会计	会計是学生会职务，不是结账
 m:quiz_entertainment_message:dba2c44e	艾莉丝	宝可梦角色官方译名，不是鸢尾
 m:quiz_entertainment_message:dba34d88	贝尔摩德	柯南角色通行译名
 m:quiz_entertainment_message:de012dd3	松下电器产业	只有答案带括号，泄题
 m:quiz_entertainment_message:df569db5	龙舌兰	柯南角色通行译名
 m:quiz_entertainment_message:e08c4969	哈德森	只有答案是拉丁字母，泄题
-m:quiz_entertainment_message:e182a403	1亿贝利	与题干和其余三项写法统一
 m:quiz_entertainment_message:e361fee1	大佐	保持原译
-m:quiz_entertainment_message:e46107c9	娜美	海贼王通行译名
 m:quiz_entertainment_message:e4b7f8c9	哈德森	只有正确项是英文，泄题
 m:quiz_entertainment_message:e535d8a9	金宥真	指韩国艺人UEE，不是“唯”
 m:quiz_entertainment_message:e6b31a06	戈尔戈松本	只有正确项带罗马字，泄题
 m:quiz_entertainment_message:e9f494de	速度	“飞速”不是名词，对不上题干
-m:quiz_entertainment_message:ea922f8c	Akane	小鬼名字，四项统一罗马字
 m:quiz_entertainment_message:eb77fc2e	机器	マシン接在道具名后，不是赛车
 m:quiz_entertainment_message:efb955cc	火影忍者	漫画名，不是鸣门卷
 m:quiz_entertainment_message:f0efa59f	东京炸药	只有正确项带英文，泄题
@@ -1798,24 +1354,16 @@ m:quiz_entertainment_message:f1e81901	Tomochika	只有答案是罗马字，四�
 m:quiz_entertainment_message:f2d14748	Tetris	四项统一英文，且题干已带译名
 m:quiz_entertainment_message:f2ee9041	Tutorial	搞笑组合名，不是教程
 m:quiz_entertainment_message:f3f0cb85	绿色	四项写法统一
-m:quiz_entertainment_message:f462d92d	朗姆	组织成员代号，不写成酒名“朗姆酒”
 m:quiz_entertainment_message:f57955f8	吉姆	机体名误译成“健身房”
 m:quiz_entertainment_message:f5cf98ea	天天	火影角色通行译名
-m:quiz_entertainment_message:f6374edd	Horror	牙狼的怪物总称
-m:quiz_entertainment_message:f6ccc6bb	东京电视台	只有答案带括号，泄题
 m:quiz_entertainment_message:fbc8d12a	Panda	四项统一用罗马字
 m:quiz_entertainment_message:fcb7455d	Tutorial	搞笑组合名，不是教程
-m:quiz_entertainment_message:fd03e3c0	卡西欧	厂商名四项统一用中文通行名
-m:quiz_entertainment_message:fec6f43f	桂金枝	只有正确项带罗马字，泄题
 m:quiz_humanities_message:0136ef90	Spain	「西」与西班牙同字，改原文
 m:quiz_humanities_message:0141aafc	Guinea-Bissau	题干有几内亚三字，译名直接泄题
-m:quiz_humanities_message:0156dd82	樱花	与其他花木写法统一
 m:quiz_humanities_message:01c43602	赞岐乌冬面	与其他三项写法统一
-m:quiz_humanities_message:01c7a905	4顿	题干问几顿饭
 m:quiz_humanities_message:02dc99c8	Iceland	四项统一改原文
 m:quiz_humanities_message:03a83eed	Serbia	四项统一改原文
 m:quiz_humanities_message:04fffaec	桃子	饮料原料是果子，不是桃树
-m:quiz_humanities_message:05327938	5顿	题干问几顿饭
 m:quiz_humanities_message:062949f5	Germany	四项统一改原文
 m:quiz_humanities_message:06d2c193	柿子	カキ是柿子，误作牡蛎
 m:quiz_humanities_message:0b443d82	Opal	问英文名，四项统一英文
@@ -1828,16 +1376,13 @@ m:quiz_humanities_message:21db70cb	指甲	爪指人偶的指甲，不是爪子
 m:quiz_humanities_message:22b7056a	Ruby	保持原译
 m:quiz_humanities_message:27db04ac	指挥	冰壶术语Skip被译成跳过，答案错
 m:quiz_humanities_message:29e82d51	隼	只有答案带「号」，泄题
-m:quiz_humanities_message:2a02ab08	Denmark	四项统一改原文
 m:quiz_humanities_message:2a75ee64	Israel	与答案写法统一
 m:quiz_humanities_message:2b5f259c	泰国	タイ是国名，误作鲷鱼
 m:quiz_humanities_message:2c69aa48	Cabo Verde	佛得角与题干“角”字相同，改原文
 m:quiz_humanities_message:2d1d0d6d	Ireland	爱兰土与爱尔兰字面相同，改原文
-m:quiz_humanities_message:2e063da0	2顿	题干问几顿饭
 m:quiz_humanities_message:2e803e59	USA	与答案写法统一
 m:quiz_humanities_message:2ed0c2a0	英仙座	四项都是星座名
 m:quiz_humanities_message:2eebbb7f	泰国	国名被译成鲷鱼
-m:quiz_humanities_message:2ef77b35	Sweden	四项统一改原文
 m:quiz_humanities_message:33881ecf	萤	卷名是「萤」
 m:quiz_humanities_message:34689e1a	热敏打印机	未译完，应为热敏
 m:quiz_humanities_message:3615a99d	怀特	姓氏，被译成颜色
@@ -1851,7 +1396,6 @@ m:quiz_humanities_message:4e695fdd	第16届	题干问第几届，选项译成次
 m:quiz_humanities_message:4ed7bafc	杉木	与其他木材写法统一
 m:quiz_humanities_message:52abcd4e	UNICORN	乐队名，其他项是罗马字
 m:quiz_humanities_message:54edbb68	津巴布韦	保持原译
-m:quiz_humanities_message:566a7d4e	Sponichi	保持原译
 m:quiz_humanities_message:56764d05	第7张	单曲量词应为张
 m:quiz_humanities_message:58f67efb	Mexico	「墨」与墨西哥同字，改原文
 m:quiz_humanities_message:5a38537f	氡	元素名，误作怪兽拉顿
@@ -1859,8 +1403,6 @@ m:quiz_humanities_message:5a3f92af	划船	题干问运动，不是小船
 m:quiz_humanities_message:5ae1b59d	音乐奖	与和平奖等并列，非配乐奖
 m:quiz_humanities_message:5d0a827c	泰国	国名被译成鲷鱼
 m:quiz_humanities_message:5fe3e66c	泰王国	其他三项都带王国
-m:quiz_humanities_message:63d7ea3e	あんこ	02_03078 读音题，答案被译成中文
-m:quiz_humanities_message:660691de	日本电视台系列	与其他三项写法统一
 m:quiz_humanities_message:6fda2114	Kosovo	四项统一改原文
 m:quiz_humanities_message:6ffd6880	India	四项统一，改原文同189题
 m:quiz_humanities_message:72266007	Mister	只有这项带书名号
@@ -1871,11 +1413,8 @@ m:quiz_humanities_message:79b7d9a0	第6张	单曲量词应为张
 m:quiz_humanities_message:7aeaeb2c	Nicaragua	与答案写法统一
 m:quiz_humanities_message:7c76d624	鱼字旁加尊的汉字「鱒」，指一种淡水鱼，在日语里怎么读？	题干带出答案鳟鱼，改为问读音
 m:quiz_humanities_message:80047a61	Line	问英文词，误作主线
-m:quiz_humanities_message:839c6e45	Sento-kun	四项统一罗马字
 m:quiz_humanities_message:8426dc9a	路易十六	与其他两项中文数字写法统一
 m:quiz_humanities_message:84f1aa5c	Left	问英文词，误作左外野手
-m:quiz_humanities_message:8a9f707b	第18届	题干问第几届，选项译成次
-m:quiz_humanities_message:8aa6ef64	动作	问小说类型，不是动作片
 m:quiz_humanities_message:8ac273a0	Ruby	保持原译
 m:quiz_humanities_message:8c0c965b	Kosovo	02_03048 国名同题干汉字，选项用英文
 m:quiz_humanities_message:8e2b93d6	梨	水果名，误作「没有」
@@ -1887,10 +1426,6 @@ m:quiz_humanities_message:9b45c532	银河	只有这项是英文，统一中文
 m:quiz_humanities_message:9c00515d	Switzerland	四项统一改原文
 m:quiz_humanities_message:9cc0a0e4	梅德	龙名用音译，与其他三项统一
 m:quiz_humanities_message:9fa33ca6	Makkori	四项统一罗马字
-m:quiz_humanities_message:a115d1c2	樱木	与其他木材写法统一
-m:quiz_humanities_message:a1ab34e3	第19届	题干问第几届，选项译成次
-m:quiz_humanities_message:a3039362	剧团一人	通行中文名，四项统一
-m:quiz_humanities_message:a55ee4de	第17届	题干问第几届，选项译成次
 m:quiz_humanities_message:a6bdc372	泰国	国名被译成鲷鱼，答案错
 m:quiz_humanities_message:ab303ef9	Light	问L代表的英文词
 m:quiz_humanities_message:abe7483f	路易十四	与其他两项中文数字写法统一
@@ -1900,20 +1435,15 @@ m:quiz_humanities_message:b5aa34b9	基辅	城市名误带书名号
 m:quiz_humanities_message:b5d311f0	后背	身体部位，误作背影
 m:quiz_humanities_message:baa176d3	India	02_01598 国名同题干汉字，选项用英文
 m:quiz_humanities_message:be1cc48a	Serbia	题干有塞尔维三字，译名直接泄题
-m:quiz_humanities_message:be7266bc	樱树	只有答案带“树”字，统一写法
 m:quiz_humanities_message:be89eeda	纱丽	印度纱丽被译成苏利文
 m:quiz_humanities_message:c131bedd	最弱音	只有答案是英文，用中文版书名
 m:quiz_humanities_message:c2b86590	泰国	タイ是国名，误作鲷鱼
-m:quiz_humanities_message:c4629813	朱鹮	トキ是鸟名，误作角色名
 m:quiz_humanities_message:c5b7855a	Philippines	与答案写法统一
-m:quiz_humanities_message:c5c0c036	Norway	四项统一改原文
 m:quiz_humanities_message:c5d3e99f	东京天空塔	四项统一成中文
 m:quiz_humanities_message:c82b47b9	洛克鸟	怪鸟名被译成锁定，答案错
 m:quiz_humanities_message:c9404fd0	India	02_00718 国名同题干汉字，选项用英文
-m:quiz_humanities_message:ca6e66e7	朱鹮	鸟名被译成角色名阿时
 m:quiz_humanities_message:ca892ecb	伦琴	人名，误作X光
 m:quiz_humanities_message:ce0e6c8b	路易十四	只有答案用阿拉伯数字，统一写法
-m:quiz_humanities_message:d33eaac5	新闻（News）	其他三项都附英文
 m:quiz_humanities_message:d36cb0fc	樱桃树	保持原译
 m:quiz_humanities_message:d49ace91	腈纶	问的是纤维，亚克力是塑料
 m:quiz_humanities_message:d4e31bd9	JUSTICE	品牌名，与其他项统一
@@ -1926,12 +1456,9 @@ m:quiz_humanities_message:e62ef13d	泰国	国名被译成鲷鱼
 m:quiz_humanities_message:e681db75	Israel	02_00718 国名同题干汉字，选项用英文
 m:quiz_humanities_message:e910aaad	梅子	问种子，不是花
 m:quiz_humanities_message:e9eb22cb	Netherlands	四项统一改原文
-m:quiz_humanities_message:eaf01206	1顿	题干问几顿饭
 m:quiz_humanities_message:ed097589	津巴布韦	保持原译
-m:quiz_humanities_message:edeb1ab5	朱鹮	トキ是鸟名，误作角色名
 m:quiz_humanities_message:eeef8534	青	02_02966 考汉字，选项保留汉字
 m:quiz_humanities_message:efd471a4	田径	运动项目，误作陆地上
-m:quiz_humanities_message:f0193b83	鸽子巴士	四项统一成中文
 m:quiz_humanities_message:f1e80058	Serbia	四项统一改原文
 m:quiz_humanities_message:f8b0a5aa	泰国	国名被译成鲷鱼
 m:quiz_humanities_message:f9005de0	里姑娘	保持原译
@@ -1997,7 +1524,6 @@ m:quiz_science_message:b62ba9bd	时间	选项是计量对象，不是小时
 m:quiz_science_message:b746e9c2	时间	选项是计量对象，不是小时
 m:quiz_science_message:be657fb8	时间	选项是计量对象，不是小时
 m:quiz_science_message:bf709348	北河三	其他三星用中国星名，统一写法
-m:quiz_science_message:c032c2ef	斯帕特	保持原译
 m:quiz_science_message:c4b1de78	时间	选项是计量对象，不是小时
 m:quiz_science_message:d86f7ca0	2片	保持原译
 m:quiz_science_message:d8819579	Jupiter	问英文名，四项统一用英文
@@ -2009,7 +1535,6 @@ m:quiz_science_message:e6f89046	时间	问计量对象，应为时间
 m:quiz_science_message:eedc4aa3	时间	问计量对象，应为时间
 m:quiz_science_message:f197037d	拂晓号	其他三项都带“号”，统一写法
 m:quiz_science_message:f34c4f46	时间	选项是计量对象，不是小时
-m:quiz_science_message:f58fa59e	斯帕特	保持原译
 m:quiz_sports_message:00b06bd1	Driver	1号木杆，不是司机
 m:quiz_sports_message:00c441bb	老鹰	高尔夫低两杆通称老鹰球，不叫雄鹰
 m:quiz_sports_message:0105448a	4张	黄牌量词是张
@@ -2018,52 +1543,35 @@ m:quiz_sports_message:019f8739	Take off	只有正解是中文且误作起飞
 m:quiz_sports_message:02e5fc21	泰国	タイ是国名，误作鲷鱼
 m:quiz_sports_message:04a2f3c0	伊利诺伊	是州名，不是船名
 m:quiz_sports_message:067ad0fd	1930年（第1届）	与其他三项写法统一
-m:quiz_sports_message:09a6e451	1978年（第十一届）	届数写法统一
-m:quiz_sports_message:0a5c24a7	铃鼓球	Tamburello应为铃鼓球
-m:quiz_sports_message:0bd9c517	吊索技巧	保持原译
 m:quiz_sports_message:0d56137c	Coaster	外来语干扰项，译成杯垫看不懂且不统一
-m:quiz_sports_message:0f2c152a	桅杆延长器	保持原译
 m:quiz_sports_message:106aa3d6	泰国	タイ是泰国，不是鲷鱼
 m:quiz_sports_message:10dc9ec5	Santos	四项统一用英文原词
 m:quiz_sports_message:1136a484	冬风	和夏风等统一，原译不像风名
 m:quiz_sports_message:128058c1	后	国际象棋棋子，误译成乐队
 m:quiz_sports_message:13584aab	Anchor	问英语说法，四项统一用英文
-m:quiz_sports_message:13afb429	15岁	只有答案带“以上”，会泄题
 m:quiz_sports_message:16e6eaba	Leo	吉祥物名，不是雄狮；四项统一拉丁字母
 m:quiz_sports_message:1880e8af	Eagle	四项统一用英文原词
 m:quiz_sports_message:19a4b373	国王队	与其他三项写法统一
-m:quiz_sports_message:19c667a1	芬兰棒球	四项统一用中文
 m:quiz_sports_message:1aa664e4	Boogie Board	其余三项是英文，正解中文泄题
 m:quiz_sports_message:1c0d941d	头撞	拳击犯规バッティング是头撞，不是击球
-m:quiz_sports_message:1cea2c30	Kiteboard	只有答案是英文会泄题，四项统一
-m:quiz_sports_message:1e515219	第4届	问的是届数，不是次数
 m:quiz_sports_message:1ec69e89	4张	黄牌的量词是张，不是片
 m:quiz_sports_message:1fe97261	保罗	章鱼保罗是通行叫法
 m:quiz_sports_message:2025a804	Take-off	冲浪术语误译成飞机起飞，四项统一英文
-m:quiz_sports_message:22de9c7a	东京夏日乐园	其余三项是中文，与他题统一
-m:quiz_sports_message:24bfa3c8	东京夏日乐园	其余三项是中文，与他题统一
 m:quiz_sports_message:24d08838	冲拳出局	只有答案是英文，会泄题
 m:quiz_sports_message:2589587b	First	保持原译
 m:quiz_sports_message:2669e0d0	Tiramisu	问意大利语说法，四项统一用原词
-m:quiz_sports_message:26f04c65	本宫宏志	漫画家通行译名
 m:quiz_sports_message:27c7ce11	Thumbing	四项统一英文
-m:quiz_sports_message:28fb7341	有氧健身操	保持原译
-m:quiz_sports_message:2ac6fe90	父女	两人是一男一女
 m:quiz_sports_message:2cbd497e	泰国	タイ是国名，误作鲷鱼
 m:quiz_sports_message:2e3a7f59	槌球	其余三项是中文，统一
-m:quiz_sports_message:33cf9fbf	0度	与其他三项写法统一
 m:quiz_sports_message:34508234	解约	球员释出，误译成软件正式版
 m:quiz_sports_message:35c7c3eb	大分热魔	只有正解含英文，泄题
 m:quiz_sports_message:36f18440	Premier League	保持原译
-m:quiz_sports_message:37c6f635	adidas	品牌四项统一用原文
 m:quiz_sports_message:381185ac	脚蹼	潜水用具，其余三项是中文
 m:quiz_sports_message:3866c0c0	Fencing	问英语说法，四项统一用英文
 m:quiz_sports_message:39cfdfd0	泰国	タイ是泰国，不是鲷鱼
 m:quiz_sports_message:3ad2a70b	25支	本垒打的量词是支
 m:quiz_sports_message:3c3edc75	3分	打点是分，不是球
 m:quiz_sports_message:3cd81d9f	Anchor	问英语说法，且非船锚义
-m:quiz_sports_message:3e277736	12支	本垒打的量词是支
-m:quiz_sports_message:40e0f5ea	以下哪位选手曾入选花样滑冰日本代表队？	原译缺谓语，不通
 m:quiz_sports_message:419686c4	泰国	正确答案タイ是泰国，被译成鲷鱼
 m:quiz_sports_message:43c6c625	Coaster	其余为英文音，误译成杯垫
 m:quiz_sports_message:44200ee6	Fashion	问英语说法，四项统一用英文
@@ -2071,17 +1579,13 @@ m:quiz_sports_message:44377998	捕手	正确答案被译成“拉客的人”
 m:quiz_sports_message:47dace10	Eagle	四项统一英文，押韵选项
 m:quiz_sports_message:4868588a	泰国	タイ是泰国，不是鲷鱼
 m:quiz_sports_message:48f74c28	Regulator	问英语说法，四项统一英文
-m:quiz_sports_message:4af689f7	皇冠打火机狮	只有正解含英文，泄题
 m:quiz_sports_message:4c97b645	Kayak	保持原译
-m:quiz_sports_message:4d2d80fc	柿树	问什么树，四项统一写法
 m:quiz_sports_message:4e20be88	泰国	タイ是国名，误作鲷鱼
-m:quiz_sports_message:4eb32ccf	金吉姆	Gold's Gym通称金吉姆，与他题统一
 m:quiz_sports_message:4f735039	第16局	问的是局数，不是次数
 m:quiz_sports_message:50c7cf56	RENAISSANCE	健身俱乐部品牌名，不是文艺复兴
 m:quiz_sports_message:51e21d4c	捕手	棒球位置，被译成“拉客的人”
 m:quiz_sports_message:5252591e	Center Position	不是C位，四项统一用英文
 m:quiz_sports_message:53aa3331	Take-off	冲浪术语误译成飞机起飞
-m:quiz_sports_message:54c70729	栏架	指障碍物，不是跨栏项目
 m:quiz_sports_message:553a4a16	船桨	保持原译
 m:quiz_sports_message:5586b9f6	2球	保持原译
 m:quiz_sports_message:5ad21e87	后	国际象棋棋子，被译成皇后乐队
@@ -2089,8 +1593,6 @@ m:quiz_sports_message:5bc7f277	Formula	问F是什么缩写，要看得出首字�
 m:quiz_sports_message:600f4ebb	独木舟	与皮艇区分，四项统一中文
 m:quiz_sports_message:612c24b6	利德尔	四项均为人名音译，误作领队
 m:quiz_sports_message:629ad8f3	Premier League	保持原译
-m:quiz_sports_message:62ec1459	樱树	问什么树，四项统一写法
-m:quiz_sports_message:654a96cd	法国网球公开赛	保持原译
 m:quiz_sports_message:66eda5e1	Nashi	四项均为音名，误译成“无”
 m:quiz_sports_message:682aed99	Panna cotta	问意大利语，四项统一用原文
 m:quiz_sports_message:6dab6a80	Thumbing	四项统一用英文原词
@@ -2100,7 +1602,6 @@ m:quiz_sports_message:742f4f63	Take-off	冲浪起乘，不是起飞；四项统�
 m:quiz_sports_message:76f885bd	空中技巧	保持原译
 m:quiz_sports_message:78ed9c13	斯基普	人名干扰项，不是跳过
 m:quiz_sports_message:7ee8cf64	Serie A	四项统一用原名
-m:quiz_sports_message:8002c881	豆馅	只有正解是英文，泄题
 m:quiz_sports_message:810d5c2c	Maui	其他三项是英文，统一写法
 m:quiz_sports_message:816a5fef	萨利	原文サリー，苏利文不对
 m:quiz_sports_message:826901be	Butting	拳击犯规头撞，不是击球；四项统一英文
@@ -2109,7 +1610,6 @@ m:quiz_sports_message:85ec6468	Spade	球杆旧称Spade，不是黑桃；四项�
 m:quiz_sports_message:87ac9227	捕手	棒球位置，被译成“拉客的人”
 m:quiz_sports_message:87cfcf33	4张	红牌的量词是张，不是片
 m:quiz_sports_message:87e886a7	Tiramisu	问意大利语，四项统一用原文
-m:quiz_sports_message:8b857f9f	第12局	问的是局数，不是次数
 m:quiz_sports_message:8d56d3e8	纽扣	马拉松题，ボタン是纽扣不是按键
 m:quiz_sports_message:8fd6d41e	Goalkeeper	问英语说法，四项统一用英文
 m:quiz_sports_message:93da2710	斯基	人名干扰项，不是滑雪
@@ -2117,8 +1617,6 @@ m:quiz_sports_message:95df7467	Premier League	保持原译
 m:quiz_sports_message:95fadb33	Pitcher	保持原译
 m:quiz_sports_message:9678474b	速度	比赛评分项是速度，不是飞速
 m:quiz_sports_message:9803fcd3	布鲁姆	外国选手人名，不是泛光
-m:quiz_sports_message:98a61868	Anko	选项
-m:quiz_sports_message:98acd69b	东京夏日乐园	只有正解含英文，泄题
 m:quiz_sports_message:99c209e3	Canoe	只有正解是中文，泄题
 m:quiz_sports_message:9c375491	洋基队	与其他三项写法统一
 m:quiz_sports_message:9dcf3ebe	雪上技巧	四项统一用中文项目名
@@ -2126,12 +1624,10 @@ m:quiz_sports_message:9e2f8615	克罗尔	保持原译
 m:quiz_sports_message:9eb9c343	Leo	吉祥物名，不是雄狮
 m:quiz_sports_message:9f31ddd1	First	保持原译
 m:quiz_sports_message:a04d82b0	纽扣	身上摘下的东西，不是按键
-m:quiz_sports_message:a0b13b07	第18局	问的是局数，不是次数
 m:quiz_sports_message:a104e45d	赛艇	竞赛项目，ボート指赛艇
 m:quiz_sports_message:a27e6f44	大阪艾维萨	只有正解含英文，泄题
 m:quiz_sports_message:a33b8f4c	头撞	拳击犯规バッティング是头撞，不是击球
 m:quiz_sports_message:a3dc3761	Collie	四项都是犬种名双关，统一英文
-m:quiz_sports_message:a444eb3a	第15局	问的是局数，不是次数
 m:quiz_sports_message:a4c73fd2	独木舟	与皮艇区分，四项统一中文
 m:quiz_sports_message:a4e29086	Pitcher	保持原译
 m:quiz_sports_message:a66cf755	Serie A	译成“意甲”题干直接泄题，四项用原名
@@ -2140,29 +1636,21 @@ m:quiz_sports_message:abfd3a95	速度	雪上技巧比的是速度，飞速不通
 m:quiz_sports_message:ac0b44f8	加伦	问人名，不是计量单位加仑
 m:quiz_sports_message:ac95d99c	泰国	タイ是国名，误作鲷鱼
 m:quiz_sports_message:ad54dcad	冲拳出局	只有答案是英文，会泄题
-m:quiz_sports_message:adbc7d62	钳形软虫	claw原义为钳，原译照抄题干虾形泄题
 m:quiz_sports_message:aeab3b4b	划艇	和皮艇区分，四项统一用中文
 m:quiz_sports_message:af17b5e5	Fencing	问英语说法，四项统一用英文
-m:quiz_sports_message:b20494e9	Four Round	保持原译
 m:quiz_sports_message:b400be59	巴里	意大利球队Bari，不是巴厘岛
 m:quiz_sports_message:b4a26b33	Leo	04_02827 吉祥物名统一罗马字
-m:quiz_sports_message:b51075b9	车	国际象棋棋子，被译成新手
 m:quiz_sports_message:b5e0baea	Take-off	冲浪起乘，译成起飞选不出
-m:quiz_sports_message:b616fcf9	Anko	选项
 m:quiz_sports_message:b87e6ec8	Butterfly	保持原译
 m:quiz_sports_message:b8ee9389	Taekwondo	其余三项是英文，正解中文泄题
 m:quiz_sports_message:ba1ee0c2	Bundesliga	保持原译
 m:quiz_sports_message:ba599b44	4张	红牌量词是张
 m:quiz_sports_message:baa36ae5	3米以上	四项单位写法统一
-m:quiz_sports_message:bc3bcbf0	Anko	选项
-m:quiz_sports_message:be208673	莱娜	保持原译
 m:quiz_sports_message:bece9fab	Goalkeeper	问英语说法，四项统一用英文
 m:quiz_sports_message:bf05a468	Konami Sports Club	与其他品牌统一用原文
 m:quiz_sports_message:c217452f	解约	球员リリース是解约，不是正式版
 m:quiz_sports_message:c3db4f3d	Regulator	问英语说法，四项统一用英文
 m:quiz_sports_message:c4267665	Leo	西武吉祥物名，不是普通狮子
-m:quiz_sports_message:c50495ae	表兄妹	两人是一男一女
-m:quiz_sports_message:c6f5126d	板载	只有正解是英文，泄题
 m:quiz_sports_message:c805a52f	Butting	是头撞犯规不是击球，并统一英文
 m:quiz_sports_message:c95fea6b	捕手	04_01167 棒球位置，共用译文是别的意思
 m:quiz_sports_message:c9ab8bee	Panna cotta	问意大利语说法，四项统一用原词
@@ -2173,18 +1661,14 @@ m:quiz_sports_message:cd50cbf7	1938年（第三届）	届数写法统一
 m:quiz_sports_message:cdaa3a56	右外野手	04_01167 棒球位置，共用译文是别的意思
 m:quiz_sports_message:ceaa0b01	槌球	其余三项是中文，统一
 m:quiz_sports_message:cebee378	Fantasy	问F是什么缩写，四项统一英文
-m:quiz_sports_message:d020b7ef	伊索	イソップ即伊索
 m:quiz_sports_message:d1e51c08	32支	本垒打的量词是支
 m:quiz_sports_message:d3517bc3	Fashion	问英语说法，四项统一用英文
 m:quiz_sports_message:d46cb322	1974年（第十届）	与其他三项写法统一
 m:quiz_sports_message:d5739121	泰国	タイ是国名，误作鲷鱼
 m:quiz_sports_message:d7096776	5分	打点是分，不是球
 m:quiz_sports_message:daa77dbf	第8届	问的是届数，不是次数
-m:quiz_sports_message:dace1e59	March	其他三项都是英文，玛奇看不懂
 m:quiz_sports_message:db1f5dc7	皮斯	其余三项是中文，统一
-m:quiz_sports_message:db651788	星田英利	本名，其余三项是中文，统一
 m:quiz_sports_message:dc12abcc	Leo	吉祥物名，不是雄狮；四项统一拉丁字母
-m:quiz_sports_message:dcf14d36	Nike	品牌四项统一用原文
 m:quiz_sports_message:dd8493d4	泰国	タイ是国名，误作鲷鱼
 m:quiz_sports_message:e0509b35	泰国	タイ是国名，误作鲷鱼
 m:quiz_sports_message:e17f77dd	Formula	问F是什么缩写，要看得出首字母
@@ -2192,38 +1676,28 @@ m:quiz_sports_message:e7f6e9a0	船桨	保持原译
 m:quiz_sports_message:eb1c9aa7	老鹰	高尔夫术语通称老鹰（球）
 m:quiz_sports_message:ece474ee	Center Position	不是C位，四项统一用英文
 m:quiz_sports_message:eeda6638	进球	ゴール指进球得分，不是终点
-m:quiz_sports_message:f1933927	第10届	问的是届数，不是次数
 m:quiz_sports_message:f1ed2dbf	划艇	和皮艇区分，四项统一用中文
 m:quiz_sports_message:f207abe6	Serie A	译成“意甲”题干直接泄题，四项用原名
 m:quiz_sports_message:f27ba9bf	Step	其余为英文课程名，误译成垫步
-m:quiz_sports_message:f328470e	Wakeboard	只有答案是英文会泄题，四项统一
 m:quiz_sports_message:f3ffc1c9	捕手	正确答案被译成“拉客的人”
 m:quiz_sports_message:f4538dae	Serie A	译成“意甲”题干直接泄题，四项用原名
 m:quiz_sports_message:f546615e	脚蹼	其他选项是中文，Fin即脚蹼
 m:quiz_sports_message:f566e91a	第6届	问的是届数，不是次数
-m:quiz_sports_message:f7dd9733	Bodyboard	只有答案是英文会泄题，四项统一
 m:quiz_sports_message:f8c8f3d3	4分	打点是分，不是球
-m:quiz_sports_message:f999fba2	1978年（第十一届）	与其他三项写法统一
 m:quiz_sports_message:fa011f87	顺风	高尔夫的フォロー是顺风，不是关注
 m:quiz_sports_message:fc8881fa	脚蹼	其他选项是中文，Fin即脚蹼
 m:quiz_sports_message:fd2b5019	Kayak	保持原译
-m:quiz_sports_message:fd4233ff	车	国际象棋棋子，误译成新手
 m:quiz_sports_message:ff1ef5fb	Cyclone	四项统一用英文原词
-m:quiz_sports_message:ffe1234a	安德森	瑞士选手Andersen通译安德森
-m:quiz_variety_message:017cec16	300条	保持原译
-m:quiz_variety_message:056a2ad0	摩洛索夫	只有答案是拉丁字母泄题，与15234统一
 m:quiz_variety_message:06cad82c	Red	问英语单词，不能译成颜色
 m:quiz_variety_message:083a6f6e	泰国	国名误译成鲷鱼
 m:quiz_variety_message:09ce73a5	莉迪亚	人名，误译成古国名
 m:quiz_variety_message:0a2da408	Curren	丰田车名Curren，不是人名
 m:quiz_variety_message:0b609c32	麒麟	啤酒厂商麒麟，不是长颈鹿
-m:quiz_variety_message:0c769ba2	胭脂红	只有答案带括号
 m:quiz_variety_message:0e793e58	铲子	误成游戏道具名
 m:quiz_variety_message:0f5d9585	哈雷阿卡拉山	四项统一为中文山名
 m:quiz_variety_message:129093bb	长凳	只有正确项是拉丁字母，泄题
 m:quiz_variety_message:14001a9d	Stout	车名，四项统一用原文
 m:quiz_variety_message:161def09	希洛	只有正确项是拉丁字母，泄题
-m:quiz_variety_message:1746298b	锅炉工	酒名本义是锅炉工，不是工厂
 m:quiz_variety_message:18694d73	Passport	车名误译成护照
 m:quiz_variety_message:18bb1ca5	Chocolate Cake	四项统一为英文Cake名
 m:quiz_variety_message:1c4ecc98	Short Cake	四项统一为英文Cake名
@@ -2235,11 +1709,8 @@ m:quiz_variety_message:2137f8f0	怒海沉尸	去书名号，四项写法统一
 m:quiz_variety_message:2189edd0	仙后座号	列车名写法统一
 m:quiz_variety_message:227bf514	泰国	国名误译成鲷鱼
 m:quiz_variety_message:2469d11d	莫纳克亚山	四项统一为山名
-m:quiz_variety_message:257c3ded	白鸟号	列车名，与其他项统一
 m:quiz_variety_message:25ec30ad	Partner	车名，四项统一用原文
 m:quiz_variety_message:266d33d2	Delta	大发车名Delta，不是三角洲
-m:quiz_variety_message:2747f82a	黑白棋	游戏通行中文名
-m:quiz_variety_message:28899ce8	菊次郎的夏天	去书名号，与其他项统一
 m:quiz_variety_message:29ab7f23	糖衣杏仁	点心名未译，四项统一中文
 m:quiz_variety_message:2b126184	疾风	列车名四项统一不带“号”
 m:quiz_variety_message:2b75e409	Partner	车名，四项统一用原文
@@ -2247,7 +1718,6 @@ m:quiz_variety_message:2febb112	狮王	日化品牌，误译成动物
 m:quiz_variety_message:303acb7e	橙子	问口味，不是颜色
 m:quiz_variety_message:30c0cade	Goya	题干问日语叫法，四项统一罗马字
 m:quiz_variety_message:329a44cc	鞋子	靴是鞋，误译球鞋
-m:quiz_variety_message:32eb49b6	Falcon	四项统一拉丁写法，避免泄题
 m:quiz_variety_message:3332d21a	纳斯卡	地名统一通行中文
 m:quiz_variety_message:338596ce	拿破仑1世	与拿破仑3世写法统一
 m:quiz_variety_message:338f583d	Two-way Cake	“干湿两用”与题干重复，泄题
@@ -2263,36 +1733,20 @@ m:quiz_variety_message:401c0342	Cherry	四项品牌统一用原文
 m:quiz_variety_message:4243aa40	Ottoman	只有正确项是中文，泄题
 m:quiz_variety_message:435361a0	梅子	问农产品，不是花
 m:quiz_variety_message:43c6bbf1	4张	折纸量词应为张
-m:quiz_variety_message:442d8c10	乐天	糖果厂商Lotte通行名乐天
 m:quiz_variety_message:44e9d37f	Peace	香烟品牌Peace，拼错
 m:quiz_variety_message:455315c7	Partner	车名，四项统一用原文
 m:quiz_variety_message:45d82bd6	札幌市西区有个地名叫「発寒」，在日语里怎么读？	问读音，汉字保留日文原样
 m:quiz_variety_message:466b3249	苏珊娜	只有正确项是拉丁字母，泄题
-m:quiz_variety_message:46d2e6b9	Roulette	保持原译
 m:quiz_variety_message:46e8e6a1	麒麟	啤酒厂商麒麟，不是长颈鹿
 m:quiz_variety_message:47a9587e	猫爪	与狗爪猴爪狸爪写法统一
 m:quiz_variety_message:4b792b61	Moba黄金	避免只有答案全是拉丁字母
-m:quiz_variety_message:4b945dbf	DyDo DRINCO	保持原译
-m:quiz_variety_message:4c6cb3f6	Mii	成员昵称统一罗马字
-m:quiz_variety_message:4d217bcd	March	车名统一用原文
-m:quiz_variety_message:4dc9da02	Eclair	四项统一拉丁写法
-m:quiz_variety_message:4dd4938e	Weaving	美发用语误译成拳击动作
 m:quiz_variety_message:4fa8ef05	日文汉字「気」的部首是哪一个？（截至2009年9月）	简体气字直接等于答案
 m:quiz_variety_message:50a32e46	Tutorial	漫才组合名误译成“教程”
-m:quiz_variety_message:51ed897b	99	保持原译
 m:quiz_variety_message:525ace33	「蛍烏賊」（萤乌贼）这个词在日语里怎么读？	问读音，汉字保留日文原样
-m:quiz_variety_message:53ddfb88	大和Hakubutsukan	只有答案带拉丁字母，四项统一
-m:quiz_variety_message:55d8a8ff	DyDo DRINCO	保持原译
-m:quiz_variety_message:57282bb5	大和Shiryokan	只有答案带拉丁字母，四项统一
-m:quiz_variety_message:58dc4f6f	指叉球之神	只有正确项带括号，泄题
-m:quiz_variety_message:58fc372a	脑袋软件株式会社	其他三项译软件，正确项单独留Soft
 m:quiz_variety_message:58fe21eb	鲈鱼	鱼名误译成品牌铃木
 m:quiz_variety_message:59274a46	泰国	タイ指国家，不是鲷鱼
 m:quiz_variety_message:593d321b	Arm	其他三项用英文，统一
 m:quiz_variety_message:5c17319c	桃	科名写法统一
-m:quiz_variety_message:5db0bea8	蒲公英	未译，统一中文
-m:quiz_variety_message:5e49e159	鲔	06_00735 考汉字，选项保留汉字
-m:quiz_variety_message:5e500603	Weaving	美发术语，不是拳击摇闪；四项统一
 m:quiz_variety_message:5eef9ae5	Partner	车名误按普通词译
 m:quiz_variety_message:5f686d94	Quartet	四项统一英文，四重奏直接露出四
 m:quiz_variety_message:65cb1bfb	汉字「車」共有多少画？	数笔画题要给出日文字形
@@ -2301,10 +1755,8 @@ m:quiz_variety_message:67a941fa	Slick胎	保持原译
 m:quiz_variety_message:68672538	扁桃	与其他果树名统一
 m:quiz_variety_message:6893b4bc	3片	保持原译
 m:quiz_variety_message:6a56de0d	皮特	迪士尼角色Pete，不是泥炭
-m:quiz_variety_message:6c81dcac	Hato巴士	保持原译
 m:quiz_variety_message:6e250dc9	Couch	其余为仿造音译，统一拉丁写法
 m:quiz_variety_message:6edadb78	夕颜	四项按朝昼夕夜统一
-m:quiz_variety_message:718875fc	鲑	06_00735 考汉字，选项保留汉字
 m:quiz_variety_message:72066f61	铲子	误成游戏道具名，干扰项按铲子变字
 m:quiz_variety_message:72e2b84a	Phrase	误套成其他作品译名，统一写法
 m:quiz_variety_message:72f4b6f3	希望	只有正确项带“号”，泄题
@@ -2313,29 +1765,23 @@ m:quiz_variety_message:76176877	Writer	作者之意，不是打火机；统一�
 m:quiz_variety_message:781dde95	假面骑士亚极陀	只有答案带拉丁字母，用通行中文名
 m:quiz_variety_message:78cce045	绮罗罗酱	误套成其他角色名；避免只有正确项是中文
 m:quiz_variety_message:7ace4a9c	TSUBAKI	洗发水品牌误译成植物
-m:quiz_variety_message:7c16a1de	DyDo DRINCO	保持原译
 m:quiz_variety_message:7e29cacf	发箍	头饰误译成喀秋莎
 m:quiz_variety_message:7f0d9113	鲈鱼	鱼名，不是姓氏铃木
-m:quiz_variety_message:7f2ba140	Hato巴士	保持原译
 m:quiz_variety_message:80976f04	Gorilla	车载导航品牌，四项统一用原文
 m:quiz_variety_message:8165cbd8	拆弹部队	只有答案带书名号
-m:quiz_variety_message:84238ca9	头发分区	美发术语，不是阻挡犯规
 m:quiz_variety_message:8456df04	蜂	昆虫，不是人名Hachi
 m:quiz_variety_message:8751df82	2片	保持原译
 m:quiz_variety_message:88abdb7d	优介·圣塔玛利亚	只有答案全是拉丁字母
 m:quiz_variety_message:88f060b1	钟表	工坊类别，时钟过窄
-m:quiz_variety_message:892ecacc	羔羊肉	肉类误译成朗姆酒
 m:quiz_variety_message:8feae1c4	Miniature	贵宾犬体型，误译成微缩模型
 m:quiz_variety_message:901cd23c	双重	IT用语dual，不是双枪
 m:quiz_variety_message:902f83d0	Miki	成员昵称统一罗马字
 m:quiz_variety_message:91679cfa	肯德基	连锁店，不是肯塔基号
 m:quiz_variety_message:917b5cb0	Gori	艺人艺名，不是鱼
 m:quiz_variety_message:927662c4	凯蒂猫	只有答案是拉丁字母
-m:quiz_variety_message:93598e2c	杂货屋	题问“什么屋”，统一写法
 m:quiz_variety_message:94a44775	AEON	永旺公司误译成离子
 m:quiz_variety_message:9584427e	Detox	题干说排出有害物，译排毒会泄题
 m:quiz_variety_message:95de7074	Philip	品牌四项统一拉丁写法
-m:quiz_variety_message:97623f8c	摩卡牛奶	统一中文写法
 m:quiz_variety_message:98e11e3a	蔷薇	樱花属蔷薇科，误译玫瑰
 m:quiz_variety_message:998690b6	勃朗峰	山名误译成蛋糕名
 m:quiz_variety_message:9b811d7f	桃子	水果，不是桃树
@@ -2348,13 +1794,10 @@ m:quiz_variety_message:a2e310f3	Partner	车名误按普通词译
 m:quiz_variety_message:a40e9404	Columbia	服装品牌，不是航天飞机
 m:quiz_variety_message:a56d3210	泰国	国名误译成鲷鱼
 m:quiz_variety_message:a692d5f6	阿花	与其他中文人名统一
-m:quiz_variety_message:a74c8f8a	犀牛	单字犀不通
-m:quiz_variety_message:a9b8661f	指叉球之神	括号重复注释，与17521统一
 m:quiz_variety_message:aa2cf4de	朝颜	题干牵牛子直接带出牵牛花
 m:quiz_variety_message:ab031836	永旺	指企业AEON，误译成离子
 m:quiz_variety_message:ab6784f2	皋月杜鹃	花名，不是人名小月
 m:quiz_variety_message:ac04d0cf	5张	折纸量词应为张
-m:quiz_variety_message:ac18e084	乐天	糖果厂商Lotte通行名乐天
 m:quiz_variety_message:ac881dc5	源五郎鲋	四项鱼名统一用鲋
 m:quiz_variety_message:ad4417d7	津巴布韦	保持原译
 m:quiz_variety_message:ae5e5edd	狮王	日用品公司Lion，不是动物
@@ -2364,80 +1807,783 @@ m:quiz_variety_message:b1eac1b2	Chimpanzee	四项统一拉丁写法
 m:quiz_variety_message:b2b7f33e	精工	与其他手表品牌统一中文名
 m:quiz_variety_message:b567bd00	Wolf Cut	只有正确项是拉丁字母，统一写法
 m:quiz_variety_message:b56f6532	橙子	问原料，误译成颜色
-m:quiz_variety_message:b5d821e6	March	车名统一用原文
 m:quiz_variety_message:b605a884	沙发	家具名统一通行中文
 m:quiz_variety_message:b613a63d	上流生活	只有正确项是拉丁字母，泄题
 m:quiz_variety_message:b61e6bd4	北海道钏路市大乐毛5丁目有一座北海道旅客铁道（JR北海道）根室本线的车站「大楽毛駅」，站名在日语里怎么读？	问读音，站名保留日文原样
 m:quiz_variety_message:b6d96976	TOYOTA	其他三项用原文，统一
 m:quiz_variety_message:b7208a9f	菊	科名写法统一
-m:quiz_variety_message:b8ea408b	大和Kagakukan	只有答案带拉丁字母，四项统一
 m:quiz_variety_message:b9a56e70	狮王	日化品牌，误译成动物
-m:quiz_variety_message:bb1bc748	Mii	成员昵称统一罗马字
-m:quiz_variety_message:bbf52e91	DyDo DRINCO	保持原译
 m:quiz_variety_message:bdb96645	手表	时尚用品，误译时钟
 m:quiz_variety_message:bdca7dfe	Silvia	车名误译人名，且只有答案是中文
 m:quiz_variety_message:beb006e6	Socks	四项统一英文
 m:quiz_variety_message:bf0ac05e	智沛	与其他三项造词方式统一
-m:quiz_variety_message:bf7d7533	乐天	糖果厂商Lotte通行名乐天
-m:quiz_variety_message:c2e707a9	鲔	06_01054 考汉字，选项保留汉字
 m:quiz_variety_message:c46c4ddf	难读姓氏「烏帽子田」在日语里的正确读法是哪个？	问读音，姓氏保留日文原样
 m:quiz_variety_message:c4996756	克娄巴特拉7世	与其他三项写法统一
 m:quiz_variety_message:c4d00aba	翼	列车名翼，不是角色小翼
 m:quiz_variety_message:c4d854c6	凳子	只有正确项为Stool，统一中文
-m:quiz_variety_message:c58ac3b0	852条	保持原译
 m:quiz_variety_message:c762de67	Judy	品牌名统一用原文
 m:quiz_variety_message:c81b0e70	知道锅	只有答案是拉丁字母泄题
 m:quiz_variety_message:c89c844f	花生	原料误译成漫画名
 m:quiz_variety_message:cc1cf7de	Green	角色名，四项统一罗马字
-m:quiz_variety_message:cca735ef	DyDo DRINCO	保持原译
 m:quiz_variety_message:cd9a8969	精工	四项统一中文品牌名
-m:quiz_variety_message:cedb8bae	March	车名，四项统一用原文
 m:quiz_variety_message:d0a31ed3	南非、突尼斯	与其他项格式统一
 m:quiz_variety_message:d1539e05	难读姓氏「東西南北」在日语里的正确读法是哪一个？	问读音，姓氏保留日文原样
 m:quiz_variety_message:d26f2596	不对称剪	美发术语未译，四项统一中文
-m:quiz_variety_message:d4a89199	双层锅间接加热	保持原译
 m:quiz_variety_message:d565e24c	Green	角色名，四项统一罗马字
 m:quiz_variety_message:d5e311b4	枠	题干问日语汉字，保留原样
 m:quiz_variety_message:d602d0d8	围栏	宠物围栏，未译
-m:quiz_variety_message:d69af5ab	挑染	美发术语，不是拳击摇闪
-m:quiz_variety_message:d7aab60f	電视	问日文汉字写法，保留日文字形
 m:quiz_variety_message:d8ee57d1	Liver	レバー是肝，不是摇杆
 m:quiz_variety_message:d98b0d56	日文汉字「頭」的部首是哪个？（截至2009年9月）	简体头字与部首对不上
 m:quiz_variety_message:d9dcf2b5	Flasco	四项统一拉丁写法，避免泄题
-m:quiz_variety_message:dab7b6c5	DyDo DRINCO	保持原译
 m:quiz_variety_message:db70fbe2	泰国	国名误译成鲷鱼
 m:quiz_variety_message:dcec896f	似五郎鲫	四项鱼名统一用鲫
 m:quiz_variety_message:e09ffebb	基拉韦厄山	四项统一为中文山名
 m:quiz_variety_message:e1dfc9a2	Coco	香水名，与其他三项统一
-m:quiz_variety_message:e25b1dcc	卡西欧	四项统一中文品牌名
-m:quiz_variety_message:e3a2fe25	蛋头	漫画家笔名，“水煮蛋”不像人名
 m:quiz_variety_message:e3a387e2	Arm	其他三项是Face等英文品牌名
 m:quiz_variety_message:e3c71b26	橙子	果汁原料，误译成颜色
 m:quiz_variety_message:e3dd637b	Red	角色名，四项统一罗马字
 m:quiz_variety_message:e734830d	韩式煎饼	韩国料理名，不是“阿缩”
 m:quiz_variety_message:e76980d6	海蓝宝石	只有答案是拉丁字母
-m:quiz_variety_message:e8083e5d	日本有线网络	只有答案带括号字母
 m:quiz_variety_message:e908b312	Purple	问英语单词，不能译成颜色
-m:quiz_variety_message:e95aa92b	森本雷欧	只有正确项带拉丁字母，泄题
-m:quiz_variety_message:ea4b5715	189条	保持原译
 m:quiz_variety_message:eb86d4c1	Caviar	四项统一日语读音写法
-m:quiz_variety_message:ed26930c	鲑	06_01054 考汉字，选项保留汉字
-m:quiz_variety_message:eebe8728	627条	保持原译
 m:quiz_variety_message:eedaebed	粉	桃是桃红色，误译桃树
 m:quiz_variety_message:ef7304fc	Kazunoko	四项统一日语读音写法
-m:quiz_variety_message:ef888c9a	置物架	Rack误译成“运气”
 m:quiz_variety_message:efec105e	沙发	未译，统一中文
 m:quiz_variety_message:f052b1c3	升	容量单位误译成人名
-m:quiz_variety_message:f1ecd9ad	Hato巴士	保持原译
-m:quiz_variety_message:f3d4736c	唐老鸭	通行中文名
 m:quiz_variety_message:f59d1ca8	含铝泉	四项统一为泉质名
 m:quiz_variety_message:f6e57171	Miniature	体型名误译成模型，四项统一英文
 m:quiz_variety_message:f7715fa8	回形针	文具题，不是发夹
 m:quiz_variety_message:f779779b	Cheese Cake	四项统一为英文Cake名
-m:quiz_variety_message:f7bca132	八号选区	Ward是选区，误译病房
 m:quiz_variety_message:faa476e9	Red	角色名，四项统一罗马字
 m:quiz_variety_message:fac0ea2d	Buzz	谷歌服务名，误成人名
 m:quiz_variety_message:fb928d5a	Cherish	歌名Cherish，音译不通
 m:quiz_variety_message:fe4d969f	夏威夷岛	问岛名，四项统一
 m:system_message:0484c216	速度	排序指标
 m:voice_gallery_actress_message_614:1cd53970	牡丹	神峰牡丹
+m:quiz_00038_01_message:6a9bdc55	海边	保持原译
+m:quiz_00038_02_message:8ddcb998	海边	保持原译
+m:quiz_00038_02_message:e0369db9	藏青	保持原译
+m:quiz_00038_02_message:f3bad006	藏青	保持原译
+m:quiz_00209_01_message:0ef44690	Eye Opener	与18700、18701题干叫法一致，四项统一
+m:quiz_00209_01_message:7e9eb21f	雪克壶	「摇晃」对「摇酒壶」；「雪克壶」是调酒里现成的叫法
+m:quiz_00209_02_message:05568c31	大米	保持原译
+m:quiz_00209_02_message:4a1f8e54	阿马雷托	另三项都是音译，只有它意译，还对上题干「利口酒」；统一音译
+m:quiz_00209_02_message:557c0418	水煮蛋	保持原译
+m:quiz_00209_02_message:6e2b3f92	蚱蜢	「绿色鸡尾酒」对「绿色蚱蜢」；日文名就是蚱蜢，去掉「绿色」仍认得出
+m:quiz_00209_02_message:87af228a	堇菜	「淡紫色」「荷兰」对上「紫罗兰」两个字；スミレ 的中文名就是堇菜，05_01741 也
+m:quiz_00209_02_message:9b321992	柿子	保持原译
+m:quiz_00209_02_message:a7d76780	雪克壶	同 00209_01_00001，两题写法一致
+m:quiz_00209_02_message:c8090c60	Sommelier	「葡萄酒」对「侍酒师」，没有不带「酒」的叫法；四项一起用原文
+m:quiz_00209_02_message:ee395f69	含羞草	鸡尾酒名
+m:quiz_00210_02_message:86e9913e	Sunflower	随正解一起改用原文，四项写法一致
+m:quiz_00672_02_message:1e770128	朝颜	保持原译
+m:quiz_00672_02_message:97dbb95a	豚	保持原译
+m:quiz_00680_02_message:2c71b256	红色	同题写白色、绿色，只有正解是单字“红”；统一写法
+m:quiz_00680_02_message:3ffdffe9	Retarder	「延缓干燥」就是「缓干剂」；四项用原文，与 00680_02_00060 写法相同
+m:quiz_00680_02_message:8682c228	Remover	随正解一起改用原文，保住谐音玩笑
+m:quiz_all_message:00d22b8f	Impact Crater	单写 Crater 在英语里也指火山口，会变成第二个正解；写明撞击坑，与现译「环
+m:quiz_all_message:011fd58f	悬疑片	同题动作片、喜剧片带“片”，这两项不带；统一后四项一致
+m:quiz_all_message:0549cd92	水煮蛋	保持原译
+m:quiz_all_message:071b05c9	隼	同题 05_01175 已写隼；和雄鹰、鹰也分得更清楚
+m:quiz_all_message:0926d26a	樱花	说的是馒头形状，和枫叶、银杏、玫瑰并列，单字“樱”不成词
+m:quiz_all_message:0ec1936f	Cowboy	随正解一起改用英文，与同类题写法一致
+m:quiz_all_message:179cce15	棒球英豪	中文通行名是《棒球英豪》，中文维基和 05_02194 都这样写；这题问作者，不会泄题
+m:quiz_all_message:19c667a1	芬兰棒球	四项统一用中文
+m:quiz_all_message:1c4a0c34	碧姬	角色名误译成“蜜桃”
+m:quiz_all_message:1cea2c30	Kiteboard	只有答案是英文会泄题，四项统一
+m:quiz_all_message:1d56c613	电压表	「仪表」只对上「电流表」；中文课本就叫「电压表」
+m:quiz_all_message:1fdc7835	Akane	另三项都是罗马字，只有这项是汉字；05_01693 已写 Akane
+m:quiz_all_message:20bb26ce	娜美	《海贼王》ナミ通行名就是娜美，库里另 7 题已这样写
+m:quiz_all_message:21fb7fad	Military	「军用品」「军装」只对上「军事」；四项一起用原名
+m:quiz_all_message:234de7ff	樱树	单字“樱”和松树、银杏、柳树等并列不成词，植物写樱树，和 02_02084 一致
+m:quiz_all_message:2420cabe	Glycerin	随正解一起改用原名，四项写法一致
+m:quiz_all_message:25f5d7f7	Bulldog	「虎头犬」对「斗牛犬」；与同类题统一用英文
+m:quiz_all_message:2af4c515	安田大Circus	「团长」对「马戏团」同字又同场景，且另三项都是英文；改后写法也接近
+m:quiz_all_message:2b74e01a	Nike	同题 04_02661 四项全用英文，这题中英混排；统一后不突出正解
+m:quiz_all_message:2ba5d43d	鸠	保持原译
+m:quiz_all_message:30a3f9b0	梅	05_00908 人名，统一单个汉字
+m:quiz_all_message:3711935d	长子	现在只有答案写「子」，又和题干「第几子」同字；四项统一用「子」
+m:quiz_all_message:3a8f477f	棒球英豪	中文通行名是《棒球英豪》，中文维基和 05_02194 都这样写；这题问作者，不会泄题
+m:quiz_all_message:3ad3c795	阿什	绰号统一音译
+m:quiz_all_message:3c4d3d38	The Beatles	随正解一起改用英文，四项写法一致
+m:quiz_all_message:3d477473	水上芭蕾	「游泳队员」对「花样游泳」重两个字；「水上芭蕾」是通行别称，四项都带「水」
+m:quiz_all_message:4cf969a7	亥姆霍兹	保持原译
+m:quiz_all_message:51614471	Eclair	随正解一起改用原名，四项写法一致
+m:quiz_all_message:5624d01e	卡西欧	卡西欧是通行品牌名；另三项都是中文公司名
+m:quiz_all_message:58ef1e83	Phoenix	06_00887 词义同题干，选项用英文
+m:quiz_all_message:5bab5fd9	毕晓普	保持原译
+m:quiz_all_message:612f581e	耳朵	另三项都是双字词，只有这项是单字
+m:quiz_all_message:62ec1459	樱树	问什么树，四项统一写法
+m:quiz_all_message:6869c8c8	Tara酱	随正解一起按读音写
+m:quiz_all_message:69261632	道线	“糸”不是中文用字；钓具卖家也用“道线”指主线，改后四项都以“线”结尾，不突出正
+m:quiz_all_message:6d3c329c	樱花	同题百合、蒲公英、凤仙花都是花名，写樱花，和 02_03361 一致
+m:quiz_all_message:6de6a221	Mammoth	06_00478 只有答案是拉丁字母，四项统一
+m:quiz_all_message:6e6391f3	娜美	《海贼王》ナミ通行名就是娜美，库里另 7 题已这样写
+m:quiz_all_message:6f560546	白鸟	问的是姓氏，不译成天鹅
+m:quiz_all_message:7008435d	菲尼克斯	Memphis、Nile、Arizona 都是地名，“不死鸟”不成一组，问题成立
+m:quiz_all_message:7654235c	铃木一朗	通行全名，四项都写全名
+m:quiz_all_message:7bd4d1f4	黑白棋	题里全是棋类，オセロ只能是黑白棋，库里别题也写黑白棋；奥赛罗是莎剧名
+m:quiz_all_message:7cf4cee2	Robinson	「鲁敏孙」对「鲁滨逊」首字相同；与同类题统一用英文
+m:quiz_all_message:8804f135	Iguanodon	「有翼而无齿」逐字对上「无齿翼龙」；W2 本来就是 Longiceps，四项统一
+m:quiz_all_message:8cf12108	Triceratops	「有翼而无齿」逐字对上「无齿翼龙」；W2 本来就是 Longiceps，四项统一
+m:quiz_all_message:8dcfebd1	红血球	日文血浆、赤血球、白血球都带「血」，现在只有答案带；旧称通行，改后干扰恢复
+m:quiz_all_message:91676cfb	Eye Opener	同一款酒，00209_01_00004 的正解和 00209_01_00005、00209_01_00006 题干都写 Eye
+m:quiz_all_message:920400b8	Pianist	随正解一起改用原名，四项写法一致
+m:quiz_all_message:95976bd7	Baumkuchen	「年轮」「蛋糕」合起来就是答案；四项一起用原名
+m:quiz_all_message:98a61868	Anko	选项
+m:quiz_all_message:9e201222	Eye Opener	同一款酒，00209_01_00004 的正解和 00209_01_00005、00209_01_00006 题干都写 Eye
+m:quiz_all_message:a39de75e	高达坝	四项统一写法，去掉括号
+m:quiz_all_message:a619c075	本尼迪特试剂	保持原译
+m:quiz_all_message:a6ad6c85	黑白棋	题里全是棋类，オセロ只能是黑白棋，库里别题也写黑白棋；奥赛罗是莎剧名
+m:quiz_all_message:a7c56590	Pteranodon	「有翼而无齿」逐字对上「无齿翼龙」；W2 本来就是 Longiceps，四项统一
+m:quiz_all_message:ad99d236	Offside	同一部漫画 05_02440 写《Offside》，中文维基条目名是《少年足球》，也不
+m:quiz_all_message:b086080b	朗姆	「基酒」只对上「朗姆酒」，另三项都不带「酒」；去掉后写法一致
+m:quiz_all_message:b51075b9	车	国际象棋棋子，被译成新手
+m:quiz_all_message:b802e144	Piranha	随正解一起改用英文，与同类题写法一致
+m:quiz_all_message:b80b59e8	樱树	单字“樱”和松树、银杏、柳树等并列不成词，植物写樱树，和 02_02084 一致
+m:quiz_all_message:ba56ff72	Macaron	随正解一起改用原名，四项写法一致
+m:quiz_all_message:bb1bc748	Mie	这里是 Pink Lady 的ミー，罗马字写作 MIE（现艺名未唯mie），Mi
+m:quiz_all_message:bc3bcbf0	Anko	选项
+m:quiz_all_message:bd948f58	娜美	《海贼王》ナミ通行名就是娜美，库里另 7 题已这样写
+m:quiz_all_message:bf37951a	南极海	日文「北極点、南極海」都带「極」，现在只剩答案带；改回后干扰恢复
+m:quiz_all_message:c0435b19	adidas	同题 04_02661 四项全用英文，这题中英混排；统一后不突出正解
+m:quiz_all_message:c0a9789b	欧若拉	「极地」「发光」合起来就是「极光」；音译「欧若拉」通行，四项都带「拉」，恢复原题
+m:quiz_all_message:c5e9fa29	动作片	保持原译
+m:quiz_all_message:c8ededb8	Solfege	随正解一起改用原文，保住四项都以 So 开头的干扰
+m:quiz_all_message:cbe2a180	Starch	随正解一起改用原名，四项写法一致
+m:quiz_all_message:cf1771bd	Seattle	随正解一起改用原名，四项写法一致
+m:quiz_all_message:d8d3f863	次子	现在只有答案写「子」，又和题干「第几子」同字；四项统一用「子」
+m:quiz_all_message:d956e325	拉克	人名误译成运气
+m:quiz_all_message:dace1e59	March	其他三项都是英文，玛奇看不懂
+m:quiz_all_message:dacfea4b	Gum	随正解一起改用英文，与同类题写法一致
+m:quiz_all_message:dc26285e	三子	现在只有答案写「子」，又和题干「第几子」同字；四项统一用「子」
+m:quiz_all_message:dd78beef	樱树	单字“樱”和松树、银杏、柳树等并列不成词，植物写樱树，和 02_02084 一致
+m:quiz_all_message:e103f851	Cheese	随正解一起改用英文，与同类题写法一致
+m:quiz_all_message:e3d9a920	Soul	考的是 so＋ca 的拼法，译成中文就没了，且只有「灵魂乐」是音乐类型；四项用原
+m:quiz_all_message:e4723dce	奖金	保持原译
+m:quiz_all_message:e772f66f	马里	国名
+m:quiz_all_message:ea286e8c	恐怖片	同题动作片、喜剧片带“片”，这两项不带；统一后四项一致
+m:quiz_all_message:eac24d0e	FamilyMart	日文四项全是片假名，译后只有答案是中文；FamilyMart 是官方名，四项一致
+m:quiz_all_message:ebe5908c	Fjord	随正解一起改用原名，四项写法一致
+m:quiz_all_message:ef53fb9b	雀	保持原译
+m:quiz_all_message:ef888c9a	Rack	随正确答案改英文，四项一致
+m:quiz_all_message:f1fbaed3	Aristotle	「亚理斯多」与「亚里士多德」字面就能对上；与同类题 06_00478 等统一用英文
+m:quiz_all_message:f328470e	Wakeboard	只有答案是英文会泄题，四项统一
+m:quiz_all_message:f58fa59e	斯帕特	保持原译
+m:quiz_all_message:f7c15779	罗德	保持原译
+m:quiz_all_message:f7dd9733	Bodyboard	只有答案是英文会泄题，四项统一
+m:quiz_art_message:011fd58f	悬疑片	同题动作片、喜剧片带“片”，这两项不带；统一后四项一致
+m:quiz_art_message:0408e7c1	青鸟	同上，去掉书名号，四项写法一致
+m:quiz_art_message:072086e0	肝脏医生	答案原文是纯英文，改不了也没有书名号；三个干扰项带书名号等于标出答案，三项一起去
+m:quiz_art_message:0d5ed217	梅花	问花却译成梅树
+m:quiz_art_message:16163cb0	父子	保持原译
+m:quiz_art_message:229f46b2	樱花	四项写法统一为花名
+m:quiz_art_message:28b8bf48	爱洛	公主名库里另 5 题都写爱洛；奥罗拉在 03_01154 还是另一个错误选项
+m:quiz_art_message:3ad3c795	阿什	绰号统一音译
+m:quiz_art_message:46080bd0	《坏孩子的天空》	四项统一加书名号
+m:quiz_art_message:4766d4a8	Southern All Stars	同 03_02799，改用官方英文名，四项一致
+m:quiz_art_message:493d1775	大女儿	四项称呼统一
+m:quiz_art_message:4a8b1b31	Soprano	随正解一起改用原文，四项写法一致
+m:quiz_art_message:5188f8f4	杂货商	保持原译
+m:quiz_art_message:52654f7c	Tuba	「最大」对「大号」，不懂也能选；四项一起用原文
+m:quiz_art_message:53be3210	动作片	保持原译
+m:quiz_art_message:5521a2d4	Southern All Stars	日文有两项片假名，译后只剩答案是中文，一眼可挑；改用官方英文名，四项一致
+m:quiz_art_message:5bab5fd9	毕晓普	保持原译
+m:quiz_art_message:5cbec74e	Blue Bird	其他选项是英文，统一用英文曲名
+m:quiz_art_message:5e36e88b	海边	保持原译
+m:quiz_art_message:627bc190	动作片	保持原译
+m:quiz_art_message:67abc3b7	拉克	人名误译成运气
+m:quiz_art_message:6d3c4f48	《菊次郎的夏天》	保持原译
+m:quiz_art_message:788a7688	恐怖片	四项写法统一
+m:quiz_art_message:79510be4	Trumpet	随正解一起改用原文，四项写法一致
+m:quiz_art_message:7da4dbd9	Horn	随正解一起改用原文，四项写法一致
+m:quiz_art_message:858811f4	《鬼驱人》	四项统一加书名号
+m:quiz_art_message:88581fa5	大麦町犬	「狗」重字成立；「斑点」本身就是画面提示，改用正式犬种名，与 06_02500、02_00001
+m:quiz_art_message:89577b09	目标是宝可梦大师	已核实正确答案原文是英文 HELLO，照原样显示、不带书名号；干扰项全带书名号等
+m:quiz_art_message:8db9aaae	恐怖片	四项类型写法统一
+m:quiz_art_message:969360da	Trombone	随正解一起改用原文，四项写法一致
+m:quiz_art_message:9ad26742	Soprano	答案单独是外文，四项统一用原文
+m:quiz_art_message:9e27b77f	Alto	答案单独是外文，四项统一用原文
+m:quiz_art_message:a1bca032	Alto	随正解一起改用原文，四项写法一致
+m:quiz_art_message:a20aac76	二女儿	四项称呼统一
+m:quiz_art_message:a4a15c8f	Yuzu	日文答案和 レミオロメン 都是假名，译后只剩答案是中文，一眼可挑；Yuzu 是官
+m:quiz_art_message:a5e53541	Avex	日文四项全是片假名，译后只有答案是拉丁字母；Avex 是公司正式名，改后答案不再
+m:quiz_art_message:ac4a9e30	Ikimonogakari	日文答案和 レミオロメン 都是假名，译后只剩答案是中文，一眼可挑；用官方罗马字后
+m:quiz_art_message:aea9c4d2	水虎鱼	“食人鱼”与题干“杀人鱼”相近，泄题
+m:quiz_art_message:bc7c592e	悬疑片	四项写法统一
+m:quiz_art_message:bf37951a	南极海	日文「北極点、南極海」都带「極」，现在只剩答案带；改回后干扰恢复
+m:quiz_art_message:c44c93dd	《绿野仙踪》	中文通行书名是《绿野仙踪》，中文维基条目也是这个名；不玩字面的题应写通行名
+m:quiz_art_message:c5e9fa29	动作片	保持原译
+m:quiz_art_message:c8ededb8	Solfege	随正解一起改用原文，保住四项都以 So 开头的干扰
+m:quiz_art_message:d956e325	拉克	人名误译成运气
+m:quiz_art_message:e2cc45d0	惊涛怪浪	去书名号并用通行副标题
+m:quiz_art_message:e3d9a920	Soul	考的是 so＋ca 的拼法，译成中文就没了，且只有「灵魂乐」是音乐类型；四项用原
+m:quiz_art_message:e7c428d3	圣诞前夕	片名的「夜」只对上「平安夜」；「圣诞前夕」意思相同，「夕」又与「七夕」共有
+m:quiz_art_message:ea286e8c	恐怖片	同题动作片、喜剧片带“片”，这两项不带；统一后四项一致
+m:quiz_art_message:ebd39ba4	《剪刀手爱德华》	四项统一加书名号
+m:quiz_art_message:ef103d65	Staccato	随正解一起改用原文，四项写法一致
+m:quiz_art_message:ef739070	玛丽	另三项都是人名，“真理”读成普通名词；マリ作人名译玛丽
+m:quiz_art_message:f43cbf07	宝可梦	问的是哪部动画，中文通行叫宝可梦；只有 05_00043 问全称才需要“口袋怪兽”
+m:quiz_art_message:f6e96318	爱洛	公主名误译成极光
+m:quiz_art_message:f7d5a659	碧姬	问公主名字，ピーチ是碧姬公主；“蜜桃”成了水果，和茉莉、米妮、罗茜不并列
+m:quiz_entertainment_message:02c868e8	娜美	海贼王通行译名
+m:quiz_entertainment_message:0657b435	小霞	宝可梦的カスミ通行名是小霞；和小智、小宏、小刚一致
+m:quiz_entertainment_message:06ca4657	队长小翼	「足球漫画」对《足球小将》是直接送分；《队长小翼》也是通行名，05_02099 已这样
+m:quiz_entertainment_message:071b05c9	隼	同题 05_01175 已写隼；和雄鹰、鹰也分得更清楚
+m:quiz_entertainment_message:0edc4498	好朋友	保持原译
+m:quiz_entertainment_message:11c9619b	黑白棋	题里全是棋类，オセロ只能是黑白棋，库里别题也写黑白棋；奥赛罗是莎剧名
+m:quiz_entertainment_message:1780fe5e	Black Mayonnaise	另两项都是英文名，同一组合在 05_00875、05_02372、05_03368、05_02793 也
+m:quiz_entertainment_message:179cce15	棒球英豪	中文通行名是《棒球英豪》，中文维基和 05_02194 都这样写；这题问作者，不会泄题
+m:quiz_entertainment_message:181b4175	娜美	海贼王通行译名
+m:quiz_entertainment_message:184b4d8d	Gluttony	随正解一起改用原文，四项写法一致
+m:quiz_entertainment_message:1c0f53b8	下列哪款游戏是「任天堂」开发的？	「制作」对「制造」；「开发」用在游戏上更常见
+m:quiz_entertainment_message:1c4a0c34	碧姬	角色名误译成“蜜桃”
+m:quiz_entertainment_message:1cbe9db0	Pride	随正解一起改用原文，四项写法一致
+m:quiz_entertainment_message:1f54ebe8	小霞	宝可梦角色官方译名
+m:quiz_entertainment_message:1fdc7835	Akane	另三项都是罗马字，只有这项是汉字；05_01693 已写 Akane
+m:quiz_entertainment_message:20bb26ce	娜美	《海贼王》ナミ通行名就是娜美，库里另 7 题已这样写
+m:quiz_entertainment_message:26a762e2	家铺隆仁	只有正确项是罗马字，泄题
+m:quiz_entertainment_message:2af4c515	安田大Circus	「团长」对「马戏团」同字又同场景，且另三项都是英文；改后写法也接近
+m:quiz_entertainment_message:2fc38f1e	娜美	航海士通行译名是娜美
+m:quiz_entertainment_message:30a3f9b0	梅	05_00908 人名，统一单个汉字
+m:quiz_entertainment_message:31d28984	12届	题干问“几届”，选项答“次”不搭；四项一起改，数字不变
+m:quiz_entertainment_message:3244fd85	堂姐弟	18号是女性、17号是男性，原译性别不对；改后仍只有姐弟对
+m:quiz_entertainment_message:32a47479	宝可梦	与全库译名一致
+m:quiz_entertainment_message:337f0915	Lust	「女性角色」对「色欲」，字面也最容易猜中；四项一起用原文
+m:quiz_entertainment_message:3711935d	长子	现在只有答案写「子」，又和题干「第几子」同字；四项统一用「子」
+m:quiz_entertainment_message:38a9cb34	Black Mayonnaise	只有正确项是中文，泄题
+m:quiz_entertainment_message:3a8f477f	棒球英豪	中文通行名是《棒球英豪》，中文维基和 05_02194 都这样写；这题问作者，不会泄题
+m:quiz_entertainment_message:45b30240	青霉素	保持原译
+m:quiz_entertainment_message:4ccd97e1	棒球英豪	只有正确项是英文，泄题
+m:quiz_entertainment_message:51b7250a	娜美	海贼王通行译名
+m:quiz_entertainment_message:53127da9	伊丽莎白	保持原译
+m:quiz_entertainment_message:5588ca7d	软银移动	保持原译
+m:quiz_entertainment_message:56c8417c	大女儿	题干问第几个女儿，同题写三女儿、四女儿；统一后和 03_03065 一致
+m:quiz_entertainment_message:5760d7aa	5届	题干问“几届”，选项答“次”不搭；四项一起改，数字不变
+m:quiz_entertainment_message:59f9030e	10场	题干问“几场”，选项答“次”不搭；四项一起改，数字不变
+m:quiz_entertainment_message:5e78380f	梅	05_01194 人名，统一单个汉字
+m:quiz_entertainment_message:6061ff23	Pride	剧名误译成“傲慢”
+m:quiz_entertainment_message:612f581e	耳朵	另三项都是双字词，只有这项是单字
+m:quiz_entertainment_message:613c71b7	城堡	配合 A 用同一套叫法
+m:quiz_entertainment_message:6c764c54	西川Norio	保持原译
+m:quiz_entertainment_message:6e1bcd7d	粉	问的是颜色，只有答案带「色」字；四项统一成单字
+m:quiz_entertainment_message:6e6391f3	娜美	《海贼王》ナミ通行名就是娜美，库里另 7 题已这样写
+m:quiz_entertainment_message:6f560546	白鸟	问的是姓氏，不译成天鹅
+m:quiz_entertainment_message:70804efb	Pride	剧名，不译成“傲慢”
+m:quiz_entertainment_message:7092ee94	Jump	漫画杂志名，不是跳台滑雪
+m:quiz_entertainment_message:763d40ba	碧姬公主	任天堂现行官方中文名是碧姬公主，中文维基条目也是；05_00704、05_00305 已这样
+m:quiz_entertainment_message:7654235c	铃木一朗	通行全名，四项都写全名
+m:quiz_entertainment_message:79db740e	Black Mayonnaise	其他三项都是拉丁字母，只有答案是中文
+m:quiz_entertainment_message:7b568cda	托奇	阿时是《幽灵公主》的人物译名，串了作品；萌娘百科《北斗神拳》这个角色的条目名就是
+m:quiz_entertainment_message:7bd4d1f4	黑白棋	题里全是棋类，オセロ只能是黑白棋，库里别题也写黑白棋；奥赛罗是莎剧名
+m:quiz_entertainment_message:7df08301	娜美	海贼王通行译名
+m:quiz_entertainment_message:86a31524	Friend	フレンド是少女漫画杂志名，另三项都写罗马字；原译和“好朋友”几乎分不开
+m:quiz_entertainment_message:870d3be5	タッチ	05_02873 考假名写法，四项留原文
+m:quiz_entertainment_message:8a0bcab4	主教	配合 A 用同一套叫法，W3「兵」两套通用，不用动
+m:quiz_entertainment_message:8bdc313d	20届	题干问“几届”，选项答“次”不搭；四项一起改，数字不变
+m:quiz_entertainment_message:91a49c3e	Jump	漫画杂志名，不是跳台滑雪
+m:quiz_entertainment_message:9396f80c	3届	题干问“几届”，选项答“次”不搭；四项一起改，数字不变
+m:quiz_entertainment_message:9d0f2ca8	12场	题干问“几场”，选项答“次”不搭；四项一起改，数字不变
+m:quiz_entertainment_message:a263c567	娜美	海贼王通行译名
+m:quiz_entertainment_message:a39de75e	高达坝	四项统一写法，去掉括号
+m:quiz_entertainment_message:a5ca5e11	骑士	题干有「桂马」，答案又是「马」，直接泄题；「骑士」是这枚棋子在中文里的另一个常用
+m:quiz_entertainment_message:a6ad6c85	黑白棋	题里全是棋类，オセロ只能是黑白棋，库里别题也写黑白棋；奥赛罗是莎剧名
+m:quiz_entertainment_message:a86e8a2b	匡威	只有正确项是英文，泄题
+m:quiz_entertainment_message:acb8bd54	白鸟	问的是姓氏，不译成天鹅
+m:quiz_entertainment_message:b234b9ad	日本电视台系	保持原译
+m:quiz_entertainment_message:b2ce480c	父子	保持原译
+m:quiz_entertainment_message:b2ceb80d	9场	题干问“几场”，选项答“次”不搭；四项一起改，数字不变
+m:quiz_entertainment_message:b63b6830	15场	题干问“几场”，选项答“次”不搭；四项一起改，数字不变
+m:quiz_entertainment_message:b7fc2517	隼	与“鹰”太近，通行译名为胡狼与隼
+m:quiz_entertainment_message:b8a2bc94	7届	题干问“几届”，选项答“次”不搭；四项一起改，数字不变
+m:quiz_entertainment_message:bc0cd765	铃木一朗	另外三项都是全名，只有答案缺姓；与同题 05_00974 统一，仍是唯一正确
+m:quiz_entertainment_message:bc576ca9	1届	题干问“几届”，选项答“次”不搭；四项一起改，数字不变
+m:quiz_entertainment_message:bd948f58	娜美	《海贼王》ナミ通行名就是娜美，库里另 7 题已这样写
+m:quiz_entertainment_message:bdfffa7f	二女儿	题干问第几个女儿，同题写三女儿、四女儿；统一后和 03_03065 一致
+m:quiz_entertainment_message:c162347b	青鸟	生物股长这首歌中文通行名是《青鸟》（火影忍者疾风传片头曲），03_02879 已这样写
+m:quiz_entertainment_message:cd9b9ed4	青鸟	生物股长这首歌中文通行名是《青鸟》（火影忍者疾风传片头曲），03_02879 已这样写
+m:quiz_entertainment_message:d8d3f863	次子	现在只有答案写「子」，又和题干「第几子」同字；四项统一用「子」
+m:quiz_entertainment_message:d9734686	母子	18号是女性、17号是男性，原译性别不对；改后仍只有姐弟对
+m:quiz_entertainment_message:da26ac38	15岁以上	保持原译
+m:quiz_entertainment_message:dae53287	15届	题干问“几届”，选项答“次”不搭；四项一起改，数字不变
+m:quiz_entertainment_message:dc26285e	三子	现在只有答案写「子」，又和题干「第几子」同字；四项统一用「子」
+m:quiz_entertainment_message:dcb6d51f	家铺隆仁	中文维基条目名就是家铺隆仁；这题正解圆广志是汉字，改后不露答案
+m:quiz_entertainment_message:defefb62	大米	保持原译
+m:quiz_entertainment_message:e2174f05	富士电视台系列	日文四项都是“系列”，中文却“系”“系列”混用；统一后一致，和 02_02018 相同
+m:quiz_entertainment_message:e46107c9	娜美	海贼王通行译名
+m:quiz_entertainment_message:ea922f8c	Akane	小鬼名字，四项统一罗马字
+m:quiz_entertainment_message:eebab785	高达坝	同题 05_00933 已写高达坝，另三项都带“坝”
+m:quiz_entertainment_message:f462d92d	朗姆	组织成员代号，不写成酒名“朗姆酒”
+m:quiz_entertainment_message:f5d7f676	网球部	日文四项都是「部」，只有答案译成「社」，又和题干「社团」同字
+m:quiz_entertainment_message:f6374edd	Horror	牙狼的怪物总称
+m:quiz_entertainment_message:f78926b3	Greed	随正解一起改用原文，四项写法一致
+m:quiz_entertainment_message:fd03e3c0	卡西欧	厂商名四项统一用中文通行名
+m:quiz_humanities_message:0156dd82	樱花	与其他花木写法统一
+m:quiz_humanities_message:01c7a905	4顿	题干问几顿饭
+m:quiz_humanities_message:05327938	5顿	题干问几顿饭
+m:quiz_humanities_message:2a02ab08	Denmark	四项统一改原文
+m:quiz_humanities_message:2ba5d43d	鸠	保持原译
+m:quiz_humanities_message:2cb1c56c	海边	保持原译
+m:quiz_humanities_message:2e063da0	2顿	题干问几顿饭
+m:quiz_humanities_message:2ef77b35	Sweden	四项统一改原文
+m:quiz_humanities_message:34031b3c	ゆず	02_03247 读音题，选项留假名
+m:quiz_humanities_message:39791835	和睦	四项只有正确答案是单字，一眼可见；群马县官网写的是「県民の和」，译「和睦」意思对
+m:quiz_humanities_message:3c4d3d38	The Beatles	随正解一起改用英文，四项写法一致
+m:quiz_humanities_message:43795034	绣眼	同 02_01241，两题写法一致
+m:quiz_humanities_message:63d7ea3e	あんこ	02_03078 读音题，答案被译成中文
+m:quiz_humanities_message:65b4c34d	黾蝽	「水马」和「水黾」同字；「黾蝽」是正式虫名，两个字游戏字体里都有
+m:quiz_humanities_message:6a9b57b4	The Beatles	随正解一起改用英文，四项写法一致
+m:quiz_humanities_message:839c6e45	Sento-kun	四项统一罗马字
+m:quiz_humanities_message:8a9f707b	第18届	题干问第几届，选项译成次
+m:quiz_humanities_message:a115d1c2	樱木	与其他木材写法统一
+m:quiz_humanities_message:a1ab34e3	第19届	题干问第几届，选项译成次
+m:quiz_humanities_message:a55ee4de	第17届	题干问第几届，选项译成次
+m:quiz_humanities_message:adf0bb27	女儿	单字“子”不成词，问题成立；阿市是女性，译“女儿”和妹妹、姐姐、母亲更齐
+m:quiz_humanities_message:b60c8e53	马里	国名
+m:quiz_humanities_message:be7266bc	樱树	只有答案带“树”字，统一写法
+m:quiz_humanities_message:c12e1191	赤	02_02966 考汉字，选项保留汉字
+m:quiz_humanities_message:c1c00849	17次	保持原译
+m:quiz_humanities_message:c4629813	朱鹮	トキ是鸟名，误作角色名
+m:quiz_humanities_message:c5c0c036	Norway	四项统一改原文
+m:quiz_humanities_message:ca6e66e7	朱鹮	鸟名被译成角色名阿时
+m:quiz_humanities_message:cc2680e5	鰯	02_02581 考汉字，选项保留汉字
+m:quiz_humanities_message:d33eaac5	News	随正解一起去掉中文，四项写法一致
+m:quiz_humanities_message:de7ea9d4	先生	02_03492 考日语词，保留日语汉字
+m:quiz_humanities_message:e772f66f	马里	国名
+m:quiz_humanities_message:eaf01206	1顿	题干问几顿饭
+m:quiz_humanities_message:edeb1ab5	朱鹮	トキ是鸟名，误作角色名
+m:quiz_humanities_message:ef53fb9b	雀	保持原译
+m:quiz_science_message:00d22b8f	Impact Crater	单写 Crater 在英语里也指火山口，会变成第二个正解；写明撞击坑，与现译「环
+m:quiz_science_message:099e6604	瑞典语	题干问哪种语言，选项却是国名；四项一起补“语”，正解不变
+m:quiz_science_message:0d6bb639	格陵兰语	题干问哪种语言，选项却是国名；四项一起补“语”，正解不变
+m:quiz_science_message:0e3eac86	Chernozem	「黑土」对「黑钙土」，另三项都是音译；四项一起用原名
+m:quiz_science_message:1d56c613	电压表	「仪表」只对上「电流表」；中文课本就叫「电压表」
+m:quiz_science_message:211406eb	织女一	改用星官名，与角宿一、心宿二、五帝座一写法一致
+m:quiz_science_message:234de7ff	樱树	单字“樱”和松树、银杏、柳树等并列不成词，植物写樱树，和 02_02084 一致
+m:quiz_science_message:265ff2a1	挪威语	题干问哪种语言，选项却是国名；四项一起补“语”，正解不变
+m:quiz_science_message:2b19b9a6	樱树	单字“樱”和松树、银杏、柳树等并列不成词，植物写樱树，和 02_02084 一致
+m:quiz_science_message:5b0e36b7	欧若拉	同 01_00700，同一题一起改
+m:quiz_science_message:6d3c329c	樱花	同题百合、蒲公英、凤仙花都是花名，写樱花，和 02_03361 一致
+m:quiz_science_message:8dcfebd1	红血球	日文血浆、赤血球、白血球都带「血」，现在只有答案带；旧称通行，改后干扰恢复
+m:quiz_science_message:8ea39e70	Energy	随正解一起改用原名，四项写法一致
+m:quiz_science_message:a619c075	本尼迪特试剂	保持原译
+m:quiz_science_message:af780a99	Sepak Takraw	「球类运动」只对上「藤球」；四项按读音写，恢复「…タクロー」的谐音玩笑
+m:quiz_science_message:b80b59e8	樱树	单字“樱”和松树、银杏、柳树等并列不成词，植物写樱树，和 02_02084 一致
+m:quiz_science_message:bfd577f3	樱树	单字“樱”和松树、银杏、柳树等并列不成词，植物写樱树，和 02_02084 一致
+m:quiz_science_message:c032c2ef	斯帕特	保持原译
+m:quiz_science_message:c0a9789b	欧若拉	「极地」「发光」合起来就是「极光」；音译「欧若拉」通行，四项都带「拉」，恢复原题
+m:quiz_science_message:cd590e8f	牛郎星	保持原译
+m:quiz_science_message:dd78beef	樱树	单字“樱”和松树、银杏、柳树等并列不成词，植物写樱树，和 02_02084 一致
+m:quiz_science_message:e2a9dd07	丹麦语	题干问哪种语言，选项却是国名；四项一起补“语”，正解不变
+m:quiz_science_message:ebe5908c	Fjord	随正解一起改用原名，四项写法一致
+m:quiz_science_message:f58fa59e	斯帕特	保持原译
+m:quiz_sports_message:012374d9	4届	题干问“几届”，选项答“次”不搭；四项一起改，数字不变
+m:quiz_sports_message:02033dcb	Kiteboard	四项都是 -board，只译成中文后“板载”一眼看出不是运动；同题 04_00493
+m:quiz_sports_message:05d6a4e4	1届	题干问“几届”，选项答“次”不搭；四项一起改，数字不变
+m:quiz_sports_message:0d9872e1	罗德	保持原译
+m:quiz_sports_message:19c667a1	芬兰棒球	四项统一用中文
+m:quiz_sports_message:1cea2c30	Kiteboard	只有答案是英文会泄题，四项统一
+m:quiz_sports_message:1e515219	第4届	问的是届数，不是次数
+m:quiz_sports_message:2a173041	2届	题干问“几届”，选项答“次”不搭；四项一起改，数字不变
+m:quiz_sports_message:2b74e01a	Nike	同题 04_02661 四项全用英文，这题中英混排；统一后不突出正解
+m:quiz_sports_message:33cf9fbf	0次	题干问“几次”，“0度、2度”会读成温度；四项一起改，正解仍是 2 次
+m:quiz_sports_message:37c6f635	adidas	品牌四项统一用原文
+m:quiz_sports_message:3d477473	水上芭蕾	「游泳队员」对「花样游泳」重两个字；「水上芭蕾」是通行别称，四项都带「水」
+m:quiz_sports_message:3e277736	12支	本垒打的量词是支
+m:quiz_sports_message:44f4e727	Manju	あんこ是相扑体型用语的读音，不是豆馅；04_00838 同问写 Anko，四项一起用
+m:quiz_sports_message:5c1f947a	芬兰棒球	中文维基条目名就是芬兰棒球，同题 04_00823 已改；另三项都是中文
+m:quiz_sports_message:62ec1459	樱树	问什么树，四项统一写法
+m:quiz_sports_message:6579c721	Entaro	「燕子」对「燕太郎」，且另三项都是拉丁字母，只有答案是汉字
+m:quiz_sports_message:6869c8c8	Tara酱	随正解一起按读音写
+m:quiz_sports_message:69261632	道线	“糸”不是中文用字；钓具卖家也用“道线”指主线，改后四项都以“线”结尾，不突出正
+m:quiz_sports_message:8002c881	Anko	あんこ是相扑体型用语的读音，不是豆馅；04_00838 同问写 Anko，四项一起用
+m:quiz_sports_message:8b857f9f	第12局	问的是局数，不是次数
+m:quiz_sports_message:8c8cd743	Mister Giants	题干有「巨人」，四项里只有答案带「巨人」，直接点出；改后与 Giants Boy
+m:quiz_sports_message:8e28f627	1978年（第11届）	保持原译
+m:quiz_sports_message:900e0f87	1966年（第八届）	日文四项都是汉字数字，中文却两种数字混用；统一后四项一致
+m:quiz_sports_message:98a61868	Anko	选项
+m:quiz_sports_message:a0b13b07	第18局	问的是局数，不是次数
+m:quiz_sports_message:a444eb3a	第15局	问的是局数，不是次数
+m:quiz_sports_message:ab368c19	Monaka	あんこ是相扑体型用语的读音，不是豆馅；04_00838 同问写 Anko，四项一起用
+m:quiz_sports_message:ad99d236	Offside	同一部漫画 05_02440 写《Offside》，中文维基条目名是《少年足球》，也不
+m:quiz_sports_message:b51075b9	车	国际象棋棋子，被译成新手
+m:quiz_sports_message:b616fcf9	Anko	选项
+m:quiz_sports_message:bc3bcbf0	Anko	选项
+m:quiz_sports_message:c0435b19	adidas	同题 04_02661 四项全用英文，这题中英混排；统一后不突出正解
+m:quiz_sports_message:c50495ae	表兄妹	两人是一男一女
+m:quiz_sports_message:d020b7ef	Aesop	随正确答案一起改用原文，四项一致，不泄题
+m:quiz_sports_message:d4c95799	道线	“糸”不是中文用字；钓具卖家也用“道线”指主线，改后四项都以“线”结尾，不突出正
+m:quiz_sports_message:dace1e59	March	其他三项都是英文，玛奇看不懂
+m:quiz_sports_message:dc0df481	1次	题干问“几次”，“0度、2度”会读成温度；四项一起改，正解仍是 2 次
+m:quiz_sports_message:dcf14d36	Nike	品牌四项统一用原文
+m:quiz_sports_message:e216d56d	樱树	同题 04_00522 已写柿树／樱树，题干问的是树，另两项也带“树”；统一后四项一
+m:quiz_sports_message:e4723dce	奖金	保持原译
+m:quiz_sports_message:e93486c8	Bodyboard	四项都是 -board，只译成中文后“板载”一眼看出不是运动；同题 04_00493
+m:quiz_sports_message:edc156f5	Wakeboard	四项都是 -board，只译成中文后“板载”一眼看出不是运动；同题 04_00493
+m:quiz_sports_message:eee11fe7	3届	题干问“几届”，选项答“次”不搭；四项一起改，数字不变
+m:quiz_sports_message:f1933927	第10届	问的是届数，不是次数
+m:quiz_sports_message:f328470e	Wakeboard	只有答案是英文会泄题，四项统一
+m:quiz_sports_message:f7c15779	罗德	保持原译
+m:quiz_sports_message:f7dd9733	Bodyboard	只有答案是英文会泄题，四项统一
+m:quiz_sports_message:fd4233ff	车	国际象棋棋子，误译成新手
+m:quiz_sports_message:ffe1234a	Andersen	三个错项是童话作者和童谣集，只有「安德森」像选手姓氏，等于泄题；四项都用原文，和
+m:quiz_variety_message:0549cd92	水煮蛋	保持原译
+m:quiz_variety_message:0926d26a	樱花	说的是馒头形状，和枫叶、银杏、玫瑰并列，单字“樱”不成词
+m:quiz_variety_message:0e2932a0	樱花	说的是馒头形状，和枫叶、银杏、玫瑰并列，单字“樱”不成词
+m:quiz_variety_message:0ec1936f	Cowboy	随正解一起改用英文，与同类题写法一致
+m:quiz_variety_message:145448b2	平衡椅	通行叫法，和另一题的正解统一
+m:quiz_variety_message:17580f01	针叶樱桃	保持原译
+m:quiz_variety_message:21fb7fad	Military	「军用品」「军装」只对上「军事」；四项一起用原名
+m:quiz_variety_message:23d6b4d3	喝多了的人	「醉客」对「醉汉」；日文答案是假名，换说法后意思不变
+m:quiz_variety_message:2420cabe	Glycerin	随正解一起改用原名，四项写法一致
+m:quiz_variety_message:257c3ded	白鸟号	列车名，与其他项统一
+m:quiz_variety_message:25f5d7f7	Bulldog	「虎头犬」对「斗牛犬」；与同类题统一用英文
+m:quiz_variety_message:2747f82a	黑白棋	游戏通行中文名
+m:quiz_variety_message:28cbc07e	娜美	《海贼王》ナミ通行名就是娜美，库里另 7 题已这样写
+m:quiz_variety_message:28f13067	鰯	06_03145 考汉字，选项保留汉字
+m:quiz_variety_message:2ab2592f	猛犸	「毛象」对「猛犸象」；「猛犸」单说也通行
+m:quiz_variety_message:2ff04089	好朋友	保持原译
+m:quiz_variety_message:32eb49b6	Falcon	四项统一拉丁写法，避免泄题
+m:quiz_variety_message:40d292de	匡威	匡威是通行品牌名，05_01638 已这样写；另三项都是中文
+m:quiz_variety_message:42b5efcf	以下哪款饮品是麒麟（Kirin）推出的？	「啤酒」整词对上「啤酒花的真实」；只删「啤酒」还剩「酒精」撞「酒」，四项都是酒类
+m:quiz_variety_message:442e1317	白鸟	这里是特快列车名，和北陆／白鹭／雷鸟同类；06_02772、06_01151 都写白鸟
+m:quiz_variety_message:4c6cb3f6	Mie	这里是 Pink Lady 的ミー，罗马字写作 MIE（现艺名未唯mie），Mi
+m:quiz_variety_message:4cf969a7	亥姆霍兹	保持原译
+m:quiz_variety_message:4d217bcd	March	车名统一用原文
+m:quiz_variety_message:4dc9da02	Eclair	四项统一拉丁写法
+m:quiz_variety_message:4f72542a	软银移动	保持原译
+m:quiz_variety_message:51614471	Eclair	随正解一起改用原名，四项写法一致
+m:quiz_variety_message:5624d01e	卡西欧	卡西欧是通行品牌名；另三项都是中文公司名
+m:quiz_variety_message:58ef1e83	Phoenix	06_00887 词义同题干，选项用英文
+m:quiz_variety_message:5d4abf08	Eye Opener	同一款酒，00209_01_00004 的正解和 00209_01_00005、00209_01_00006 题干都写 Eye
+m:quiz_variety_message:6770a718	Notebook	随正解一起改用英文，与同类题写法一致
+m:quiz_variety_message:6c944d12	骚灵现象	这里取的是 poltergeist 这个词，不是电影，“鬼驱人”是片名；骚灵是通
+m:quiz_variety_message:6de6a221	Mammoth	06_00478 只有答案是拉丁字母，四项统一
+m:quiz_variety_message:7008435d	菲尼克斯	Memphis、Nile、Arizona 都是地名，“不死鸟”不成一组，问题成立
+m:quiz_variety_message:7334ca05	Pug	随正解一起改用英文，四项写法一致
+m:quiz_variety_message:79a23f3d	Mango	随正解一起改用原文，四项写法一致
+m:quiz_variety_message:7a20a345	梅子	这里是纪州特产的梅，和狗、大米并列应是果实，“梅树”不贴切
+m:quiz_variety_message:7bfef939	含羞草	Mimosa 这款酒中文通行名是含羞草，00209_02_00073 已这样写；金合欢在那题是另
+m:quiz_variety_message:7cf4cee2	Robinson	「鲁敏孙」对「鲁滨逊」首字相同；与同类题统一用英文
+m:quiz_variety_message:7f9d6c52	水煮蛋	保持原译
+m:quiz_variety_message:84238ca9	Blocking	「分成几部分」和「头发分区」等于重说一遍；日文是外来语没有提示，照 06_03440
+m:quiz_variety_message:87912e3b	轮盘赌	保持原译
+m:quiz_variety_message:8804f135	Iguanodon	「有翼而无齿」逐字对上「无齿翼龙」；W2 本来就是 Longiceps，四项统一
+m:quiz_variety_message:892ecacc	羔羊肉	肉类误译成朗姆酒
+m:quiz_variety_message:8a90eebb	12根	题干问“几根”，选项写“条”对不上；四项一起改，格式仍一致
+m:quiz_variety_message:8c471c1b	Fork	随正解一起改用英文，与同类题写法一致
+m:quiz_variety_message:8cf12108	Triceratops	「有翼而无齿」逐字对上「无齿翼龙」；W2 本来就是 Longiceps，四项统一
+m:quiz_variety_message:8e653e86	24根	题干问“几根”，选项写“条”对不上；四项一起改，格式仍一致
+m:quiz_variety_message:91171846	大米	保持原译
+m:quiz_variety_message:91676cfb	Eye Opener	同一款酒，00209_01_00004 的正解和 00209_01_00005、00209_01_00006 题干都写 Eye
+m:quiz_variety_message:920400b8	Pianist	随正解一起改用原名，四项写法一致
+m:quiz_variety_message:9295843e	Kiwi	随正解一起改用原文，四项写法一致
+m:quiz_variety_message:93598e2c	杂货屋	题问“什么屋”，统一写法
+m:quiz_variety_message:95976bd7	Baumkuchen	「年轮」「蛋糕」合起来就是答案；四项一起用原名
+m:quiz_variety_message:98eb20c8	Engine	随正解一起改用原文，与同类题写法一致
+m:quiz_variety_message:9c1ef0f5	Chocolate	随正解一起改用原文，与同类题写法一致
+m:quiz_variety_message:9e201222	Eye Opener	同一款酒，00209_01_00004 的正解和 00209_01_00005、00209_01_00006 题干都写 Eye
+m:quiz_variety_message:9e39f578	大米	保持原译
+m:quiz_variety_message:a21a8e54	肋排	题干问「猪的……」，四项里只有答案带「猪」字；去掉后仍是唯一正确
+m:quiz_variety_message:a3217ac4	Moba Dollar	随正解一起改用英文，四项写法一致
+m:quiz_variety_message:a34d3e32	娜美	《海贼王》ナミ通行名就是娜美，库里另 7 题已这样写
+m:quiz_variety_message:a38688be	Rugby	「斗球」对「橄榄球」，另三项毫不相干；与同类题 06_00116、06_00150 统一
+m:quiz_variety_message:a74c8f8a	犀牛	单字犀不通
+m:quiz_variety_message:a7c56590	Pteranodon	「有翼而无齿」逐字对上「无齿翼龙」；W2 本来就是 Longiceps，四项统一
+m:quiz_variety_message:a940817f	March	同一车型库里另 3 题都写 March，中文维基条目也用 March；同题 Vi
+m:quiz_variety_message:abe2180c	Bleach	随正确答案改英文，四项一致
+m:quiz_variety_message:ac835af0	大麦町犬	「忠狗」对「斑点狗」，另三项都写「犬」；与 06_02881、03_02258 统一
+m:quiz_variety_message:b086080b	朗姆	「基酒」只对上「朗姆酒」，另三项都不带「酒」；去掉后写法一致
+m:quiz_variety_message:b3df6450	William	「维廉」对「威廉」同音同字；四项一起用原文
+m:quiz_variety_message:b5d821e6	March	车名统一用原文
+m:quiz_variety_message:b7456f9c	犀牛	另三项都是动物全名，单写“犀”不成词；06_02065 已写犀牛
+m:quiz_variety_message:b802e144	Piranha	随正解一起改用英文，与同类题写法一致
+m:quiz_variety_message:ba56ff72	Macaron	随正解一起改用原名，四项写法一致
+m:quiz_variety_message:bb1bc748	Mie	这里是 Pink Lady 的ミー，罗马字写作 MIE（现艺名未唯mie），Mi
+m:quiz_variety_message:c87a45a5	Wa	06_03116 问W读法，四项统一拉丁字母
+m:quiz_variety_message:cbe2a180	Starch	随正解一起改用原名，四项写法一致
+m:quiz_variety_message:cedb8bae	March	车名，四项统一用原文
+m:quiz_variety_message:cf1771bd	Seattle	随正解一起改用原名，四项写法一致
+m:quiz_variety_message:cfd13813	针叶樱桃	保持原译
+m:quiz_variety_message:d29215e7	Kaibutsu-kun	随正解一起改用罗马字，四项写法一致
+m:quiz_variety_message:d69af5ab	挑染	美发术语，不是拳击摇闪
+m:quiz_variety_message:dacfea4b	Gum	随正解一起改用英文，与同类题写法一致
+m:quiz_variety_message:e103f851	Cheese	随正解一起改用英文，与同类题写法一致
+m:quiz_variety_message:e25b1dcc	卡西欧	四项统一中文品牌名
+m:quiz_variety_message:e3b1d78c	轮盘赌	保持原译
+m:quiz_variety_message:e5684509	鰯	06_01505 考汉字，选项保留汉字
+m:quiz_variety_message:e8ef8670	Pluthermal	「钚」「热」「利用」三处都在题干里；四项用原文才有谐音干扰
+m:quiz_variety_message:eac24d0e	FamilyMart	日文四项全是片假名，译后只有答案是中文；FamilyMart 是官方名，四项一致
+m:quiz_variety_message:ee0fb921	以下哪款商品是由三得利制造销售的？	「饮料」整词对上「铁骨饮料」；四项一看都是喝的，不缺条件
+m:quiz_variety_message:ef888c9a	Rack	随正确答案改英文，四项一致
+m:quiz_variety_message:f1fbaed3	Aristotle	「亚理斯多」与「亚里士多德」字面就能对上；与同类题 06_00478 等统一用英文
+m:quiz_variety_message:f2ef87fc	大本钟	保持原译
+m:quiz_variety_message:f3b20968	Phoenix	06_01293 词义同题干，选项用英文
+m:quiz_variety_message:fd538142	Sento-kun	「迁都」整词对上「迁都君」；日文是假名，四项用罗马字
+m:title_message:4aec4aff	【称号】星月美纪 信赖度3	原文笔误写成2，按解锁条件50000和其他角色的编号纠正
+m:title_message:d488df5c	【称号】星月美纪 信赖度4	原文笔误写成2，按解锁条件200000和其他角色的编号纠正
+m:voice_gallery_actress_message_676:bc123d31	茉梨	酒出茉梨
+s:actress_006005:24	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_006005:55	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_009004:104	    嗯！\\@\\n    	问还想不想学，答是！不接
+s:actress_014004:23	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_017002:14	    对！\\@\\n    	确认「这样就可以了吧」
+s:actress_021005:45	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_021005:66	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_021005:75	    嗯？\\@\\n    	被叫住，不是肯定
+s:actress_021005:80	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_022001:111	    我在\\@\\n    	被叫名字应声
+s:actress_022002:127	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_022005:98	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_023004:15	    请讲\\@\\n    	对方问可否提建议
+s:actress_024003:48	    好的！\\@\\n    	答应帮忙照看未罗
+s:actress_024005:70	    嗯\\@\\n    	「没错」后面再接是的重复
+s:actress_025002:1	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_025002:18	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_025002:53	    对！\\@\\n    	确认「两边兼顾，对吧」
+s:actress_028003:25	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_028005:11	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_032005:61	    嗯！\\@\\n    	附和「等着她」，不是领命
+s:actress_034002:3	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_034004:7	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_035001:13	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_035001:4	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_038004:46	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_039005:15	    在\\@\\n    	被点名应声
+s:actress_040005:141	    在\\@\\n    	被点名应声
+s:actress_043003:50	    在、在！\\@\\n    	被叫名字，是应声
+s:actress_050002:63	    是的！\\@\\n    	面试答话，肯定
+s:actress_050003:38	    嗯！\\@\\n    	附和祝愿
+s:actress_050003:5	    是的！\\@\\n    	确认自己是一年级
+s:actress_050003:75	    是！\\@\\n    	社长下指示，领命
+s:actress_053001:32	    是的！\\@\\n    	答反问，肯定
+s:actress_055003:40	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_058001:43	    可以\\@\\n    	答「可、可以吗？」
+s:actress_058004:33	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_076002:15	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_076002:59	    在！\\@\\n    	被点名应声
+s:actress_413003:24	    在、在！\\@\\n    	被叫名字，是应声
+s:actress_605001:50	    好！\\@\\n    	朋友邀她一起开打
+s:actress_607002:30	    是的！\\@\\n    	问关系好不好，肯定
+s:actress_610002:44	    好！\\@\\n    	答应对方好意
+s:actress_610002:45	    好的！\\@\\n    	答应对方好意，敬体
+s:actress_611001:1	    可以！\\@\\n    	对方问「可以随便用吗!?」，是请求许可，中文应答「可以」；「对！」是确认判断
+s:actress_616003:1	    嗯！\\@\\n    	附和「很开心呢」
+s:actress_618001:24	    好的！\\@\\n    	答应「拜托您了」
+s:actress_618002:25	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_618003:28	    好的！\\@\\n    	答应再来玩，敬体
+s:actress_618003:29	    好！\\@\\n    	答应再来玩
+s:actress_623003:50	    对！\\@\\n    	确认「对吧」
+s:actress_624001:22	    是\\@\\n    	少佐下令「跟我来」
+s:actress_625001:5	    好的\\@\\n    	答应或应承，不是肯定
+s:actress_647003:68	    好！\\@\\n    	朋友招呼接着烤肉
+s:actress_653003:22	    是的！\\@\\n    	确认「是想听听吧」
+s:actress_654001:9	    对！\\@\\n    	确认身份
+s:actress_660002:35	    嗯！\\@\\n    	附和，不是答应
+s:actress_668003:31	    对！\\@\\n    	确认是草莓挞
+s:actress_674003:37	    对！\\@\\n    	确认是维也纳咖啡
+s:actress_682001:38	    是的！\\@\\n    	确认入队经过
+s:actress_682002:30	    嗯！\\@\\n    	回应队长感想，不是答应
+s:actress_682002:58	    嗯！\\@\\n    	附和，不是答应
+s:commu_006003001:40	    请说\\@\\n    	对方要开口商量
+s:commu_009003003:80	    好的！\\@\\n    	答应换花
+s:commu_012003003:61	    嗯！\\@\\n    	答应「我们走吧」
+s:commu_017003001:51	    嗯！\\@\\n    	反问「真的不？」的肯定
+s:commu_018003001:21	    嗯！\\@\\n    	附和「说得也是」
+s:commu_022003002:64	    嗯！\\@\\n    	答「很可爱吧」
+s:commu_022003002:70	    嗯！\\@\\n    	听人讲述时应声
+s:commu_022003003:81	    好的\\@\\n    	答应或应承，不是肯定
+s:commu_022004002:125	    在\\@\\n    	被点名应声
+s:commu_025004002:32	    对！\\@\\n    	确认「只用一个也行」
+s:commu_031004002:38	    是\\@\\n    	军人领命
+s:commu_031004002:43	    是\\@\\n    	军人领命
+s:commu_031004003:41	    是\\@\\n    	军人领命
+s:commu_036004003:41	    好的\\@\\n    	答应或应承，不是肯定
+s:commu_038003001:57	    是的！\\@\\n    	答「对吧，桑蒂酱」
+s:commu_038004001:31	    好的\\@\\n    	答应或应承，不是肯定
+s:commu_042002001:15	    好的\\@\\n    	答应或应承，不是肯定
+s:commu_042003002:10	    好的\\@\\n    	答应或应承，不是肯定
+s:commu_047004003:78	    嗯\\@\\n    	等对方把话说完
+s:commu_049003001:44	    我才要请你多多关照\\@\\n    	「哪里的话」是推辞道谢的客套，接不上「司就拜托你了」；若叶对她用「你」，薰子这里
+s:commu_050001001:41	    是、是的！\\@\\n    	问是不是练了很久，是承认
+s:commu_050002001:37	    好！\\@\\n    	朋友叫她接着写
+s:commu_050002001:73	    好的\\@\\n    	答应或应承，不是肯定
+s:commu_050004001:81	    嗯！\\@\\n    	赞同唯的话
+s:commu_050004003:102	    嗯！\\@\\n    	答「很帅吧」
+s:commu_051003003:19	    好的\\@\\n    	答应或应承，不是肯定
+s:commu_051004003:34	    想！\\@\\n    	答「想听吗」
+s:commu_056004003:35	    是的！\\@\\n    	问身体好了没
+s:commu_058003001:30	    好的\\@\\n    	答应或应承，不是肯定
+s:commu_058003002:59	    好的\\@\\n    	答应或应承，不是肯定
+s:commu_059003001:5	    嗯？\\@\\n    	被叫「等一下」
+s:commu_059003002:34	    嗯！\\@\\n    	附和「要更加努力」
+s:commu_059003002:50	    好的\\@\\n    	答应或应承，不是肯定
+s:commu_064002001:72	    是\\@\\n    	员工应命，和同事一致
+s:commu_067003002:13	    知道！\\@\\n    	答「地点你知道吧」
+s:commu_067004003:72	    对！\\@\\n    	确认指成子坂
+s:commu_069002001:33	    嗯！\\@\\n    	小孩看客人收下，不是领命
+s:commu_069002001:35	    好的\\@\\n    	答应或应承，不是肯定
+s:commu_076001001:41	    好的！\\@\\n    	答应「拜托你啦」
+s:commu_076003002:74	    在\\@\\n    	被点名应声
+s:commu_076003003:52	    在\\@\\n    	被点名应声
+s:commu_076004001:7	    在！\\@\\n    	被点名应声
+s:commu_076004002:42	    在\\@\\n    	被点名应声
+s:commu_408004003:20	    是的！\\@\\n    	问和姐姐关系好吗
+s:commu_612004001:6	    好的\\@\\n    	答应或应承，不是肯定
+s:commu_612004001:7	    好的\\@\\n    	答应或应承，不是肯定
+s:commu_618004001:34	    好！\\@\\n    	应战「来一场对决吧」
+s:commu_625004001:59	    是\\@\\n    	少佐说「走吧」，领命
+s:commu_629004002:66	    是的！\\@\\n    	赞同「能那样就好了」
+s:commu_634004001:40	    好的\\@\\n    	答应或应承，不是肯定
+s:commu_635003001:2	    在！\\@\\n    	被点名应声
+s:commu_647001001:41	    对！\\@\\n    	确认更亮堂
+s:commu_649004001:28	    好的\\@\\n    	答应或应承，不是肯定
+s:commu_668003001:40	    嗯！\\@\\n    	附和，不是答应
+s:commu_668003001:7	    嗯！\\@\\n    	三个选项共用这一句，「好！」接「欢迎你」「有什么感想？」都不通；「嗯！」都接得上
+s:commu_678004001:72	    嗯！\\@\\n    	赞同，寡言温和
+s:commu_682004001:3	    嗯！\\@\\n    	附和，不是答应
+s:event_00001_04:13	    有\\@\\n    	答「有谁想到方案吗」
+s:event_00002_06:26	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00002_17:8	    好！\\@\\n    	答应一起出击，平辈
+s:event_00021_03:26	    对！\\@\\n    	确认「该做舞蹈特训了」
+s:event_00025_04:21	    好的！\\@\\n    	答应再来１组
+s:event_00049_01:39	    对！\\@\\n    	确认要请护身符
+s:event_00059_02:52	    嗯！\\@\\n    	附和夸奖
+s:event_00059_02:7	    好！\\@\\n    	答应「我们走吧」
+s:event_00064_03:14	    给、给你！\\@\\n    	查过演出脚本：这句之前巧克力图和爱心特效出现，这句说完巧克力图淡出，是把巧克力递
+s:event_00076_02:29	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00082_05:23	    好！\\@\\n    	答应再来玩
+s:event_00099_02:18	    好！\\@\\n    	和「嗯」「好呀」一同答应
+s:event_00102_07:48	    嗯\\@\\n    	朋友叫名字应声
+s:event_00117_08:53	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00153_01:35	    是\\@\\n    	军人听忠告
+s:event_00176_01:53	    来\\@\\n    	摊手递巧克力
+s:event_00176_03:50	    给\\@\\n    	递东西
+s:event_00180_01:16	    嗯！\\@\\n    	附和，不是答应
+s:event_00203_06:34	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00203_06:58	    来了！\\@\\n    	被招呼「在这边呢」
+s:event_00223_05:55	    好！\\@\\n    	朋友说连她的份一起加油
+s:event_00229_04:46	    是！\\@\\n    	军人领命
+s:event_00247_01:27	    对！\\@\\n    	确认「是这个意思吧」
+s:event_00257_06:30	    好的！\\@\\n    	答应当助手
+s:event_00257_06:59	    在\\@\\n    	被点名应声
+s:event_00306_02:20	    好的\\@\\n    	被劝多吃点，同re00094
+s:event_00306_02:28	    到\\@\\n    	宣誓点名，同re00094
+s:event_00306_02:30	    到！\\@\\n    	点名应声，同re00094
+s:event_00306_02:39	    是啊\\@\\n    	附和家长，同re00094
+s:event_00321_01:3	    对！\\@\\n    	确认是那种游戏
+s:event_00323_05:29	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00335_05:10	    嗯\\@\\n    	回应「我相信你们」
+s:event_00335_05:19	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00345_01:52	    是、是！\\@\\n    	军人接击落命令
+s:event_00345_06:77	    到、到！\\@\\n    	军人被长官点名
+s:event_00352_03:31	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00352_04:36	    嗯\\@\\n    	听讲解时应声
+s:event_00354_01:30	    嗯！\\@\\n    	附和，不是答应
+s:event_00359_01:40	    好！\\@\\n    	回应「大家加油哦」
+s:event_00363_01:64	    没事\\@\\n    	答「没伤着吧？」，是的有歧义
+s:event_00363_02:57	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00363_02:58	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00363_03:67	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00363_03:94	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00378_01:4	    对！\\@\\n    	接「说到沟之口」
+s:event_00418_07:74	    在！\\@\\n    	被点名应声
+s:event_00423_07:22	    那当然\\@\\n    	紧接着自夸「部队第一的好身材」，「算是吧」和下一句打架；s:event_re00
+s:event_00428_03:19	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00430_03:15	    嗯！\\@\\n    	朋友间互相打气
+s:event_00430_07:3	    是的！\\@\\n    	答「你平安回来了」
+s:event_00452_07:53	    好！\\@\\n    	答应未来的请求
+s:event_00453_04:70	    嗯！\\@\\n    	附和「绝对没问题」
+s:event_00455_01:72	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00473_01:79	    是\\@\\n    	领命
+s:event_00479_05:69	    对！\\@\\n    	答「对吧？」
+s:event_00491_01:41	    对！\\@\\n    	确认就是现在
+s:event_00492_05:31	    是！\\@\\n    	对上司宣言应命
+s:event_00515_03:15	    嗯！\\@\\n    	朋友间互相打气
+s:event_00515_07:3	    是的！\\@\\n    	答「你平安回来了」
+s:event_00528_05:2	    到\\@\\n    	点名应声
+s:event_00528_05:4	    到\\@\\n    	点名应声
+s:event_006004:97	    为什么呀？\\@\\n    	口吻表写明桃歌对外是甜腻拖音的偶像腔，前后句都是，光秃的「为什么？」和睦海的「な
+s:event_00649_01:30	    是\\@\\n    	领命
+s:event_00649_01:41	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00649_05:29	    在\\@\\n    	被点名应声
+s:event_00649_08:77	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00679_01:45	    对！\\@\\n    	确认是轰雷改
+s:event_00683_01:61	    是的！\\@\\n    	确认是左马
+s:event_00750_02:57	    好的！\\@\\n    	极恭敬的人，不说好！
+s:event_00753_03:88	    是的！\\@\\n    	确认指眼下状况
+s:event_008002b1:21	    好！\\@\\n    	队友打气，后句又是「就是！」
+s:event_00805_02:50	    好的\\@\\n    	答应或应承，不是肯定
+s:event_00805_04:29	    好！\\@\\n    	搭档间回应承诺
+s:event_013006:26	    好的\\@\\n    	答应或应承，不是肯定
+s:event_019005:8	    好！\\@\\n    	答应一起出击，平辈
+s:event_025002:52	    嗯！\\@\\n    	附和夸奖
+s:event_025002:7	    好！\\@\\n    	答应「我们走吧」
+s:event_026004:30	    好的\\@\\n    	答应或应承，不是肯定
+s:event_026007:37	    好的\\@\\n    	答应或应承，不是肯定
+s:event_032001:18	    对！\\@\\n    	确认第一次过年
+s:event_038010:24	    好的\\@\\n    	答应或应承，不是肯定
+s:event_re00006_02b1:22	    好！\\@\\n    	队友打气，后句又是「就是！」
+s:event_re00012_06:27	    好的\\@\\n    	答应或应承，不是肯定
+s:event_re00017_05:9	    好！\\@\\n    	答应一起出击，平辈
+s:event_re00020_02:55	    嗯！\\@\\n    	附和夸奖
+s:event_re00020_02:8	    好！\\@\\n    	答应「我们走吧」
+s:event_re00022_04:31	    好的\\@\\n    	答应或应承，不是肯定
+s:event_re00022_07:38	    好的\\@\\n    	答应或应承，不是肯定
+s:event_re00035_04:14	    有\\@\\n    	答「有谁想到方案吗」
+s:event_re00040_03:26	    对！\\@\\n    	确认「该做舞蹈特训了」
+s:event_re00042_04:21	    好的！\\@\\n    	答应再来１组
+s:event_re00052_02:31	    好的\\@\\n    	答应或应承，不是肯定
+s:event_re00053_08:23	    好！\\@\\n    	答应再来玩
+s:event_re00058_07:48	    嗯\\@\\n    	朋友叫名字应声
+s:event_re00066_01:35	    是\\@\\n    	军人听忠告
+s:event_re00077_05:56	    好！\\@\\n    	朋友说连她的份一起加油
+s:event_re00080_04:46	    是！\\@\\n    	军人领命
+s:event_re00085_06:31	    好的！\\@\\n    	答应当助手
+s:event_re00085_06:60	    在\\@\\n    	被点名应声
+s:event_re00088_02:18	    好！\\@\\n    	和「嗯」「好呀」一同答应
+s:event_re00094_02:21	    好的\\@\\n    	回应阿姨劝吃，不是点名
+s:event_re00094_02:29	    到\\@\\n    	短句按场面单独译
+s:event_re00094_02:31	    到！\\@\\n    	点名应声
+s:event_re00094_02:40	    是啊\\@\\n    	附和，不是点名
+s:event_re00099_05:10	    嗯\\@\\n    	回应「我相信你们」
+s:event_re00099_05:19	    好的\\@\\n    	答应或应承，不是肯定
+s:event_re00104_01:30	    嗯！\\@\\n    	附和，不是答应
+s:event_re00115_07:74	    在！\\@\\n    	被点名应声
+s:event_re00122_07:53	    好！\\@\\n    	答应未来的请求
+s:event_re00123_04:70	    嗯！\\@\\n    	附和「绝对没问题」
+s:event_re00128_01:79	    是\\@\\n    	领命
+s:event_re00129_05:69	    对！\\@\\n    	答「对吧？」
+s:event_re00138_05:2	    到\\@\\n    	点名应声
+s:event_re00138_05:4	    到\\@\\n    	点名应声
+s:event_re00176_02:57	    好的！\\@\\n    	极恭敬的人，不说好！
+s:factor_002080001:29	    好的\\@\\n    	答应或应承，不是肯定
+s:factor_002080001:58	    在\\@\\n    	被点名应声
+s:factor_022080002:32	    是的！\\@\\n    	回应「果然是这样」
+s:factor_027080003:41	    嗯！\\@\\n    	回应夸奖
+s:factor_047080001:30	    好的\\@\\n    	答应或应承，不是肯定
+s:factor_047080002:43	    是\\@\\n    	被叫住应声
+s:homeassist_034:156	                    在，什么事呢？\\@\\n                    	保持原译
+s:homeassist_034:61	                    在，什么事呢？\\@\\n                    	保持原译
+s:story_003015004N:34	    对！\\@\\n    	确认「你们想救？」
+s:story_004023004N:36	    好的\\@\\n    	答应或应承，不是肯定
+s:story_004024002N:47	    好的\\@\\n    	答应或应承，不是肯定
+s:story_004025001CN:50	    在\\@\\n    	被点名应声
+s:story_005004005N:41	    嗯！\\@\\n    	回应道谢和认同
+s:story_006002005N:58	    是\\@\\n    	司令部领命
+s:story_006003004N:53	    好！\\@\\n    	朋友招呼「走吧」
+s:story_006003015N:26	    好的\\@\\n    	答应或应承，不是肯定
+s:story_006004003N:76	    是\\@\\n    	司令部领命
+s:story_006005007N:36	    好的\\@\\n    	答应或应承，不是肯定
+s:story_006007003N:22	    是\\@\\n    	司令部领命
+s:story_006007003N:23	    是\\@\\n    	司令部领命
+s:story_006007003N:24	    是\\@\\n    	司令部领命
+s:story_006007005N:15	    在\\@\\n    	薰子只是叫她的名字，命令在后面，「好的」没有可答应的事；别处叫名字的应声都译「在
+s:story_006007005N:23	    好的\\@\\n    	答应或应承，不是肯定
+s:story_006007006N:90	    是\\@\\n    	司令部领命
+s:story_007003007N:68	    是\\@\\n    	众人应命，不是肯定
+s:story_007003007N:69	    是\\@\\n    	众人应命，不是肯定
+s:story_007003007N:70	    是\\@\\n    	众人应命，不是肯定
+s:story_007003007N:71	    是\\@\\n    	众人应命，不是肯定
+s:story_007003007N:72	    是\\@\\n    	众人应命，不是肯定
+s:story_007003007N:73	    是\\@\\n    	众人应命，不是肯定

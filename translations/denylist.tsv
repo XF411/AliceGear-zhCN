@@ -281,3 +281,79 @@ m:quiz_variety_message:e7d40af1	题 17997 考日文写法或读音，显示原�
 m:quiz_variety_message:eb95fd68	题 15828 考日文写法或读音，显示原文
 m:quiz_variety_message:f59ba4bf	题 16003 考日文写法或读音，显示原文
 m:quiz_variety_message:fc9ef297	题 17788 考日文写法或读音，显示原文
+m:quiz_all_message:0a65b14f	题 02_00816：同一题里“地方”“地区”混用，日文四项都是“地方”；统一后四项一致，正解不变
+m:quiz_all_message:104c1e50	题 06_00092：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_all_message:14b9ce6d	题 06_00092：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_all_message:15927c52	题 06_00077：同上，留日文字形
+m:quiz_all_message:2151f5d7	题 02_00816：同一题里“地方”“地区”混用，日文四项都是“地方”；统一后四项一致，正解不变
+m:quiz_all_message:25a425ea	题 02_00816：同一题里“地方”“地区”混用，日文四项都是“地方”；统一后四项一致，正解不变
+m:quiz_all_message:28521be8	题 02_00426：「养生」对「医生」；四项日文都以「者」结尾，和 02_00995、02_02297 已定的「医者」一致
+m:quiz_all_message:3f8d8af5	题 06_00092：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_all_message:54de9da7	题 06_00783：题目考日本难读姓氏，应照原字；同题 06_01130 已写遠北
+m:quiz_all_message:5c0f5f00	题 06_00435：同一题里“地方”“地区”混用，日文四项都是“地方”；统一后四项一致，正解不变
+m:quiz_all_message:5e49e159	题 06_00735：题目考日语里读マグロ的字，应照原字；同类 06_03145 已这样做，四项一起改
+m:quiz_all_message:66f850d2	题 01_00240：日文血浆、赤血球、白血球都带「血」，现在只有答案带；旧称通行，改后干扰恢复
+m:quiz_all_message:71434452	题 02_00995：考的是词尾同为“者”，写“医生”就断了线索；同题 02_02297 已是“医者”
+m:quiz_all_message:718875fc	题 06_00735：题目考日语里读マグロ的字，应照原字；同类 06_03145 已这样做，四项一起改
+m:quiz_all_message:73cecba5	题 06_00435：同一题里“地方”“地区”混用，日文四项都是“地方”；统一后四项一致，正解不变
+m:quiz_all_message:757da5c1	题 06_00735：题目考日语里读マグロ的字，应照原字；同类 06_03145 已这样做，四项一起改
+m:quiz_all_message:7d8c6800	题 02_00646：《心》的中译本里这个人物一直叫“先生”，译“老师”对不上原书；和大人、阁下、师父并列也通顺
+m:quiz_all_message:9abfceff	题 06_00735：题目考日语里读マグロ的字，应照原字；同类 06_03145 已这样做，四项一起改
+m:quiz_all_message:dffd8750	题 06_00222：题目考日语汉字写法，应照原字；同类 06_01540 已这样做，四项都成原字
+m:quiz_all_message:e21658b8	题 06_00780：题目考日语汉字写法，应照原字；同题 06_01127 已写電梯
+m:quiz_all_message:f03c13f5	题 06_00222：题目考日语汉字写法，应照原字；同类 06_01540 已这样做，四项都成原字
+m:quiz_all_message:f4c9c3c8	题 06_00222：题目考日语汉字写法，应照原字；同类 06_01540 已这样做，四项都成原字
+m:quiz_all_message:fb7ba553	题 06_00092：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_all_message:fea5c751	题 06_00077：考日语汉字写法的题，选项留日文字形，和 06_01540、06_01127 一致
+m:quiz_entertainment_message:5550a559	题 05_02753：花札图案另三项是松、藤、牡丹，都不带“树”，只有这项带
+m:quiz_entertainment_message:5dd0e2c0	题 05_03439：中文维基条目名是三野文太，另三人库里也都用汉字本名；四项一起改，不突出正解
+m:quiz_humanities_message:0a65b14f	题 02_00816：同一题里“地方”“地区”混用，日文四项都是“地方”；统一后四项一致，正解不变
+m:quiz_humanities_message:0d7d26fb	题 02_01317：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_humanities_message:19e6e512	题 02_01835：同一题里“地方”“地区”混用，日文四项都是“地方”；统一后四项一致，正解不变
+m:quiz_humanities_message:2151f5d7	题 02_00816：同一题里“地方”“地区”混用，日文四项都是“地方”；统一后四项一致，正解不变
+m:quiz_humanities_message:25a425ea	题 02_00816：同一题里“地方”“地区”混用，日文四项都是“地方”；统一后四项一致，正解不变
+m:quiz_humanities_message:28521be8	题 02_00426：「养生」对「医生」；四项日文都以「者」结尾，和 02_00995、02_02297 已定的「医者」一致
+m:quiz_humanities_message:32d2a18a	题 02_01835：同一题里“地方”“地区”混用，日文四项都是“地方”；统一后四项一致，正解不变
+m:quiz_humanities_message:353b80aa	题 02_01366：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_humanities_message:362771b7	题 02_01835：同一题里“地方”“地区”混用，日文四项都是“地方”；统一后四项一致，正解不变
+m:quiz_humanities_message:426cbcc4	题 02_02179：同一题里“地方”“地区”混用，日文四项都是“地方”；统一后四项一致，正解不变
+m:quiz_humanities_message:6958f85c	题 02_02179：同一题里“地方”“地区”混用，日文四项都是“地方”；统一后四项一致，正解不变
+m:quiz_humanities_message:71434452	题 02_00995：考的是词尾同为“者”，写“医生”就断了线索；同题 02_02297 已是“医者”
+m:quiz_humanities_message:7d17d274	题 02_01312：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_humanities_message:7d8c6800	题 02_00646：《心》的中译本里这个人物一直叫“先生”，译“老师”对不上原书；和大人、阁下、师父并列也通顺
+m:quiz_humanities_message:92d5b94a	题 02_01312：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_humanities_message:96206977	题 02_01312：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_humanities_message:b9e1fdd2	题 02_01312：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_humanities_message:c98b095d	题 02_01317：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_humanities_message:daf9eb94	题 02_01366：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_humanities_message:de0c3ba9	题 02_01366：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_humanities_message:e2bf4dc5	题 02_01317：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_humanities_message:e64a9df8	题 02_01317：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_humanities_message:f1cdaf0c	题 02_01366：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_humanities_message:f482b989	题 02_01466：《心》的中译本里这个人物一直叫“先生”，译“老师”对不上原书；和大人、阁下、师父并列也通顺
+m:quiz_science_message:66f850d2	题 01_00240：日文血浆、赤血球、白血球都带「血」，现在只有答案带；旧称通行，改后干扰恢复
+m:quiz_variety_message:05e6e7da	题 06_01762：题干「哪个地区」只对上答案的「地区」；日文都是「地方」，与同题「关东地方」统一
+m:quiz_variety_message:0611280f	题 06_00735：题目考日语里读マグロ的字，应照原字；同类 06_03145 已这样做，四项一起改
+m:quiz_variety_message:104c1e50	题 06_00092：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_variety_message:14b9ce6d	题 06_00092：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_variety_message:15927c52	题 06_00077：同上，留日文字形
+m:quiz_variety_message:302dbc00	题 06_03261：另三项是单字「粟、麦、豆」，统一写法
+m:quiz_variety_message:3f8d8af5	题 06_00092：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_variety_message:54de9da7	题 06_00783：题目考日本难读姓氏，应照原字；同题 06_01130 已写遠北
+m:quiz_variety_message:5c0f5f00	题 06_00435：同一题里“地方”“地区”混用，日文四项都是“地方”；统一后四项一致，正解不变
+m:quiz_variety_message:5e49e159	题 06_00735：题目考日语里读マグロ的字，应照原字；同类 06_03145 已这样做，四项一起改
+m:quiz_variety_message:718875fc	题 06_00735：题目考日语里读マグロ的字，应照原字；同类 06_03145 已这样做，四项一起改
+m:quiz_variety_message:72e1d74c	题 06_01763：日文都是「地方」，与本题「关东地方」和 06_01762 统一
+m:quiz_variety_message:73cecba5	题 06_00435：同一题里“地方”“地区”混用，日文四项都是“地方”；统一后四项一致，正解不变
+m:quiz_variety_message:757da5c1	题 06_00735：题目考日语里读マグロ的字，应照原字；同类 06_03145 已这样做，四项一起改
+m:quiz_variety_message:9abfceff	题 06_00735：题目考日语里读マグロ的字，应照原字；同类 06_03145 已这样做，四项一起改
+m:quiz_variety_message:c2e707a9	题 06_00735：题目考日语里读マグロ的字，应照原字；同类 06_03145 已这样做，四项一起改
+m:quiz_variety_message:d7aab60f	题 06_03406：考日文汉字写法，另三项已照原字
+m:quiz_variety_message:dffd8750	题 06_00222：题目考日语汉字写法，应照原字；同类 06_01540 已这样做，四项都成原字
+m:quiz_variety_message:e21658b8	题 06_00780：题目考日语汉字写法，应照原字；同题 06_01127 已写電梯
+m:quiz_variety_message:e9d34331	题 06_00735：题目考日语里读マグロ的字，应照原字；同类 06_03145 已这样做，四项一起改
+m:quiz_variety_message:ed26930c	题 06_00735：题目考日语里读マグロ的字，应照原字；同类 06_03145 已这样做，四项一起改
+m:quiz_variety_message:f03c13f5	题 06_00222：题目考日语汉字写法，应照原字；同类 06_01540 已这样做，四项都成原字
+m:quiz_variety_message:f4c9c3c8	题 06_00222：题目考日语汉字写法，应照原字；同类 06_01540 已这样做，四项都成原字
+m:quiz_variety_message:fb7ba553	题 06_00092：考日文写法或难读姓氏，四项都照日文原字
+m:quiz_variety_message:fea5c751	题 06_00077：考日语汉字写法的题，选项留日文字形，和 06_01540、06_01127 一致
