@@ -5,7 +5,7 @@ import sys
 
 
 def main():
-    ap = argparse.ArgumentParser(description="《爱丽丝机甲》简体中文汉化工具")
+    ap = argparse.ArgumentParser(description="《机甲爱丽丝》简体中文汉化工具")
     sub = ap.add_subparsers(dest="cmd", required=True)
     game = argparse.ArgumentParser(add_help=False)
     game.add_argument("--game", help="游戏目录；默认自动查找，也可设环境变量 AGA_GAME")

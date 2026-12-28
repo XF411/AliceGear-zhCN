@@ -14,6 +14,8 @@
 
 ## 在隔离副本复跑
 
+这是维护者发版前的完整回归，要用到没有公开的早期测试包，外面跑不全。只改安装器的话，跑 `python -m unittest discover -s tools/tests -p test_installer.py` 就行。
+
 发下一版前把上次实际交付的安装器加入历史输入。用日常助手仓库的 `release/known-files.py` 从留存的原包生成清单，在仓库外核验每个来源及其 SHA-256，两边同步更新 `src/Installer/known-files.txt` 对应的共用表。用 `--check` 指向该表，另用 `--inventory` 保存核验结果。`check_upgrade.py` 在各旧版刚安装、尚未改文件时逐件核对引导和插件的相对路径与摘要，缺一项就停止。不要从玩家目录、待审样包或运行日志反推历史摘要。
 
 按[复建步骤](../tools/images/README.md)构建，使用同一套 PowerShell 变量。将合法留存的历史安装器、可选的助手放在仓库旁 `inputs` 下。文件名为示意，参数可接受对应产品的单文件 EXE 或原 ZIP。准备一个全新的仓库外输出目录，测试在临时模拟目录操作。不要把真实游戏目录当成输出目录。
