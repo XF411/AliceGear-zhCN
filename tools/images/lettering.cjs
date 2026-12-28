@@ -40,7 +40,7 @@ function paintText(d, l, styles, paint, ss) {
         assert.equal(text.length,length)
         offset+=length
         if(format.nativeStar){
-          assert(p.id==='login_banner_349_01#4' && text==='★' && p.mode==='poster')
+          assert(p.id==='login_banner_349_01#4' && text==='★' && p.mode==='posterPrint')
           continue
         }
         d.save()
@@ -282,6 +282,96 @@ function tutorial(d,l) {
     d.lineWidth=h*.046
     d.strokeStyle=dark?'#776546':'#ffffe8'
     d.stroke()
+  } else if (plate==='ticketTop') {
+    const g=d.createLinearGradient(0,46,0,92)
+    for(const [at,c] of [[0,'17132e'],[.53,'19162e'],[.88,'181a34'],[1,'28284b']])g.addColorStop(at,'#'+c)
+    d.fillStyle=g
+    d.fillRect(x,y,w,h)
+    const bar=d.createLinearGradient(36,0,534,0)
+    bar.addColorStop(0,'#ff8200')
+    bar.addColorStop(1,'#ffcf00')
+    d.fillStyle=bar
+    d.fillRect(36,92,497,11)
+    d.fillStyle='#366e9d40'
+    for(let v=47;v<103;v+=3)d.fillRect(x,v,w,.84)
+  } else if (plate==='ticketFoot') {
+    // 斜放的兑换券在深色说明文字背后。沿券边恢复蓝条和可见的图案下缘。
+    d.fillStyle='#202022'
+    d.fillRect(x,y,w,h)
+    d.translate(414,850)
+    d.rotate(.073)
+    d.fillStyle='#f6faff'
+    d.fillRect(-380,-18,506,28)
+    d.fillStyle='#008eb8'
+    d.fillRect(-380,-9,504,17)
+    d.fillStyle='#1a7592'
+    d.fillRect(-380,4,504,3)
+    d.fillStyle='#183e68'
+    d.fillRect(72,-11,52,18)
+    d.rotate(-.073)
+    d.translate(-414,-850)
+    d.beginPath()
+    d.moveTo(492,837)
+    d.lineTo(526,845)
+    d.bezierCurveTo(534,854,518,868,508,862)
+    d.lineTo(504,856)
+    d.closePath()
+    const edge=d.createLinearGradient(501,855,526,841)
+    edge.addColorStop(0,'#532957')
+    edge.addColorStop(.17,'#c26e99')
+    edge.addColorStop(.36,'#eea0c1')
+    edge.addColorStop(.5,'#db7eb6')
+    edge.addColorStop(.67,'#ed98b9')
+    edge.addColorStop(.75,'#86507d')
+    edge.addColorStop(.9,'#db83b9')
+    edge.addColorStop(1,'#e98bb2')
+    d.fillStyle=edge
+    d.fill()
+    d.strokeStyle='#64415f'
+    d.lineWidth=1.4
+    d.stroke()
+    d.fillStyle='#ffffff0a'
+    for(let j=y;j<y+h;j+=2) for(let i=x+j%3;i<x+w;i+=3)d.fillRect(i,j,1,1)
+  } else if (plate==='windowLight') {
+    const bg=d.createLinearGradient(0,72,0,218)
+    for(const [a,c] of [[0,'8cb4c8'],[.27,'bfdce8'],[.44,'a7bfce'],[.63,'738697'],[1,'4d6884']])bg.addColorStop(a,'#'+c)
+    d.fillStyle=bg
+    d.fillRect(x,y,w,h)
+    function area(cx,cy,rr,color){
+      const gradient=d.createRadialGradient(cx,cy,0,cx,cy,rr)
+      gradient.addColorStop(0,'#'+color);gradient.addColorStop(1,'#'+color.substring(0,6)+'00')
+      d.fillStyle=gradient;d.fillRect(x,y,w,h)
+    }
+    area(32,87,113,'d5f7fc')
+    area(242,78,73,'447194ef')
+    area(204,138,120,'d1e0ee')
+    area(302,129,83,'ebf4ff')
+    area(302,143,53,'d6e6ef')
+    area(115,207,65,'3c5376')
+    area(241,208,114,'8c9093')
+    d.fillStyle='#254f8e3f'
+    for(let v=161;v<220;v+=10)for(let u=20;u<153;u+=10){
+      d.globalAlpha=Math.min(.8,Math.max(0,(153-u)/60))
+      circle(u,v,3.5,'315b8e44')
+    }
+    d.globalAlpha=1
+    // 腕部、袖口与下行词尾的交界。
+    d.fillStyle='#e4bba9'
+    d.beginPath()
+    d.moveTo(316,129);d.lineTo(350,132);d.quadraticCurveTo(353,136,342,159);d.quadraticCurveTo(321,160,316,129);d.closePath();d.fill()
+    d.fillStyle='#782539'
+    d.beginPath();d.moveTo(352,135);d.quadraticCurveTo(338,154,316,147);d.quadraticCurveTo(322,177,354,180);d.lineTo(345,169);d.lineTo(361,141);d.closePath();d.fill()
+    d.fillStyle='#452b40'
+    d.beginPath();d.moveTo(357,145);d.lineTo(352,134);d.quadraticCurveTo(345,147,316,144);d.lineTo(318,149);d.quadraticCurveTo(330,153,345,149);d.lineTo(339,165);d.lineTo(345,169);d.closePath();d.fill()
+  } else if (plate==='goldInvitation'){
+    const g=d.createRadialGradient(277,133,55,277,133,164)
+    for(const [a,c]of [[0,'a2964c'],[.36,'958a44'],[.72,'887e3c'],[1,'726830']])g.addColorStop(a,'#'+c)
+    d.fillStyle=g
+    d.fillRect(x,y,w,h)
+    for(let v=y;v<y+h;v+=2) for(let u=x;u<x+w;u+=2){
+      d.fillStyle=((u*1237^v*763)%11>5)?'#debe5115':'#413a3212'
+      d.fillRect(u,v,1,1)
+    }
   } else if (plate==='honeycomb') {
     const bands=d.createLinearGradient(0,76,0,219)
     for(const [at,col] of [[0,'192837'],[.19,'5f829d'],[.42,'638ea8'],[.53,'354960'],[.91,'254770'],[1,'19304b']]) bands.addColorStop(at,'#'+col)
@@ -331,12 +421,12 @@ function tutorial(d,l) {
     for(let v=12;v<122;v+=6)d.fillRect(x,v,w,1.3)
     // 延续新手徽章被日文字遮挡的左折角，外沿与原有三道轮廓相接。
     if(y<45) {
-      for(const [edge,t] of [['#ffffff',9],['#121a3d',6],['#050a1e',2]]) {
-        d.beginPath();d.moveTo(265,24);d.lineTo(253,62);d.lineTo(278,85)
+      for(const [edge,t] of [['#0b1849',12],['#ffffff',9],['#316888',5.6],['#11121a',3.6]]) {
+        d.beginPath();d.moveTo(268,25);d.lineTo(258,61);d.lineTo(277,81)
         d.lineCap='round';d.strokeStyle=edge;d.lineWidth=t;d.stroke()
       }
       d.fillStyle='#e6aa2a'
-      d.beginPath();d.moveTo(267,29);d.lineTo(291,49);d.lineTo(280,81);d.lineTo(257,61);d.fill()
+      d.beginPath();d.moveTo(270,28);d.lineTo(291,49);d.lineTo(282,81);d.lineTo(260,60);d.fill()
     }
   } else if (plate==='park') {
     // 字牌内的栅栏由上下栏杆斜率确定，两种尺寸的透视各自独立。
@@ -364,33 +454,6 @@ function tutorial(d,l) {
       d.lineWidth=2
       d.stroke()
     }
-  } else if (plate==='cheer') {
-    d.translate(x,y)
-    d.fillStyle='#111441'
-    d.fillRect(0,0,w,h)
-    d.fillStyle='#ffffff'
-    d.beginPath()
-    d.moveTo(0,26)
-    d.lineTo(103,21)
-    d.lineTo(96,28)
-    d.lineTo(0,46)
-    d.fill()
-    for(const [cx,cy,r] of [[75,13,6],[114,13,14],[66,13,4.5]]) {
-      d.beginPath()
-      for(let k=0;k<10;k++){
-        const a=k*Math.PI/5-1.62,t=k%2?r*.46:r
-        d.lineTo(cx+Math.cos(a)*t,cy+Math.sin(a)*t)
-      }
-      d.closePath()
-      d.strokeStyle='#101137'
-      d.lineWidth=4
-      d.stroke()
-      d.strokeStyle='#ffffff'
-      d.lineWidth=2.7
-      d.stroke()
-      d.fillStyle='#ffcf02'
-      d.fill()
-    }
   } else if (plate==='orange' && h<30) {
     d.fillStyle='#eb6811'
     d.fillRect(x,30,w,10)
@@ -416,12 +479,15 @@ function tutorial(d,l) {
     for(const [u,b,c]of [[7,59,'44446269'],[66,18,'39304737'],[92,128,'50536072'],[111,15,'42759a69'],[206,33,'714d5d46'],[295,24,'59577e75']]){
       d.fillStyle='#'+c;d.fillRect(u,22,b,92)
     }
-  } else if (plate==='wood'){
-    d.fillStyle='#643417b5';d.fillRect(x,y,w,h)
-  } else if (plate==='darkPin'){
-    d.fillStyle='#070814';d.fillRect(x,y,w,h)
-    d.fillStyle='#40443b86'
-    for(let v=y;v<y+h;v+=3)d.fillRect(x,v,w,1)
+  } else if (plate==='warmPick'){
+    const bg=d.createLinearGradient(133,y,418,y)
+    for(const [k,color] of [[0,'cf7541'],[.08,'a35028'],[.35,'432215'],[.51,'150b17'],[.81,'844019'],[1,'ac5012']])bg.addColorStop(k,'#'+color)
+    d.fillStyle=bg
+    d.fillRect(x,y,w,h)
+    for(let u=x;u<x+w;u+=3){
+      d.fillStyle='#ffe88633'
+      for(let v=y;v<y+h;v+=3)d.fillRect(u,v,1,1)
+    }
   } else if (plate==='questBlue') {
     // 协力标题底的两根竖梁与渐变。沿画面的位置计算，避免在字框边缘重启纹理。
     const band=d.createLinearGradient(0,73,0,173)
@@ -436,30 +502,6 @@ function tutorial(d,l) {
     }
     d.fillStyle='#b4ecff2b'
     for(let v=y;v<y+h;v+=4)for(let u=x;u<x+w;u+=4)d.fillRect(u,v,1.3,1.3)
-  } else if (plate==='gemBack'){
-    // 底纹由多色斜光和细网点组成，亮度由 vignette 沿横轴衰减。
-    const grad=d.createLinearGradient(0,y,0,y+h)
-    grad.addColorStop(0,'#a4dcff')
-    grad.addColorStop(.42,'#e8eeff')
-    grad.addColorStop(.85,'#a0b4ec')
-    grad.addColorStop(1,'#cdcefc')
-    d.fillStyle=grad
-    d.fillRect(x,y,w,h)
-    d.fillStyle='#ffffff48'
-    for(let i=-50;i<600;i+=97) {
-      d.beginPath();d.moveTo(i,y);d.lineTo(i+h,y+h);d.lineTo(i-h,y+h);d.fill()
-    }
-    d.fillStyle='#32417932'
-    for(let v=y;v<y+h;v+=3)d.fillRect(x,v,w,.75)
-    d.fillStyle='#ffffff'
-    for(const [cx,cy,r] of [[381,110,8],[524,165,9],[42,146,4]]){
-      d.beginPath()
-      for(let a=0;a<8;a++){
-        const t=a*Math.PI/4,rr=a%2?.27*r:r
-        d.lineTo(cx+rr*Math.cos(t),cy+rr*Math.sin(t))
-      }
-      d.fill()
-    }
   } else if (plate==='referral'){
     const grad=d.createRadialGradient(282,134,4,282,134,181)
     for(const [p,c] of [[0,'#a99b4f'],[.55,'#978c42'],[1,'#7f7535']])grad.addColorStop(p,c)
@@ -474,22 +516,96 @@ function tutorial(d,l) {
     }
     d.fillStyle='#b9265d48'
     for(let v=y;v<y+h;v+=3)for(let u=x;u<x+w;u+=3)d.fillRect(u,v,1.4,1.2)
-  } else if (plate==='quizFloor') {
-    const t=d.createLinearGradient(0,44,0,130)
-    for(const [v,c]of [[0,'84c6ee'],[.4,'c9eaff'],[.56,'effaff'],[.68,'abc3a5'],[1,'788974']])t.addColorStop(v,'#'+c)
+  } else if (plate==='ashPin'){
+    d.fillStyle='#242323'
+    d.fillRect(x,y,w,h)
+    d.fillStyle='#65575686'
+    for(let v=14;v<y+h;v+=3)d.fillRect(x,v,w,1)
+    d.fillStyle='#ecd8d7'
+    d.beginPath();d.moveTo(126,9);d.quadraticCurveTo(131,32,150,57);d.lineTo(144,52);d.lineTo(126,36);d.fill()
+    d.strokeStyle='#846471';d.lineWidth=1.4;d.stroke()
+  } else if (plate==='sunFlare'){
+    const g=d.createRadialGradient(429,53,7,429,53,57)
+    for(const [a,b]of [[0,'#fedfc5'],[.25,'#ec7626'],[.46,'#ed6919'],[.53,'#de6116'],[.78,'#ed6918']])g.addColorStop(a,b)
+    d.fillStyle=g;d.fillRect(x,y,w,h)
+    d.fillStyle='#c34d19'
+    d.beginPath();d.moveTo(387,57);d.quadraticCurveTo(400,68,403,86)
+    d.lineTo(411,81);d.lineTo(405,60);d.fill()
+  } else if (plate==='shoulder'){
+    const colors=d.createLinearGradient(408,92,450,95)
+    for(const [a,c]of [[0,'#423839'],[.06,'#e6b68c'],[.18,'#efbc98'],[.85,'#e79266']])colors.addColorStop(a,c)
+    d.fillStyle='#ec6817';d.fillRect(x,y,w,h)
+    d.fillStyle='#252124';d.fillRect(x,102,w,26)
+    d.beginPath();d.moveTo(407,130);d.quadraticCurveTo(403,75,444,94)
+    d.quadraticCurveTo(494,69,516,127);d.closePath();d.fillStyle=colors;d.fill()
+    d.beginPath();d.moveTo(427,84);d.lineTo(461,103);d.lineTo(488,90)
+    d.lineTo(515,129);d.lineTo(453,129);d.closePath();d.fillStyle='#263755';d.fill()
+    d.strokeStyle='#1b2230';d.lineWidth=1.3;d.stroke()
+    d.beginPath();d.moveTo(429,90);d.lineTo(450,105);d.lineTo(478,130)
+    d.lineTo(458,128);d.closePath();d.fillStyle='#834473';d.fill()
+  } else if (plate==='gemClear'){
+    const glow=d.createRadialGradient(257,153,6,257,153,240)
+    for(const [a,b] of [[0,'#ffffec'],[.3,'#e4f7f8'],[.6,'#76c3f1'],[.88,'#3380b7'],[1,'#417fac']])glow.addColorStop(a,b)
+    d.fillStyle=glow;d.fillRect(x,y,w,h)
+    const cyan=d.createLinearGradient(0,y,0,y+h)
+    cyan.addColorStop(0,'#25d8ed77');cyan.addColorStop(.54,'#92d2fa05');cyan.addColorStop(1,'#cbaaba25')
+    d.fillStyle=cyan;d.fillRect(x,y,w,h)
+    for(let u=x;u<x+w;u+=3)for(let v=y;v<y+h;v+=3){
+      d.fillStyle=(u*37^v*229)%11<4?'#ffeef335':'#4838732c'
+      d.fillRect(u,v,2.4,2.2)
+    }
+    d.fillStyle='#efffff60'
+    for(const [cx,cy,r] of [[381,110,8],[524,165,9],[42,146,4]]){
+      d.beginPath()
+      for(let a=0;a<8;a++){
+        const t=a*Math.PI/4,rr=a%2?.27*r:r
+        d.lineTo(cx+rr*Math.cos(t),cy+rr*Math.sin(t))
+      }
+      d.fill()
+    }
+  } else if (plate==='river'){
+    const t=d.createLinearGradient(0,76,0,125)
+    for(const [u,c] of [[0,'bbddff'],[.25,'cceeff'],[.4,'ddeeff'],[.56,'bbcedd'],[.67,'8b9ca5'],[.82,'7d8c87'],[.94,'bbccbb'],[1,'829885']]) t.addColorStop(u,'#'+c)
     d.fillStyle=t;d.fillRect(x,y,w,h)
-    d.fillStyle='#ffffff29'
-    for(let v=50;v<130;v+=4)d.fillRect(0,v,260,1)
-    d.fillStyle='#dae8fb60'
-    for(let u=17;u<292;u+=27)d.fillRect(u,y,.6,h)
-    d.fillStyle='#fff'
-    d.beginPath();d.moveTo(238,26);d.lineTo(251,26);d.lineTo(227,123);d.lineTo(214,123);d.fill()
-    d.fillStyle='#faf8fbad';d.fillRect(0,113,290,3)
+    for(let v=75;v<127;v+=3){
+      d.fillStyle='#ffffff2f';d.fillRect(0,v,240,1.4)
+      for(let i=x;i<240;i+=3){
+        d.fillStyle=(v*641^i*97)%13>3?'#3755751a':'#faf9ee3f'
+        d.fillRect(i,v,1,1)
+      }
+    }
+    d.beginPath();d.moveTo(224,63);d.lineTo(265,63);d.lineTo(265,126);d.lineTo(212,126);d.closePath()
+    d.save();d.clip();d.fillStyle='#c6c5cc';d.fillRect(x,y,w,h)
+    for(let i=82;i<125;i+=14){
+      d.fillStyle='#fffeff';d.beginPath();d.moveTo(219,i);d.lineTo(272,i+14);d.lineTo(272,i+21);d.lineTo(217,i+7);d.fill()
+    }
+    d.restore()
+    d.fillStyle='#fafafa';d.beginPath();d.moveTo(226,52);d.lineTo(240,52);d.lineTo(224,125);d.lineTo(210,125);d.fill()
+  } else if (plate==='supporters'){
+    d.fillStyle='#0c1134';d.fillRect(x,y,w,h)
+    d.beginPath();d.moveTo(-2,25);d.lineTo(22,21);d.lineTo(45,21);d.lineTo(53,18)
+    d.lineTo(64,20);d.lineTo(83,18);d.lineTo(87,20);d.lineTo(107,17);d.lineTo(117,21)
+    d.lineTo(110,34);d.lineTo(93,36);d.lineTo(51,40);d.lineTo(14,44);d.lineTo(-2,50)
+    d.closePath();d.strokeStyle='#fbffff';d.lineJoin='round';d.lineWidth=4;d.stroke()
+    for(const [cx,cy,r]of [[114,16,11.5],[68,15,3.4],[76,14,4.2]]){
+      d.beginPath()
+      for(let i=0;i<10;i++){
+        const a=i*Math.PI/5-1.59,t=i%2?r*.47:r
+        d.lineTo(cx+Math.cos(a)*t,cy+Math.sin(a)*t)
+      }
+      d.closePath()
+      d.strokeStyle='#0c1134';d.lineWidth=r>5?8:4;d.stroke()
+      d.strokeStyle='#ffffff';d.lineWidth=r>5?4.7:2.7;d.stroke()
+      d.fillStyle='#ffcf02';d.fill()
+    }
   } else if (plate==='plastic') {
     // 同一部徽在三种底图上，黑橙分界、丝带和投影各有独立的纹理坐标。
     let cx=0,cy=0,r=0
     if(x===83) {
-      d.fillStyle='#111216';d.fillRect(x,y,w,h)
+      d.fillStyle='#0b0b0d';d.fillRect(x,y,w,h)
+      d.fillStyle='#48454b44'
+      for(let u=86;u<284;u+=3)for(let v=65;v<101;v+=3)d.fillRect(u,v,.8,1)
+      d.fillStyle='#0f0f10';d.fillRect(x,97,w,.85)
       d.fillStyle='#e65b02';d.fillRect(x,101,w,60)
       d.fillStyle='#fdc16635'
       for(let v=101;v<y+h;v+=3)for(let u=x+v%2;u<x+w;u+=3)d.fillRect(u,v,.9,1.5)
@@ -500,10 +616,10 @@ function tutorial(d,l) {
       for(let i=4;i<460;i+=16)d.fillRect(i,y,.75,h)
       for(let i=6;i<156;i+=16)d.fillRect(x,i,w,.6)
       if(x===52){
-        d.fillStyle='#b93885';d.fillRect(x,37,w,12)
+        // 仅保留字左侧原有的丝带。
         cx=174;cy=44;r=9
       }else if(x===253){
-        d.fillStyle='#b5458c';d.fillRect(x,65,w,13)
+        // 此处标志右侧已是白色方格。
         d.fillStyle='#495bdf';d.fillRect(x,120,w,7)
         cx=261;cy=88;r=17
       }
@@ -573,11 +689,6 @@ function tutorial(d,l) {
     for(let v=0;v<h;v+=3)for(let u=v%2;u<w;u+=3)d.fillRect(u+x,y+v,1,1.5)
     d.fillStyle='#38286156'
     for(let v=2;v<h;v+=3)for(let u=v%2;u<w;u+=3)d.fillRect(u+x,y+v,1.5,1)
-  } else if (plate==='orangeSun') {
-    const p=d.createLinearGradient(0,44,0,90)
-    for(const [a,c] of [[0,'ec691d'],[.54,'ed6917'],[1,'ef6818']]) p.addColorStop(a,'#'+c)
-    d.fillStyle=p
-    d.fillRect(x,y,w,h)
   } else if (plate==='matchGrid') {
     d.translate(x,y)
     d.fillStyle=gradStore()

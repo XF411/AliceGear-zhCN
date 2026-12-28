@@ -87,7 +87,7 @@ def checked_images(dist=DIST, folder=ROOT / "tools/images"):
     modes = ("replace", "vertical", "horizontal", "badge", "cut", "soft", "paperInk", "headerInk",
              "labelInk", "plateInk", "litInk", "whiteInk", "colorInk", "dotsG", "dotsB", "dotsY", "stripeP", "aquaBand", "pinkBand", "jadeBand", "sootInk", "snowInk", "badgeWash", "oliveInk", "readoutInk", "ribbonInk", "emptySlot", "atlasInk", "chalkInk", "stageCaption",
              "screenInk", "poster", "posterGold", "posterRed", "posterBlue", "posterLight", "outlinedInk",
-             "posterCyan", "posterOrange", "joinName")
+             "posterCyan", "posterOrange", "joinName", "posterPrint")
     for r in rules:
         title = r["name"]
         for k in ("name", "format", "hash", "chroma"):
@@ -126,6 +126,9 @@ def main():
     if not re.fullmatch(r"\d+\.\d+\.\d+(-[0-9A-Za-z.]+)?", args.version):
         raise SystemExit("版本号要写成 0.1.0 或 0.1.0-beta.1")
 
+    changes = (ROOT / 'release/更新内容.md').read_text(encoding='utf-8-sig')
+    if not re.search(r'^## 更新内容[ \t]*\n(?:[ \t]*\n)*[-*][ \t]+\S', changes, re.M):
+        raise SystemExit('请在 release/更新内容.md 的“## 更新内容”下填写本次更新条目')
     images = checked_images()
     build("Plugin", f"-p:Version={args.version}", *([f"-p:GameDir={args.game}"] if args.game else []))
     run(sys.executable, "tools/l10n.py", "lint")
@@ -159,6 +162,7 @@ def main():
     folder = f"AliceGear-zhCN-{args.version}/"
     with zipfile.ZipFile(out, "w") as z:
         add(z, folder + "安装汉化.exe", exe.read_bytes())
+        add(z, folder + "更新内容.md", text(changes))
         add(z, folder + "说明.txt", text((INSTALLER / "说明.txt").read_text(encoding="utf-8").replace("{VERSION}", args.version)))
         add(z, folder + "第三方许可/许可证.txt", text(licenses))
         for f in sorted((INSTALLER / "licenses").glob("*.zip")):      # LGPL 要求随附源码

@@ -199,7 +199,7 @@ class Images(unittest.TestCase):
                 masks = {}
                 for layer in r["layers"]:
                     self.assertEqual([number() for _ in range(4)], [layer[k] for k in "xywh"])
-                    mode = ["replace", "vertical", "horizontal", "badge", "cut", "soft", "paperInk", "headerInk", "labelInk", "plateInk", "litInk", "whiteInk", "colorInk", "dotsG", "dotsB", "dotsY", "stripeP", "aquaBand", "pinkBand", "jadeBand", "sootInk", "snowInk", "badgeWash", "oliveInk", "readoutInk", "ribbonInk", "emptySlot", "atlasInk", "chalkInk", "stageCaption", "screenInk", "poster", "posterGold", "posterRed", "posterBlue", "posterLight", "outlinedInk", "posterCyan", "posterOrange", "joinName"][number()]
+                    mode = ["replace", "vertical", "horizontal", "badge", "cut", "soft", "paperInk", "headerInk", "labelInk", "plateInk", "litInk", "whiteInk", "colorInk", "dotsG", "dotsB", "dotsY", "stripeP", "aquaBand", "pinkBand", "jadeBand", "sootInk", "snowInk", "badgeWash", "oliveInk", "readoutInk", "ribbonInk", "emptySlot", "atlasInk", "chalkInk", "stageCaption", "screenInk", "poster", "posterGold", "posterRed", "posterBlue", "posterLight", "outlinedInk", "posterCyan", "posterOrange", "joinName", "posterPrint"][number()]
                     self.assertEqual(mode, layer.get("mode", "replace"))
                     pixels = gzip.decompress(stream.read(number("I")))
                     self.assertEqual(len(pixels), layer["w"] * layer["h"] * 4)

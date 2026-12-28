@@ -108,11 +108,11 @@ namespace AliceGearZhCN.Setup
             plugin.Keys.Where(n => n.EndsWith(".dll") || n.EndsWith(".pack") && (!n.EndsWith("zhimages.pack") || Read().Plugin.Contains(n))).All(Filled);
 
         // 接受兼容的旧引导。组件残缺或身份不符时，先保存原件再装入完整依赖。
-        bool Compatible()
+        bool Compatible(bool legacy)
         {
             var assemblies = loader.Where(f => Library(f.Key)).ToDictionary(f => f.Key, f => f.Value);
-            if (assemblies.Keys.All(f => !Filled(f) || Official(f))) return true;
-            return LibraryIdentity.Compatible(assemblies, key => Filled(key) ? File.ReadAllBytes(At(key)) : null);
+            if (assemblies.All(f => !Filled(f.Key) || Intact(f.Key, f.Value))) return !legacy;
+            return LibraryIdentity.Compatible(assemblies, key => Filled(key) ? File.ReadAllBytes(At(key)) : null, legacy);
         }
 
         public LoaderState Loader(out string problem)
@@ -124,13 +124,13 @@ namespace AliceGearZhCN.Setup
             if (problem != null) return LoaderState.Conflict;
             if (!Has(Core) && !Has(Proxy) && !Has(Config)) return LoaderState.None;
             var config = Filled(Config) ? new DoorstopConfig(File.ReadAllBytes(At(Config))) : null;
-            if (config?.Conflict == true && !In(Read().Loader, Config) && !In(Read(true).Loader, Config))
+            if (config?.Conflict == true && (config.TargetDeclared || !In(Read().Loader, Config) && !In(Read(true).Loader, Config)))
             {
                 problem = "请先检查 doorstop_config.ini 是否有其他启动目标或重复的开关。原文件已保留";
                 return LoaderState.Conflict;
             }
             return !Filled(Proxy) || config == null || config.Conflict || config.Disabled || config.MissingTarget ||
-                config.Legacy != OldProxy || loader.Keys.Where(Library).Any(f => !Filled(f)) || !Compatible()
+                config.Legacy != OldProxy || loader.Keys.Where(Library).Any(f => !Filled(f)) || !Compatible(config.Legacy)
                 ? LoaderState.Broken : LoaderState.Good;
         }
 
@@ -295,7 +295,14 @@ namespace AliceGearZhCN.Setup
             var files = new Dictionary<string, byte[]>(StringComparer.OrdinalIgnoreCase);
             var start = Filled(Config) ? new DoorstopConfig(File.ReadAllBytes(At(Config))) : null;
             bool legacy = OldProxy && start?.Legacy == true && !start.Conflict;
-            bool replace = !Compatible();
+            // 旧代理调用 Main，新代理调用 Start。兼容性要按最终落盘的入口及整组依赖判定。
+            // 缺旧代理时包里没有同代替代品，改用随包的配套引导，卸载时放回玩家的原件。
+            bool replace = !Compatible(legacy);
+            if (replace && legacy)
+            {
+                legacy = false;
+                replace = !Compatible(false);
+            }
             bool fresh = !Filled(Core);
             // 清单丢失时，本版及历史包中路径和内容都吻合的插件仍属汉化。
             // 不能把整套缺记录的包当成手装旧件，导致点卸载后 DLL 又被放回。
@@ -309,6 +316,10 @@ namespace AliceGearZhCN.Setup
                 }
                 files.Add(path, plugin[path]);
             }
+            // 残缺旧引导换代时整套保管，交给另一安装器后同版组件也能原位还原。
+            if (replace && !fresh)
+                foreach (var path in loader.Keys.Where(p => Has(p) && !In(r.Loader, p) && !In(r.Backup, p)))
+                    Protect(r, path, true);
             foreach (var item in loader)
             {
                 string path = item.Key;

@@ -18,13 +18,38 @@ namespace AliceGearZhCN.Setup
         internal bool Legacy { get; }
         internal bool MissingTarget { get; }
         internal bool Conflict { get; }
+        internal bool TargetDeclared { get; }
+
+        // 路径冲突比旧的安装记录优先。即使前面有坏键或重复节，也不能跳过后面的第三方目标。
+        static bool HasTarget(string ini)
+        {
+            bool active = false;
+            foreach (string line in ini.Split('\r', '\n'))
+            {
+                var section = Section.Match(line);
+                if (section.Success)
+                {
+                    string name = section.Groups[1].Value.Trim();
+                    active = name.Equals("General", StringComparison.OrdinalIgnoreCase) ||
+                             name.Equals("UnityDoorstop", StringComparison.OrdinalIgnoreCase);
+                }
+                else if (active)
+                {
+                    var entry = Entry.Match(line);
+                    if (entry.Success && entry.Groups[1].Value.StartsWith("target", StringComparison.OrdinalIgnoreCase) &&
+                        entry.Groups[2].Value.Trim(' ', '\t', '"').Length != 0) return true;
+                }
+            }
+            return false;
+        }
 
         internal DoorstopConfig(byte[] content)
         {
             text = Bytes.GetString(content);
-            if (text.IndexOf('\0') >= 0) { Conflict = true; return; }
+            if (text.IndexOf('\0') >= 0) { Conflict = TargetDeclared = true; return; }
             bool selected = false, found = false, enabled = false, target = false;
             var start = text.StartsWith("\u00ef\u00bb\u00bf", StringComparison.Ordinal) ? 3 : 0;
+            TargetDeclared = HasTarget(text.Substring(start));
             while (start < text.Length)
             {
                 int end = text.IndexOf('\n', start);

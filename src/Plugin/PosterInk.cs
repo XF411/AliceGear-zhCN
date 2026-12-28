@@ -20,6 +20,10 @@ namespace AliceGearZhCN
                 // 登场贴纸的浅灰背景紧接深色头发和手指，按描边色取旧字，保留灰阶和角色线条。
                 case 37: return b >= 153 && b-r >= 51 && (g-r >= 34 || b-g>=68);
                 case 38: return r>=204 && g+34<=r && b+34<=r || b>=153 && g+34<=b && r+17<=b;
+                // 双色网印的奶黄和青绿笔画共用藏青线，切片外的灰蓝角色不参与清除。
+                case 40: return r >= 155 && g >= 150 && b+30 < r ||
+                                g >= 143 && g-r >= 38 && g-b >= 19 ||
+                                r < 90 && g < 98 && b >= 67 && b <= 166 && b-r >= 40 && b-g >= 34;
                 default: return true;
             }
         }
@@ -49,7 +53,7 @@ namespace AliceGearZhCN
                 for (int u=Math.Max(0,x-radius); u<=Math.Min(w-1,x+radius); u++)
                 {
                     if ((glyph[4*(v*w+u)+3]&1)==0) continue;
-                    if (l.Mode>=37)
+                    if (l.Mode==37 || l.Mode==38)
                     {
                         var near=image[start-v*stride+u];
                         if (Math.Max(near.b,near.r)<153 && !Letter(near,l.Mode) && !(l.Mode==38 && u+l.X>=49 && u+l.X<56 && v+l.Y>=37)) continue;
@@ -131,7 +135,27 @@ namespace AliceGearZhCN
                 int p=start-y*stride+x, i=(y+1)*width+x+1, j=4*(y*w+x);
                 var bg=baseColor[i];
                 if (!erase[i] || bg.a<2) bg=image[p];
-                if (erase[i] && l.Mode>=37)
+                if (erase[i] && l.Mode==40)
+                {
+                    // 延续同一位置的红底双色网点，字外保留原有肖像和装饰。
+                    int dot=(x+l.X+2*(y+l.Y))%3;
+                    var ink=dot==0 ? new Color32(204,31,90,255) :
+                        dot==1 ? new Color32(223,45,110,255) : new Color32(220,34,104,255);
+                    int edge=Math.Min(x+l.X-192,400-x-l.X);
+                    if (l.Y>120)
+                    {
+                        // 小标题两侧沿背面人物的灰蓝网纹走，避免平滑插值把网纹磨成雾面。
+                        int tone=((x+l.X)*3+(y+l.Y)*5)%4;
+                        int slope=x<100 ? x+y/3 : w-x-y/3+7;
+                        int value=(x<100 ? 99 : 83)+tone*8+Math.Min(29,y);
+                        byte step=(byte)Math.Min(174,value);
+                        var shade=new Color32((byte)(step-9),step,(byte)(step+49),255);
+                        bg=Color32.Lerp(bg,shade,.63f);
+                        edge=slope-18;
+                    }
+                    if (edge>0) bg=Color32.Lerp(bg,ink,Math.Min(1,edge/53f));
+                }
+                if (erase[i] && (l.Mode==37 || l.Mode==38))
                 {
                     // 色纸上的网点和格线跟随整张贴纸的坐标。延续两侧发梢的走向。
                     int u=x+l.X, v=y+l.Y;

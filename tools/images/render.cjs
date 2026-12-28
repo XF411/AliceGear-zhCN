@@ -287,7 +287,7 @@ for (const r of rules) {
         for(let j=0;j<3;j++) pixels[i+j]=Math.round(pixels[i+j]*b)
       }
     }
-    const mode={replace:0,vertical:1,horizontal:2,badge:3,cut:4,soft:5,paperInk:6,headerInk:7,labelInk:8,plateInk:9,litInk:10,whiteInk:11,colorInk:12,dotsG:13,dotsB:14,dotsY:15,stripeP:16,aquaBand:17,pinkBand:18,jadeBand:19,sootInk:20,snowInk:21,badgeWash:22,oliveInk:23,readoutInk:24,ribbonInk:25,emptySlot:26,atlasInk:27,chalkInk:28,stageCaption:29,screenInk:30,poster:31,posterGold:32,posterRed:33,posterBlue:34,posterLight:35,outlinedInk:36,posterCyan:37,posterOrange:38,joinName:39}[l.mode||'replace']
+    const mode={replace:0,vertical:1,horizontal:2,badge:3,cut:4,soft:5,paperInk:6,headerInk:7,labelInk:8,plateInk:9,litInk:10,whiteInk:11,colorInk:12,dotsG:13,dotsB:14,dotsY:15,stripeP:16,aquaBand:17,pinkBand:18,jadeBand:19,sootInk:20,snowInk:21,badgeWash:22,oliveInk:23,readoutInk:24,ribbonInk:25,emptySlot:26,atlasInk:27,chalkInk:28,stageCaption:29,screenInk:30,poster:31,posterGold:32,posterRed:33,posterBlue:34,posterLight:35,outlinedInk:36,posterCyan:37,posterOrange:38,joinName:39,posterPrint:40}[l.mode||'replace']
     assert(Number.isInteger(mode))
     if (mode===0 && !l.bg && r.format!=='Mask8' && r.format!=='RGB565') bleedRGB(pixels,w,h,r.format==='Alpha8'?3:2)
     if (mode===1) assert(y>0 && y+h<r.height)

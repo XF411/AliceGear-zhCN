@@ -9,7 +9,7 @@ namespace AliceGearZhCN.Setup
     // 不执行玩家 DLL。仅当有不同于内嵌版的程序集时，按将实际使用的整套文件验证。
     public sealed class LibraryIdentity : MarshalByRefObject
     {
-        internal static bool Compatible(Dictionary<string, byte[]> shipped, Func<string, byte[]> existing)
+        internal static bool Compatible(Dictionary<string, byte[]> shipped, Func<string, byte[]> existing, bool useLegacy)
         {
             var byPath = shipped.ToDictionary(p => p.Key, p => existing(p.Key) ?? p.Value);
             // .NET Framework 禁止同一反射域用两组字节加载同名程序集。内嵌与现有文件
@@ -19,7 +19,7 @@ namespace AliceGearZhCN.Setup
             {
                 var type = typeof(LibraryIdentity);
                 var reader = (LibraryIdentity)domain.CreateInstanceFromAndUnwrap(type.Assembly.Location, type.FullName);
-                return reader.Match(byPath, ReadExpected(shipped));
+                return reader.Match(byPath, ReadExpected(shipped), useLegacy);
             }
             finally { AppDomain.Unload(domain); }
         }
@@ -39,7 +39,7 @@ namespace AliceGearZhCN.Setup
         public Dictionary<string, string> Names(Dictionary<string, byte[]> files) =>
             files.ToDictionary(item => item.Key, item => Assembly.ReflectionOnlyLoad(item.Value).FullName);
 
-        public bool Match(Dictionary<string, byte[]> files, Dictionary<string, string> names)
+        public bool Match(Dictionary<string, byte[]> files, Dictionary<string, string> names, bool useLegacy)
         {
             try
             {
@@ -57,6 +57,12 @@ namespace AliceGearZhCN.Setup
                     modules.Add(id.Name, actual);
                 }
                 if (modules["BepInEx"].GetName().Version != modules["BepInEx.Preloader"].GetName().Version) return false;
+                var entry = modules["BepInEx.Preloader"].GetType(
+                    useLegacy ? "BepInEx.Preloader.Entrypoint" : "Doorstop.Entrypoint", false);
+                var method = entry?.GetMethod(useLegacy ? "Main" : "Start",
+                    BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.DeclaredOnly,
+                    null, Type.EmptyTypes, null);
+                if (method == null || method.IsGenericMethod || method.ReturnType.FullName != "System.Void") return false;
                 foreach (var module in modules.Values)
                 foreach (var reference in module.GetReferencedAssemblies())
                 {
@@ -77,7 +83,8 @@ namespace AliceGearZhCN.Setup
                 return true;
             }
             catch (Exception e) when (e is BadImageFormatException || e is FileLoadException ||
-                                       e is ArgumentException || e is FileNotFoundException) { return false; }
+                                       e is ArgumentException || e is FileNotFoundException || e is TypeLoadException ||
+                                       e is AmbiguousMatchException) { return false; }
         }
 
         static bool Token(AssemblyName a, AssemblyName b) =>

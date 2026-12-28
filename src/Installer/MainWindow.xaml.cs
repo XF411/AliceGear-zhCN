@@ -96,7 +96,7 @@ namespace AliceGearZhCN.Setup
 
         async void Uninstall(object sender, RoutedEventArgs e)
         {
-            if (MessageBox.Show(this, "会卸载汉化，保留你的设置和运行记录。\n如果安装前有手动放入的汉化文件，会恢复原件。其他插件仍在使用的引导会保留。\n\n确定卸载吗？", "卸载汉化", MessageBoxButton.YesNo, MessageBoxImage.Question, MessageBoxResult.No) == MessageBoxResult.Yes) await Do("uninstall");
+            if (MessageBox.Show(this, "会卸载这个汉化补丁。\n\n你的设置、运行记录和别的插件都会保留。\n安装前就在、程序认不出来的文件，会放回原处或另存到“AliceGear-保留”。\n\n确定卸载吗？", "卸载汉化", MessageBoxButton.YesNo, MessageBoxImage.Question, MessageBoxResult.No) == MessageBoxResult.Yes) await Do("uninstall");
         }
 
         async Task Do(string action)

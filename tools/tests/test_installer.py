@@ -271,6 +271,24 @@ class Installer(unittest.TestCase):
         self.uninstall()
         self.assert_kept(self.clean, {self.saved(config, changed): changed})
 
+    def test_post_install_target_change(self):
+        self.install()
+        cfg = self.game / "doorstop_config.ini"
+        original = cfg.read_bytes()
+        target = b"target_assembly=UnityModManager\\UnityModManager.dll\r\n"
+        for body in [b"[General]\r\nenabled=true\r\n" + target,
+                     b"[General]\r\nenabled=invalid\r\n" + target,
+                     original + b"\r\n[General]\r\n" + target,
+                     b'[UnityDoorstop]\r\ntargetAssembly="Other.dll"\r\n']:
+            cfg.write_bytes(body)
+            prior = tree(self.game)
+            self.assertIn("BepInEx Conflict", cli("status", self.game)[1])
+            self.refused("install", "其他启动目标")
+            self.refused("uninstall", "其他启动目标")
+            self.assertEqual(tree(self.game), prior)
+        cfg.write_bytes(original)
+        self.uninstall()
+
     def test_conflicts(self):
         (self.game / "winhttp.dll").write_bytes(self.files["loader/winhttp.dll"] + b"other")
         self.refused("install", "其他工具")

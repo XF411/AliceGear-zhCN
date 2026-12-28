@@ -187,7 +187,7 @@ module.exports = function award(d,l) {
     path('#171721',[[20,10],[35,14],[44,19],[49,21],[48,29]],1)
     d.fillStyle='#19181d';d.beginPath();d.arc(36,28,5.3,0,Math.PI*2);d.fill()
     d.fillStyle='#efefef';d.beginPath();d.arc(36,28,3,0,Math.PI*2);d.fill()
-    rect(0,33,280,3,'#eeeeef')
+    rect(0,33,280,3,'#ffeef4')
   } else if(key==='love'){
     base('8b0736/2b091c/26091f/65012d')
     dots('#d742651a')
@@ -242,6 +242,8 @@ module.exports = function award(d,l) {
       let x=(j*37+7)%278,y=6+j*11%26
       path('#ffe0e9ab',[[x,y],[x+3,y-1],[x+6,y+2],[x+4,y+2]])
     }
+    rect(0,32,280,1,'#676677')
+    rect(0,33,280,1,'#7889bb')
   } else if(key==='magenta'){
     base('442036/21141c/21131a/522031/ac1354')
     stripe('#07061261',15,8,-.58,1)
@@ -287,7 +289,7 @@ module.exports = function award(d,l) {
     dots('#fefed558')
   } else if(key==='cocoa'){
     base('43212b/341620/39151e/35161f/471920')
-    path('#ffe7e5',[[73,28],[108,20],[148,15],[169,18],[205,23],[212,25]],2.4)
+    path('#ffccee',[[197,24],[201,24],[206,25],[212,25]],2.6)
     dots('#e3b08425')
   } else if(key==='stars'){
     base('1f103e/291243/58133f/921d65')
