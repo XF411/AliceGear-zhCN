@@ -16,10 +16,18 @@ namespace AliceGearZhCN.Tests
             int count = 0;
             foreach (var rule in images.Values)
             {
+                var name = rule.Name.Split('@')[0];
+                var format = rule.Format == "Mask8" ? "Alpha8" : rule.Format;
+                Check(rule.Name + " 规格匹配", ImageRule.Select(images, name, rule.Width, rule.Height,
+                    rule.Mips, format, out var picked) && picked == rule);
+                Check(rule.Name + " 未知规格保留", !ImageRule.Select(images, name, rule.Width + 1, rule.Height,
+                    rule.Mips, format, out _));
+                Check(rule.Name + " 未知格式保留", !ImageRule.Select(images, name, rule.Width, rule.Height,
+                    rule.Mips, "unknown", out _));
                 foreach (var layer in rule.Layers)
                 {
                     var data = layer.Inflate();
-                    Check(rule.Name + " 字层解压", data.Length == 4 * layer.Width * layer.Height && data.Any(v => v != 0));
+                    Check(rule.Name + " 字层解压", data.Length == 4 * layer.Width * layer.Height && (layer.Mode == 26 ? data.All(v => v == 0 || v == 255) : data.Any(v => v != 0)));
                     count++;
                 }
             }

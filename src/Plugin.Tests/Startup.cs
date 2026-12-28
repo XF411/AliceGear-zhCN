@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using System.Reflection;
 using System.Runtime.Serialization;
 using BepInEx;
 using BepInEx.Configuration;
@@ -25,19 +26,22 @@ namespace AliceGearZhCN.Tests
             setPaths.Invoke(null, args);
 
             var log = Start(root, dir);
-            Check("没有包时只写一行日志：" + string.Join("｜", log), log.Count == 1 && log[0].Contains("没有启用"));
+            var version = typeof(Plugin).Assembly.GetCustomAttribute<AssemblyInformationalVersionAttribute>().InformationalVersion;
+            string header = "Info 汉化版本 " + version;
+            Check("没有包时仅记录版本和未启用原因：" + string.Join("｜", log), log.Count == 2 && log[0] == header && log[1].Contains("没有启用"));
             Check("配置文件是中文的", File.ReadAllText(Path.Combine(root, "t.cfg")).Contains("翻译文字 = true"));
             Check("默认检查新版本", File.ReadAllText(Path.Combine(root, "t.cfg")).Contains("启动时检查新版本 = true") && Waiting() == 1);
             Check("没开诊断就不建目录", !Directory.Exists(Path.Combine(root, "BepInEx/AliceGearZhCN")));
 
             File.Copy(Path.Combine(fixtures, "broken.pack"), Path.Combine(dir, "zh.pack"));
             log = Start(root, dir);
-            Check("包坏了只报错，不影响游戏：" + string.Join("｜", log), log.Count == 1 && log[0].StartsWith("Error 汉化没有启动"));
+            Check("包坏了只报错，不影响游戏：" + string.Join("｜", log), log.Count == 2 && log[0] == header && log[1].StartsWith("Error 汉化没有启动"));
 
             File.Copy(Path.Combine(fixtures, "zh.pack"), Path.Combine(dir, "zh.pack"), true);
             File.Copy(Path.Combine(fixtures, "zhfont.pack"), Path.Combine(dir, "zhfont.pack"));
             File.WriteAllText(Path.Combine(root, "t.cfg"), File.ReadAllText(Path.Combine(root, "t.cfg")).Replace("记录没翻到的文字 = false", "记录没翻到的文字 = true"));
             log = Start(root, dir);
+            Check("启动版本只记录一次", log.Count(l => l == header) == 1);
             Check("正常启动：" + string.Join("｜", log), log.Any(l => l.Contains("译文 510 条")) && log.Any(l => l.Contains("挂点自检：消息表 16/16")) && !log.Any(l => l.StartsWith("Error")));
             Check("打开诊断后有记录文件", File.Exists(Path.Combine(root, "BepInEx/AliceGearZhCN/missing.tsv")));
             int before = Waiting();

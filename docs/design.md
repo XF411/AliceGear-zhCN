@@ -91,7 +91,9 @@ ctx 的写法（译文文件、`overrides.tsv`、`denylist.tsv`、诊断日志�
 
 ## 插件的文件与诊断
 
-`AliceGearZhCN.dll`、`zh.pack`、`zhfont.pack` 放在同一个目录（`BepInEx/plugins/AliceGearZhCN/`）。配置在 `BepInEx/config/alicegear.zhcn.cfg`。
+`AliceGearZhCN.dll`、`zh.pack`、`zhfont.pack` 和图片差分 `zhimages.pack` 放在同一个目录（`BepInEx/plugins/AliceGearZhCN/`）。配置在 `BepInEx/config/alicegear.zhcn.cfg`。
+
+归属以记录加内容判断。单独还原旧的安装记录，会把同版引导当成本工具装的。备份和恢复时将记录与当时的实际文件一起处理。详见[安装回归与共用引导](installer-checks.md)。
 
 打开诊断后，在 `BepInEx/AliceGearZhCN/` 里每次启动重写两个文件，每条原文只记一次：
 

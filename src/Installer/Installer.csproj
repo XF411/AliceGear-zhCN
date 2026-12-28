@@ -20,6 +20,7 @@
     <!-- 界面编译器要能找到 System.Web，否则报 MC1000 -->
     <Reference Include="System.Web" />
     <Reference Include="System.Web.Extensions" />
+    <EmbeddedResource Include="known-files.txt" LogicalName="known-files.txt" />
     <EmbeddedResource Include="$(Payload)" LogicalName="payload.zip" />
   </ItemGroup>
 </Project>

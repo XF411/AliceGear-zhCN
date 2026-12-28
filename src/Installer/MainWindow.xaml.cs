@@ -36,6 +36,7 @@ namespace AliceGearZhCN.Setup
         void Say(string text, Tone tone)
         {
             status.Text = text;
+            messages.ScrollToTop();
             string back = tone == Tone.Good ? "#E3F4E8" : tone == Tone.Bad ? "#FCE8E6" : "#E6EEF7", fore = tone == Tone.Good ? "#14532D" : tone == Tone.Bad ? "#8C1D18" : "#1D2733";
             panel.Background = (Brush)new BrushConverter().ConvertFromString(back);
             status.Foreground = (Brush)new BrushConverter().ConvertFromString(fore);
@@ -74,12 +75,12 @@ namespace AliceGearZhCN.Setup
             if (dir == null) Say("没有找到游戏。这是汉化补丁，要先从 DMM 装好原版游戏。\n已经装了的话：在 DMM 里启动游戏，再重新打开本程序，就能自动找到；或者点“更改”，选中游戏文件夹里的 alice_main.exe。", Tone.Bad);
             else if (loader == LoaderState.Conflict) Say(problem, Tone.Bad);
             else if (installed == null) Say("找到游戏了，可以安装。需要的东西都在本程序里，不用另外下载。", Tone.Plain);
-            else if (loader == LoaderState.Broken || !complete) Say("汉化缺了文件，可能被杀毒软件删了。点“" + install.Content + "”补上，并把游戏文件夹加进信任区。", Tone.Bad);
-            else if (health == Health.Partial) Say("已安装 " + installed + "，但和现在的游戏版本对不上，只有一部分是中文。请等新的安装包，或者点“打开日志位置”，把 LogOutput.log 发给给你安装包的人。", Tone.Bad);
-            else if (health == Health.Dead) Say("已安装 " + installed + "，但上次启动游戏时没有生效。先重新安装一次；还不行就把日志发给给你安装包的人。", Tone.Bad);
+            else if (loader == LoaderState.Broken || !complete) Say("有文件不见了，可能是被杀毒软件隔离了。请打开隔离区或保护历史记录看一下。确认安装包来源可靠后，再点“" + install.Content + "”。", Tone.Bad);
+            else if (health == Health.Partial) Say("已安装 " + installed + "，但和现在的游戏版本对不上，只有一部分是中文。请等新版本，或在 LogOutput.log 里查看汉化插件的警告。", Tone.Bad);
+            else if (health == Health.Dead) Say("已安装 " + installed + "，但上次启动游戏时没有生效。请检查杀毒软件的隔离区或保护历史记录。确认来源可靠后再重新安装。", Tone.Bad);
             else if (installed != Setup.Version) Say("现在装的是 " + installed + "，可以更新到 " + Setup.Version + "。", Tone.Plain);
             else if (health == Health.Works) Say("已安装 " + installed + "，上次启动游戏时已生效。", Tone.Good);
-            else Say("已安装 " + installed + "。从 DMM 启动游戏就是中文。\n启动过了还是日文的话，多半是杀毒软件拦了：把游戏文件夹加进信任区，再点“重新安装”。", Tone.Good);
+            else Say("已安装 " + installed + "。从 DMM 启动游戏就是中文。\n如果游戏里仍然是日文，请先退出游戏，再打开本程序检查上次启动情况。", Tone.Good);
         }
 
         void Browse(object sender, RoutedEventArgs e)
@@ -95,7 +96,7 @@ namespace AliceGearZhCN.Setup
 
         async void Uninstall(object sender, RoutedEventArgs e)
         {
-            if (MessageBox.Show(this, "卸载后游戏恢复成日文，存档和账号不受影响。要卸载吗？", "卸载汉化", MessageBoxButton.YesNo, MessageBoxImage.Question, MessageBoxResult.No) == MessageBoxResult.Yes) await Do("uninstall");
+            if (MessageBox.Show(this, "会卸载汉化，保留你的设置和运行记录。\n如果安装前有手动放入的汉化文件，会恢复原件。其他插件仍在使用的引导会保留。\n\n确定卸载吗？", "卸载汉化", MessageBoxButton.YesNo, MessageBoxImage.Question, MessageBoxResult.No) == MessageBoxResult.Yes) await Do("uninstall");
         }
 
         async Task Do(string action)
@@ -109,7 +110,7 @@ namespace AliceGearZhCN.Setup
             try
             {
                 var result = await Task.Run(() => action == "install" ? new Setup(target).Install(Program.IsAdmin) : new Setup(target).Uninstall());
-                Say(result + "。", Tone.Good);
+                Say(result.EndsWith("\n") ? result.TrimEnd() : result + "。", Tone.Good);
             }
             catch (SetupError e) { Say(e.Message + "。", Tone.Bad); }
             catch (NeedAdmin) when (Program.IsAdmin) { Say("写不进游戏文件夹，用管理员身份也不行。请看看是不是被杀毒软件拦住了。", Tone.Bad); }

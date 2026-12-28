@@ -52,7 +52,9 @@
     </DockPanel>
 
     <Border x:Name="panel" CornerRadius="6" Padding="14,11" Margin="0,16,0,0">
-      <TextBlock x:Name="status" TextWrapping="Wrap" LineHeight="22" AutomationProperties.LiveSetting="Polite" />
+      <ScrollViewer x:Name="messages" MaxHeight="176" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <TextBlock x:Name="status" TextWrapping="Wrap" LineHeight="22" AutomationProperties.LiveSetting="Polite" />
+      </ScrollViewer>
     </Border>
     <ProgressBar x:Name="busy" IsIndeterminate="True" Height="4" Margin="0,10,0,0" BorderThickness="0" Foreground="#1769C2" Visibility="Hidden" />
 

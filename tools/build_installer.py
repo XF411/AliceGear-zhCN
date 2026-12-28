@@ -52,6 +52,64 @@ def text(s):
     return ("\ufeff" + s.replace("\r\n", "\n").replace("\n", "\r\n")).encode("utf-8")
 
 
+def checked_images(dist=DIST, folder=ROOT / "tools/images"):
+    """校验即将嵌入的同一份字节。拒绝过期、漏图、混版和中途截断的包。"""
+    import gzip
+    import json
+    import struct
+    def require(ok, label):
+        if not ok:
+            raise ValueError("图片包校验失败，请完整重新渲染：" + str(label))
+    data = (dist / "zhimages.pack").read_bytes()
+    meta = json.loads((dist / "zhimages.pack.json").read_text(encoding="utf-8"))
+    for name in ("rules.json", "approved.json", "styles.json", "hands.json", "lettering.cjs", "award.cjs", "dotmenu.cjs", "render.cjs", "prepare_faces.py"):
+        require(hashlib.sha256((folder / name).read_bytes()).hexdigest() == meta["sources"][name], name)
+    require(hashlib.sha256(data).hexdigest() == meta["sha256"], "SHA-256")
+    rules = json.loads((folder / "rules.json").read_text(encoding="utf-8-sig"))
+    require(len(rules) == len({r["name"] for r in rules}) >= 1225, "清单")
+    rules = [r for r in rules if not r.get("native")]
+    lock = json.loads((folder / "approved.json").read_text(encoding="utf-8"))
+    identity = sorted({key for g in rules for layer in g["layers"]
+                       for key in [layer.get("ref", layer["id"]), *layer.get("aliases", [])]})
+    require(lock["version"] == 4 and lock["groups"] == len(rules) == meta["groups"], "分发组数")
+    require(len(identity) == lock["required"] and meta["layers"] == lock["layers"] and
+            hashlib.sha256("\n".join(identity).encode("utf-8")).hexdigest() == lock["ids"], "字层覆盖")
+    require(sum(len(r["layers"]) for r in rules) == meta["layers"], "层数")
+    buf = io.BytesIO(data)
+
+    def number():
+        return struct.unpack("<H", buf.read(2))[0]
+
+    def string():
+        return buf.read(buf.read(1)[0]).decode("utf-8")
+
+    require(string() == "AGUI4" and number() == len(rules), "版本或组数")
+    modes = ("replace", "vertical", "horizontal", "badge", "cut", "soft", "paperInk", "headerInk",
+             "labelInk", "plateInk", "litInk", "whiteInk", "colorInk", "dotsG", "dotsB", "dotsY", "stripeP", "aquaBand", "pinkBand", "jadeBand", "sootInk", "snowInk", "badgeWash", "oliveInk", "readoutInk", "ribbonInk", "emptySlot", "atlasInk", "chalkInk", "stageCaption",
+             "screenInk", "poster", "posterGold", "posterRed", "posterBlue", "posterLight", "outlinedInk",
+             "posterCyan", "posterOrange", "joinName")
+    for r in rules:
+        title = r["name"]
+        for k in ("name", "format", "hash", "chroma"):
+            require(string() == r.get(k, ""), title)
+        require([number() for _ in range(4)] == [r["width"], r["height"], r.get("mips", 1), len(r["layers"])], title)
+        for layer in r["layers"]:
+            require([number() for _ in range(4)] == [layer[k] for k in "xywh"], title)
+            require(number() == modes.index(layer.get("mode", "replace")), title)
+            size = struct.unpack("<I", buf.read(4))[0]
+            pixels = gzip.decompress(buf.read(size))
+            require(len(pixels) == 4*layer["w"]*layer["h"], title)
+            if layer.get("mode") == "emptySlot":
+                sample = b"\0\0\0\xff" if layer.get("bg") == "000000" else bytes(4)
+                require(r["format"] == "Alpha8" and not layer["text"] and
+                        pixels == sample * layer["w"] * layer["h"], title)
+            else:
+                require(any(pixels[3::4]), title)
+    require(string() == "END" and not buf.read(1), "包尾")
+    print(f"图片包 {len(rules)} 组 {meta['layers']} 层 {meta['sha256']}")
+    return data
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("version", help="如 0.1.0-beta.1")
@@ -68,6 +126,7 @@ def main():
     if not re.fullmatch(r"\d+\.\d+\.\d+(-[0-9A-Za-z.]+)?", args.version):
         raise SystemExit("版本号要写成 0.1.0 或 0.1.0-beta.1")
 
+    images = checked_images()
     build("Plugin", f"-p:Version={args.version}", *([f"-p:GameDir={args.game}"] if args.game else []))
     run(sys.executable, "tools/l10n.py", "lint")
     run(sys.executable, "tools/l10n.py", "pack")
@@ -84,7 +143,7 @@ def main():
                     add(z, "loader/" + i.filename, src.read(i))
         add(z, "plugin/AliceGearZhCN.dll", (ROOT / "src/Plugin/bin/Release/net472/AliceGearZhCN.dll").read_bytes())
         for name in ("zh.pack", "zhfont.pack", "zhfont-OFL.txt", "zhimages.pack"):
-            add(z, "plugin/" + name, (DIST / name).read_bytes())
+            add(z, "plugin/" + name, images if name == "zhimages.pack" else (DIST / name).read_bytes())
         add(z, "plugin/licenses.txt", text(licenses))
         for f in sorted((INSTALLER / "licenses").glob("*.zip")):
             add(z, "plugin/" + f.name, f.read_bytes())

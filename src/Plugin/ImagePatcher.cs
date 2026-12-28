@@ -41,8 +41,9 @@ namespace AliceGearZhCN
                 if (!t) continue;
                 int id = t.GetInstanceID();
                 if (seen.TryGetValue(id, out var weak) && ReferenceEquals(weak.Target, t)) continue;
-                if (!rules.TryGetValue(t.name, out var rule) || t.mipmapCount != rule.Mips) continue;
-                if (t.width != rule.Width || t.height != rule.Height || (rule.Format == "Mask8" ? t.format != TextureFormat.Alpha8 : t.format.ToString() != rule.Format)) continue;
+                var textureName = t.name;
+                if (!rules.ContainsKey(textureName) ||
+                    !ImageRule.Select(rules, textureName, t.width, t.height, t.mipmapCount, t.format.ToString(), out var rule)) continue;
                 Texture2D chroma = null;
                 if (rule.Format == "Alpha8")
                 {
@@ -134,15 +135,89 @@ namespace AliceGearZhCN
 
         static byte Clamp(int v) => (byte)Math.Max(0, Math.Min(255, v));
 
+        static bool Close(Color32 a, Color32 b) =>
+            Math.Abs(a.r-b.r) <= 22 && Math.Abs(a.g-b.g) <= 22 && Math.Abs(a.b-b.b) <= 22 && a.a == b.a;
+
+        // 英文小标从已校验过的原图右端平移。压缩纹理的边界按块补齐，
+        // 不在汉化包内保存任何原图文字或图标。新字接近小标时保留原间距。
+        static void AttachCaption(ImageLayer l, Color32[] main, byte[] layer, int w, int h)
+        {
+            int tail = w == 680 ? 57 : w == 512 ? 45 : l.Height == 48 ? 89 : 86;
+            int last = -1;
+            for (int v = 0; v < l.Height; v++)
+            for (int u = l.Width - 1; u > last; u--)
+                if (layer[4 * (v * l.Width + u) + 3] > 18) { last = u; break; }
+            if (last < 0 || last >= l.Width - tail) throw new System.IO.InvalidDataException("名牌文字与小标重叠");
+            int start = Math.Min(last + (w == 1024 ? 8 : 5), l.Width - tail);
+            for (int v = 0; v < l.Height; v++)
+            for (int u = 0; u < tail; u++)
+            {
+                var pixel = main[(h - 1 - v - l.Y) * w + l.X + l.Width - tail + u];
+                int pos = 4 * (v * l.Width + start + u);
+                layer[pos] = pixel.r;
+                layer[pos + 1] = pixel.g;
+                layer[pos + 2] = pixel.b;
+                layer[pos + 3] = pixel.a;
+            }
+        }
+
+        // 已核对的两种登场名牌。按可见外沿拼接游戏自带的前缀与新字，
+        // 共同居中。原版字形只存在于当前游戏进程，补丁只带改过的半行。
+        static void JoinName(ImageLayer l, Color32[] pixels, byte[] ink, int w, int h)
+        {
+            if (l.X!=0 || l.Width!=w || !(w==512 && h==200 || w==1024 && h==256))
+                throw new System.IO.InvalidDataException("登场名牌尺寸不符");
+            int divide=w==512 ? 214 : 546, gap=w==512 ? 34 : 119;
+            int left=w, right=-1, begin=w, end=-1;
+            for (int y=0; y<l.Height; y++)
+            {
+                int row=(h-1-l.Y-y)*w;
+                for (int x=0; x<divide; x++)
+                    if (pixels[row+x].a>85) { left=Math.Min(x,left); right=Math.Max(x,right); }
+                for (int x=divide; x<w; x++)
+                    if (ink[(y*w+x)*4+3]>85) { begin=Math.Min(x,begin); end=Math.Max(x,end); }
+            }
+            int width=right-left+1, offset=(w-width-gap-(end-begin+1))/2;
+            if (width<=0 || begin>end || offset<0)
+                throw new System.IO.InvalidDataException("登场名牌留白不足");
+            var line=new byte[w*4];
+            for (int y=0; y<l.Height; y++)
+            {
+                Array.Clear(line,0,line.Length);
+                int row=(h-1-l.Y-y)*w;
+                for (int x=0; x<width; x++)
+                {
+                    var c=pixels[row+left+x];
+                    int index=4*(offset+x);
+                    line[index]=c.r; line[index+1]=c.g; line[index+2]=c.b; line[index+3]=c.a;
+                }
+                Buffer.BlockCopy(ink,4*(y*w+begin),line,4*(offset+width+gap),4*(end-begin+1));
+                Buffer.BlockCopy(line,0,ink,y*line.Length,line.Length);
+            }
+        }
+
         static void Draw(ImageLayer l, Color32[] main, Color32[] chroma, int w, int h)
         {
             var a = l.Inflate();
+            if (l.Mode == 29) AttachCaption(l, main, a, w, h);
+            if (l.Mode == 39) JoinName(l, main, a, w, h);
+            else if (l.Mode >= 31)
+            {
+                PosterInk.Draw(l, main, a, w, h);
+                return;
+            }
+            if (l.Mode >= 6 && (l.Mode < 26 || l.Mode == 28 || l.Mode == 30))
+            {
+                InkRepair.Draw(l, main, a, w, h);
+                return;
+            }
             for (int y = 0; y < l.Height; y++)
             for (int x = 0; x < l.Width; x++)
             {
                 int dst = (h - 1 - l.Y - y) * w + l.X + x;
                 int s = (y * l.Width + x) * 4;
                 int r = a[s], g = a[s+1], b = a[s+2], alpha = a[s+3];
+                if (l.Mode == 27 && alpha == 0) continue;
                 if (l.Mode == 3 && main[dst].a < 255) continue;
                 if (l.Mode == 4)
                 {
@@ -157,11 +232,29 @@ namespace AliceGearZhCN
                 if (l.Mode == 1 || l.Mode == 2)
                 {
                     // 在原图两侧之间插值，保留原画亮暗过渡，用于车站灯箱、标题和渐变标签。
+                    if (alpha == 0 && r == 1 && g == 2 && b == 3) continue;
                     bool v = l.Mode == 1;
                     int u = v ? y : x, step = v ? -w : 1, len = v ? l.Height : l.Width;
                     var start = main[dst - (u+1)*step];
                     var end = main[dst + (len-u)*step];
+                    // 原教程截图在平坦色块上有重复的 4×4 抖色，不能把某一列拉满整行。
+                    // 两侧足够接近才使用同相位采样，避免取到相邻图标或边线。
+                    if (!v && w == 456 && h == 456 && l.X >= 4 && l.X + l.Width + 4 <= w)
+                    {
+                        var left = main[dst - (x / 4 + 1)*4];
+                        var right = main[dst + ((len-1-x) / 4 + 1)*4];
+                        if (Close(start, left)) start = left;
+                        if (Close(end, right)) end = right;
+                    }
                     var bg = Color32.Lerp(start, end, (u+1f)/(len+1));
+                    if (v && w==512 && h==512 && l.Width==120 && len>=48 && l.Y>=4 && l.Y+len+4<=h)
+                    {
+                        // 灯箱的公司名不透明，底板有纵向渐变及 4×4 块抖色。按同一相位取两端颜色。
+                        int edge = (u/4+1)*4, far = ((len-u-1)/4+1)*4;
+                        var a0 = main[dst-edge*step];
+                        var b0 = main[dst+far*step];
+                        bg = Color32.Lerp(a0,b0,edge/(float)(far+edge));
+                    }
                     main[dst] = Color32.Lerp(bg, new Color32((byte)r,(byte)g,(byte)b,255), alpha/255f);
                 }
                 else if (chroma == null)
@@ -180,6 +273,9 @@ namespace AliceGearZhCN
                     int i = ((y-l.Y+k/2)*l.Width+x-l.X+k%2)*4;
                     r += a[i]; g += a[i+1]; b += a[i+2]; alpha += a[i+3];
                 }
+                // 蒙版只包含成组的 2×2 像素，空组连原始透明度与色度一起保留。
+                if (l.Mode == 27 && alpha == 0) continue;
+                if (l.Mode == 27 && alpha <= 4) alpha = 0;
                 int dst = (h/2-1-y/2)*(w/2)+x/2;
                 chroma[dst] = new Color32(Clamp(128+(2*g-r-b)/16), (byte)((alpha+2)/4), Clamp(128+(r-b)/8), 255);
             }

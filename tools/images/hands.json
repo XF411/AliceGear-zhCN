@@ -22,5 +22,9 @@
   "Brush": {
     "file": "Yozai-Regular.ttf",
     "sha256": "25071998a0fe6a72f54c235e714986d259633e5ff670b1a2b5e264387f3316ac"
+  },
+  "MaShan": {
+    "file": "MaShanZheng-Regular.ttf",
+    "sha256": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb"
   }
 }

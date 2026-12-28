@@ -24,7 +24,7 @@ namespace AliceGearZhCN.Setup
             app.DispatcherUnhandledException += (s, e) =>
             {
                 e.Handled = true;
-                MessageBox.Show("出了没料到的错，请截图发给给你安装包的人：\n\n" + e.Exception, "汉化安装", MessageBoxButton.OK, MessageBoxImage.Error);
+                MessageBox.Show("安装程序遇到意外错误。联系安装包提供者时，请先遮住个人信息。\n\n" + e.Exception, "汉化安装", MessageBoxButton.OK, MessageBoxImage.Error);
             };
             var resume = args.Length == 3 && args[0] == "--admin";
             return app.Run(new MainWindow(resume ? args[2] : GameDir.Find(), resume ? args[1] : null));
@@ -75,6 +75,8 @@ namespace AliceGearZhCN.Setup
             }
             catch (SetupError e) { Console.WriteLine(e.Message); return 1; }
             catch (NeedAdmin) { Console.WriteLine("没有写入权限"); return 5; }
+            catch (Exception e) when (e is IOException || e is ArgumentException || e is UnauthorizedAccessException || e is NotSupportedException)
+            { Console.WriteLine("无法读取游戏目录或文件：" + e.Message); return 1; }
         }
     }
 }

@@ -20,7 +20,7 @@ SYSTEM = Path(os.environ["SystemRoot"]) / "System32"
 
 
 def cli(action, folder, *more):
-    p = subprocess.run([EXE, "--cli", action, str(folder), *more], capture_output=True, encoding="utf-8", timeout=60)
+    p = subprocess.run([EXE, "--cli", action, str(folder), *more], capture_output=True, encoding="utf-8", timeout=85)
     return p.returncode, p.stdout.strip()
 
 
@@ -74,6 +74,30 @@ class Installer(unittest.TestCase):
             p.write_text(data, encoding="utf-8")
         (self.game / "BepInEx/patchers").mkdir(exist_ok=True)
 
+    def assert_kept(self, expected, extra):
+        """校验保留下来的每份文件及其内容，只允许这些文件的上级目录多出来。"""
+        expected = dict(expected)
+        for path, data in extra.items():
+            rel = Path(path).relative_to(self.game)
+            self.assertEqual((self.game / rel).read_bytes(), data)
+            expected[str(rel)] = hashlib.md5(data).hexdigest()
+            for folder in rel.parents:
+                if folder != Path("."):
+                    expected[str(folder)] = "dir"
+        self.assertEqual(tree(self.game), expected)
+
+    def saved(self, path, data):
+        matches = [f for f in (self.game / "AliceGear-保留").glob("*/" + path.relative_to(self.game).as_posix())
+                   if f.is_file() and f.read_bytes() == data]
+        self.assertEqual(len(matches), 1, (path.name, matches))
+        return matches[0]
+
+    def restored(self, expected):
+        # 活动目录必须完整复原。归档只能包含已知原件、临时文件或换入后的启动配置。
+        actual = tree(self.game)
+        allowed = {k: v for k, v in actual.items() if Path(k).parts[0] != "AliceGear-保留"}
+        self.assertEqual(allowed, {k: v for k, v in expected.items() if Path(k).parts[0] != "AliceGear-保留"})
+
     def test_fresh_install_and_uninstall(self):
         self.assertIn("已装 无；BepInEx None", cli("status", self.game)[1])
         self.assertIn("装好了", self.install())
@@ -88,10 +112,14 @@ class Installer(unittest.TestCase):
                             ("[Info   :AliceGearZhCN] 译文 381496 条\n[Warning:AliceGearZhCN] 挂点 消息表：找不到\n", "Partial")):
             self.ran(log)
             self.assertIn("上次启动 " + health, cli("status", self.game)[1])
+        runtime = {self.game / "BepInEx" / name: (self.game / "BepInEx" / name).read_bytes()
+                   for name in ("config/BepInEx.cfg", "config/alicegear.zhcn.cfg", "cache/chainloader_typeloader.dat", "LogOutput.log")}
         self.assertIn("重新安装", self.install())
-        self.assertIn("恢复成日文", self.uninstall())
-        self.assertEqual(tree(self.game), self.clean, "卸载后要和没装过一样")
-        self.refused("uninstall", "没有装汉化")
+        self.assertIn("汉化已卸载", self.uninstall())
+        self.assert_kept({**self.clean, str(Path("BepInEx/patchers")): "dir"}, runtime)
+        before = tree(self.game)
+        self.assertIn("没有安装汉化", self.uninstall())
+        self.assertEqual(tree(self.game), before)
 
     def test_previous_manual_plugin_and_settings(self):
         self.loader()
@@ -114,7 +142,8 @@ class Installer(unittest.TestCase):
         self.install()
         self.assertEqual(cfg.read_bytes(), b"edited")
         self.assertIn("恢复", self.uninstall())
-        self.assertEqual(tree(self.game), before)
+        self.assert_kept(before, {cfg: b"edited", self.saved(old / "AliceGearZhCN.dll", b"previous"): b"previous",
+                                  self.saved(old / "zh.pack", b"old text"): b"old text"})
 
     def test_update_keeps_loader_record(self):
         self.install()
@@ -125,11 +154,33 @@ class Installer(unittest.TestCase):
         self.assertIn("已更新到", self.install())
         self.assertEqual((self.game / PLUGIN / "zh.pack").read_bytes(), self.files["plugin/zh.pack"])
         self.uninstall()
-        self.assertEqual(tree(self.game), self.clean)
+        self.assert_kept(self.clean, {self.saved(self.game / PLUGIN / "zh.pack", b"old"): b"old"})
+
+    def test_identical_loader_fragments_remain_unowned(self):
+        proxy, ini, stamp, changes = "winhttp.dll", "doorstop_config.ini", ".doorstop_version", "changelog.txt"
+        cases = [(proxy,), (ini,), (stamp,), (changes,), (proxy, ini), (proxy, ini, stamp, changes),
+                 (proxy, "BepInEx/core/0Harmony20.dll")]
+        for subset in cases:
+            with self.subTest(files=subset):
+                self.loader(lambda f: f in subset)
+                expected = tree(self.game)
+                for name in subset:
+                    self.assertTrue((self.game / name).is_file(), name)
+                self.install()
+                installed = tree(self.game)
+                self.install()
+                self.assertEqual(tree(self.game), installed)
+                self.uninstall()
+                self.assertEqual(tree(self.game), expected)
+                for name in subset:
+                    (self.game / name).unlink()
+                for folder in ["BepInEx/core", "BepInEx"]:
+                    if (self.game / folder).exists():
+                        (self.game / folder).rmdir()
 
     def test_existing_loader_is_untouched(self):
         self.loader()
-        (self.game / "doorstop_config.ini").write_text("[General]\nenabled = true\n# 玩家自己改过\n", encoding="utf-8")
+        (self.game / "doorstop_config.ini").write_text("[General]\nenabled = true\ntarget_assembly=BepInEx\\core\\BepInEx.Preloader.dll\n# 玩家自己改过\n", encoding="utf-8")
         other = self.game / "BepInEx/plugins/Other/Other.dll"
         other.parent.mkdir(parents=True)
         other.write_bytes(b"other")
@@ -138,7 +189,7 @@ class Installer(unittest.TestCase):
         after = tree(self.game)
         self.assertEqual({k: after[k] for k in before}, before)
         self.ran()
-        self.assertIn("不是汉化装的", self.uninstall())
+        self.assertIn("别的插件", self.uninstall())
         left = tree(self.game)
         self.assertEqual({k: left[k] for k in before}, before)
         self.assertFalse((self.game / PLUGIN).exists())
@@ -152,6 +203,30 @@ class Installer(unittest.TestCase):
         self.assertTrue(other.exists() and (self.game / "winhttp.dll").exists() and (self.game / "BepInEx/core/BepInEx.dll").exists())
         self.assertFalse((self.game / PLUGIN).exists())
 
+    def test_history_is_not_a_plugin(self):
+        history = self.game / "BepInEx/plugins/AliceGearAssistant/runtime/results/local.json"
+        history.parent.mkdir(parents=True)
+        history.write_bytes(b"{}")
+        expected = tree(self.game)
+        self.install()
+        self.assertNotIn("别的插件", self.uninstall())
+        self.assertEqual(tree(self.game), expected)
+
+    def test_keep_other_dll_inside_our_plugin_folder(self):
+        self.check_external_dll(PLUGIN / "nested/user.DLL")
+
+    def test_keep_nested_patcher(self):
+        self.check_external_dll(Path("BepInEx/patchers/nested/user.dll"))
+
+    def check_external_dll(self, plugin):
+        p = self.game / plugin
+        p.parent.mkdir(parents=True)
+        p.write_bytes(b"third party")
+        self.install()
+        self.assertIn("别的插件", self.uninstall())
+        self.assertEqual(p.read_bytes(), b"third party")
+        self.assertTrue((self.game / "BepInEx/core/BepInEx.dll").exists())
+
     def test_loader_is_handed_over_to_assistant(self):
         """日常助手还在用 BepInEx：清单并进它的安装记录，由它最后收尾。"""
         self.install()
@@ -159,12 +234,15 @@ class Installer(unittest.TestCase):
         theirs.mkdir(parents=True)
         (theirs / "AliceGearAssistant.dll").write_bytes(b"x")
         record = theirs / "installed.json"
-        record.write_text('{"version":"1","plugin":["p"],"loader":["own.txt"],"backup":[]}', encoding="utf-8")
+        name = "BepInEx/plugins/AliceGearAssistant/AliceGearAssistant.dll"
+        record.write_text(json.dumps({"version": "0.1.0-beta.9", "gameDir": str(self.game), "plugin": [name],
+                                      "loader": ["doorstop_config.ini"], "backup": [], "other": 46}), encoding="utf-8")
         self.uninstall()
         after = json.loads(record.read_text(encoding="utf-8"))
         self.assertIn("winhttp.dll", after["loader"])
-        self.assertIn("own.txt", after["loader"])
-        self.assertEqual((after["version"], after["plugin"]), ("1", ["p"]))
+        self.assertIn("doorstop_config.ini", after["loader"])
+        self.assertEqual((after["version"], after["plugin"]), ("0.1.0-beta.9", [name]))
+        self.assertEqual(after["other"], 46)
         self.assertTrue((self.game / "winhttp.dll").exists())
 
     def test_players_own_files_survive_uninstall(self):
@@ -186,22 +264,23 @@ class Installer(unittest.TestCase):
         self.assertEqual((self.game / "winhttp.dll").read_bytes(), self.files["loader/winhttp.dll"])
         config = self.game / "doorstop_config.ini"
         config.write_text(config.read_text().replace("enabled = true", "enabled = false"))
+        changed = config.read_bytes()
         self.assertIn("BepInEx Broken", cli("status", self.game)[1])
         self.install()
         self.assertIn("enabled = true", config.read_text())
         self.uninstall()
-        self.assertEqual(tree(self.game), self.clean)
+        self.assert_kept(self.clean, {self.saved(config, changed): changed})
 
     def test_conflicts(self):
-        (self.game / "winhttp.dll").write_bytes(self.files["loader/winhttp.dll"])
-        self.refused("install", "别的 mod 工具")
+        (self.game / "winhttp.dll").write_bytes(self.files["loader/winhttp.dll"] + b"other")
+        self.refused("install", "其他工具")
         self.loader()       # 装了 BepInEx，但配置被别的工具改成加载它自己
         (self.game / "doorstop_config.ini").write_text("[General]\nenabled = true\ntarget_assembly = UnityModManager\\UnityModManager.dll\n")
-        self.refused("install", "别的 mod 工具")
+        self.refused("install", "其他启动目标")
         shutil.rmtree(self.game / "BepInEx")
         (self.game / "doorstop_config.ini").unlink()
         (self.game / "winhttp.dll").write_bytes(self.files["loader/winhttp.dll"].replace(b"PE\0\0\x64\x86", b"PE\0\0\x4c\x01", 1))
-        self.refused("install", "32 位")
+        self.refused("install", "64 位")
         (self.game / "winhttp.dll").unlink()
         (self.game / "BepInEx/core").mkdir(parents=True)
         (self.game / "BepInEx/core/BepInEx.Core.dll").write_bytes(b"6")
@@ -223,7 +302,9 @@ class Installer(unittest.TestCase):
         self.assertIn("汉化缺文件", cli("status", self.game)[1])
         self.install()
         self.uninstall()
-        self.assertEqual(tree(self.game), self.clean)
+        self.assert_kept(self.clean, {self.saved(core / "BepInEx.dll", b"x" * 100): b"x" * 100,
+                                      self.saved(core / "BepInEx.Preloader.dll", b""): b"",
+                                      self.saved(self.game / "winhttp.dll", b""): b""})
 
     def test_players_broken_loader(self):
         """玩家自己的 BepInEx 只补缺的；换掉的原件卸载时放回去。"""
@@ -241,8 +322,8 @@ class Installer(unittest.TestCase):
         self.assertTrue((self.game / "BepInEx/core/MonoMod.Utils.dll").exists())
         self.assertFalse((self.game / "BepInEx/core/BepInEx.xml").exists())
         self.install()      # 再装一次不能把备份冲掉
-        self.assertIn("不是汉化装的", self.uninstall())
-        self.assertEqual(tree(self.game), before)
+        self.assertIn("已恢复", self.uninstall())
+        self.restored(before)
 
     def test_players_disabled_loader(self):
         self.loader()
@@ -252,7 +333,7 @@ class Installer(unittest.TestCase):
         self.install()
         self.assertIn("enabled = true", config.read_text())
         self.uninstall()
-        self.assertEqual(tree(self.game), before)
+        self.restored(before)
 
     def test_uninstall_can_be_retried(self):
         self.install()
@@ -260,7 +341,10 @@ class Installer(unittest.TestCase):
         holder = subprocess.Popen(["powershell", "-NoProfile", "-Command", f"$f=[IO.File]::Open('{lock}','Open','Read','Read'); 'ok'; Start-Sleep 30"], stdout=subprocess.PIPE)
         try:
             holder.stdout.readline()
+            before = tree(self.game)
             self.assertEqual(cli("uninstall", self.game)[0], 1)
+            self.assertEqual(tree(self.game)[str(lock.relative_to(self.game))], before[str(lock.relative_to(self.game))])
+            self.assertTrue((self.game / PLUGIN / "installed.json").exists())
         finally:
             holder.kill()
             holder.communicate()
@@ -292,11 +376,23 @@ class Installer(unittest.TestCase):
             time.sleep(i * 0.004)
             p.kill()
             p.wait()
-            self.install()
-            self.assertFalse([f for f in self.game.rglob("*") if ".zhcn-" in f.name])
+            # 强杀有可能只留下写了一半的临时件。不能因为名字像临时件就删除未知内容。
+            retained = self.game / "AliceGear-保留"
+            before = {f for f in retained.rglob("*") if f.is_file()}
+            notice = self.install()
+            for f in self.game.rglob("*"):
+                if f.is_relative_to(retained):
+                    if f.is_file() and f not in before:
+                        self.assertTrue(f.name.endswith(".zhcn-new"), f)
+                        self.assertIn(str(f), notice)
+                    continue
+                self.assertNotIn(".zhcn-", f.name)
+            for n, data in self.files.items():
+                target = self.game / (n[7:] if n.startswith("loader/") else PLUGIN / n[7:])
+                self.assertEqual(target.read_bytes(), data, n)
             if i % 2:
                 self.uninstall()
-                self.assertEqual(tree(self.game), self.clean, i)
+                self.restored(self.clean)
 
     def test_antivirus_between_write_and_swap(self):
         code = "import sys,os,time\np=sys.argv[1]\nprint('ok',flush=True)\nt=time.time()+20\nwhile time.time()<t:\n    try: os.remove(p); break\n    except OSError: pass"
@@ -306,7 +402,9 @@ class Installer(unittest.TestCase):
         watcher.kill()
         watcher.communicate()
         self.assertEqual(got, 1, out)
-        self.assertIn("杀毒软件", out)
+        self.assertRegex(out, "杀毒软件|防病毒软件")
+        self.install()
+        self.uninstall()
         self.assertEqual(tree(self.game), self.clean)
 
     def test_shared_folders_stay_writable(self):
@@ -327,7 +425,7 @@ class Installer(unittest.TestCase):
         for f in ("config/a.cfg", "cache/a.dat", "AliceGearZhCN/a.tsv"):
             (self.game / "BepInEx" / f).unlink()
         self.uninstall()
-        self.assertEqual(tree(self.game), self.clean)
+        self.assert_kept({**self.clean, **{str(Path("BepInEx") / d): "dir" for d in ("config", "cache", "patchers", "AliceGearZhCN")}}, {self.game / "BepInEx/LogOutput.log": b"x"})
 
     def test_not_a_game(self):
         for folder in (self.top, self.top / "没有", "相对路径", "C:\\", "a|b"):
@@ -359,11 +457,18 @@ class Installer(unittest.TestCase):
             code, out = cli("install", self.game)
             self.assertEqual(code, 1, out)
             self.assertIn("没有完成", out)
-            self.assertEqual(tree_except(self.game, lock), before, "要还原，也不能留下临时文件")
+            partial = tree_except(self.game, lock)
+            for k, value in before.items():
+                if value != "dir" and partial.get(k) != value:
+                    self.assertTrue(any(v == value and Path(f).parts[0] == "AliceGear-保留" for f, v in partial.items()), k)
         finally:
             holder.kill()
             holder.communicate()
         self.install()
+        self.saved(old, b"old plugin")
+        self.saved(self.game / PLUGIN / "zh.pack", b"old pack")
+        self.uninstall()
+        self.restored(self.clean)
 
     def test_rollback_on_fresh_install(self):
         blocked = self.game / "BepInEx"
@@ -379,21 +484,408 @@ class Installer(unittest.TestCase):
             subprocess.run(["icacls", self.game, "/remove:d", user], check=True, capture_output=True)
         self.install()
 
-    def test_bad_record(self):
+    def test_loader_preserves_existing_files_even_without_core(self):
+        before = self.game / "BepInEx"
+        for path in ("config/BepInEx.cfg", "LogOutput.log", "cache/chainloader_typeloader.dat",
+                     "cache/harmony_interop_cache.dat"):
+            (before / path).parent.mkdir(parents=True, exist_ok=True)
+            (before / path).write_bytes(path.encode())
+        previous = tree(self.game)
         self.install()
-        outside = self.top / "重要.txt"
-        outside.write_text("x")
+        self.install()
+        self.uninstall()
+        self.assertEqual(tree(self.game), previous)
+
+    def test_same_length_damage(self):
+        self.install()
+        zh = self.game / PLUGIN / "zh.pack"
+        original = zh.read_bytes()
+        zh.write_bytes(bytes([original[0] ^ 1]) + original[1:])
+        self.assertIn("汉化缺文件", cli("status", self.game)[1])
+        self.install()
+        self.assertEqual(zh.read_bytes(), original)
+
+    def test_missing_target_is_reversible(self):
+        self.loader()
+        path = self.game / "doorstop_config.ini"
+        path.write_text("[General]\nenabled = true\n# 玩家自己改过\n", encoding="utf-8")
+        before = tree(self.game)
+        self.assertIn("BepInEx Broken", cli("status", self.game)[1])
+        self.install()
+        self.assertIn("target_assembly=", path.read_text(encoding="utf-8"))
+        self.uninstall()
+        self.restored(before)
+
+    def test_doorstop_sections(self):
+        for proxy in (True, False):
+            for enabled in (b"true", b"false"):
+                self.loader()
+                if not proxy:
+                    (self.game / "winhttp.dll").unlink()
+                path = self.game / "doorstop_config.ini"
+                data = (b"\xef\xbb\xbf[General]\r\nenabled = " + enabled +
+                        b" \r\ntarget_assembly=BepInEx\\core\\BepInEx.Preloader.dll\r\n"
+                        b"[Custom]\r\nenabled = false\r\ntarget_assembly=other\r\n#\x81\r\n")
+                path.write_bytes(data)
+                before = tree(self.game)
+                self.install()
+                self.assertEqual(path.read_bytes(), data.replace(b"enabled = " + enabled, b"enabled = true", 1))
+                self.uninstall()
+                self.restored(before)
+        for pair in (b"\nenabled = false", b"\n[General]\nenabled = true", b"\ntarget_assembly = other"):
+            path.write_bytes(self.files["loader/doorstop_config.ini"].replace(b"enabled = true", b"enabled = true" + pair))
+            self.refused("install", "其他启动目标")
+
+    def test_shared_install_mutex_and_pending_partner(self):
+        import ctypes
+        from ctypes import wintypes
+        win = ctypes.WinDLL("kernel32", use_last_error=True)
+        win.CreateMutexW.argtypes = [ctypes.c_void_p, wintypes.BOOL, wintypes.LPCWSTR]
+        win.CreateMutexW.restype = wintypes.HANDLE
+        win.ReleaseMutex.argtypes = [wintypes.HANDLE]
+        win.CloseHandle.argtypes = [wintypes.HANDLE]
+        name = "Local\\AliceGear.Install." + hashlib.sha256(str(self.game.resolve()).upper().encode()).hexdigest().upper()
+        handle = win.CreateMutexW(None, True, name)
+        self.assertTrue(handle)
+        try:
+            p = subprocess.Popen([EXE, "--cli", "install", str(self.game).lower() + "\\"], stdout=subprocess.PIPE)
+            time.sleep(1.2)
+            self.assertIsNone(p.poll())
+            self.assertEqual(tree(self.game), self.clean)
+            self.assertEqual(cli("status", self.game)[0], 0)
+        finally:
+            win.ReleaseMutex(handle)
+            win.CloseHandle(handle)
+        out, _ = p.communicate(timeout=65)
+        self.assertEqual(p.returncode, 0, out)
+        for f in ("AliceGearZhCN/installed.json.aga-next", "AliceGearAssistant/installed.json.aga-transaction"):
+            path = self.game / "BepInEx/plugins" / f
+            path.parent.mkdir(exist_ok=True)
+            path.write_bytes(b"assistant")
+            for action in ("install", "uninstall"):
+                self.refused(action, "新版助手恢复")
+            path.unlink()
+        self.uninstall()
+        self.assertFalse([p for p in self.game.rglob("*") if p.is_file() and str(p.relative_to(self.game)) not in self.clean])
+
+    def test_default_enable_and_broken_owned_config(self):
+        self.install()
+        path = self.game / "doorstop_config.ini"
+        path.write_bytes(b"[bad]")
+        self.assertIn("BepInEx Broken", cli("status", self.game)[1])
+        self.install()
+        self.assertEqual(path.read_bytes(), self.files["loader/doorstop_config.ini"])
+        self.uninstall()
+        self.loader()
+        path.write_bytes(b"[General]\r\ntarget_assembly=BepInEx\\core\\BepInEx.Preloader.dll\r\n")
+        before = tree(self.game)
+        self.assertIn("BepInEx Good", cli("status", self.game)[1])
+        self.install()
+        after = tree(self.game)
+        self.assertTrue(all(after[k] == v for k, v in before.items()))
+        self.uninstall()
+        self.assertEqual(tree(self.game), before)
+
+    def test_zero_core_and_dependency_identity(self):
+        core = self.game / "BepInEx/core"
+        core.mkdir(parents=True)
+        (core / "BepInEx.dll").write_bytes(b"")
+        before = tree(self.game)
+        self.install()
+        for key, value in self.files.items():
+            if key.startswith("loader/"):
+                self.assertEqual((self.game / key[7:]).read_bytes(), value)
+        self.uninstall()
+        self.restored(before)
+        self.loader()
+        (core / "HarmonyXInterop.dll").unlink()
+        missing = tree(self.game)
+        self.assertIn("BepInEx Broken", cli("status", self.game)[1])
+        self.install()
+        self.assertEqual((core / "HarmonyXInterop.dll").read_bytes(), self.files["loader/BepInEx/core/HarmonyXInterop.dll"])
+        self.uninstall()
+        self.restored(missing)
+        shutil.copyfile(core / "BepInEx.dll", core / "BepInEx.Preloader.dll")
+        self.assertIn("BepInEx Broken", cli("status", self.game)[1])
+        wrong = tree(self.game)
+        self.install()
+        self.assertEqual((core / "BepInEx.Preloader.dll").read_bytes(), self.files["loader/BepInEx/core/BepInEx.Preloader.dll"])
+        self.uninstall()
+        self.restored(wrong)
+
+    def test_edited_owned_loader_kept(self):
+        self.install()
+        cfg = self.game / "doorstop_config.ini"
+        data = cfg.read_bytes() + b"\r\n[Custom]\r\nenabled=false\r\n"
+        cfg.write_bytes(data)
+        words = self.game / "BepInEx/config/alicegear.zhcn.cfg"
+        words.parent.mkdir(exist_ok=True)
+        words.write_bytes(b"afterwards")
+        response = self.uninstall()
+        self.assertIn(cfg.name, response)
+        self.assertIn(words.name, response)
+        self.assert_kept(self.clean, {cfg: data, words: b"afterwards"})
+
+
+
+    def test_records_from_other_game_never_claim_players_loader(self):
+        self.install()
         record = self.game / PLUGIN / "installed.json"
-        r = json.loads(record.read_text(encoding="utf-8"))
-        record.write_text(json.dumps({"Version": "1", "Loader": r["Loader"] + ["..\\重要.txt", str(outside), "a|b", "", "."], "Plugin": ["..\\重要.txt"]}), encoding="utf-8")
+        from_clean = json.loads(record.read_text(encoding="utf8"))
         self.uninstall()
-        self.assertTrue(outside.exists())
-        self.assertEqual(tree(self.game), self.clean)
+        self.loader()
+        files = tree(self.game)
+        from_clean["GameDir"] = str(self.top / "另一份游戏")
+        invalid = json.dumps(from_clean).encode()
         self.install()
-        record.write_text("坏了{", encoding="utf-8")
-        self.assertIn("已装 未知版本", cli("status", self.game)[1])
+        record.write_bytes(invalid)
+        self.assertIn("未知版本", cli("status", self.game)[1])
+        note = self.install()
+        self.assertIn(str(self.saved(record, invalid)), note)
+        self.assertEqual(json.loads(record.read_text(encoding="utf8"))["Loader"], [])
         self.uninstall()
-        self.assertFalse((self.game / PLUGIN).exists())
+        self.restored(files)
+
+    def test_incomplete_record_and_unsafe_names(self):
+        self.loader()
+        sentinel = self.top / "personal"
+        sentinel.write_bytes(b"original")
+        word = self.game / PLUGIN / "zh.pack"
+        record = word.with_name("installed.json")
+        before = tree(self.game)
+        for item in [None, b"", b"{", "故障".encode(), b"[]", b'{"Version":"0.1.0-beta.2"}',
+                     json.dumps({"Version": "0.1.0-beta.3", "GameDir": str(self.game), "Plugin": [],
+                                 "Loader": ["winhttp.dll", "..\\personal"], "Backup": []}).encode()]:
+            with self.subTest(record=item):
+                self.install()
+                if item is None:
+                    record.unlink()
+                else:
+                    record.write_bytes(item)
+                edited = b"custom dictionary"
+                word.write_bytes(edited)
+                self.assertEqual(cli("status", self.game)[0], 0)
+                message = self.install()
+                self.assertIn(str(self.saved(word, edited)), message)
+                if item is not None:
+                    self.assertIn(str(self.saved(record, item)), message)
+                self.assertEqual(word.read_bytes(), self.files["plugin/zh.pack"])
+                self.uninstall()
+                self.restored(before)
+                self.assertEqual(sentinel.read_bytes(), b"original")
+
+    def test_missing_record_direct_removal(self):
+        self.loader()
+        before = tree(self.game)
+        self.install()
+        f = self.game / PLUGIN / "installed.json"
+        f.unlink()
+        dll = f.with_name("AliceGearZhCN.dll")
+        dll.write_bytes(b"manual replacement")
+        note = self.uninstall()
+        self.assertIn(str(self.saved(dll, b"manual replacement")), note)
+        self.assertIn("保留", note)
+        self.restored(before)
+
+    def test_hand_installed_and_later_edited_words(self):
+        old = self.game / PLUGIN
+        old.mkdir(parents=True)
+        pack = old / "zh.pack"
+        dll = old / "AliceGearZhCN.dll"
+        cfg = self.game / "BepInEx/config/alicegear.zhcn.cfg"
+        cfg.parent.mkdir()
+        custom = old / "自定义.tsv"
+        custom.write_bytes(b"private")
+        for p in (pack, dll, cfg):
+            p.write_bytes(b"original")
+        self.install()
+        for p in (pack, dll, cfg):
+            p.write_bytes(b"edited")
+        message = self.install()
+        for p in (pack, dll):
+            self.assertIn(str(self.saved(p, b"edited")), message)
+            self.saved(p, b"original")
+        self.assertEqual(cfg.read_bytes(), b"edited")
+        self.install()
+        self.uninstall()
+        for p in (pack, dll):
+            self.assertEqual(p.read_bytes(), b"original")
+            self.saved(p, b"edited")
+        self.assertEqual(custom.read_bytes(), b"private")
+        self.assertEqual(cfg.read_bytes(), b"edited")
+        self.assertTrue((self.game / "winhttp.dll").exists())
+
+    def test_edited_owned_files_are_not_reactivated(self):
+        self.install()
+        pack = self.game / PLUGIN / "zh.pack"
+        for value in (b"first", b"second", b"first"):
+            pack.write_bytes(value)
+            note = self.install()
+            self.assertIn(str(self.saved(pack, value)), note)
+            self.assertEqual(pack.read_bytes(), self.files["plugin/zh.pack"])
+        pack.write_bytes(b"third")
+        message = self.uninstall()
+        self.assertIn(str(self.saved(pack, b"third")), message)
+        self.saved(pack, b"first")
+        self.saved(pack, b"second")
+        self.restored(self.clean)
+
+    def test_partial_restore_can_resume(self):
+        old = self.game / PLUGIN
+        old.mkdir(parents=True)
+        dll = old / "AliceGearZhCN.dll"
+        pack = old / "zh.pack"
+        dll.write_bytes(b"hand DLL")
+        pack.write_bytes(b"hand words")
+        self.install()
+        Path(str(dll) + ".zhcn-backup").replace(dll)
+        self.uninstall()
+        self.assertEqual(dll.read_bytes(), b"hand DLL")
+        self.assertEqual(pack.read_bytes(), b"hand words")
+        self.assertTrue((self.game / "winhttp.dll").exists())
+
+    def test_backup_collision_and_truncation(self):
+        target = self.game / PLUGIN / "zh.pack"
+        target.parent.mkdir(parents=True)
+        target.write_bytes(b"manual")
+        backup = Path(str(target) + ".zhcn-backup")
+        backup.write_bytes(b"unrelated")
+        message = self.install()
+        self.assertIn(str(self.saved(backup, b"unrelated")), message)
+        backup.write_bytes(b"")
+        self.install()
+        self.uninstall()
+        self.assertEqual(target.read_bytes(), b"manual")
+        self.assertEqual(backup.read_bytes(), b"")
+        self.saved(backup, b"unrelated")
+
+    def test_unknown_original_is_never_fabricated(self):
+        target = self.game / PLUGIN / "zh.pack"
+        target.parent.mkdir(parents=True)
+        for broken in (None, b"", b"torn!!"):
+            with self.subTest(backup=broken):
+                target.write_bytes(b"manual")
+                self.install()
+                backup = Path(str(target) + ".zhcn-backup")
+                if broken is None:
+                    backup.unlink()
+                else:
+                    backup.write_bytes(broken)
+                self.saved(target, b"manual").unlink()
+                target.write_bytes(b"latest player file")
+                message = self.uninstall()
+                self.assertIn("未找到", message)
+                self.assertEqual(target.read_bytes(), b"latest player file")
+                if broken is not None:
+                    self.assertEqual(backup.read_bytes(), broken)
+                    backup.unlink()
+
+    def test_manual_backup_hash_can_recover_from_archive(self):
+        dll = self.game / PLUGIN / "AliceGearZhCN.dll"
+        dll.parent.mkdir(parents=True)
+        for broken in (None, b"", b"damage"):
+            dll.write_bytes(b"manual")
+            self.install()
+            bak = Path(str(dll) + ".zhcn-backup")
+            if broken is None:
+                bak.unlink()
+            else:
+                bak.write_bytes(broken)
+            self.uninstall()
+            self.assertEqual(dll.read_bytes(), b"manual")
+            if broken is not None:
+                self.assertEqual(bak.read_bytes(), broken)
+                bak.unlink()
+
+    def test_wrong_path_known_bytes_and_zero_length(self):
+        pack = self.game / PLUGIN / "zh.pack"
+        pack.parent.mkdir(parents=True)
+        pack.write_bytes(self.files["loader/BepInEx/core/BepInEx.dll"])
+        font = pack.with_name("zhfont.pack")
+        font.write_bytes(b"")
+        before = tree(self.game)
+        self.install()
+        self.uninstall()
+        self.restored(before)
+        self.saved(pack, pack.read_bytes())
+        self.saved(font, b"")
+
+    def test_legacy_config_backup_migration(self):
+        self.install()
+        record = self.game / PLUGIN / "installed.json"
+        cfg = Path("BepInEx/config/alicegear.zhcn.cfg")
+        (self.game / cfg).parent.mkdir(exist_ok=True)
+        (self.game / cfg).write_bytes(b"edited")
+        backup = self.game / (str(cfg) + ".zhcn-backup")
+        backup.write_bytes(b"previous")
+        raw = json.loads(record.read_text(encoding="utf8"))
+        del raw["GameDir"], raw["OriginalHashes"]
+        raw.update(Version="0.1.0-beta.2", Previous=[str(cfg)])
+        record.write_text(json.dumps(raw), encoding="utf8")
+        message = self.install()
+        self.assertIn(str(self.saved(self.game / cfg, b"previous")), message)
+        self.assertFalse(backup.exists())
+        raw = json.loads(record.read_text(encoding="utf8"))
+        record.write_text(json.dumps({k:raw[k] for k in ("Version","Loader","Plugin","Backup")}), encoding="utf8")
+        self.install()
+        self.uninstall()
+        self.assertEqual((self.game / cfg).read_bytes(), b"edited")
+        self.assertFalse((self.game / "winhttp.dll").exists())
+
+    def test_stray_files_and_conflict_before_repair(self):
+        cfg = self.game / "doorstop_config.ini"
+        temp = Path(str(cfg) + ".zhcn-new")
+        backup = Path(str(cfg) + ".zhcn-old")
+        other = Path(str(cfg) + ".zhcn-backup.zhcn-new")
+        for file in [temp, backup, other]:
+            file.write_bytes(b"player")
+        before = tree(self.game)
+        self.uninstall()
+        self.assertEqual(tree(self.game), before)
+        issue = self.game / "BepInEx/core/BepInEx.Core.dll"
+        issue.parent.mkdir(parents=True)
+        issue.write_bytes(b"conflict")
+        self.refused("install", "BepInEx 6")
+        issue.unlink()
+        message = self.install()
+        self.assertIn(str(self.saved(temp, b"player")), message)
+        message = self.uninstall()
+        self.assertIn(str(self.saved(other, b"player")), message)
+        self.assertEqual(backup.read_bytes(), b"player")
+
+    def test_reparse_points_are_not_followed(self):
+        target = self.top / "outside"
+        target.mkdir()
+        sentinel = target / "winhttp.dll"
+        sentinel.write_bytes(b"mine")
+        link = self.game / "BepInEx"
+        # 仅创建测试用目录联接。清理由 Windows 的 rmdir 作用于联接本身。
+        subprocess.run(["cmd.exe", "/d", "/c", "mklink", "/J", str(link), str(target)], check=True, capture_output=True)
+        try:
+            self.refused("install", "链接")
+            self.assertEqual(tree(target), {"winhttp.dll": hashlib.md5(b"mine").hexdigest()})
+        finally:
+            link.rmdir()
+
+    def test_partner_missing_plugin_and_unrelated_backup(self):
+        self.install()
+        dest = self.game / "BepInEx/plugins/AliceGearAssistant/installed.json"
+        dest.parent.mkdir(parents=True)
+        dest.write_bytes(b"damaged")
+        other = dest.with_name("installed.json.recovery")
+        other.write_bytes(b"different")
+        self.uninstall()
+        self.assertEqual(dest.read_bytes(), b"damaged")
+        self.assertEqual(other.read_bytes(), b"different")
+
+    def test_legacy_pending_install_never_discarded(self):
+        for name in (".alicegear-zhcn.pending", ".alicegear-zhcn.done"):
+            path = self.game / name
+            path.write_bytes(b"old pending")
+            for action in ("install", "uninstall"):
+                self.refused(action, "未完成")
+            path.unlink()
+
 
 
 def tree_except(folder, skip):

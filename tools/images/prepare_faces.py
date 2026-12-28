@@ -1,4 +1,4 @@
-"""仅供构建时使用。将 OFL 资源圆体实例化为三档低圆角字形。"""
+"""仅供构建时使用。将 OFL 资源圆体实例化为四档直角字形。"""
 import json
 import hashlib
 import sys
@@ -41,7 +41,7 @@ def prepare(source, directory):
     directory.mkdir(parents=True, exist_ok=True)
     cache = directory / "charset.txt"
     if cache.exists() and cache.read_text() == key and all(
-            (directory / f"Ui{w}.otf").exists() for w in (450, 650, 840)):
+            (directory / f"Ui{w}.otf").exists() for w in (450, 650, 840, 900)):
         return
     font = TTFont(source, recalcTimestamp=False)
     options = subset.Options()
@@ -52,7 +52,7 @@ def prepare(source, directory):
     if missing:
         raise ValueError("字形缺失 " + "".join(sorted(missing)))
     sub.subset(font)
-    for weight in (450, 650, 840):
+    for weight in (450, 650, 840, 900):
         name = f"Ui{weight}"
         instance = instantiateVariableFont(font, {"wght": weight, "ROND": 0}, downgradeCFF2=True)
         table = instance["name"]

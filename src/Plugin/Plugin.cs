@@ -34,6 +34,7 @@ namespace AliceGearZhCN
 
         void Setup()
         {
+            Logger.LogInfo("汉化版本 " + typeof(Plugin).Assembly.GetCustomAttribute<AssemblyInformationalVersionAttribute>()?.InformationalVersion);
             bool text = Config.Bind("汉化", "翻译文字", true, "把日文替换成中文。改动后重启游戏生效，下同。").Value;
             bool font = Config.Bind("汉化", "补中文字形", true, "游戏字体缺一半以上的简体字，关掉后这些字会直接消失。").Value;
             bool lines = Config.Bind("汉化", "修正中文换行", true, "避免逗号、冒号等落在行首。").Value;
@@ -49,7 +50,13 @@ namespace AliceGearZhCN
             var imagePack = Path.Combine(dir, "zhimages.pack");
             if (Config.Bind("汉化", "翻译图片", true, "只替换已校验的图片文字。关闭后重启即可恢复原图。").Value && File.Exists(imagePack))
             {
-                try { images = new ImagePatcher(imagePack, Logger.LogInfo); }
+                try
+                {
+                    // 初始场景会清理普通对象。单装汉化也要保留负责后续贴图的 LateUpdate。
+                    gameObject.hideFlags |= UnityEngine.HideFlags.HideAndDontSave;
+                    DontDestroyOnLoad(gameObject);
+                    images = new ImagePatcher(imagePack, Logger.LogInfo);
+                }
                 catch (Exception e) { Logger.LogWarning("无法载入图片汉化：" + e.Message); }
             }
 
