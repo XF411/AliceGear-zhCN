@@ -16,7 +16,7 @@ ed683102e7feade0	{0:D10} {1} 46.5x9	#机甲爱丽丝 完成教程后使用邀请
 4ad318aff1ccb988	10x1	游玩熟练训练	m:mission_message:6bfbf283
 cbfd97ee4961a766	6x1	奖励已领取	m:mission_message:6c483543
 53a441ccd3ddf535	15x1	高级任务已解锁	m:mission_message:6eeb6124
-e34539592579650f	11x2	解锁主线跃进篇3章 70\n讨伐任务:第3件	m:mission_message:8a2a9efb
+e34539592579650f	11x2	解锁主线跃进篇3章 70\n讨伐任务:第3项	m:mission_message:8a2a9efb
 744da59a9efe550c	{0} 17x1	协力通关次数达到{0}次	m:mission_message:8b3d405d
 4edbb0c7eb09ab0d	{0} 19x1	获得的粉丝数合计达到{0}人	m:mission_message:9a654286
 ba957d2920100865	22x3	金币或能量的持有数将达到上限\n超出上限的部分会自动丢弃\n是否领取奖励？	m:mission_message:9dd3672b
@@ -87,7 +87,7 @@ d5579ffd5268e0b1	{0} 15x1	任务通关次数达到{0}次	m:mission_message:94377
 54ab745b7d5750f5	{0} 21x1	挑战{0}次协力任务（不论胜负）	m:mission_message:c3c15dc0
 483174b6512beafa	15x1	没有可领取的奖励	m:mission_message:c4e30bdf
 1460126a57aff015	18x1	目前没有已达成的任务	m:mission_message:c5ea10e8
-a99a6bad0c24fd05	{0} 19x1	通关任意每周限定任务{0}次	m:mission_message:c9d7ccf6
+a99a6bad0c24fd05	{0} 19x1	通关任意星期任务{0}次	m:mission_message:c9d7ccf6
 e92e772264888da2	12x1	选拔Actress	m:mission_message:c65c124f
 34d6aaaad508db6d	10x1	进行账号绑定	m:mission_message:c95c7e5c
 2bae69ddfb6a1c39	2x1	初级	m:mission_message:cc41b389
