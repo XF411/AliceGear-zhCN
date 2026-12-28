@@ -66,7 +66,7 @@
 
 ## 参与翻译
 
-仓库里只有译文和原文的哈希，没有成段的日文。要翻译或校对，需要自己装好游戏，用工具从本地提取原文。步骤、命令和批次格式见 [tools/README.md](tools/README.md)，口吻、称呼和写法见[翻译规范](docs/style-guide.md)，文件格式见 [docs/design.md](docs/design.md)。
+仓库里只有译文和原文的哈希，没有成段的日文，只有术语、技能说明的固定句式和考读音的选项这类短句。要翻译或校对，需要自己装好游戏，用工具从本地提取原文。步骤、命令和批次格式见 [tools/README.md](tools/README.md)，口吻、称呼和写法见[翻译规范](docs/style-guide.md)，文件格式见 [docs/design.md](docs/design.md)。
 
 - 只想纠正一句：在 `translations/` 里搜到那句中文，改 `zh` 一列，其他列不要动。
 - 人名和术语以 `translations/glossary.tsv` 为准。要改译名先提 issue，它会牵动很多句子。
@@ -95,6 +95,6 @@
 
 任何人都可以随意使用和修改这个项目，无需任何署名和授权。仓库里自己写的代码、译文、图片文字和文档按 [0BSD](LICENSE) 开放。
 
-第三方组件和字体按各自的许可证，不在 0BSD 范围内；用字体渲染出来的 `zhfont.pack` 和 `zhimages.pack` 按 SIL OFL 1.1。游戏原有的文字、画面、角色和商标仍属于各自的权利人。
+第三方组件和字体按各自的许可证，不在 0BSD 范围内；用字体渲染出来的 `zhfont.pack` 和 `zhimages.pack` 按 SIL OFL 1.1，字形对照表 `tools/agzh/variants.txt` 大部分来自 OpenCC，按 [Apache-2.0](tools/agzh/OpenCC-LICENSE.txt)。游戏原有的文字、画面、角色和商标仍属于各自的权利人。
 
 有任何修改建议，在 [Issues](https://github.com/XF411/AliceGear-zhCN/issues) 留言就行。后续会持续维护更新，但因为是免费的公益项目，所以不做任何保证。

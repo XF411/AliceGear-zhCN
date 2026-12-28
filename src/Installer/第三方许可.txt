@@ -1,4 +1,4 @@
-安装包里带了这些第三方组件。除最后一项外都是原样分发，没有修改：
+安装包里带了这些第三方组件。程序组件都是原样分发，没有修改。字体只用来渲染文字，见各项说明：
 
 BepInEx 5.4.23.6       MIT        https://github.com/BepInEx/BepInEx/tree/v5.4.23.6
 BepInEx.Harmony        MIT        https://github.com/BepInEx/BepInEx.Harmony        含 HarmonyXInterop.dll、0Harmony20.dll
