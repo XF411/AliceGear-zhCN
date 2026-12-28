@@ -18,19 +18,15 @@
 1. 关掉游戏，双击单文件安装器。若拿到的是压缩包，先解压，再双击 **`安装汉化.exe`**，点“安装汉化”。它会自动找到游戏，BepInEx、译文、字形和图片文字差分都在里面，不用另外下载。
 2. 照常从 DMM 启动游戏。
 
-程序没有签名，Windows 可能弹出蓝色提示：点“更多信息”→“仍要运行”。已经装过 BepInEx 5、而且能用的，安装器不会动它；缺文件或被关掉的会补齐并打开，卸载时改回原样。
+程序没有签名，Windows 可能弹出蓝色提示，因为它认不出发布者。先确认安装包来自本仓库的发布页，SHA-256 和发布页写的一致，再点“更多信息”→“仍要运行”。杀毒软件拦截或隔离了文件，也先核对来源和校验值，看一下它写的原因；拿不准就不要装，带上提示来提 issue。
 
-<details><summary>手动安装</summary>
+已经装过 BepInEx 5、而且能用的，安装器不会动它；缺文件或被关掉的会补齐并打开，卸载时改回原样。
 
-1. 从 BepInEx 的[发布页](https://github.com/BepInEx/BepInEx/releases)下载 **5.4.x 的 `BepInEx_win_x64`** 压缩包，全部解压到 `alice_main.exe` 所在的文件夹。解压后这里会多出 `winhttp.dll` 和 `BepInEx` 文件夹。
-   不知道游戏装在哪：开着游戏，在任务管理器里右键 `alice_main.exe`，选“打开文件所在的位置”。
-2. 本地构建后打开 `src/Installer/obj/payload.zip`，把 `plugin/` 目录下的全部文件，包括 `AliceGearZhCN.dll`（插件）、`zh.pack`（译文）、`zhfont.pack`（中文字形）、`zhimages.pack`（图片文字差分）、`zhfont-OFL.txt`（字体许可）和随包的 `licenses.txt`、UnityDoorstop 源码压缩包放进 `BepInEx\plugins\AliceGearZhCN\`，没有这个文件夹就新建。
-
-</details>
+**和[日常助手](https://github.com/XF411/AliceGearAssistant)一起用**：两款共用一套 BepInEx，先装哪个都行。如果两边都装着旧版，请先更新日常助手，再更新汉化，两边都更新好以后再卸载其中一个。不要同时运行两个安装程序。
 
 **没有生效时**，重新打开安装器，看中间那行提示。还不行就看 `BepInEx\LogOutput.log`：
 
-- 没有这个文件：BepInEx 没装对位置，或者被杀毒软件删了 `winhttp.dll`。
+- 没有这个文件：BepInEx 没有启动，可能是 `winhttp.dll` 被杀毒软件隔离了。看一下它的隔离记录，核对过安装包的来源和校验值再重装。
 - 有 `AliceGearZhCN` 开头的错误或“挂点”警告：多半是游戏更新了，把日志附在 issue 里。发之前先看一遍，删掉不想公开的内容。
 
 ## 更新
@@ -41,9 +37,14 @@
 
 ## 卸载
 
-关掉游戏，打开安装器点“卸载”。若新版首次安装时发现没有安装记录的手动汉化，卸载会还原安装前的文件和配置。BepInEx 如果是安装器装的，又没有别的插件在用，会一起删掉；和日常助手一起装的，由最后卸载的那个删。
+关掉游戏，打开安装器点“卸载”，游戏就恢复成日文。
 
-手动装的：删除 `BepInEx\plugins\AliceGearZhCN` 文件夹；不再用任何 BepInEx 插件的话，把游戏目录里的 `BepInEx` 文件夹、`winhttp.dll`、`doorstop_config.ini`、`.doorstop_version`、`changelog.txt` 也删掉，就和没装过一样。
+- **会删掉的**：汉化插件、译文、字形和图片差分。BepInEx 如果是安装器装的，又没有别的插件在用，会一起删掉；和日常助手一起装的，由最后卸载的那个删。
+- **会留下的**：汉化的设置文件，BepInEx 的设置、日志和缓存。不想留就自己删。
+- **会放回或另存的**：安装前就在、安装器认不出来的文件会放回原处；放不回去的另存到游戏目录下的 `AliceGear-保留`，窗口里会列出位置。
+- 自己手动放进去的汉化文件，内容和发布过的版本相同时，安装器分不出是谁放的，会当成自己装的一起删掉。
+
+只想临时看看原版，不用卸载：在[设置](#设置)里关掉翻译，重启游戏。
 
 ## 设置
 
@@ -71,6 +72,8 @@
 ## 自己编译
 
 按 [从干净副本复建安装器](tools/images/README.md) 准备本机游戏引用、BepInEx 官方压缩包、资源圆体和三套手写字体。说明中给出 MSBuild、Python、Node.js 命令、离线检查方法和精修版各文件的 SHA-256。构建阶段无需启动游戏，原图在运行时从本机已加载的纹理取得。
+
+不想用安装器的话，复建后可以手动放文件：从 BepInEx 的[发布页](https://github.com/BepInEx/BepInEx/releases)下载 5.4.x 的 `BepInEx_win_x64`，解压到 `alice_main.exe` 所在的文件夹；再把 `src/Installer/obj/payload.zip` 里 `plugin/` 下的全部文件放进 `BepInEx\plugins\AliceGearZhCN\`。去掉时删这个文件夹即可，`BepInEx` 里可能还有别的插件和设置，先看清楚再动。
 
 单独维护时可查看 [文本工具](tools/README.md)、[中文字形](fonts/README.md) 和 [图片规则](tools/images/README.md#新增与校对)。测试通过后，仍需在对应游戏版本里复核实际显示。
 
