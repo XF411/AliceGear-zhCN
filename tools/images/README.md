@@ -56,15 +56,15 @@ Get-FileHash -Algorithm SHA256 -Path dist/*.pack,dist/*beta.3.exe,dist/*beta.3.z
 
 ### 验收指纹
 
-第五稿使用译表 `9587869` 和 `028bf00` 的说明与更新内容。图包共 1,512 组、3,408 层。同版本号的早期试制包内容不同。修改译文、字体、工具链或许可文本都可能影响结果。
+下表是发布页上 0.1.0-beta.3 的指纹，对应标签 `v0.1.0-beta.3` 的源码。图包共 1,556 组、3,580 层。修改译文、字体、工具链或许可文本都可能影响结果。
 
 | dist 下的文件 | SHA-256 |
 |---|---|
-| `zh.pack` | `9861a45178033bc888560748990153579e4f94ff129f76848c62441b00e10f37` |
+| `zh.pack` | `7f3d838fd86e4442cc421c80f6bcb1eb1b282e3f0175ff1413b855ecd7e9a121` |
 | `zhfont.pack` | `1cd6e9c4a53d2fe9635b27f74cf627f89ca5bb1ea65602363af0059bd77ae496` |
-| `zhimages.pack` | `f79558a3f6feffe06ebb97aad162953f1983728df15c72bceddd59929dd81c68` |
-| `AliceGear-zhCN-0.1.0-beta.3.exe` | `25920c3a97b9901db31aa1fe3706b4f11f70e2700089daf4d555766785ddfa38` |
-| `AliceGear-zhCN-0.1.0-beta.3.zip` | `892185bf6cf20e8ba15102ca7da6b98aeb4acd814e18f92f0808dcb30393c7af` |
+| `zhimages.pack` | `04cd33a356df37e58b276cfc2f0e95590d633648f42ac89c0eed5b1fd22e6b2f` |
+| `AliceGear-zhCN-0.1.0-beta.3.exe` | `3c83213568bc44c864f86a46da88d6b895ccdffa301999a8c7b279b3acc6c6d1` |
+| `AliceGear-zhCN-0.1.0-beta.3.zip` | `3ad08f394519a0cd177f321f961d495f95016ab07cbcd6796abb441378f79026` |
 
 仅单文件安装器即可安装。代码库保留译文、资源指纹、排版参数、生成工具、测试和必要的第三方许可。原游戏与引用程序集来自本机，字体原件和加载器压缩包从对应发行版取得。原画、解包副本、原文提取结果、截图及日志含第三方内容或个人信息，留在仓库外。临时字库、依赖缓存、安装包及其他可生成文件不纳入源码。
 

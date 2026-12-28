@@ -2,6 +2,8 @@
 
 《アリス・ギア・アイギス》（国服曾用名《机甲爱丽丝》）DMM Windows 版的简体中文汉化。**全部文本已译完，正在测试校对。**
 
+**下载**：到[发布页](https://github.com/XF411/AliceGear-zhCN/releases)下载最新的安装包，目前只支持 PC 版 DMM 平台。
+
 **本补丁完全由 AI 工具制作**，包括译文、图片文字、代码、测试和文档，没有经过人工逐条校对，难免有错漏，欢迎指正。
 
 覆盖主数据、剧情、语音字幕和界面的全部文本，约 38 万条，对应游戏 1.109.1；游戏更新后可以增量补译。专名参考国服和台服。
@@ -86,4 +88,11 @@
 - 安装包里的 BepInEx、UnityDoorstop 等第三方组件原样分发，许可证见[第三方许可](src/Installer/第三方许可.txt)和 [licenses](src/Installer/licenses)。
 - 中文字形由[资源圆体](https://github.com/CyanoHao/Resource-Han-Rounded)渲染，按 [SIL OFL 1.1](fonts/OFL.txt) 分发，`zhfont.pack` 要和许可文件放在一起。
 - 图片字层还用了思源宋体和四套手写字体，见[构建说明](tools/images/README.md#单独构建图片文字)，安装器附上它们的 OFL 许可。
-- 代码和译文的许可证还没定，正式发布前会补上。
+
+## 许可证
+
+任何人都可以随意使用和修改这个项目，无需任何署名和授权。仓库里自己写的代码、译文、图片文字和文档按 [0BSD](LICENSE) 开放。
+
+第三方组件和字体按各自的许可证，不在 0BSD 范围内。游戏原有的文字、画面、角色和商标仍属于各自的权利人。
+
+有任何修改建议，在 [Issues](https://github.com/XF411/AliceGear-zhCN/issues) 留言就行。后续会持续维护更新，但因为是免费的公益项目，所以不做任何保证。
