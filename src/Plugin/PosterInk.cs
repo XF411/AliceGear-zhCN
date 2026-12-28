@@ -133,6 +133,8 @@ namespace AliceGearZhCN
             for (int x=0; x<w; x++)
             {
                 int p=start-y*stride+x, i=(y+1)*width+x+1, j=4*(y*w+x);
+                // 受保护的票沿、横幅饰线仍参与背景取样，写回时保留它们的原始值。
+                if (glyph[j+3]==1 && glyph[j]==1 && glyph[j+1]==2 && glyph[j+2]==3) continue;
                 var bg=baseColor[i];
                 if (!erase[i] || bg.a<2) bg=image[p];
                 if (erase[i] && l.Mode==40)

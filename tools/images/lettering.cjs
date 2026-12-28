@@ -298,14 +298,26 @@ function tutorial(d,l) {
     // 斜放的兑换券在深色说明文字背后。沿券边恢复蓝条和可见的图案下缘。
     d.fillStyle='#202022'
     d.fillRect(x,y,w,h)
+    // 延续说明条下层的暗灰色和网点，只接回被挡住的票边。
+    for(let v=851;v<=881;v++)for(let u=46;u<=521;u++){
+      const a=u-x,b=v-y,t=53+((a*157+b*29+a*b*3)&7)-3
+      d.fillStyle='rgb('+t+','+t+','+t+')'
+      d.fillRect(u,v,1,1)
+    }
+    d.fillStyle='#373737';d.fillRect(240,847,32,4);d.fillRect(74,849,3,2)
     d.translate(414,850)
     d.rotate(.073)
     d.fillStyle='#f6faff'
+    d.save()
+    d.rotate(-.073);d.translate(-414,-850)
+    d.beginPath();d.rect(x,y,240-x,h);d.rect(272,y,x+w-272,h);d.clip()
+    d.translate(414,850);d.rotate(.073)
     d.fillRect(-380,-18,506,28)
     d.fillStyle='#008eb8'
     d.fillRect(-380,-9,504,17)
     d.fillStyle='#1a7592'
     d.fillRect(-380,4,504,3)
+    d.restore()
     d.fillStyle='#183e68'
     d.fillRect(72,-11,52,18)
     d.rotate(-.073)
@@ -355,14 +367,55 @@ function tutorial(d,l) {
       circle(u,v,3.5,'315b8e44')
     }
     d.globalAlpha=1
+    if(y<100){
+      d.save()
+      d.beginPath();d.rect(x,y,77,h);d.rect(91,y,w-77,h-1);d.clip()
+      const base=d.getImageData(0,0,w,h)
+      const fade=d.createLinearGradient(0,93,0,151)
+      fade.addColorStop(0,'#54658025');fade.addColorStop(1,'#3b5c8ad8')
+      d.fillStyle=fade;d.fillRect(x,y,w,h)
+      area(286,108,103,'d1e5faff')
+      area(178,149,135,'a6c1d7')
+      area(37,129,66,'60819fad')
+      for(let v=111;v<=150;v+=10)for(let u=20;u<178;u+=10){
+        d.globalAlpha=Math.min(.77,Math.max(0,(v-108)/37))*Math.min(1,(180-u)/60)
+        circle(u,v,3.7,'28508484')
+      }
+      d.globalAlpha=1
+      d.globalCompositeOperation='destination-in'
+      const feather=d.createLinearGradient(x,0,x+270,0)
+      for(const [v,c]of [[0,.055],[.07,.6],[.16,.94],[.46,.99],[.79,.96],[.925,.74],[1,.22]])feather.addColorStop(v,'rgba(0,0,0,'+c+')')
+      d.fillStyle=feather;d.fillRect(x,y,w,h)
+      const bottom=d.createLinearGradient(0,72,0,149)
+      for(const [v,c]of [[0,.09],[.16,.88],[.6,1],[.83,.98],[1,.97]])bottom.addColorStop(v,'rgba(0,0,0,'+c+')')
+      d.fillStyle=bottom;d.fillRect(x,y,w,h)
+      d.restore()
+      // 下面另有一层字。只在这一行里淡回两行共用的底色。
+      const pixels=d.getImageData(0,0,w,h),data=pixels.data
+      for(let v=0;v<h;v++)for(let u=0;u<w;u++){
+        const ratio=Math.min(1,Math.max(0,(v-54)/22))*Math.min(1,Math.max(0,(u-42)/37))
+        const fade=ratio*ratio*(3-2*ratio)
+        for(let ch=0;ch<4;ch++){
+          const k=4*(v*w+u)+ch
+          data[k]=Math.round(base.data[k]*fade+data[k]*(1-fade))
+          if(u<82 && v>=60){
+            const f=Math.min(1,(v-59)/12)*Math.min(1,(82-u)/16)
+            const tone=[92,126,152,255][ch]+(ch===3?0:((u*3+v*7)%11)-5)
+            data[k]=Math.round(tone*f+data[k]*(1-f))
+          }
+        }
+      }
+      d.putImageData(pixels,0,0)
+    }
     // 腕部、袖口与下行词尾的交界。
     d.fillStyle='#e4bba9'
     d.beginPath()
     d.moveTo(316,129);d.lineTo(350,132);d.quadraticCurveTo(353,136,342,159);d.quadraticCurveTo(321,160,316,129);d.closePath();d.fill()
-    d.fillStyle='#782539'
+    d.fillStyle='#c8416e'
     d.beginPath();d.moveTo(352,135);d.quadraticCurveTo(338,154,316,147);d.quadraticCurveTo(322,177,354,180);d.lineTo(345,169);d.lineTo(361,141);d.closePath();d.fill()
     d.fillStyle='#452b40'
-    d.beginPath();d.moveTo(357,145);d.lineTo(352,134);d.quadraticCurveTo(345,147,316,144);d.lineTo(318,149);d.quadraticCurveTo(330,153,345,149);d.lineTo(339,165);d.lineTo(345,169);d.closePath();d.fill()
+    d.beginPath();d.moveTo(352,138);d.lineTo(348,133);d.quadraticCurveTo(351,146,316,144);d.lineTo(317,150);d.quadraticCurveTo(336,153,345,145);d.lineTo(342,155);d.quadraticCurveTo(349,147,352,138);d.fill()
+    d.fillStyle='#c8416e';d.beginPath();d.moveTo(342,155);d.lineTo(350,146);d.lineTo(348,163);d.lineTo(340,168);d.fill()
   } else if (plate==='goldInvitation'){
     const g=d.createRadialGradient(277,133,55,277,133,164)
     for(const [a,c]of [[0,'a2964c'],[.36,'958a44'],[.72,'887e3c'],[1,'726830']])g.addColorStop(a,'#'+c)
@@ -521,9 +574,33 @@ function tutorial(d,l) {
     d.fillRect(x,y,w,h)
     d.fillStyle='#65575686'
     for(let v=14;v<y+h;v+=3)d.fillRect(x,v,w,1)
-    d.fillStyle='#ecd8d7'
-    d.beginPath();d.moveTo(126,9);d.quadraticCurveTo(131,32,150,57);d.lineTo(144,52);d.lineTo(126,36);d.fill()
-    d.strokeStyle='#846471';d.lineWidth=1.4;d.stroke()
+    const hair=d.createLinearGradient(125,35,150,26)
+    for(const [p,c]of [[0,'#ecbfc6'],[.18,'#facedd'],[.25,'#cc95a9'],[.32,'#ffdaea'],[.67,'#f8cad8'],[.87,'#ffe3ef'],[1,'#c9879c']])hair.addColorStop(p,c)
+    d.fillStyle=hair
+    d.beginPath();d.moveTo(144,9);d.quadraticCurveTo(150,29,154,60);d.lineTo(126,60);d.lineTo(126,9);d.fill()
+    d.strokeStyle='#9e7286';d.lineWidth=1.5;d.stroke()
+    d.strokeStyle='#d897a9';d.lineWidth=1.1;d.beginPath();d.moveTo(131,16);d.quadraticCurveTo(137,44,145,56);d.stroke()
+    d.strokeStyle='#ffc5d9';d.lineWidth=1;d.beginPath();d.moveTo(134,15);d.quadraticCurveTo(139,40,149,57);d.stroke()
+  } else if (plate==='newsprintEdge'){
+    // 标题向两侧缩进，灰蓝插画和红底网纹从字框边缘接到各自的轮廓。
+    for(let v=y;v<y+h;v++)for(let u=x;u<x+w;u++){
+      const left=u<260,m=left?u-x:x+w-u
+      if(m>(left?21:20))continue
+      const p=(v-y),c=(u*3+v*5)%4
+      d.globalAlpha=Math.min(1,(22-m)/4)
+      d.fillStyle=['#ce2063','#df2d6e','#dc2268'][(u+2*v)%3]
+      const boundary=10+(m-3)*.48+.031*(m-3)**2
+      if(left&&p>=boundary){
+        const e=p-boundary
+        d.fillStyle=e<2?'#53245c':e<4?'#ebdaff':['#aeafe6','#9caade','#c5b6dd','#8c9acf'][c]
+      }else if(!left&&m<21+p*.16){
+        const curl=m-(13+Math.sin((p-9)/8)*1.8+p*.092)
+        d.fillStyle=curl>4?'#182253':curl>2?'#2b4282':['#41598d','#6175b1','#53659c','#5974ac'][(c+Math.floor((u+v*1.2)/3))%4]
+        d.globalAlpha*=Math.min(1,m/9,(21-m)/5)
+      }
+      d.fillRect(u,v,1,1)
+    }
+    d.globalAlpha=1
   } else if (plate==='sunFlare'){
     const g=d.createRadialGradient(429,53,7,429,53,57)
     for(const [a,b]of [[0,'#fedfc5'],[.25,'#ec7626'],[.46,'#ed6919'],[.53,'#de6116'],[.78,'#ed6918']])g.addColorStop(a,b)

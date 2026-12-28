@@ -380,7 +380,7 @@ for (const r of rules) {
       const letters=render({...l,bg:null,plaque:null}).getContext('2d').getImageData(0,0,w,h).data
       for(let i=0;i<w*h;i++) {
         const u=i%w
-        const t=letters[i*4+3]>10 ? 1 : Math.min(1,(Math.min(u,w-u-1)+.5)/l.veil)
+        const t=letters[i*4+3]>10 || l.veilRight && u<l.veil && i<w*(h-1) ? 1 : Math.min(1,(Math.min(u,w-u-1)+.5)/l.veil)
         pixels[4*i+3]=Math.max(1,Math.round(255*t*t*(3-2*t)))
       }
     }
@@ -407,6 +407,17 @@ for (const r of rules) {
       for(let j=3;j<pixels.length;j+=4) {
         // 在低位保存局部选区，保留 7 位字层透明度。
         pixels[j]=(pixels[j]&254)|(area[j]>=128?1:0)
+      }
+      if(l.keepSource){
+        // 对局部旧字外的图案保留本机原色，不改变邻域的清字与插值结果。
+        for(const [u,v,b,t] of l.keepSource){
+          assert(u>=0&&v>=0&&b>0&&t>0&&u+b<=w&&v+t<=h)
+          for(let row=v;row<v+t;row++) for(let col=u;col<u+b;col++){
+            const j=4*(row*w+col)
+            if(pixels[j+3]&1)pixels.set([1,2,3,1],j)
+            else pixels.fill(0,j,j+4)
+          }
+        }
       }
     }
     if (mode===22) assert(r.format==="ARGB4444" && r.width===280 && r.height===40 && l.bg)

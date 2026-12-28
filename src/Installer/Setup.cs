@@ -441,7 +441,8 @@ namespace AliceGearZhCN.Setup
             }
             foreach (var path in r.Previous.Where(f => In(Extra, f))) Restore(r, path);
             bool manual = Has(PluginDll);
-            if (!hasPartner && !more && !manual)
+            // 玩家后来整包换过引导时，新旧版可能共用相同文件。按单件摘要删会拆散玩家的引导。
+            if (!hasPartner && !more && !manual && (!Has(Core) || Official(Core)))
             {
                 foreach (var path in r.Loader.Union(r.Backup).OrderBy(f => f == Proxy ? 0 : 1))
                 {
@@ -456,6 +457,8 @@ namespace AliceGearZhCN.Setup
             if (!r.Valid && Has(Core)) disk.Note("无法确认原来引导的来源，已保留 BepInEx");
             else if (more || manual) disk.Note("还有别的插件在用 BepInEx，已保留引导");
             else if (Has(Core)) disk.Note("BepInEx 不是汉化装的，已保留");
+            if (!hasPartner && r.Backup.Any(path => Has(path + Backup)))
+                disk.Note("引导原件还在对应文件旁边，文件名多了 " + Backup + "，请一并保留");
             disk.Delete(Record);
             foreach (var d in plugin.Keys.Concat(r.Loader).Concat(new[] { Record }).SelectMany(Parents)
                 .Distinct(StringComparer.OrdinalIgnoreCase).OrderByDescending(s => s.Length))

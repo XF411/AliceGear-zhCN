@@ -108,6 +108,22 @@ def main():
                                 for p, h in after.items()), '交接丢失原件 ' + k)
                         update()
 
+            # 玩家在两款工具装好后再解压官方旧引导。相同字节的组件也属于这套引导。
+            for first, last in [('Z', 'Z')] + ([
+                ('AZ', 'AZ'), ('AZ', 'ZA'), ('ZA', 'AZ'), ('ZA', 'ZA'), ('A', 'A')
+            ] if args.assistant else []):
+                game = fresh(f'后盖完整旧引导 {first} {last}')
+                for name in first:
+                    run('install', -1 if name == 'A' else 0)
+                for k, v in old.items():
+                    save(game / k, v)
+                original = {k: digest(game / k) for k in old}
+                report['cases'][-1]['covered'] = original
+                for name in last:
+                    after = run('uninstall', -1 if name == 'A' else 0)
+                    for k, v in original.items():
+                        verify(after.get(k) == v, '后盖引导有缺损 ' + k)
+
         # 先实装提取各版本插件目录，再手放到另一全新游戏目录。没有安装记录，没有冒充记录。
         for n in range(len(exes)):
             game = fresh('安装样本 ' + str(n))
