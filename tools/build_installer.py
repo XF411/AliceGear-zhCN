@@ -68,7 +68,7 @@ def main():
     if not re.fullmatch(r"\d+\.\d+\.\d+(-[0-9A-Za-z.]+)?", args.version):
         raise SystemExit("版本号要写成 0.1.0 或 0.1.0-beta.1")
 
-    build("Plugin", *([f"-p:GameDir={args.game}"] if args.game else []))
+    build("Plugin", f"-p:Version={args.version}", *([f"-p:GameDir={args.game}"] if args.game else []))
     run(sys.executable, "tools/l10n.py", "lint")
     run(sys.executable, "tools/l10n.py", "pack")
 
